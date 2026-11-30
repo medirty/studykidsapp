@@ -1,0 +1,33 @@
+{
+  "id": "art.g6",
+  "units": [
+    {
+      "id": "art.g6.u1",
+      "title": {
+        "id": "Desain untuk manusia",
+        "en": "Design for people"
+      }
+    },
+    {
+      "id": "art.g6.u2",
+      "title": {
+        "id": "Seni sebagai pesan",
+        "en": "Art as a message"
+      }
+    },
+    {
+      "id": "art.g6.u3",
+      "title": {
+        "id": "Seni pertunjukan dan media",
+        "en": "Performance and media"
+      }
+    },
+    {
+      "id": "art.g6.u4",
+      "title": {
+        "id": "Proyek dan pameran",
+        "en": "Projects and exhibitions"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1767 @@
+{
+  "id": "art.g4.u2",
+  "title": {
+    "id": "Desain di sekitar kita",
+    "en": "Design around us"
+  },
+  "skills": [
+    {
+      "id": "art.g4.u2.s1",
+      "title": {
+        "id": "Poster dan logo",
+        "en": "Posters and logos"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Apa tujuan utama poster?",
+                  "en": "What is the main purpose of a poster?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyampaikan pesan dengan cepat",
+                      "en": "To get a message across quickly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghias tembok saja",
+                      "en": "To only decorate a wall"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan buku",
+                      "en": "To store books"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual cat",
+                      "en": "To sell paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanda khas sebuah toko atau sekolah disebut...",
+                  "en": "The special mark of a shop or a school is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Logo",
+                      "en": "Logo"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sketsa",
+                      "en": "Sketch"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mozaik",
+                      "en": "Mosaic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tulisan pada poster sebaiknya...",
+                  "en": "Text on a poster should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Singkat dan mudah dibaca",
+                      "en": "Short and easy to read"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panjang seperti cerita",
+                      "en": "Long like a story"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sangat kecil",
+                      "en": "Very small"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama warnanya dengan latar",
+                      "en": "The same colour as the background"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang paling mudah dibaca dari jauh?",
+                  "en": "Which is easiest to read from far away?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Huruf besar hitam di atas kertas putih",
+                      "en": "Large black letters on white paper"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Huruf kuning muda di atas putih",
+                      "en": "Pale yellow letters on white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Huruf kecil abu-abu muda",
+                      "en": "Small light grey letters"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Huruf putih di atas krem",
+                      "en": "White letters on cream"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk dan gaya huruf disebut...",
+                  "en": "The shape and style of letters is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tipografi",
+                      "en": "Typography"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Fotografi",
+                      "en": "Photography"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Koreografi",
+                      "en": "Choreography"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Geografi",
+                      "en": "Geography"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Logo yang baik biasanya...",
+                  "en": "A good logo is usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sederhana dan mudah diingat",
+                      "en": "Simple and easy to remember"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumit dengan puluhan warna",
+                      "en": "Complicated with dozens of colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sangat panjang",
+                      "en": "Very long"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berubah setiap hari",
+                      "en": "Different every day"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Poster \"Jaga Kebersihan\" paling cocok memakai gambar...",
+                  "en": "A \"Keep it Clean\" poster fits best with a picture of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Anak membuang sampah ke tempatnya",
+                      "en": "A child putting rubbish in the bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tumpukan mainan",
+                      "en": "A pile of toys"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gunung",
+                      "en": "A mountain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pesawat terbang",
+                      "en": "An aeroplane"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Judul poster biasanya ditulis...",
+                  "en": "A poster title is usually written..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Paling besar",
+                      "en": "The biggest"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Paling kecil",
+                      "en": "The smallest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbalik",
+                      "en": "Upside down"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Di bagian belakang",
+                      "en": "On the back"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah logo klub bola memakai gambar bola dan perisai. Gambar itu berfungsi sebagai...",
+                  "en": "A football club logo uses a ball and a shield. The picture works as a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Simbol klub",
+                      "en": "Symbol of the club"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Peta",
+                      "en": "Map"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jadwal",
+                      "en": "Timetable"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harga tiket",
+                      "en": "Ticket price"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Poster kebun binatang untuk anak sebaiknya berwarna...",
+                  "en": "A zoo poster for children should have..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cerah dan ceria",
+                      "en": "Bright and cheerful colours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Abu-abu suram",
+                      "en": "Gloomy grey colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam semua",
+                      "en": "All black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa warna",
+                      "en": "No colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa logo harus jelas saat dibuat kecil di kartu nama?",
+                  "en": "Why must a logo stay clear when made small on a name card?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar tetap bisa dikenali",
+                      "en": "So that it can still be recognised"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar kartu lebih berat",
+                      "en": "So the card is heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar harganya naik",
+                      "en": "So the price goes up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar warnanya hilang",
+                      "en": "So the colour disappears"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Poster penuh tulisan kecil dan banyak gambar. Perbaikan terbaik...",
+                  "en": "A poster is full of tiny text and many pictures. The best fix is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kurangi isi dan perbesar pesan utama",
+                      "en": "Reduce content and enlarge the main message"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tambah lebih banyak tulisan",
+                      "en": "Add more text"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kecilkan semua huruf",
+                      "en": "Make all the letters smaller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pakai satu warna gelap penuh",
+                      "en": "Fill it with one dark colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kontras antara huruf dan latar penting agar poster...",
+                  "en": "Contrast between letters and background matters so a poster..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terbaca jelas",
+                      "en": "Can be read clearly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih berat",
+                      "en": "Is heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih mahal",
+                      "en": "Is more expensive"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tahan hujan",
+                      "en": "Is rainproof"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Seorang desainer membuat logo untuk toko kue. Ide yang paling sesuai...",
+                  "en": "A designer makes a logo for a cake shop. The most fitting idea is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gambar kue atau sendok pengaduk",
+                      "en": "A cake or a mixing spoon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gambar roda truk",
+                      "en": "A truck wheel"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gambar sepatu bot",
+                      "en": "A boot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gambar paku",
+                      "en": "A nail"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Poster yang baik harus penuh tulisan panjang.",
+                  "en": "A good poster must be full of long text."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Logo mewakili nama sebuah toko, sekolah, atau kelompok.",
+                  "en": "A logo represents the name of a shop, school or group."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Huruf yang kontras dengan latar lebih mudah dibaca.",
+                  "en": "Letters that contrast with the background are easier to read."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tipografi hanya berarti memotret orang.",
+                  "en": "Typography only means taking photos of people."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Desain sederhana sering lebih mudah dipahami.",
+                  "en": "A simple design is often easier to understand."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Judul poster sebaiknya dibuat paling kecil.",
+                  "en": "A poster title should be the smallest."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Poster menyampaikan pesan dengan gambar dan tulisan singkat. Logo adalah tanda khas sebuah nama. Desain yang baik sederhana, jelas, dan mudah dibaca.",
+        "en": "A poster gets a message across with pictures and short text. A logo is a mark that stands for a name. Good design is simple, clear and easy to read."
+      }
+    },
+    {
+      "id": "art.g4.u2.s2",
+      "title": {
+        "id": "Kemasan dan produk",
+        "en": "Packaging and products"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fungsi utama kemasan adalah...",
+                  "en": "The main function of packaging is to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melindungi isi",
+                      "en": "Protect what is inside"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah berat",
+                      "en": "Add weight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyembunyikan harga",
+                      "en": "Hide the price"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mempercepat basi",
+                      "en": "Make food go off faster"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kemasan makanan harus menyebutkan...",
+                  "en": "Food packaging must show..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nama produk dan bahan",
+                      "en": "The product name and ingredients"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama pelukis",
+                      "en": "The painter name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cuaca hari ini",
+                      "en": "Today weather"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nomor sepatu",
+                      "en": "Shoe size"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana bahan kemasan yang mudah terurai?",
+                  "en": "Which packaging material breaks down easily?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kertas",
+                      "en": "Paper"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik tebal",
+                      "en": "Thick plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Styrofoam",
+                      "en": "Styrofoam"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Logam berlapis",
+                      "en": "Coated metal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol minum yang dibuat pas di tangan menunjukkan desain yang memikirkan...",
+                  "en": "A water bottle shaped to fit the hand shows design that thinks about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kenyamanan pemakai",
+                      "en": "User comfort"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna langit",
+                      "en": "The colour of the sky"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harga cat",
+                      "en": "The price of paint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ukuran lemari",
+                      "en": "The size of a cupboard"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kemasan yang bisa dipakai ulang sebagai tempat bekal disebut...",
+                  "en": "Packaging that can be reused as a lunch box is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ramah lingkungan",
+                      "en": "Eco-friendly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekali buang",
+                      "en": "Single-use"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbahaya",
+                      "en": "Dangerous"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rapuh",
+                      "en": "Fragile"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar buah segar di kemasan jus bertujuan...",
+                  "en": "A fresh-fruit picture on a juice pack aims to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi tahu rasa dan menarik pembeli",
+                      "en": "Show the flavour and attract buyers"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghias lemari",
+                      "en": "Decorate a cupboard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengganti nama toko",
+                      "en": "Rename the shop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup lubang",
+                      "en": "Cover a hole"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Produk yang bisa dilipat agar hemat tempat contohnya...",
+                  "en": "A product that folds to save space is, for example, a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kursi lipat",
+                      "en": "Folding chair"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu besar",
+                      "en": "Big rock"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tiang listrik",
+                      "en": "Power pole"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Patung",
+                      "en": "Statue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kemasan untuk telur harus kuat dan...",
+                  "en": "Egg packaging must be strong and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menahan benturan",
+                      "en": "Absorb knocks"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat tipis",
+                      "en": "Very thin"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mudah sobek",
+                      "en": "Easy to tear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berat sekali",
+                      "en": "Very heavy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa gunting untuk anak ujungnya dibuat tumpul?",
+                  "en": "Why are children scissors made with blunt tips?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar aman dipakai",
+                      "en": "To be safe to use"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar lebih berat",
+                      "en": "To be heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar tidak bisa memotong kertas",
+                      "en": "So they cannot cut paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar lebih mahal",
+                      "en": "To be pricier"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua kemasan sama isinya. Satu bisa didaur ulang, satu tidak. Pilihan lebih baik untuk bumi...",
+                  "en": "Two packs hold the same thing. One can be recycled, one cannot. The better choice for the earth is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Yang bisa didaur ulang",
+                      "en": "The recyclable one"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Yang tidak bisa didaur ulang",
+                      "en": "The non-recyclable one"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keduanya sama",
+                      "en": "Both the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak memakai kemasan dan membuang isinya",
+                      "en": "No packaging and throwing away the content"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah tas belanja kain dipakai berkali-kali. Ini contoh...",
+                  "en": "A cloth shopping bag is used again and again. This is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Desain berkelanjutan",
+                      "en": "Sustainable design"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Desain sekali pakai",
+                      "en": "Single-use design"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Desain berbahaya",
+                      "en": "Dangerous design"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Desain rapuh",
+                      "en": "Fragile design"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Label peringatan \"mudah pecah\" ditempel agar...",
+                  "en": "A \"fragile\" label is added so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Barang ditangani dengan hati-hati",
+                      "en": "The item is handled with care"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Barang jadi lebih murah",
+                      "en": "The item is cheaper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Barang bisa makan",
+                      "en": "The item can eat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Barang makin keras",
+                      "en": "The item gets harder"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Desainer membuat sedotan dari beras. Tujuannya...",
+                  "en": "A designer makes straws from rice. The aim is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi sampah plastik",
+                      "en": "To reduce plastic waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat sedotan tahan 100 tahun",
+                      "en": "To make straws last 100 years"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengganti nama minuman",
+                      "en": "To rename the drink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah warna langit",
+                      "en": "To add colour to the sky"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kotak sepatu terlalu besar untuk sepatunya. Kekurangannya...",
+                  "en": "A shoebox is far too big for the shoes. The downside is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Boros bahan dan tempat",
+                      "en": "It wastes material and space"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sepatu jadi lebih cepat",
+                      "en": "The shoes become faster"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepatu jadi kecil",
+                      "en": "The shoes shrink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "There is none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kemasan hanya soal tampilan, fungsinya tidak penting.",
+                  "en": "Packaging is only about looks; function does not matter."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kertas lebih mudah terurai daripada plastik.",
+                  "en": "Paper breaks down more easily than plastic."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Desain produk memikirkan kenyamanan pemakai.",
+                  "en": "Product design considers user comfort."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kemasan makanan tidak perlu menyebut bahan.",
+                  "en": "Food packaging does not need to list ingredients."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Wadah yang bisa dipakai ulang mengurangi sampah.",
+                  "en": "A reusable container reduces waste."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gunting anak dibuat tajam sekali agar cepat memotong.",
+                  "en": "Children scissors are made extra sharp to cut quickly."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Kemasan melindungi isi dan menarik pembeli. Desain produk memikirkan fungsi, bentuk, dan kenyamanan pemakai. Kemasan yang ramah lingkungan mudah didaur ulang.",
+        "en": "Packaging protects what is inside and attracts buyers. Product design thinks about function, shape and comfort. Eco-friendly packaging is easy to recycle."
+      }
+    },
+    {
+      "id": "art.g4.u2.s3",
+      "title": {
+        "id": "Ikon dan rambu",
+        "en": "Icons and signs"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa rambu memakai gambar sederhana?",
+                  "en": "Why do signs use simple pictures?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar cepat dipahami semua orang",
+                      "en": "So everyone understands quickly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar sulit dibaca",
+                      "en": "So they are hard to read"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar mahal",
+                      "en": "So they cost more"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar bisa dimakan",
+                      "en": "So they can be eaten"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rambu lalu lintas \"Berhenti\" biasanya berwarna...",
+                  "en": "A \"Stop\" traffic sign is usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau muda",
+                      "en": "Light green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cokelat",
+                      "en": "Brown"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ikon gambar orang membuang sampah ke tempatnya berarti...",
+                  "en": "An icon of a person putting rubbish in a bin means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Buang sampah pada tempatnya",
+                      "en": "Put rubbish in the bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dilarang makan",
+                      "en": "No eating"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilarang masuk",
+                      "en": "No entry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Toilet",
+                      "en": "Toilet"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanda silang merah pada gambar rokok berarti...",
+                  "en": "A red cross over a cigarette picture means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dilarang merokok",
+                      "en": "No smoking"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Boleh merokok",
+                      "en": "Smoking allowed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Toko rokok",
+                      "en": "Cigarette shop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hati-hati api",
+                      "en": "Beware of fire"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Segitiga bertepi merah pada rambu biasanya berarti...",
+                  "en": "A triangle with a red edge on a sign usually means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Peringatan hati-hati",
+                      "en": "Warning, be careful"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selamat datang",
+                      "en": "Welcome"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tempat makan",
+                      "en": "Eating place"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Boleh parkir",
+                      "en": "Parking allowed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanda panah hijau pada pintu darurat menunjukkan...",
+                  "en": "A green arrow on an emergency door shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Arah jalan keluar",
+                      "en": "The way out"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jalan buntu",
+                      "en": "A dead end"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilarang lewat",
+                      "en": "No passing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ruang gelap",
+                      "en": "A dark room"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ikon gelembung percakapan pada ponsel biasanya untuk...",
+                  "en": "A speech bubble icon on a phone is usually for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pesan",
+                      "en": "Messages"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kamera",
+                      "en": "Camera"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Senter",
+                      "en": "Torch"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jam",
+                      "en": "Clock"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Ikon lonceng pada aplikasi biasanya berarti...",
+                  "en": "A bell icon in an app usually means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemberitahuan",
+                      "en": "Notifications"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Musik",
+                      "en": "Music"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Peta",
+                      "en": "Map"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Foto",
+                      "en": "Photos"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rambu berbentuk lingkaran dengan garis merah menyilang gambar sepeda biasanya...",
+                  "en": "A circular sign with a red line across a bicycle usually means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dilarang untuk sepeda",
+                      "en": "No bicycles"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jalur sepeda wajib",
+                      "en": "Bicycle path only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Toko sepeda",
+                      "en": "Bike shop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Parkir sepeda",
+                      "en": "Bike parking"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Ikon yang baik harus...",
+                  "en": "A good icon must be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jelas walaupun kecil",
+                      "en": "Clear even when small"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penuh detail halus",
+                      "en": "Full of tiny details"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berubah-ubah",
+                      "en": "Always changing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berwarna samar",
+                      "en": "Faintly coloured"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kamu mendesain tanda \"Cuci tangan\" untuk anak kelas 1. Pilihan terbaik...",
+                  "en": "You design a \"Wash hands\" sign for grade 1. The best choice is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gambar tangan dan keran air besar",
+                      "en": "A big picture of hands and a tap"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Paragraf panjang",
+                      "en": "A long paragraph"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tulisan kecil",
+                      "en": "Tiny text"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gambar abstrak",
+                      "en": "An abstract picture"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rambu yang warnanya pudar akan...",
+                  "en": "A sign with faded colours will..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sulit dilihat",
+                      "en": "Be hard to see"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih jelas",
+                      "en": "Be clearer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih ringan",
+                      "en": "Be lighter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih kuat",
+                      "en": "Be stronger"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Bentuk, warna, dan gambar pada rambu dipilih supaya...",
+                  "en": "Shape, colour and picture on a sign are chosen so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pesannya cepat dikenali",
+                      "en": "The message is quickly recognised"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sulit ditebak",
+                      "en": "It is hard to guess"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Indah di museum",
+                      "en": "It looks nice in a museum"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rambu lebih berat",
+                      "en": "The sign is heavier"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Orang dari negara lain tidak paham tulisan di rambu. Cara terbaik membantu mereka...",
+                  "en": "Visitors from another country cannot read the sign text. The best way to help is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tambahkan ikon yang jelas",
+                      "en": "Add a clear icon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tambahkan tulisan lebih kecil",
+                      "en": "Add smaller text"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hapus rambu",
+                      "en": "Remove the sign"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ganti jadi abu-abu",
+                      "en": "Make it grey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rambu hanya boleh berupa tulisan.",
+                  "en": "Signs may only be made of writing."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ikon membantu orang yang belum lancar membaca.",
+                  "en": "Icons help people who cannot read well yet."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna rambu tidak punya arti apa pun.",
+                  "en": "The colour of a sign has no meaning at all."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tanda silang merah sering berarti larangan.",
+                  "en": "A red cross or slash often means a prohibition."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ikon yang baik harus tetap jelas walaupun kecil.",
+                  "en": "A good icon must stay clear even when small."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua ikon harus berwarna pelangi.",
+                  "en": "All icons must be rainbow coloured."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Ikon dan rambu memakai gambar sederhana supaya dipahami semua orang, termasuk yang belum bisa membaca. Warna dan bentuk rambu punya arti.",
+        "en": "Icons and signs use simple pictures so everyone can understand them, even those who cannot read yet. The colour and shape of a sign have meaning."
+      }
+    }
+  ]
+}

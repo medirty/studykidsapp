@@ -1,0 +1,1767 @@
+{
+  "id": "art.g4.u1",
+  "title": {
+    "id": "Komposisi dan warna",
+    "en": "Composition and colour"
+  },
+  "skills": [
+    {
+      "id": "art.g4.u1.s1",
+      "title": {
+        "id": "Komposisi",
+        "en": "Composition"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Apa itu komposisi dalam seni?",
+                  "en": "What is composition in art?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cara menata unsur dalam karya",
+                      "en": "How the parts of a work are arranged"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama pelukis",
+                      "en": "The name of the painter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis cat yang dipakai",
+                      "en": "The type of paint used"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ukuran bingkai",
+                      "en": "The size of the frame"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bagian yang paling menarik perhatian disebut...",
+                  "en": "The part that draws the eye most is called the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pusat perhatian",
+                      "en": "Focal point"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bingkai",
+                      "en": "Frame"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanda tangan",
+                      "en": "Signature"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Latar kosong",
+                      "en": "Empty background"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dua sisi gambar sama berat. Itu disebut...",
+                  "en": "Both sides of a picture have equal weight. This is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Keseimbangan",
+                      "en": "Balance"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kekacauan",
+                      "en": "Chaos"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kontras",
+                      "en": "Contrast"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Benda yang besar dalam gambar biasanya terlihat...",
+                  "en": "A large object in a picture usually looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih penting",
+                      "en": "More important"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih jauh",
+                      "en": "Farther away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih ringan",
+                      "en": "Lighter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak terlihat",
+                      "en": "Invisible"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengulang bentuk yang sama berkali-kali disebut...",
+                  "en": "Repeating the same shape many times is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengulangan",
+                      "en": "Repetition"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pemotongan",
+                      "en": "Cutting"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penghapusan",
+                      "en": "Erasing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembesaran",
+                      "en": "Enlarging"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar yang terlalu penuh dan ramai bisa terasa...",
+                  "en": "A picture that is too full and busy can feel..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membingungkan",
+                      "en": "Confusing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kosong",
+                      "en": "Empty"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hening",
+                      "en": "Silent"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dingin",
+                      "en": "Cold"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ruang kosong di sekitar benda dalam gambar membantu...",
+                  "en": "The empty space around an object in a picture helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Benda terlihat jelas",
+                      "en": "The object to be seen clearly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gambar menjadi basah",
+                      "en": "The picture to get wet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat cepat kering",
+                      "en": "The paint to dry fast"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertas menjadi besar",
+                      "en": "The paper to grow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tema gambar \"pasar pagi\". Mana yang paling cocok jadi pusat perhatian?",
+                  "en": "The picture theme is \"morning market\". What fits best as the focal point?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pedagang dan dagangannya",
+                      "en": "The seller and the goods"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sudut kosong di pojok",
+                      "en": "An empty corner"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tepi kertas",
+                      "en": "The edge of the paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis bingkai",
+                      "en": "The frame line"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Satu benda besar di tengah, benda kecil di tepi. Pusat perhatiannya ada di...",
+                  "en": "One big object in the middle, small ones at the edge. The focal point is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Benda besar di tengah",
+                      "en": "The big object in the middle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Benda kecil di tepi",
+                      "en": "The small ones at the edge"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tepi kertas",
+                      "en": "The paper edge"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "There is none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Warna terang di antara warna gelap akan...",
+                  "en": "A bright colour among dark colours will..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menarik mata",
+                      "en": "Catch the eye"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Disappear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terasa sama",
+                      "en": "Feel the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terasa basah",
+                      "en": "Feel wet"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kiri berisi satu rumah besar, kanan tiga pohon kecil. Karya bisa seimbang karena...",
+                  "en": "Left has one big house, right has three small trees. The work can still be balanced because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berat visual kedua sisi mirip",
+                      "en": "Both sides have a similar visual weight"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumah selalu lebih berat",
+                      "en": "A house is always heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pohon tidak dihitung",
+                      "en": "Trees do not count"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kanan lebih panjang",
+                      "en": "The right side is longer"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seniman menaruh objek di dekat tepi dan menyisakan ruang luas di sisi lain. Kesan yang muncul...",
+                  "en": "An artist puts an object near the edge, leaving wide space on the other side. The feeling is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sepi atau lapang",
+                      "en": "Quiet or spacious"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sempit dan padat",
+                      "en": "Cramped and crowded"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gelap gulita",
+                      "en": "Pitch dark"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berisik",
+                      "en": "Noisy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Foto kamu ingin menonjolkan seekor kucing. Cara paling tepat...",
+                  "en": "In a photo you want to highlight a cat. The best way is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Taruh kucing jelas dan beri ruang di sekitarnya",
+                      "en": "Place the cat clearly with space around it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Taruh banyak benda yang sama besar di sekitarnya",
+                      "en": "Put many equally big things around it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tutup kucing dengan benda lain",
+                      "en": "Cover the cat with other things"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Foto dari jauh sekali",
+                      "en": "Shoot from very far away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pengulangan bentuk dengan jarak teratur menimbulkan kesan...",
+                  "en": "Repeating shapes at regular distances creates a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Irama",
+                      "en": "Rhythm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kejutan",
+                      "en": "Surprise"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kekacauan",
+                      "en": "Mess"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kehampaan",
+                      "en": "Void"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pusat perhatian dalam sebuah karya hanya boleh satu benda.",
+                  "en": "The focal point of a work can only be one object."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Keseimbangan berarti kedua sisi harus persis sama bentuknya.",
+                  "en": "Balance means both sides must have exactly the same shapes."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pengulangan bentuk bisa membuat irama dalam gambar.",
+                  "en": "Repeating shapes can create rhythm in a picture."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ruang kosong ikut menjadi bagian komposisi.",
+                  "en": "Empty space is also part of composition."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Benda yang berwarna paling terang bisa menjadi pusat perhatian.",
+                  "en": "The brightest-coloured object can become the focal point."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Komposisi tidak penting karena gambar bagus hanya soal cat mahal.",
+                  "en": "Composition does not matter because good pictures only need expensive paint."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Komposisi adalah cara menata unsur dalam karya. Pusat perhatian ada di bagian yang paling menonjol. Keseimbangan membuat karya terasa mantap.",
+        "en": "Composition is how parts are arranged in a work. The focal point is the part that stands out most. Balance makes a work feel steady."
+      }
+    },
+    {
+      "id": "art.g4.u1.s2",
+      "title": {
+        "id": "Warna hangat dan dingin",
+        "en": "Warm and cool colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna hangat?",
+                  "en": "Which is a warm colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna dingin?",
+                  "en": "Which is a cool colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna primer adalah merah, kuning, dan...",
+                  "en": "The primary colours are red, yellow and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah dicampur kuning menjadi...",
+                  "en": "Red mixed with yellow makes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cokelat muda",
+                      "en": "Light brown"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Biru dicampur kuning menjadi...",
+                  "en": "Blue mixed with yellow makes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah dicampur biru menjadi...",
+                  "en": "Red mixed with blue makes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna dicampur putih menjadi lebih...",
+                  "en": "A colour mixed with white becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terang",
+                      "en": "Lighter"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gelap",
+                      "en": "Darker"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panas",
+                      "en": "Hotter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Basah",
+                      "en": "Wetter"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Warna hangat sering mengingatkan pada...",
+                  "en": "Warm colours often remind us of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Api dan matahari",
+                      "en": "Fire and the sun"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Es dan salju",
+                      "en": "Ice and snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Laut dalam",
+                      "en": "The deep sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan malam",
+                      "en": "Night shadows"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Untuk melukis suasana laut yang sejuk, warna yang paling cocok...",
+                  "en": "To paint a cool sea mood, the best colours are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru dan hijau",
+                      "en": "Blue and green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah dan oranye",
+                      "en": "Red and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah dan kuning",
+                      "en": "Red and yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning dan oranye",
+                      "en": "Yellow and orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Warna yang bersebelahan di roda warna, misalnya biru dan hijau, disebut...",
+                  "en": "Colours next to each other on the colour wheel, such as blue and green, are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Warna selaras",
+                      "en": "Analogous colours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna lawan",
+                      "en": "Opposite colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna netral",
+                      "en": "Neutral colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna kusam",
+                      "en": "Dull colours"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Merah dan hijau saling berhadapan di roda warna. Disandingkan, hasilnya...",
+                  "en": "Red and green sit opposite on the colour wheel. Placed together, they look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kontras kuat",
+                      "en": "Strongly contrasting"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sama persis",
+                      "en": "Exactly alike"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kabur",
+                      "en": "Blurry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Transparan",
+                      "en": "Transparent"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa matahari terbenam sering digambar dengan warna hangat?",
+                  "en": "Why is a sunset often drawn with warm colours?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Langit tampak oranye dan merah",
+                      "en": "The sky looks orange and red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langit menjadi biru tua",
+                      "en": "The sky turns deep blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari dingin",
+                      "en": "The sun is cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna hangat paling murah",
+                      "en": "Warm colours are cheapest"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Seniman ingin kesan tenang dan sejuk. Kombinasi yang paling tepat...",
+                  "en": "An artist wants a calm, cool feeling. The best combination is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru muda dan hijau muda",
+                      "en": "Light blue and light green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah tua dan oranye",
+                      "en": "Dark red and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning terang dan merah",
+                      "en": "Bright yellow and red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye dan kuning",
+                      "en": "Orange and yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Warna primer + warna primer lain menghasilkan warna...",
+                  "en": "One primary colour plus another primary colour gives a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sekunder",
+                      "en": "Secondary colour"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Primer baru",
+                      "en": "New primary colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna hijau termasuk warna hangat.",
+                  "en": "Green is a warm colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah adalah salah satu warna primer.",
+                  "en": "Red is one of the primary colours."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menambahkan putih membuat warna lebih terang.",
+                  "en": "Adding white makes a colour lighter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Biru dan kuning dicampur menghasilkan ungu.",
+                  "en": "Blue and yellow mixed make purple."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Roda warna membantu kita memilih warna yang serasi.",
+                  "en": "The colour wheel helps us pick colours that match."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna dingin tidak pernah boleh dipakai dalam gambar.",
+                  "en": "Cool colours must never be used in a picture."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Merah, oranye, dan kuning adalah warna hangat. Biru, hijau, dan ungu adalah warna dingin. Warna berdekatan di roda warna terlihat serasi.",
+        "en": "Red, orange and yellow are warm colours. Blue, green and purple are cool colours. Colours next to each other on the colour wheel look harmonious."
+      }
+    },
+    {
+      "id": "art.g4.u1.s3",
+      "title": {
+        "id": "Garis, tekstur, dan pola",
+        "en": "Line, texture and pattern"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis zig-zag biasanya memberi kesan...",
+                  "en": "A zig-zag line usually gives a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Energik atau tegang",
+                      "en": "Energy or tension"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tenang sekali",
+                      "en": "Deep calm"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diam",
+                      "en": "Stillness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidur",
+                      "en": "Sleep"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis lengkung yang landai memberi kesan...",
+                  "en": "A gentle curved line gives a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lembut",
+                      "en": "Softness"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kasar",
+                      "en": "Roughness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Marah",
+                      "en": "Anger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaku",
+                      "en": "Stiffness"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rasa permukaan benda, misalnya halus atau kasar, disebut...",
+                  "en": "How a surface feels, such as smooth or rough, is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Pattern"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis",
+                      "en": "Line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna",
+                      "en": "Colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah yang bertekstur kasar?",
+                  "en": "Which has a rough texture?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kulit kayu",
+                      "en": "Tree bark"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sutra",
+                      "en": "Silk"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es batu",
+                      "en": "An ice cube"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah yang bertekstur halus?",
+                  "en": "Which has a smooth texture?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Amplas",
+                      "en": "Sandpaper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karang",
+                      "en": "Coral"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu kerikil",
+                      "en": "Gravel"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk yang berulang secara teratur disebut...",
+                  "en": "A shape that repeats in an orderly way is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Pattern"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sketsa",
+                      "en": "Sketch"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bingkai",
+                      "en": "Frame"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Teknik menggosok kertas di atas permukaan kasar dengan pensil disebut...",
+                  "en": "Rubbing paper over a rough surface with a pencil is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Frotase",
+                      "en": "Frottage (rubbing)"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mozaik",
+                      "en": "Mosaic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis tegak lurus yang berdiri biasanya memberi kesan...",
+                  "en": "Upright vertical lines usually give a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tinggi dan kokoh",
+                      "en": "Height and strength"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berbaring",
+                      "en": "Lying down"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berombak",
+                      "en": "Waves"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lembek",
+                      "en": "Softness"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis datar panjang di tengah gambar sering dipakai untuk menunjukkan...",
+                  "en": "A long flat line across a picture is often used to show..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cakrawala",
+                      "en": "The horizon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gunung berapi",
+                      "en": "A volcano"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pohon tinggi",
+                      "en": "A tall tree"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Petir",
+                      "en": "Lightning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Corak kain dengan motif sama yang berulang berarti kain itu memiliki...",
+                  "en": "A cloth with the same motif repeated has a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Pattern"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perspektif",
+                      "en": "Perspective"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seniman ingin menggambar bulu kucing yang terasa lembut. Garis yang cocok...",
+                  "en": "An artist wants to draw soft cat fur. The suitable lines are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pendek, halus, dan rapat",
+                      "en": "Short, fine and close together"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tebal dan kaku",
+                      "en": "Thick and stiff"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu garis lurus panjang",
+                      "en": "One long straight line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kotak-kotak besar",
+                      "en": "Large squares"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tekstur visual berbeda dari tekstur nyata karena...",
+                  "en": "Visual texture differs from real texture because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dilihat, bukan diraba",
+                      "en": "It is seen, not felt"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya ada di patung",
+                      "en": "It only exists in sculpture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak bisa digambar",
+                      "en": "It cannot be drawn"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya berwarna hitam",
+                      "en": "It is only black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pola bergaris-garis berselang-seling antara tebal dan tipis menciptakan...",
+                  "en": "A pattern of lines alternating thick and thin creates..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Irama",
+                      "en": "Rhythm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tekstur nyata",
+                      "en": "Real texture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna primer",
+                      "en": "Primary colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Untuk menggambar kesan hujan deras, garis yang tepat...",
+                  "en": "To draw heavy rain, the right lines are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Banyak garis miring yang rapat",
+                      "en": "Many slanted lines close together"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu lingkaran",
+                      "en": "A single circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis datar panjang",
+                      "en": "A long flat line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Titik tunggal",
+                      "en": "A single dot"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tekstur hanya bisa dirasakan, tidak bisa digambar.",
+                  "en": "Texture can only be felt, never drawn."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis bisa menunjukkan gerakan.",
+                  "en": "Lines can show movement."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola harus selalu memakai satu warna saja.",
+                  "en": "A pattern must always use only one colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kulit kayu memiliki tekstur kasar.",
+                  "en": "Tree bark has a rough texture."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis lengkung memberi kesan lembut.",
+                  "en": "Curved lines give a soft feeling."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis zig-zag selalu berarti tenang.",
+                  "en": "Zig-zag lines always mean calm."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Garis bisa lurus, lengkung, atau zig-zag dan memberi kesan berbeda. Tekstur adalah rasa permukaan. Pola adalah bentuk yang berulang.",
+        "en": "Lines can be straight, curved or zig-zag and give different feelings. Texture is how a surface feels. A pattern is a repeating design."
+      }
+    }
+  ]
+}

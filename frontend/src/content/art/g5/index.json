@@ -1,0 +1,33 @@
+{
+  "id": "art.g5",
+  "units": [
+    {
+      "id": "art.g5.u1",
+      "title": {
+        "id": "Ruang, bayangan, dan proporsi",
+        "en": "Space, shadow and proportion"
+      }
+    },
+    {
+      "id": "art.g5.u2",
+      "title": {
+        "id": "Seni dari berbagai budaya",
+        "en": "Art from many cultures"
+      }
+    },
+    {
+      "id": "art.g5.u3",
+      "title": {
+        "id": "Seni dan teknologi",
+        "en": "Art and technology"
+      }
+    },
+    {
+      "id": "art.g5.u4",
+      "title": {
+        "id": "Menyajikan karya",
+        "en": "Presenting artwork"
+      }
+    }
+  ]
+}
