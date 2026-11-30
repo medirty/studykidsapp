@@ -1,0 +1,33 @@
+{
+  "id": "math.g5",
+  "units": [
+    {
+      "id": "math.g5.u1",
+      "title": {
+        "id": "Perkalian bilangan besar",
+        "en": "Multiplying bigger numbers"
+      }
+    },
+    {
+      "id": "math.g5.u2",
+      "title": {
+        "id": "Pembagian bilangan besar",
+        "en": "Dividing bigger numbers"
+      }
+    },
+    {
+      "id": "math.g5.u3",
+      "title": {
+        "id": "Pecahan",
+        "en": "Fractions"
+      }
+    },
+    {
+      "id": "math.g5.u4",
+      "title": {
+        "id": "Desimal",
+        "en": "Decimals"
+      }
+    }
+  ]
+}

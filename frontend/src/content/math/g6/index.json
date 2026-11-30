@@ -1,0 +1,33 @@
+{
+  "id": "math.g6",
+  "units": [
+    {
+      "id": "math.g6.u1",
+      "title": {
+        "id": "Perkalian ratusan",
+        "en": "Multiplying hundreds"
+      }
+    },
+    {
+      "id": "math.g6.u2",
+      "title": {
+        "id": "Pembagian bersusun",
+        "en": "Long division"
+      }
+    },
+    {
+      "id": "math.g6.u3",
+      "title": {
+        "id": "Rasio dan persentase",
+        "en": "Ratio and percentage"
+      }
+    },
+    {
+      "id": "math.g6.u4",
+      "title": {
+        "id": "Data dan grafik",
+        "en": "Data and graphs"
+      }
+    }
+  ]
+}

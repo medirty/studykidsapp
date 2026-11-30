@@ -1,0 +1,688 @@
+{
+  "id": "math.g6.u2",
+  "title": {
+    "id": "Pembagian bersusun",
+    "en": "Long division"
+  },
+  "skills": [
+    {
+      "id": "math.g6.u2.s1",
+      "title": {
+        "id": "Bagi ratusan",
+        "en": "Dividing hundreds"
+      },
+      "generators": [
+        {
+          "type": "arith.div",
+          "params": {
+            "divisorMin": 2,
+            "divisorMax": 9,
+            "quotientMin": 100,
+            "quotientMax": 300
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Bagi puluhan dulu, lalu satuan.",
+        "en": "Divide the tens first, then the ones."
+      }
+    },
+    {
+      "id": "math.g6.u2.s2",
+      "title": {
+        "id": "Bagi dengan 12–30",
+        "en": "Divide by 12–30"
+      },
+      "generators": [
+        {
+          "type": "arith.div",
+          "params": {
+            "divisorMin": 12,
+            "divisorMax": 30,
+            "quotientMin": 20,
+            "quotientMax": 99
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Bagi puluhan dulu, lalu satuan.",
+        "en": "Divide the tens first, then the ones."
+      }
+    },
+    {
+      "id": "math.g6.u2.s3",
+      "title": {
+        "id": "Cerita pembagian",
+        "en": "Division stories"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani punya 324 permen. Ani membaginya rata kepada 3 teman. Berapa permen untuk tiap teman?",
+                  "en": "Ani has 324 candies and shares them equally among 3 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "108",
+                      "en": "108"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "109",
+                      "en": "109"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "107",
+                      "en": "107"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "118",
+                      "en": "118"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi punya 1008 kelereng. Budi membaginya rata kepada 8 teman. Berapa kelereng untuk tiap teman?",
+                  "en": "Budi has 1008 marbles and shares them equally among 8 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "126",
+                      "en": "126"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "127",
+                      "en": "127"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "125",
+                      "en": "125"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "136",
+                      "en": "136"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra punya 3650 pensil. Citra membaginya rata kepada 25 teman. Berapa pensil untuk tiap teman?",
+                  "en": "Citra has 3650 pencils and shares them equally among 25 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "146",
+                      "en": "146"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "147",
+                      "en": "147"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "145",
+                      "en": "145"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "156",
+                      "en": "156"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dedi punya 1050 stiker. Dedi membaginya rata kepada 6 teman. Berapa stiker untuk tiap teman?",
+                  "en": "Dedi has 1050 stickers and shares them equally among 6 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "175",
+                      "en": "175"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "176",
+                      "en": "176"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "174",
+                      "en": "174"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "185",
+                      "en": "185"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "3255 apel dibagi rata kepada 15 teman. Tiap teman mendapat 217.",
+                  "en": "3255 apples shared equally among 15 friends gives 217 each."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar punya 1008 bunga. Fajar membaginya rata kepada 4 teman. Berapa bunga untuk tiap teman?",
+                  "en": "Fajar has 1008 flowers and shares them equally among 4 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "252",
+                      "en": "252"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "253",
+                      "en": "253"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "251",
+                      "en": "251"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "262",
+                      "en": "262"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita punya 1296 balon. Gita membaginya rata kepada 12 teman. Berapa balon untuk tiap teman?",
+                  "en": "Gita has 1296 balloons and shares them equally among 12 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "108",
+                      "en": "108"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "109",
+                      "en": "109"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "107",
+                      "en": "107"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "118",
+                      "en": "118"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi punya 378 buku. Hadi membaginya rata kepada 3 teman. Berapa buku untuk tiap teman?",
+                  "en": "Hadi has 378 books and shares them equally among 3 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "126",
+                      "en": "126"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "127",
+                      "en": "127"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "125",
+                      "en": "125"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "136",
+                      "en": "136"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indah punya 1168 kartu. Indah membaginya rata kepada 8 teman. Berapa kartu untuk tiap teman?",
+                  "en": "Indah has 1168 cards and shares them equally among 8 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "146",
+                      "en": "146"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "147",
+                      "en": "147"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "145",
+                      "en": "145"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "156",
+                      "en": "156"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "prompt": {
+                  "id": "4375 kue dibagi rata kepada 25 teman. Tiap teman mendapat 185.",
+                  "en": "4375 cakes shared equally among 25 friends gives 185 each."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani punya 1302 permen. Ani membaginya rata kepada 6 teman. Berapa permen untuk tiap teman?",
+                  "en": "Ani has 1302 candies and shares them equally among 6 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "217",
+                      "en": "217"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "218",
+                      "en": "218"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "216",
+                      "en": "216"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "227",
+                      "en": "227"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi punya 3780 kelereng. Budi membaginya rata kepada 15 teman. Berapa kelereng untuk tiap teman?",
+                  "en": "Budi has 3780 marbles and shares them equally among 15 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "252",
+                      "en": "252"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "253",
+                      "en": "253"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "251",
+                      "en": "251"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "262",
+                      "en": "262"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra punya 432 pensil. Citra membaginya rata kepada 4 teman. Berapa pensil untuk tiap teman?",
+                  "en": "Citra has 432 pencils and shares them equally among 4 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "108",
+                      "en": "108"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "109",
+                      "en": "109"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "107",
+                      "en": "107"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "118",
+                      "en": "118"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dedi punya 1512 stiker. Dedi membaginya rata kepada 12 teman. Berapa stiker untuk tiap teman?",
+                  "en": "Dedi has 1512 stickers and shares them equally among 12 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "126",
+                      "en": "126"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "127",
+                      "en": "127"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "125",
+                      "en": "125"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "136",
+                      "en": "136"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "438 apel dibagi rata kepada 3 teman. Tiap teman mendapat 146.",
+                  "en": "438 apples shared equally among 3 friends gives 146 each."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar punya 1400 bunga. Fajar membaginya rata kepada 8 teman. Berapa bunga untuk tiap teman?",
+                  "en": "Fajar has 1400 flowers and shares them equally among 8 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "175",
+                      "en": "175"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "176",
+                      "en": "176"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "174",
+                      "en": "174"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "185",
+                      "en": "185"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita punya 5425 balon. Gita membaginya rata kepada 25 teman. Berapa balon untuk tiap teman?",
+                  "en": "Gita has 5425 balloons and shares them equally among 25 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "217",
+                      "en": "217"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "218",
+                      "en": "218"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "216",
+                      "en": "216"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "227",
+                      "en": "227"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi punya 1512 buku. Hadi membaginya rata kepada 6 teman. Berapa buku untuk tiap teman?",
+                  "en": "Hadi has 1512 books and shares them equally among 6 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "252",
+                      "en": "252"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "253",
+                      "en": "253"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "251",
+                      "en": "251"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "262",
+                      "en": "262"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indah punya 1620 kartu. Indah membaginya rata kepada 15 teman. Berapa kartu untuk tiap teman?",
+                  "en": "Indah has 1620 cards and shares them equally among 15 friends. How many does each friend get?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "108",
+                      "en": "108"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "109",
+                      "en": "109"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "107",
+                      "en": "107"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "118",
+                      "en": "118"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "504 kue dibagi rata kepada 4 teman. Tiap teman mendapat 136.",
+                  "en": "504 cakes shared equally among 4 friends gives 136 each."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Bagi rata: total ÷ banyak kelompok.",
+        "en": "Sharing equally: total ÷ number of groups."
+      }
+    }
+  ]
+}
