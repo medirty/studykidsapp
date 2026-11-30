@@ -1,0 +1,688 @@
+{
+  "id": "math.g5.u1",
+  "title": {
+    "id": "Perkalian bilangan besar",
+    "en": "Multiplying bigger numbers"
+  },
+  "skills": [
+    {
+      "id": "math.g5.u1.s1",
+      "title": {
+        "id": "Dua digit × satu digit",
+        "en": "Two-digit × one-digit"
+      },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": {
+            "aMin": 11,
+            "aMax": 30,
+            "bMin": 2,
+            "bMax": 9
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kali dulu puluhan, lalu satuan, lalu jumlahkan.",
+        "en": "Multiply the tens first, then the ones, then add."
+      }
+    },
+    {
+      "id": "math.g5.u1.s2",
+      "title": {
+        "id": "Dua digit × dua digit",
+        "en": "Two-digit × two-digit"
+      },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": {
+            "aMin": 12,
+            "aMax": 60,
+            "bMin": 11,
+            "bMax": 25
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kali dulu puluhan, lalu satuan, lalu jumlahkan.",
+        "en": "Multiply the tens first, then the ones, then add."
+      }
+    },
+    {
+      "id": "math.g5.u1.s3",
+      "title": {
+        "id": "Cerita perkalian",
+        "en": "Multiplication stories"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani membeli 6 kotak. Tiap kotak berisi 12 permen. Berapa permen seluruhnya?",
+                  "en": "Ani buys 6 boxes. Each box has 12 candies. How many candies in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "72",
+                      "en": "72"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "73",
+                      "en": "73"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "71",
+                      "en": "71"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "82",
+                      "en": "82"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi membeli 9 kotak. Tiap kotak berisi 16 kelereng. Berapa kelereng seluruhnya?",
+                  "en": "Budi buys 9 boxes. Each box has 16 marbles. How many marbles in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "144",
+                      "en": "144"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "145",
+                      "en": "145"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "143",
+                      "en": "143"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "154",
+                      "en": "154"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra membeli 25 kotak. Tiap kotak berisi 26 pensil. Berapa pensil seluruhnya?",
+                  "en": "Citra buys 25 boxes. Each box has 26 pencils. How many pencils in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "650",
+                      "en": "650"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "651",
+                      "en": "651"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "649",
+                      "en": "649"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "660",
+                      "en": "660"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dedi membeli 8 kotak. Tiap kotak berisi 35 stiker. Berapa stiker seluruhnya?",
+                  "en": "Dedi buys 8 boxes. Each box has 35 stickers. How many stickers in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "280",
+                      "en": "280"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "281",
+                      "en": "281"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "279",
+                      "en": "279"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "290",
+                      "en": "290"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "15 kotak berisi 49 apel tiap kotak. Jumlah seluruhnya 735.",
+                  "en": "15 boxes with 49 apples each make 735 in all."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar membeli 7 kotak. Tiap kotak berisi 66 bunga. Berapa bunga seluruhnya?",
+                  "en": "Fajar buys 7 boxes. Each box has 66 flowers. How many flowers in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "462",
+                      "en": "462"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "463",
+                      "en": "463"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "461",
+                      "en": "461"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "472",
+                      "en": "472"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita membeli 12 kotak. Tiap kotak berisi 12 balon. Berapa balon seluruhnya?",
+                  "en": "Gita buys 12 boxes. Each box has 12 balloons. How many balloons in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "144",
+                      "en": "144"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "145",
+                      "en": "145"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "143",
+                      "en": "143"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "154",
+                      "en": "154"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi membeli 6 kotak. Tiap kotak berisi 16 buku. Berapa buku seluruhnya?",
+                  "en": "Hadi buys 6 boxes. Each box has 16 books. How many books in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "96",
+                      "en": "96"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "97",
+                      "en": "97"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "95",
+                      "en": "95"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "106",
+                      "en": "106"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indah membeli 9 kotak. Tiap kotak berisi 26 kartu. Berapa kartu seluruhnya?",
+                  "en": "Indah buys 9 boxes. Each box has 26 cards. How many cards in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "234",
+                      "en": "234"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "235",
+                      "en": "235"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "233",
+                      "en": "233"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "244",
+                      "en": "244"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "prompt": {
+                  "id": "25 kotak berisi 35 kue tiap kotak. Jumlah seluruhnya 885.",
+                  "en": "25 boxes with 35 cakes each make 885 in all."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani membeli 8 kotak. Tiap kotak berisi 49 permen. Berapa permen seluruhnya?",
+                  "en": "Ani buys 8 boxes. Each box has 49 candies. How many candies in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "392",
+                      "en": "392"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "393",
+                      "en": "393"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "391",
+                      "en": "391"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "402",
+                      "en": "402"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi membeli 15 kotak. Tiap kotak berisi 66 kelereng. Berapa kelereng seluruhnya?",
+                  "en": "Budi buys 15 boxes. Each box has 66 marbles. How many marbles in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "990",
+                      "en": "990"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "991",
+                      "en": "991"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "989",
+                      "en": "989"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1000",
+                      "en": "1000"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra membeli 7 kotak. Tiap kotak berisi 12 pensil. Berapa pensil seluruhnya?",
+                  "en": "Citra buys 7 boxes. Each box has 12 pencils. How many pencils in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "84",
+                      "en": "84"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "85",
+                      "en": "85"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "83",
+                      "en": "83"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "94",
+                      "en": "94"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dedi membeli 12 kotak. Tiap kotak berisi 16 stiker. Berapa stiker seluruhnya?",
+                  "en": "Dedi buys 12 boxes. Each box has 16 stickers. How many stickers in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "192",
+                      "en": "192"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "193",
+                      "en": "193"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "191",
+                      "en": "191"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "202",
+                      "en": "202"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "6 kotak berisi 26 apel tiap kotak. Jumlah seluruhnya 156.",
+                  "en": "6 boxes with 26 apples each make 156 in all."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar membeli 9 kotak. Tiap kotak berisi 35 bunga. Berapa bunga seluruhnya?",
+                  "en": "Fajar buys 9 boxes. Each box has 35 flowers. How many flowers in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "315",
+                      "en": "315"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "316",
+                      "en": "316"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "314",
+                      "en": "314"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "325",
+                      "en": "325"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita membeli 25 kotak. Tiap kotak berisi 49 balon. Berapa balon seluruhnya?",
+                  "en": "Gita buys 25 boxes. Each box has 49 balloons. How many balloons in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "1225",
+                      "en": "1225"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1226",
+                      "en": "1226"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1224",
+                      "en": "1224"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1235",
+                      "en": "1235"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi membeli 8 kotak. Tiap kotak berisi 66 buku. Berapa buku seluruhnya?",
+                  "en": "Hadi buys 8 boxes. Each box has 66 books. How many books in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "528",
+                      "en": "528"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "529",
+                      "en": "529"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "527",
+                      "en": "527"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "538",
+                      "en": "538"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indah membeli 15 kotak. Tiap kotak berisi 12 kartu. Berapa kartu seluruhnya?",
+                  "en": "Indah buys 15 boxes. Each box has 12 cards. How many cards in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "180",
+                      "en": "180"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "181",
+                      "en": "181"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "179",
+                      "en": "179"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "190",
+                      "en": "190"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "7 kotak berisi 16 kue tiap kotak. Jumlah seluruhnya 122.",
+                  "en": "7 boxes with 16 cakes each make 122 in all."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Banyak kotak × isi tiap kotak.",
+        "en": "Number of boxes × items per box."
+      }
+    }
+  ]
+}
