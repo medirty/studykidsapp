@@ -11,5 +11,6 @@ export const routes = {
   '/home': Home,
   '/map/:subject': wrap({ asyncComponent: () => import('./routes/Map.svelte') }),
   '/session/:skillId': wrap({ asyncComponent: () => import('./routes/Session.svelte') }),
+  '/game/:gameId': wrap({ asyncComponent: () => import('./routes/Game.svelte') }),
   '*': NotFound,
 };
