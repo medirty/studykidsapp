@@ -4,9 +4,11 @@ import type { Answer, Generator, GeneratorRef, Level, Question, Rng } from '../t
 import type { QuestionFormat } from '../../services/types';
 import { bank } from './bank';
 import { add } from './math/add';
+import { sub } from './math/sub';
 
 const generators: Record<string, Generator<unknown>> = {
   [add.type]: add as Generator<unknown>,
+  [sub.type]: sub as Generator<unknown>,
   [bank.type]: bank as Generator<unknown>,
 };
 

@@ -1,0 +1,696 @@
+{
+  "id": "math.g2.u2",
+  "title": {
+    "id": "Pengurangan sampai 100",
+    "en": "Subtraction to 100"
+  },
+  "skills": [
+    {
+      "id": "math.g2.u2.s1",
+      "title": {
+        "id": "Mengurang tanpa meminjam",
+        "en": "Subtracting without borrowing"
+      },
+      "generators": [
+        {
+          "type": "arith.sub",
+          "params": {
+            "max": 100,
+            "borrow": false
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kurangkan satuan dari satuan, lalu puluhan dari puluhan.",
+        "en": "Subtract the ones from the ones, then the tens from the tens."
+      }
+    },
+    {
+      "id": "math.g2.u2.s2",
+      "title": {
+        "id": "Mengurang dengan meminjam",
+        "en": "Subtracting with borrowing"
+      },
+      "generators": [
+        {
+          "type": "arith.sub",
+          "params": {
+            "max": 100,
+            "borrow": true
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Jika satuan terlalu kecil, pinjam 1 puluhan menjadi 10 satuan.",
+        "en": "If the ones are too small, borrow 1 ten and turn it into 10 ones."
+      }
+    },
+    {
+      "id": "math.g2.u2.s3",
+      "title": {
+        "id": "Cerita pengurangan sampai 100",
+        "en": "Subtraction stories to 100"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani punya 48 kelereng. Ani memberikan 23 kelereng kepada adik. Berapa kelereng Ani sekarang?",
+                  "en": "Ani has 48 marbles. Ani gives 23 to a little sibling. How many marbles does Ani have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "71",
+                      "en": "71"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "26",
+                      "en": "26"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "24",
+                      "en": "24"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di keranjang ada 59 apel. 34 apel diambil Budi. Berapa apel yang tersisa?",
+                  "en": "There are 59 apples in the basket. Budi takes 34. How many apples are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "93",
+                      "en": "93"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "26",
+                      "en": "26"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "24",
+                      "en": "24"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra punya 67 buku. Citra memberikan 45 buku kepada adik. Berapa buku Citra sekarang?",
+                  "en": "Citra has 67 books. Citra gives 45 to a little sibling. How many books does Citra have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "22",
+                      "en": "22"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "112",
+                      "en": "112"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "23",
+                      "en": "23"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "21",
+                      "en": "21"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di keranjang ada 76 pensil. 52 pensil diambil Dodi. Berapa pensil yang tersisa?",
+                  "en": "There are 76 pencils in the basket. Dodi takes 52. How many pencils are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "24",
+                      "en": "24"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "128",
+                      "en": "128"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "23",
+                      "en": "23"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "Eka punya 85 balon, lalu memberikan 31. Sisanya 54 balon.",
+                  "en": "Eka has 85 balloons and gives away 31. 54 balloons are left."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di keranjang ada 90 jeruk. 40 jeruk diambil Fajar. Berapa jeruk yang tersisa?",
+                  "en": "There are 90 oranges in the basket. Fajar takes 40. How many oranges are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "50",
+                      "en": "50"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "130",
+                      "en": "130"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "51",
+                      "en": "51"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "49",
+                      "en": "49"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita punya 63 kue. Gita memberikan 28 kue kepada adik. Berapa kue Gita sekarang?",
+                  "en": "Gita has 63 cakes. Gita gives 28 to a little sibling. How many cakes does Gita have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "35",
+                      "en": "35"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "91",
+                      "en": "91"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "36",
+                      "en": "36"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "34",
+                      "en": "34"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di keranjang ada 72 layang-layang. 35 layang-layang diambil Hadi. Berapa layang-layang yang tersisa?",
+                  "en": "There are 72 kites in the basket. Hadi takes 35. How many kites are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "37",
+                      "en": "37"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "107",
+                      "en": "107"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "38",
+                      "en": "38"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "36",
+                      "en": "36"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Indah punya 81 bunga. Indah memberikan 47 bunga kepada adik. Berapa bunga Indah sekarang?",
+                  "en": "Indah has 81 flowers. Indah gives 47 to a little sibling. How many flowers does Indah have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "34",
+                      "en": "34"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "128",
+                      "en": "128"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "35",
+                      "en": "35"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "33",
+                      "en": "33"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "Joko punya 94 telur, lalu memberikan 58. Sisanya 38 telur.",
+                  "en": "Joko has 94 eggs and gives away 58. 38 eggs are left."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kirana punya 56 kerang. Kirana memberikan 29 kerang kepada adik. Berapa kerang Kirana sekarang?",
+                  "en": "Kirana has 56 shells. Kirana gives 29 to a little sibling. How many shells does Kirana have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "27",
+                      "en": "27"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "85",
+                      "en": "85"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "28",
+                      "en": "28"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "26",
+                      "en": "26"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Di keranjang ada 83 stiker. 46 stiker diambil Lani. Berapa stiker yang tersisa?",
+                  "en": "There are 83 stickers in the basket. Lani takes 46. How many stickers are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "37",
+                      "en": "37"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "129",
+                      "en": "129"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "38",
+                      "en": "38"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "36",
+                      "en": "36"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Made punya 71 mangga. Made memberikan 38 mangga kepada adik. Berapa mangga Made sekarang?",
+                  "en": "Made has 71 mangoes. Made gives 38 to a little sibling. How many mangoes does Made have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "33",
+                      "en": "33"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "109",
+                      "en": "109"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "34",
+                      "en": "34"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "32",
+                      "en": "32"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Di keranjang ada 62 topi. 19 topi diambil Nina. Berapa topi yang tersisa?",
+                  "en": "There are 62 hats in the basket. Nina takes 19. How many hats are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "43",
+                      "en": "43"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "81",
+                      "en": "81"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "44",
+                      "en": "44"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "42",
+                      "en": "42"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "Oka punya 95 kartu, lalu memberikan 67. Sisanya 28 kartu.",
+                  "en": "Oka has 95 cards and gives away 67. 28 cards are left."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Di keranjang ada 80 sendok. 53 sendok diambil Putri. Berapa sendok yang tersisa?",
+                  "en": "There are 80 spoons in the basket. Putri takes 53. How many spoons are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "27",
+                      "en": "27"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "133",
+                      "en": "133"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "28",
+                      "en": "28"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "26",
+                      "en": "26"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rudi punya 74 ikan. Rudi memberikan 36 ikan kepada adik. Berapa ikan Rudi sekarang?",
+                  "en": "Rudi has 74 fish. Rudi gives 36 to a little sibling. How many fish does Rudi have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "38",
+                      "en": "38"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "110",
+                      "en": "110"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "39",
+                      "en": "39"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "37",
+                      "en": "37"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Di keranjang ada 91 pisang. 64 pisang diambil Sari. Berapa pisang yang tersisa?",
+                  "en": "There are 91 bananas in the basket. Sari takes 64. How many bananas are left?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "27",
+                      "en": "27"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "155",
+                      "en": "155"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "28",
+                      "en": "28"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "26",
+                      "en": "26"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tono punya 100 batu. Tono memberikan 45 batu kepada adik. Berapa batu Tono sekarang?",
+                  "en": "Tono has 100 stones. Tono gives 45 to a little sibling. How many stones does Tono have now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "55",
+                      "en": "55"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "145",
+                      "en": "145"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "56",
+                      "en": "56"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "54",
+                      "en": "54"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "level": 3,
+                "prompt": {
+                  "id": "Wati punya 87 bola, lalu memberikan 59. Sisanya 30 bola.",
+                  "en": "Wati has 87 balls and gives away 59. 30 balls are left."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Cari bilangan yang awal dan bilangan yang diambil, lalu kurangkan.",
+        "en": "Find the starting number and the number taken away, then subtract."
+      }
+    }
+  ]
+}

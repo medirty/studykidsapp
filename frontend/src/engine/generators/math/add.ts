@@ -4,6 +4,7 @@ import type { Generator, LocalizedText, Level, Rng } from '../../types';
 export interface AddParams {
   digits: number; // 1–3, size of the first addend
   regroup?: boolean; // true = must carry, false = never carries, absent = either
+  max?: number; // upper bound of the sum, e.g. 100 for "up to 100"
 }
 
 type Core = { a: number; b: number };
@@ -27,7 +28,7 @@ function noCarrySum(a: number, b: number): number {
   return out;
 }
 
-function operands(rng: Rng, { digits, regroup }: AddParams, level: Level): Core {
+function operands(rng: Rng, { digits, regroup, max }: AddParams, level: Level): Core {
   if (!Number.isInteger(digits) || digits < 1 || digits > 3)
     throw new Error('arith.add: digits 1–3');
   const [lo, hi] = range(digits);
@@ -35,6 +36,7 @@ function operands(rng: Rng, { digits, regroup }: AddParams, level: Level): Core 
   for (let i = 0; i < 1000; i++) {
     const a = rng.int(lo, hi);
     const b = rng.int(blo, bhi);
+    if (max !== undefined && a + b > max) continue;
     if (regroup === undefined || (noCarrySum(a, b) !== a + b) === regroup) return { a, b };
   }
   throw new Error('arith.add: no operands match params');
