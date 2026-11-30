@@ -1,0 +1,326 @@
+{
+  "id": "math.g3.u2",
+  "title": { "id": "Perkalian", "en": "Multiplication" },
+  "skills": [
+    {
+      "id": "math.g3.u2.s1",
+      "title": { "id": "Tabel kali 2–6", "en": "Times tables 2–6" },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": { "aMin": 2, "aMax": 6, "bMin": 2, "bMax": 12 },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kali = tambah berulang. Hafalkan tabelnya.",
+        "en": "Multiplying is repeated adding. Learn the tables."
+      }
+    },
+    {
+      "id": "math.g3.u2.s2",
+      "title": { "id": "Tabel kali 7–10", "en": "Times tables 7–10" },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": { "aMin": 7, "aMax": 10, "bMin": 2, "bMax": 15 },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kali = tambah berulang. Hafalkan tabelnya.",
+        "en": "Multiplying is repeated adding. Learn the tables."
+      }
+    },
+    {
+      "id": "math.g3.u2.s3",
+      "title": { "id": "Cerita perkalian", "en": "Multiplication stories" },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani punya 2 kotak. Tiap kotak berisi 10 kelereng. Berapa kelereng seluruhnya?",
+                  "en": "Ani has 2 boxes. Each box holds 10 marbles. How many marbles in all?"
+                },
+                "correct": [{ "text": { "id": "20", "en": "20" } }],
+                "wrong": [
+                  { "text": { "id": "12", "en": "12" } },
+                  { "text": { "id": "30", "en": "30" } },
+                  { "text": { "id": "10", "en": "10" } }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi punya 6 kotak. Tiap kotak berisi 8 apel. Berapa apel seluruhnya?",
+                  "en": "Budi has 6 boxes. Each box holds 8 apples. How many apples in all?"
+                },
+                "correct": [{ "text": { "id": "48", "en": "48" } }],
+                "wrong": [
+                  { "text": { "id": "14", "en": "14" } },
+                  { "text": { "id": "56", "en": "56" } },
+                  { "text": { "id": "40", "en": "40" } }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra punya 6 kotak. Tiap kotak berisi 8 buku. Berapa buku seluruhnya?",
+                  "en": "Citra has 6 boxes. Each box holds 8 books. How many books in all?"
+                },
+                "correct": [{ "text": { "id": "48", "en": "48" } }],
+                "wrong": [
+                  { "text": { "id": "14", "en": "14" } },
+                  { "text": { "id": "56", "en": "56" } },
+                  { "text": { "id": "40", "en": "40" } }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dodi punya 6 kotak. Tiap kotak berisi 6 pensil. Berapa pensil seluruhnya?",
+                  "en": "Dodi has 6 boxes. Each box holds 6 pencils. How many pencils in all?"
+                },
+                "correct": [{ "text": { "id": "36", "en": "36" } }],
+                "wrong": [
+                  { "text": { "id": "12", "en": "12" } },
+                  { "text": { "id": "42", "en": "42" } },
+                  { "text": { "id": "30", "en": "30" } }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "6 kotak berisi 3 balon tiap kotak. Seluruhnya 18 balon.",
+                  "en": "6 boxes with 3 balloons each make 18 balloons."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar punya 6 kotak. Tiap kotak berisi 2 jeruk. Berapa jeruk seluruhnya?",
+                  "en": "Fajar has 6 boxes. Each box holds 2 oranges. How many oranges in all?"
+                },
+                "correct": [{ "text": { "id": "12", "en": "12" } }],
+                "wrong": [
+                  { "text": { "id": "8", "en": "8" } },
+                  { "text": { "id": "14", "en": "14" } },
+                  { "text": { "id": "10", "en": "10" } }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita punya 6 kotak. Tiap kotak berisi 3 kue. Berapa kue seluruhnya?",
+                  "en": "Gita has 6 boxes. Each box holds 3 cakes. How many cakes in all?"
+                },
+                "correct": [{ "text": { "id": "18", "en": "18" } }],
+                "wrong": [
+                  { "text": { "id": "9", "en": "9" } },
+                  { "text": { "id": "21", "en": "21" } },
+                  { "text": { "id": "15", "en": "15" } }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi punya 6 kotak. Tiap kotak berisi 9 layang-layang. Berapa layang-layang seluruhnya?",
+                  "en": "Hadi has 6 boxes. Each box holds 9 kites. How many kites in all?"
+                },
+                "correct": [{ "text": { "id": "54", "en": "54" } }],
+                "wrong": [
+                  { "text": { "id": "15", "en": "15" } },
+                  { "text": { "id": "63", "en": "63" } },
+                  { "text": { "id": "45", "en": "45" } }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Indah punya 5 kotak. Tiap kotak berisi 3 bunga. Berapa bunga seluruhnya?",
+                  "en": "Indah has 5 boxes. Each box holds 3 flowers. How many flowers in all?"
+                },
+                "correct": [{ "text": { "id": "15", "en": "15" } }],
+                "wrong": [
+                  { "text": { "id": "8", "en": "8" } },
+                  { "text": { "id": "18", "en": "18" } },
+                  { "text": { "id": "12", "en": "12" } }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "8 kotak berisi 7 telur tiap kotak. Seluruhnya 15 telur.",
+                  "en": "8 boxes with 7 eggs each make 15 eggs."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kirana punya 6 kotak. Tiap kotak berisi 5 kerang. Berapa kerang seluruhnya?",
+                  "en": "Kirana has 6 boxes. Each box holds 5 shells. How many shells in all?"
+                },
+                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "wrong": [
+                  { "text": { "id": "11", "en": "11" } },
+                  { "text": { "id": "35", "en": "35" } },
+                  { "text": { "id": "25", "en": "25" } }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Lani punya 6 kotak. Tiap kotak berisi 10 stiker. Berapa stiker seluruhnya?",
+                  "en": "Lani has 6 boxes. Each box holds 10 stickers. How many stickers in all?"
+                },
+                "correct": [{ "text": { "id": "60", "en": "60" } }],
+                "wrong": [
+                  { "text": { "id": "16", "en": "16" } },
+                  { "text": { "id": "70", "en": "70" } },
+                  { "text": { "id": "50", "en": "50" } }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Made punya 6 kotak. Tiap kotak berisi 5 mangga. Berapa mangga seluruhnya?",
+                  "en": "Made has 6 boxes. Each box holds 5 mangoes. How many mangoes in all?"
+                },
+                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "wrong": [
+                  { "text": { "id": "11", "en": "11" } },
+                  { "text": { "id": "35", "en": "35" } },
+                  { "text": { "id": "25", "en": "25" } }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Nina punya 6 kotak. Tiap kotak berisi 9 topi. Berapa topi seluruhnya?",
+                  "en": "Nina has 6 boxes. Each box holds 9 hats. How many hats in all?"
+                },
+                "correct": [{ "text": { "id": "54", "en": "54" } }],
+                "wrong": [
+                  { "text": { "id": "15", "en": "15" } },
+                  { "text": { "id": "63", "en": "63" } },
+                  { "text": { "id": "45", "en": "45" } }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "6 kotak berisi 10 kartu tiap kotak. Seluruhnya 60 kartu.",
+                  "en": "6 boxes with 10 cards each make 60 cards."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Putri punya 6 kotak. Tiap kotak berisi 5 sendok. Berapa sendok seluruhnya?",
+                  "en": "Putri has 6 boxes. Each box holds 5 spoons. How many spoons in all?"
+                },
+                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "wrong": [
+                  { "text": { "id": "11", "en": "11" } },
+                  { "text": { "id": "35", "en": "35" } },
+                  { "text": { "id": "25", "en": "25" } }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rudi punya 3 kotak. Tiap kotak berisi 3 ikan. Berapa ikan seluruhnya?",
+                  "en": "Rudi has 3 boxes. Each box holds 3 fish. How many fish in all?"
+                },
+                "correct": [{ "text": { "id": "9", "en": "9" } }],
+                "wrong": [
+                  { "text": { "id": "6", "en": "6" } },
+                  { "text": { "id": "12", "en": "12" } },
+                  { "text": { "id": "19", "en": "19" } }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Sari punya 6 kotak. Tiap kotak berisi 2 pisang. Berapa pisang seluruhnya?",
+                  "en": "Sari has 6 boxes. Each box holds 2 bananas. How many bananas in all?"
+                },
+                "correct": [{ "text": { "id": "12", "en": "12" } }],
+                "wrong": [
+                  { "text": { "id": "8", "en": "8" } },
+                  { "text": { "id": "14", "en": "14" } },
+                  { "text": { "id": "10", "en": "10" } }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tono punya 2 kotak. Tiap kotak berisi 7 batu. Berapa batu seluruhnya?",
+                  "en": "Tono has 2 boxes. Each box holds 7 stones. How many stones in all?"
+                },
+                "correct": [{ "text": { "id": "14", "en": "14" } }],
+                "wrong": [
+                  { "text": { "id": "9", "en": "9" } },
+                  { "text": { "id": "21", "en": "21" } },
+                  { "text": { "id": "7", "en": "7" } }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "level": 3,
+                "prompt": {
+                  "id": "9 kotak berisi 3 bola tiap kotak. Seluruhnya 12 bola.",
+                  "en": "9 boxes with 3 balls each make 12 balls."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Banyak kelompok × isi tiap kelompok.",
+        "en": "Number of groups × size of each group."
+      }
+    }
+  ]
+}

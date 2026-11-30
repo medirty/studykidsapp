@@ -1,0 +1,326 @@
+{
+  "id": "math.g4.u1",
+  "title": { "id": "Perkalian bersusun", "en": "Long multiplication" },
+  "skills": [
+    {
+      "id": "math.g4.u1.s1",
+      "title": { "id": "Dua angka × satu angka", "en": "Two digits × one digit" },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": { "aMin": 12, "aMax": 99, "bMin": 2, "bMax": 9 },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kalikan satuan, lalu puluhan. Jangan lupa angka simpanan.",
+        "en": "Multiply the ones, then the tens. Add what you carried."
+      }
+    },
+    {
+      "id": "math.g4.u1.s2",
+      "title": { "id": "Tiga angka × satu angka", "en": "Three digits × one digit" },
+      "generators": [
+        {
+          "type": "arith.mul",
+          "params": { "aMin": 100, "aMax": 999, "bMin": 2, "bMax": 9 },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kalikan dari satuan, puluhan, ke ratusan.",
+        "en": "Multiply from ones to tens to hundreds."
+      }
+    },
+    {
+      "id": "math.g4.u1.s3",
+      "title": { "id": "Cerita perkalian bersusun", "en": "Long multiplication stories" },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani membuat 90 kelereng setiap hari selama 3 hari. Berapa kelereng yang dibuat Ani?",
+                  "en": "Ani makes 90 marbles every day for 3 days. How many marbles does Ani make?"
+                },
+                "correct": [{ "text": { "id": "270", "en": "270" } }],
+                "wrong": [
+                  { "text": { "id": "280", "en": "280" } },
+                  { "text": { "id": "260", "en": "260" } },
+                  { "text": { "id": "93", "en": "93" } }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Budi membuat 97 apel setiap hari selama 3 hari. Berapa apel yang dibuat Budi?",
+                  "en": "Budi makes 97 apples every day for 3 days. How many apples does Budi make?"
+                },
+                "correct": [{ "text": { "id": "291", "en": "291" } }],
+                "wrong": [
+                  { "text": { "id": "301", "en": "301" } },
+                  { "text": { "id": "281", "en": "281" } },
+                  { "text": { "id": "100", "en": "100" } }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra membuat 65 buku setiap hari selama 3 hari. Berapa buku yang dibuat Citra?",
+                  "en": "Citra makes 65 books every day for 3 days. How many books does Citra make?"
+                },
+                "correct": [{ "text": { "id": "195", "en": "195" } }],
+                "wrong": [
+                  { "text": { "id": "205", "en": "205" } },
+                  { "text": { "id": "185", "en": "185" } },
+                  { "text": { "id": "68", "en": "68" } }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dodi membuat 97 pensil setiap hari selama 3 hari. Berapa pensil yang dibuat Dodi?",
+                  "en": "Dodi makes 97 pencils every day for 3 days. How many pencils does Dodi make?"
+                },
+                "correct": [{ "text": { "id": "291", "en": "291" } }],
+                "wrong": [
+                  { "text": { "id": "301", "en": "301" } },
+                  { "text": { "id": "281", "en": "281" } },
+                  { "text": { "id": "100", "en": "100" } }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "17 balon per hari selama 3 hari menjadi 51 balon.",
+                  "en": "17 balloons a day for 3 days makes 51."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fajar membuat 12 jeruk setiap hari selama 2 hari. Berapa jeruk yang dibuat Fajar?",
+                  "en": "Fajar makes 12 oranges every day for 2 days. How many oranges does Fajar make?"
+                },
+                "correct": [{ "text": { "id": "24", "en": "24" } }],
+                "wrong": [
+                  { "text": { "id": "34", "en": "34" } },
+                  { "text": { "id": "14", "en": "14" } },
+                  { "text": { "id": "36", "en": "36" } }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita membuat 60 kue setiap hari selama 2 hari. Berapa kue yang dibuat Gita?",
+                  "en": "Gita makes 60 cakes every day for 2 days. How many cakes does Gita make?"
+                },
+                "correct": [{ "text": { "id": "120", "en": "120" } }],
+                "wrong": [
+                  { "text": { "id": "130", "en": "130" } },
+                  { "text": { "id": "110", "en": "110" } },
+                  { "text": { "id": "62", "en": "62" } }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hadi membuat 52 layang-layang setiap hari selama 5 hari. Berapa layang-layang yang dibuat Hadi?",
+                  "en": "Hadi makes 52 kites every day for 5 days. How many kites does Hadi make?"
+                },
+                "correct": [{ "text": { "id": "260", "en": "260" } }],
+                "wrong": [
+                  { "text": { "id": "270", "en": "270" } },
+                  { "text": { "id": "250", "en": "250" } },
+                  { "text": { "id": "57", "en": "57" } }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Indah membuat 51 bunga setiap hari selama 5 hari. Berapa bunga yang dibuat Indah?",
+                  "en": "Indah makes 51 flowers every day for 5 days. How many flowers does Indah make?"
+                },
+                "correct": [{ "text": { "id": "255", "en": "255" } }],
+                "wrong": [
+                  { "text": { "id": "265", "en": "265" } },
+                  { "text": { "id": "245", "en": "245" } },
+                  { "text": { "id": "56", "en": "56" } }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "83 telur per hari selama 5 hari menjadi 425 telur.",
+                  "en": "83 eggs a day for 5 days makes 425."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kirana membuat 83 kerang setiap hari selama 5 hari. Berapa kerang yang dibuat Kirana?",
+                  "en": "Kirana makes 83 shells every day for 5 days. How many shells does Kirana make?"
+                },
+                "correct": [{ "text": { "id": "415", "en": "415" } }],
+                "wrong": [
+                  { "text": { "id": "425", "en": "425" } },
+                  { "text": { "id": "405", "en": "405" } },
+                  { "text": { "id": "88", "en": "88" } }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Lani membuat 19 stiker setiap hari selama 5 hari. Berapa stiker yang dibuat Lani?",
+                  "en": "Lani makes 19 stickers every day for 5 days. How many stickers does Lani make?"
+                },
+                "correct": [{ "text": { "id": "95", "en": "95" } }],
+                "wrong": [
+                  { "text": { "id": "105", "en": "105" } },
+                  { "text": { "id": "85", "en": "85" } },
+                  { "text": { "id": "24", "en": "24" } }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Made membuat 59 mangga setiap hari selama 5 hari. Berapa mangga yang dibuat Made?",
+                  "en": "Made makes 59 mangoes every day for 5 days. How many mangoes does Made make?"
+                },
+                "correct": [{ "text": { "id": "295", "en": "295" } }],
+                "wrong": [
+                  { "text": { "id": "305", "en": "305" } },
+                  { "text": { "id": "285", "en": "285" } },
+                  { "text": { "id": "64", "en": "64" } }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Nina membuat 35 topi setiap hari selama 5 hari. Berapa topi yang dibuat Nina?",
+                  "en": "Nina makes 35 hats every day for 5 days. How many hats does Nina make?"
+                },
+                "correct": [{ "text": { "id": "175", "en": "175" } }],
+                "wrong": [
+                  { "text": { "id": "185", "en": "185" } },
+                  { "text": { "id": "165", "en": "165" } },
+                  { "text": { "id": "40", "en": "40" } }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "43 kartu per hari selama 5 hari menjadi 215 kartu.",
+                  "en": "43 cards a day for 5 days makes 215."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Putri membuat 30 sendok setiap hari selama 4 hari. Berapa sendok yang dibuat Putri?",
+                  "en": "Putri makes 30 spoons every day for 4 days. How many spoons does Putri make?"
+                },
+                "correct": [{ "text": { "id": "120", "en": "120" } }],
+                "wrong": [
+                  { "text": { "id": "130", "en": "130" } },
+                  { "text": { "id": "110", "en": "110" } },
+                  { "text": { "id": "34", "en": "34" } }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rudi membuat 22 ikan setiap hari selama 7 hari. Berapa ikan yang dibuat Rudi?",
+                  "en": "Rudi makes 22 fish every day for 7 days. How many fish does Rudi make?"
+                },
+                "correct": [{ "text": { "id": "154", "en": "154" } }],
+                "wrong": [
+                  { "text": { "id": "164", "en": "164" } },
+                  { "text": { "id": "144", "en": "144" } },
+                  { "text": { "id": "29", "en": "29" } }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Sari membuat 80 pisang setiap hari selama 9 hari. Berapa pisang yang dibuat Sari?",
+                  "en": "Sari makes 80 bananas every day for 9 days. How many bananas does Sari make?"
+                },
+                "correct": [{ "text": { "id": "720", "en": "720" } }],
+                "wrong": [
+                  { "text": { "id": "730", "en": "730" } },
+                  { "text": { "id": "710", "en": "710" } },
+                  { "text": { "id": "89", "en": "89" } }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tono membuat 31 batu setiap hari selama 9 hari. Berapa batu yang dibuat Tono?",
+                  "en": "Tono makes 31 stones every day for 9 days. How many stones does Tono make?"
+                },
+                "correct": [{ "text": { "id": "279", "en": "279" } }],
+                "wrong": [
+                  { "text": { "id": "289", "en": "289" } },
+                  { "text": { "id": "269", "en": "269" } },
+                  { "text": { "id": "40", "en": "40" } }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "level": 3,
+                "prompt": {
+                  "id": "23 bola per hari selama 4 hari menjadi 102 bola.",
+                  "en": "23 balls a day for 4 days makes 102."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Banyak per hari × jumlah hari.",
+        "en": "Amount per day × number of days."
+      }
+    }
+  ]
+}
