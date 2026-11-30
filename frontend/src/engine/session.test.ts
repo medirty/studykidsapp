@@ -281,3 +281,25 @@ describe('answer → ProgressEvent (§12.1, §8.4)', () => {
     expect(state.index).toBe(0); // input state is not mutated
   });
 });
+
+describe('game mode (D-014 h)', () => {
+  it('keeps one format, no review slots, and the requested number of slots', () => {
+    const others = [
+      { skill: addSkill('math.g3.u1.s2'), mastery: mastery('math.g3.u1.s2', 80, 60) },
+    ];
+    const state = startSession(input({ others, game: { format: 'mcq', size: 30 } }));
+    expect(state.slots).toHaveLength(30);
+    expect(state.slots.every((s) => s.level === null)).toBe(true);
+    for (let i = 0; i < 30 && !isDone(state); i++) {
+      const s = { ...state, index: i };
+      expect(currentQuestion(s).question.format).toBe('mcq');
+    }
+  });
+
+  it('falls back to the skill formats when none matches the game format', () => {
+    const state = startSession(
+      input({ skill: addSkill('only-input', ['input']), game: { format: 'mcq', size: 5 } }),
+    );
+    expect(currentQuestion(state).question.format).toBe('input');
+  });
+});

@@ -26,7 +26,9 @@
         ? 'map.title'
         : path.startsWith('/session/')
           ? 'session.title'
-          : 'notfound.title');
+          : path.startsWith('/game/')
+            ? 'game.title'
+            : 'notfound.title');
     document.title = key === 'landing.metaTitle' ? t(key) : `${t(key)} — ${brand.name}`;
   });
   // Band kelas di root: token & komponen menyesuaikan lewat CSS (PRD 9.1 no. 2, 6).

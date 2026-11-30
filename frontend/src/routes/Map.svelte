@@ -9,6 +9,7 @@
   import { buildMap, type MapIsland } from '../engine/map';
   import type { Unit } from '../engine/types';
   import { t, type MessageKey } from '../i18n';
+  import { gameFor } from '../games/registry';
   import { api } from '../services/api';
   import type { SubjectId } from '../services/types';
   import { entitlement } from '../stores/entitlement.svelte';
@@ -84,6 +85,13 @@
       <li><span aria-hidden="true">▶</span> {t('map.open')}</li>
       <li><Icon name="lock" size={16} /> {t('ui.locked')}</li>
     </ul>
+    {#if gameFor(subject)}
+      <p>
+        <a class="game" href={`#/game/${gameFor(subject)!.id}`}>
+          🎈 {t('game.play', { name: t('game.balloon') })}
+        </a>
+      </p>
+    {/if}
     {#each islands as island, i (island.id)}
       {#if !island.locked}
         <section
@@ -159,6 +167,18 @@
     display: inline-block;
     min-height: var(--tap-min);
     line-height: var(--tap-min);
+    color: var(--color-ink);
+    font-weight: var(--weight-strong);
+  }
+  .game {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--tap-min);
+    padding: 0 var(--space-4);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-sunny);
     color: var(--color-ink);
     font-weight: var(--weight-strong);
   }

@@ -36,6 +36,7 @@ export interface SessionInput {
   others: PracticedSkill[]; // practiced skills of the same subject & grade
   histories: SkillHistory[]; // the profile's skillHistory rows
   now: Date;
+  game?: { format: QuestionFormat; size: number }; // mini game: one format, no review slots
 }
 
 /** `level: null` = main skill at the adaptive level; a number = review question at a fixed level. */
@@ -56,6 +57,7 @@ export interface SessionState {
   formats: QuestionFormat[]; // formats asked so far
   histories: Record<string, SkillHistory>; // rows as loaded (main counter +1), recent = before this session
   seen: Record<string, string[]>; // fingerprints asked this session per skill
+  gameFormat?: QuestionFormat; // game mode: generators that can make it are restricted to it
 }
 
 export interface SessionQuestion {
@@ -98,13 +100,15 @@ export function startSession(input: SessionInput): SessionState {
     sessionCounter: counter,
     recent: prev?.recent ?? [],
   };
-  const size = sessionSize(input.grade);
-  const reviews = reviewSkills(input.others, skill.id, now, Math.round(size * REVIEW_SHARE));
+  const size = input.game?.size ?? sessionSize(input.grade);
+  const reviews = input.game
+    ? []
+    : reviewSkills(input.others, skill.id, now, Math.round(size * REVIEW_SHARE));
   const rng = rngFor(profileId, skill.id, counter, 'plan');
   return {
     ...{ profileId, skillId: skill.id, counter, histories, seen: {}, formats: [] },
     slots: planSlots(rng, size, skill, reviews, now),
-    ...{ index: 0, run: 0, hint: false },
+    ...{ index: 0, run: 0, hint: false, gameFormat: input.game?.format },
     level: input.mastery ? levelFor(effective(input.mastery, now)) : 1,
   };
 }
@@ -133,9 +137,19 @@ export function currentQuestion(s: SessionState): SessionQuestion {
   const recent = s.histories[slot.skill.id]?.recent ?? [];
   const seen = s.seen[slot.skill.id] ?? [];
   const level = slot.level ?? s.level;
-  const picked = pickQuestion(rng, slot.skill, level, bannedFormat(s.formats), recent, seen);
+  const skill = withFormat(slot.skill, s.gameFormat);
+  const picked = pickQuestion(rng, skill, level, bannedFormat(s.formats), recent, seen);
   const hint = slot.level === null && s.hint ? (picked.question.hint ?? slot.skill.explain) : null;
   return { ...picked, hint };
+}
+
+/** Game mode: keep only generators that can make `format`, limited to it; none can = skill as is. */
+function withFormat(skill: Skill, format?: QuestionFormat): Skill {
+  if (!format) return skill;
+  const generators = skill.generators
+    .filter((g) => g.formats.includes(format))
+    .map((g) => ({ ...g, formats: [format] }));
+  return generators.length > 0 ? { ...skill, generators } : skill;
 }
 
 /** The format already asked 3× in a row, if any. */
