@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g2.u2",
+  "title": {
+    "id": "Makan sehat dan bersih",
+    "en": "Healthy eating and hygiene"
+  },
+  "skills": [
+    {
+      "id": "gp.g2.u2.s1",
+      "title": {
+        "id": "Makanan sehat dan hidup bersih",
+        "en": "Healthy food and clean living"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang makanan sehat?",
+                  "en": "Which is a healthy food?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sayur dan buah",
+                      "en": "Vegetables and fruit"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Permen terus",
+                      "en": "Only sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es krim sepanjang hari",
+                      "en": "Ice cream all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keripik terus",
+                      "en": "Only crisps"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Minuman paling sehat adalah...",
+                  "en": "The healthiest drink is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air putih",
+                      "en": "Water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Minuman bersoda",
+                      "en": "Fizzy drink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sirup manis",
+                      "en": "Sweet syrup"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kopi",
+                      "en": "Coffee"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kapan kita mencuci tangan?",
+                  "en": "When do we wash our hands?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sebelum makan",
+                      "en": "Before eating"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Setelah tidur siang saja",
+                      "en": "Only after a nap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya hari Minggu",
+                      "en": "Only on Sundays"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Berapa kali sehari kita menyikat gigi dengan baik?",
+                  "en": "How many times a day should we brush our teeth?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dua kali",
+                      "en": "Twice"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sekali seminggu",
+                      "en": "Once a week"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu kali sebulan",
+                      "en": "Once a month"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa kita perlu tidur cukup?",
+                  "en": "Why do we need enough sleep?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar tubuh segar dan kuat",
+                      "en": "So our body feels fresh and strong"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar cepat lapar",
+                      "en": "To get hungry quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar lupa pelajaran",
+                      "en": "To forget lessons"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar sakit",
+                      "en": "To become ill"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Buah mengandung...",
+                  "en": "Fruit gives us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Vitamin",
+                      "en": "Vitamins"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sabun",
+                      "en": "Soap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat",
+                      "en": "Paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Olahraga membuat tubuh...",
+                  "en": "Exercise makes our body..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sehat dan kuat",
+                      "en": "Healthy and strong"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lemah",
+                      "en": "Weak"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sakit",
+                      "en": "Sick"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kotor",
+                      "en": "Dirty"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita batuk. Apa yang sebaiknya kita lakukan?",
+                  "en": "We cough. What should we do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menutup mulut dengan siku atau tisu",
+                      "en": "Cover our mouth with an elbow or tissue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batuk ke teman",
+                      "en": "Cough at a friend"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meludah di lantai",
+                      "en": "Spit on the floor"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlari ke teman",
+                      "en": "Run to a friend"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa makanan jajanan sebaiknya ditutup?",
+                  "en": "Why should street food be covered?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar tidak terkena debu dan lalat",
+                      "en": "To keep dust and flies away"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar terlihat lucu",
+                      "en": "To look funny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar cepat basi",
+                      "en": "To spoil faster"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar dingin",
+                      "en": "To stay cold"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Makan permen terlalu banyak bisa membuat...",
+                  "en": "Eating too many sweets can cause..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gigi berlubang",
+                      "en": "Tooth decay"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tulang kuat",
+                      "en": "Strong bones"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mata tajam",
+                      "en": "Sharp eyes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Badan tinggi",
+                      "en": "A taller body"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Piring makan sehat berisi...",
+                  "en": "A healthy plate has..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nasi, lauk, sayur, dan buah",
+                      "en": "Rice, protein, vegetables and fruit"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya gorengan",
+                      "en": "Only fried food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya manisan",
+                      "en": "Only sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya minuman bersoda",
+                      "en": "Only fizzy drinks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sarapan penting karena...",
+                  "en": "Breakfast is important because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi tenaga untuk belajar",
+                      "en": "It gives energy for learning"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat mengantuk",
+                      "en": "It makes us sleepy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat sakit perut",
+                      "en": "It gives a stomach ache"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada gunanya",
+                      "en": "It is useless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dokter gigi sebaiknya dikunjungi...",
+                  "en": "We should visit the dentist..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Secara rutin",
+                      "en": "Regularly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya saat dewasa",
+                      "en": "Only as an adult"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya saat tua",
+                      "en": "Only when old"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Yang membuat tubuh kita bersih adalah...",
+                  "en": "What keeps our body clean is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mandi teratur",
+                      "en": "Bathing regularly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah mandi",
+                      "en": "Never bathing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain lumpur terus",
+                      "en": "Playing in mud all the time"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai baju kotor",
+                      "en": "Wearing dirty clothes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sayur baik untuk tubuh.",
+                  "en": "Vegetables are good for the body."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh makan tanpa mencuci tangan.",
+                  "en": "We can eat without washing our hands."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menyikat gigi membuat gigi sehat.",
+                  "en": "Brushing keeps our teeth healthy."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Air putih lebih sehat daripada minuman manis.",
+                  "en": "Water is healthier than sugary drinks."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Begadang setiap malam baik untuk anak.",
+                  "en": "Staying up late every night is good for children."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Olahraga tidak ada gunanya bagi tubuh.",
+                  "en": "Exercise is of no use to the body."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Makan buah, sayur, dan minum air putih. Cuci tangan dan tidur cukup.",
+        "en": "Eat fruit and vegetables, drink water, wash your hands and sleep enough."
+      }
+    },
+    {
+      "id": "gp.g2.u2.s2",
+      "title": {
+        "id": "Kebersihan diri dan lingkungan",
+        "en": "Personal and environmental hygiene"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita mandi minimal...",
+                  "en": "We should bathe at least..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dua kali sehari",
+                      "en": "Twice a day"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekali seminggu",
+                      "en": "Once a week"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sebulan sekali",
+                      "en": "Once a month"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kuku yang panjang dan kotor bisa...",
+                  "en": "Long dirty nails can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membawa kuman",
+                      "en": "Carry germs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat kuat",
+                      "en": "Make us strong"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyehatkan",
+                      "en": "Make us healthier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat tinggi",
+                      "en": "Make us taller"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang benar saat batuk?",
+                  "en": "What is right when coughing?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menutup mulut dengan siku",
+                      "en": "Cover the mouth with the elbow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batuk ke arah teman",
+                      "en": "Cough toward a friend"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batuk tanpa menutup",
+                      "en": "Cough openly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meludah di lantai",
+                      "en": "Spit on the floor"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gunting kuku dilakukan...",
+                  "en": "Nails are trimmed..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Secara rutin",
+                      "en": "Regularly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Setahun sekali",
+                      "en": "Once a year"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dengan gigi",
+                      "en": "With the teeth"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rambut yang bersih dapat dijaga dengan...",
+                  "en": "We keep hair clean by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Keramas teratur",
+                      "en": "Washing regularly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah keramas",
+                      "en": "Never washing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain tanah",
+                      "en": "Playing in dirt"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak menyisir",
+                      "en": "Never combing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Handuk sebaiknya...",
+                  "en": "Towels should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dipakai sendiri dan dijemur",
+                      "en": "Our own and dried in the sun"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dipakai bergantian dengan semua teman",
+                      "en": "Shared with everyone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibiarkan basah di lantai",
+                      "en": "Left wet on the floor"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah dicuci",
+                      "en": "Never washed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kelas yang bersih membuat kita...",
+                  "en": "A clean classroom makes us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nyaman belajar",
+                      "en": "Comfortable to study"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sakit",
+                      "en": "Ill"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Malas",
+                      "en": "Lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sedih",
+                      "en": "Sad"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sampah di kelas dibuang ke...",
+                  "en": "Classroom rubbish goes into the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tempat sampah",
+                      "en": "Bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Laci teman",
+                      "en": "A friend's drawer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jendela",
+                      "en": "Window"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lantai",
+                      "en": "Floor"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa sepatu dilepas di depan kelas tertentu?",
+                  "en": "Why are shoes taken off before some rooms?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar lantai tetap bersih",
+                      "en": "To keep the floor clean"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar sepatu hilang",
+                      "en": "So shoes get lost"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar kaki dingin",
+                      "en": "To make feet cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar sepatu rusak",
+                      "en": "To break the shoes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Nyamuk berkembang biak di...",
+                  "en": "Mosquitoes breed in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Genangan air",
+                      "en": "Standing water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tanah kering",
+                      "en": "Dry soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir kering",
+                      "en": "Dry sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Cara mencegah nyamuk adalah...",
+                  "en": "A way to prevent mosquitoes is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menguras dan menutup tempat penampungan air",
+                      "en": "Draining and covering water containers"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkan air tergenang",
+                      "en": "Leaving water standing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang sampah ke selokan",
+                      "en": "Dumping rubbish in drains"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menumpuk botol bekas",
+                      "en": "Piling up old bottles"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tisu bekas dibuang ke...",
+                  "en": "A used tissue goes to the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tempat sampah",
+                      "en": "Bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Meja",
+                      "en": "Desk"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tas teman",
+                      "en": "A friend's bag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jendela",
+                      "en": "Window"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Baju yang bersih dan rapi membuat kita...",
+                  "en": "Clean, tidy clothes make us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Percaya diri dan sehat",
+                      "en": "Confident and healthy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sakit",
+                      "en": "Ill"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Malas",
+                      "en": "Lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kotor",
+                      "en": "Dirty"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengapa jajanan tidak boleh dipegang dengan tangan kotor?",
+                  "en": "Why should we not touch snacks with dirty hands?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuman bisa masuk ke makanan",
+                      "en": "Germs can get into the food"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Makanan jadi manis",
+                      "en": "The food gets sweet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makanan jadi dingin",
+                      "en": "The food gets cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makanan jadi besar",
+                      "en": "The food gets bigger"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mencuci tangan dengan sabun membunuh kuman.",
+                  "en": "Washing with soap removes germs."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kuku boleh dibiarkan panjang dan kotor.",
+                  "en": "Nails may be left long and dirty."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Genangan air bisa menjadi tempat nyamuk bertelur.",
+                  "en": "Standing water can be a place for mosquitoes to lay eggs."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sampah boleh dibuang di laci teman.",
+                  "en": "Rubbish may be put in a friend's drawer."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mandi teratur membuat badan segar.",
+                  "en": "Bathing regularly keeps us fresh."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Handuk boleh dipakai bergantian dengan banyak orang.",
+                  "en": "Towels may be shared among many people."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Mandi, sikat gigi, dan menjaga kelas bersih membuat kita sehat.",
+        "en": "Bathing, brushing teeth and keeping the class clean keep us healthy."
+      }
+    },
+    {
+      "id": "gp.g2.u2.s3",
+      "title": {
+        "id": "Bergerak aktif dan istirahat",
+        "en": "Staying active and resting"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang olahraga?",
+                  "en": "Which is exercise?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berlari dan bersepeda",
+                      "en": "Running and cycling"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidur seharian",
+                      "en": "Sleeping all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menonton TV terus",
+                      "en": "Watching TV nonstop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Duduk lama",
+                      "en": "Sitting for ages"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sebelum berolahraga, kita sebaiknya...",
+                  "en": "Before exercising, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemanasan",
+                      "en": "Warm up"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung berlari kencang",
+                      "en": "Sprint straight away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makan banyak sekali",
+                      "en": "Eat a huge meal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidur",
+                      "en": "Sleep"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak SD perlu tidur sekitar...",
+                  "en": "A primary school child needs about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "9 sampai 11 jam",
+                      "en": "9 to 11 hours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "2 jam",
+                      "en": "2 hours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "4 jam",
+                      "en": "4 hours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "15 jam",
+                      "en": "15 hours"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bermain di luar bersama teman membuat...",
+                  "en": "Playing outside with friends makes us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Badan bergerak dan senang",
+                      "en": "Move and feel happy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lemah",
+                      "en": "Weak"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sakit",
+                      "en": "Ill"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengantuk terus",
+                      "en": "Sleepy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Setelah berolahraga, kita perlu...",
+                  "en": "After exercise, we need..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Minum air",
+                      "en": "Drink water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menahan haus",
+                      "en": "Hold back thirst"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makan es banyak",
+                      "en": "Eat lots of ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlari lagi",
+                      "en": "Run again"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Waktu menonton layar sebaiknya...",
+                  "en": "Screen time should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dibatasi",
+                      "en": "Limited"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sepanjang hari",
+                      "en": "All day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sampai larut malam",
+                      "en": "Until late at night"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa istirahat",
+                      "en": "Without breaks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mata perlu istirahat dari layar dengan...",
+                  "en": "Eyes rest from screens by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melihat jauh dan berkedip",
+                      "en": "Looking far away and blinking"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menatap terus",
+                      "en": "Staring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mendekatkan layar",
+                      "en": "Moving closer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah cahaya layar tinggi",
+                      "en": "Raising brightness"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sarapan sebelum sekolah membantu...",
+                  "en": "Breakfast before school helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Konsentrasi belajar",
+                      "en": "Concentrating"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengantuk",
+                      "en": "Sleepiness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sakit kepala",
+                      "en": "Headaches"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lupa",
+                      "en": "Forgetting"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Saat lelah, tubuh butuh...",
+                  "en": "When tired, the body needs..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Istirahat",
+                      "en": "Rest"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lari lebih jauh",
+                      "en": "To run farther"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Begadang",
+                      "en": "To stay up late"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bekerja berat",
+                      "en": "Heavy work"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Senam pagi bermanfaat untuk...",
+                  "en": "Morning exercise helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyegarkan tubuh",
+                      "en": "Refresh the body"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat lemas",
+                      "en": "Make us limp"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat sakit",
+                      "en": "Make us ill"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat bosan terus",
+                      "en": "Make us bored"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tidur cukup membuat kita...",
+                  "en": "Enough sleep makes us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Segar dan mudah belajar",
+                      "en": "Fresh and ready to learn"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mudah marah",
+                      "en": "Easily angry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sulit fokus",
+                      "en": "Unable to focus"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sakit kepala",
+                      "en": "Have a headache"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Bermain game terlalu lama bisa...",
+                  "en": "Playing games too long can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengganggu mata dan tidur",
+                      "en": "Harm eyes and sleep"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat tinggi",
+                      "en": "Make us taller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kuat",
+                      "en": "Make us stronger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat pintar otomatis",
+                      "en": "Make us clever automatically"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Ajakan teman bermain di luar yang aman, kita...",
+                  "en": "A friend invites us to play safely outside. We..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ikut bermain dengan izin orang tua",
+                      "en": "Join with parent's permission"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menolak selamanya",
+                      "en": "Refuse always"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurung diri",
+                      "en": "Lock ourselves in"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbohong",
+                      "en": "Lie"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Camilan sehat misalnya...",
+                  "en": "A healthy snack is, for example..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Buah potong",
+                      "en": "Cut fruit"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Permen banyak",
+                      "en": "Lots of sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keripik terus",
+                      "en": "Endless crisps"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Minuman manis",
+                      "en": "Sugary drinks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Berolahraga membuat tubuh kuat.",
+                  "en": "Exercise makes the body strong."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tidur larut setiap malam itu baik.",
+                  "en": "Staying up late every night is good."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak perlu istirahat yang cukup.",
+                  "en": "Children need enough rest."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menatap layar tanpa henti baik untuk mata.",
+                  "en": "Staring at a screen nonstop is good for the eyes."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Minum air setelah berolahraga itu baik.",
+                  "en": "Drinking water after exercise is good."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sarapan tidak penting bagi anak sekolah.",
+                  "en": "Breakfast is unimportant for school children."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Bermain aktif, makan teratur, dan tidur cukup membuat tubuh kuat.",
+        "en": "Active play, regular meals and enough sleep make the body strong."
+      }
+    }
+  ]
+}

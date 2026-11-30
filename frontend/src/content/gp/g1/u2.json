@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g1.u2",
+  "title": {
+    "id": "Keluarga dan budaya kita",
+    "en": "Our families and cultures"
+  },
+  "skills": [
+    {
+      "id": "gp.g1.u2.s1",
+      "title": {
+        "id": "Mengenal keberagaman Indonesia",
+        "en": "Getting to know Indonesia's diversity"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Apa warna bendera Indonesia?",
+                  "en": "What colours is the Indonesian flag?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah dan putih",
+                      "en": "Red and white"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru dan kuning",
+                      "en": "Blue and yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau dan hitam",
+                      "en": "Green and black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah dan hijau",
+                      "en": "Red and green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Siapa saja anggota keluarga inti?",
+                  "en": "Who are in a close family?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ayah, ibu, dan anak",
+                      "en": "Dad, mum and children"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya teman",
+                      "en": "Only friends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya tetangga",
+                      "en": "Only neighbours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya guru",
+                      "en": "Only teachers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kain yang dibuat dengan motif indah dari Indonesia adalah...",
+                  "en": "A cloth with beautiful patterns from Indonesia is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batik",
+                      "en": "Batik"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kertas",
+                      "en": "Paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karet",
+                      "en": "Rubber"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahasa persatuan Indonesia adalah...",
+                  "en": "The national language of Indonesia is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bahasa Indonesia",
+                      "en": "Bahasa Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bahasa Inggris",
+                      "en": "English"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahasa Jepang",
+                      "en": "Japanese"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahasa Arab",
+                      "en": "Arabic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Teman baru bertemu denganmu. Apa yang kamu ucapkan?",
+                  "en": "You meet a new friend. What do you say?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Halo, senang bertemu denganmu",
+                      "en": "Hello, nice to meet you"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pergi sana",
+                      "en": "Go away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamu aneh",
+                      "en": "You are strange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak apa-apa",
+                      "en": "Nothing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Makanan pokok yang banyak dimakan di Indonesia adalah...",
+                  "en": "A staple food that many Indonesians eat is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nasi",
+                      "en": "Rice"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Es batu",
+                      "en": "Ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Permen",
+                      "en": "Sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garam",
+                      "en": "Salt"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tarian adalah...",
+                  "en": "A dance is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gerakan badan mengikuti musik",
+                      "en": "Moving your body to music"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Makanan",
+                      "en": "A food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kendaraan",
+                      "en": "A vehicle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tempat tidur",
+                      "en": "A bed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita bilang apa saat dibantu orang lain?",
+                  "en": "What do we say when someone helps us?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terima kasih",
+                      "en": "Thank you"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biarkan saja",
+                      "en": "Never mind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mau",
+                      "en": "No way"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diam",
+                      "en": "Be quiet"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Temanmu punya makanan yang berbeda dari bekalmu. Apa yang baik dilakukan?",
+                  "en": "Your friend has a different lunch from yours. What is good to do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak mengejeknya",
+                      "en": "Not make fun of it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengejeknya",
+                      "en": "Make fun of it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengambilnya",
+                      "en": "Take it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuangnya",
+                      "en": "Throw it away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita boleh berbeda dengan teman?",
+                  "en": "Why can we be different from our friends?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Setiap orang unik dan sama berharga",
+                      "en": "Everyone is unique and equally valuable"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena yang berbeda tidak boleh bermain",
+                      "en": "Because different people may not play"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena semua harus sama",
+                      "en": "Because everyone must be the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena itu salah",
+                      "en": "Because it is wrong"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rumah adat adalah...",
+                  "en": "A traditional house is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rumah khas suatu daerah",
+                      "en": "A home typical of a region"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumah mainan",
+                      "en": "A toy house"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah di luar angkasa",
+                      "en": "A house in space"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah dari es",
+                      "en": "A house made of ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Apa yang kita lakukan pada orang yang lebih tua?",
+                  "en": "What do we do with older people?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bersikap sopan",
+                      "en": "Be polite"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berteriak kepada mereka",
+                      "en": "Shout at them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikan mereka",
+                      "en": "Ignore them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejek mereka",
+                      "en": "Tease them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dua teman bertengkar. Apa yang baik dilakukan?",
+                  "en": "Two friends are arguing. What is a good thing to do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbicara baik-baik dan saling memaafkan",
+                      "en": "Talk kindly and forgive each other"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berkelahi",
+                      "en": "Fight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mau bicara selamanya",
+                      "en": "Never speak again"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saling mengejek",
+                      "en": "Tease each other"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kita tinggal di negara...",
+                  "en": "We live in the country of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Indonesia",
+                      "en": "Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mars",
+                      "en": "Mars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulan",
+                      "en": "The Moon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Laut",
+                      "en": "The sea"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Indonesia punya banyak bahasa daerah.",
+                  "en": "Indonesia has many regional languages."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua anak harus sama persis.",
+                  "en": "All children must be exactly the same."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik berasal dari Indonesia.",
+                  "en": "Batik comes from Indonesia."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh mengejek teman yang berbeda.",
+                  "en": "We may tease friends who are different."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memberi salam kepada tetangga itu baik.",
+                  "en": "Greeting neighbours is a good thing."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bendera Indonesia berwarna biru dan kuning.",
+                  "en": "The Indonesian flag is blue and yellow."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Indonesia punya banyak suku, bahasa, dan makanan. Kita saling menghormati.",
+        "en": "Indonesia has many groups, languages and foods. We respect each other."
+      }
+    },
+    {
+      "id": "gp.g1.u2.s2",
+      "title": {
+        "id": "Keluarga dan tolong-menolong",
+        "en": "Family and helping each other"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ayah dan ibu disebut...",
+                  "en": "Dad and mum are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Orang tua",
+                      "en": "Parents"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tetangga",
+                      "en": "Neighbours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Guru",
+                      "en": "Teachers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Teman",
+                      "en": "Friends"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kakak laki-laki dan adik adalah...",
+                  "en": "An older brother and a younger sister are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Saudara kandung",
+                      "en": "Siblings"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tetangga",
+                      "en": "Neighbours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kakek nenek",
+                      "en": "Grandparents"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Paman bibi",
+                      "en": "Aunts and uncles"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ibu dari ibumu adalah...",
+                  "en": "Your mum's mum is your..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nenek",
+                      "en": "Grandmother"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kakak",
+                      "en": "Older sister"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bibi",
+                      "en": "Aunt"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Guru",
+                      "en": "Teacher"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Membantu ibu di rumah, misalnya...",
+                  "en": "Helping mum at home, for example..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merapikan mainan",
+                      "en": "Tidying toys"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang makanan",
+                      "en": "Throwing food away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memecahkan piring",
+                      "en": "Breaking plates"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berteriak",
+                      "en": "Shouting"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ada teman yang jatuh. Apa yang kamu lakukan?",
+                  "en": "A friend falls down. What do you do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menolongnya berdiri",
+                      "en": "Help them up"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menertawakannya",
+                      "en": "Laugh at them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pergi begitu saja",
+                      "en": "Walk away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejeknya",
+                      "en": "Tease them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita membantu nenek membawa belanjaan. Ini disebut...",
+                  "en": "We help grandma carry her shopping. This is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tolong-menolong",
+                      "en": "Helping each other"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bermalas-malasan",
+                      "en": "Being lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bertengkar",
+                      "en": "Quarrelling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bersembunyi",
+                      "en": "Hiding"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Keluarga yang saling menyayangi membuat rumah...",
+                  "en": "A loving family makes the home..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hangat dan nyaman",
+                      "en": "Warm and cosy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gaduh",
+                      "en": "Noisy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menakutkan",
+                      "en": "Scary"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berantakan",
+                      "en": "Messy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita bisa menunjukkan sayang pada keluarga dengan...",
+                  "en": "We show love to family by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memeluk dan berkata baik",
+                      "en": "Hugging and speaking kindly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berkata kasar",
+                      "en": "Speaking harshly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikan",
+                      "en": "Ignoring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat mereka marah",
+                      "en": "Making them angry"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tetangga sedang sakit. Yang baik kita lakukan adalah...",
+                  "en": "A neighbour is ill. A good thing to do is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendoakan dan menjenguk bersama orang tua",
+                      "en": "Wish them well and visit with parents"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat gaduh",
+                      "en": "Make noise"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejeknya",
+                      "en": "Make fun of them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignore them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Piket kelas dilakukan oleh...",
+                  "en": "Class cleaning duty is done by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Semua murid bergantian",
+                      "en": "All pupils in turns"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya satu anak terus-menerus",
+                      "en": "One child all the time"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya guru",
+                      "en": "Only the teacher"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "Nobody"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Adik menangis karena mainannya rusak. Kakak yang baik...",
+                  "en": "Little brother cries because his toy is broken. A good big sister..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menenangkan dan membantu",
+                      "en": "Comforts and helps"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menertawakan",
+                      "en": "Laughs"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merebut mainan lain",
+                      "en": "Grabs another toy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meninggalkannya",
+                      "en": "Leaves him"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Bekerja sama membereskan kelas membuat pekerjaan...",
+                  "en": "Cleaning up the class together makes the work..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih cepat selesai",
+                      "en": "Finish faster"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih lama",
+                      "en": "Slower"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih berat",
+                      "en": "Heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak selesai",
+                      "en": "Never finished"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Saat ada yang butuh bantuan, kita...",
+                  "en": "When someone needs help, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menolong sesuai kemampuan",
+                      "en": "Help as we can"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pura-pura tidak lihat",
+                      "en": "Pretend not to see"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tertawa",
+                      "en": "Laugh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pergi",
+                      "en": "Leave"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tolong-menolong membuat kita...",
+                  "en": "Helping each other makes us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih akrab",
+                      "en": "Closer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih bermusuhan",
+                      "en": "Enemies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih sendirian",
+                      "en": "More alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih marah",
+                      "en": "Angrier"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Keluarga saling menyayangi.",
+                  "en": "Families love each other."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kakak tidak boleh membantu adik.",
+                  "en": "Big sisters must not help little brothers."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menolong teman membuat teman senang.",
+                  "en": "Helping a friend makes them happy."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tetangga tidak perlu disapa.",
+                  "en": "Neighbours need not be greeted."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membereskan mainan sendiri itu baik.",
+                  "en": "Tidying our own toys is good."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh membiarkan teman yang terluka.",
+                  "en": "We may leave an injured friend alone."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Keluarga saling menyayangi. Kita menolong di rumah dan di sekolah.",
+        "en": "Families love each other. We help at home and at school."
+      }
+    },
+    {
+      "id": "gp.g1.u2.s3",
+      "title": {
+        "id": "Sopan santun dan baik hati",
+        "en": "Manners and kindness"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat meminta sesuatu, kita mengatakan...",
+                  "en": "When asking for something, we say..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tolong",
+                      "en": "Please"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berikan sekarang",
+                      "en": "Give it now"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mau!",
+                      "en": "I want it!"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cepat",
+                      "en": "Hurry up"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat salah, kita mengatakan...",
+                  "en": "When we are wrong, we say..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Maaf",
+                      "en": "Sorry"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bukan salahku selalu",
+                      "en": "It is never my fault"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biarin",
+                      "en": "Whatever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamu yang salah",
+                      "en": "It is your fault"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat bertemu guru di pagi hari, kita...",
+                  "en": "When we meet our teacher in the morning, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi salam",
+                      "en": "Greet them"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berlari melewati",
+                      "en": "Run past"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup mata",
+                      "en": "Close our eyes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bersembunyi",
+                      "en": "Hide"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Masuk rumah orang lain, sebaiknya...",
+                  "en": "Entering someone else's home, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengucapkan salam",
+                      "en": "Say hello"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung masuk diam-diam",
+                      "en": "Sneak in"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berteriak",
+                      "en": "Shout"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melempar sepatu",
+                      "en": "Throw shoes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat bergiliran, kita...",
+                  "en": "When taking turns, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menunggu dengan sabar",
+                      "en": "Wait patiently"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mendorong teman",
+                      "en": "Push friends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyerobot",
+                      "en": "Cut in line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menangis",
+                      "en": "Cry"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Berbicara dengan teman, kita...",
+                  "en": "Talking with friends, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbicara pelan dan ramah",
+                      "en": "Speak gently and kindly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berteriak",
+                      "en": "Shout"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyindir",
+                      "en": "Make sly remarks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyela terus",
+                      "en": "Keep interrupting"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Berbagi bekal dengan teman yang lupa membawa, itu...",
+                  "en": "Sharing lunch with a friend who forgot theirs is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Baik hati",
+                      "en": "Kind"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rugi",
+                      "en": "A loss"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aneh",
+                      "en": "Strange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salah",
+                      "en": "Wrong"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat batuk, kita menutup mulut karena...",
+                  "en": "We cover our mouth when coughing because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga kesehatan teman",
+                      "en": "It keeps friends healthy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lucu",
+                      "en": "It is funny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar suara besar",
+                      "en": "To be louder"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar tidak malu saja",
+                      "en": "Just to not feel shy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengambil barang milik teman tanpa izin itu...",
+                  "en": "Taking a friend's things without asking is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak baik",
+                      "en": "Not good"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Baik",
+                      "en": "Good"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lucu",
+                      "en": "Funny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pintar",
+                      "en": "Clever"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kamu menemukan penghapus teman di lantai. Kamu...",
+                  "en": "You find a friend's eraser on the floor. You..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengembalikannya",
+                      "en": "Return it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyimpan untuk diri",
+                      "en": "Keep it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuangnya",
+                      "en": "Throw it away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyembunyikannya",
+                      "en": "Hide it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Berkata jujur artinya...",
+                  "en": "Being honest means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengatakan yang sebenarnya",
+                      "en": "Telling the truth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berbohong",
+                      "en": "Lying"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbohong sedikit",
+                      "en": "Fibbing a little"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diam",
+                      "en": "Staying silent"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita mengantre?",
+                  "en": "Why do we queue?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar adil dan tertib",
+                      "en": "To be fair and orderly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar lama",
+                      "en": "To take longer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar berdesakan",
+                      "en": "To squash together"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar ramai",
+                      "en": "To be crowded"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Teman baru terlihat malu. Kamu...",
+                  "en": "A new friend looks shy. You..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengajaknya bermain",
+                      "en": "Invite them to play"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignore them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menertawakannya",
+                      "en": "Laugh at them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjauh",
+                      "en": "Move away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Anak baik akan...",
+                  "en": "A kind child will..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berkata baik dan menolong",
+                      "en": "Speak kindly and help"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berkata kasar",
+                      "en": "Speak harshly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat teman menangis",
+                      "en": "Make friends cry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merusak mainan teman",
+                      "en": "Break friends' toys"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengucapkan terima kasih itu sopan.",
+                  "en": "Saying thank you is polite."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh menyerobot antrean.",
+                  "en": "We may cut in the queue."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Berkata jujur itu baik.",
+                  "en": "Being honest is good."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengambil barang tanpa izin boleh dilakukan.",
+                  "en": "Taking things without asking is allowed."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Berbagi dengan teman membuat senang.",
+                  "en": "Sharing with friends makes everyone happy."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Berteriak kepada orang tua itu sopan.",
+                  "en": "Shouting at parents is polite."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Ucapkan tolong, maaf, dan terima kasih. Bersikap baik kepada semua orang.",
+        "en": "Say please, sorry and thank you. Be kind to everyone."
+      }
+    }
+  ]
+}

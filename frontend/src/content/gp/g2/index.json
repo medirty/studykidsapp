@@ -1,0 +1,33 @@
+{
+  "id": "gp.g2",
+  "units": [
+    {
+      "id": "gp.g2.u1",
+      "title": {
+        "id": "Air bersih dan sampah",
+        "en": "Clean water and waste"
+      }
+    },
+    {
+      "id": "gp.g2.u2",
+      "title": {
+        "id": "Makan sehat dan bersih",
+        "en": "Healthy eating and hygiene"
+      }
+    },
+    {
+      "id": "gp.g2.u3",
+      "title": {
+        "id": "Transportasi ramah lingkungan",
+        "en": "Eco-friendly transport"
+      }
+    },
+    {
+      "id": "gp.g2.u4",
+      "title": {
+        "id": "Kampung dan kotaku",
+        "en": "My village and city"
+      }
+    }
+  ]
+}

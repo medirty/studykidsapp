@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g1.u1",
+  "title": {
+    "id": "Menjaga bumi",
+    "en": "Caring for Earth"
+  },
+  "skills": [
+    {
+      "id": "gp.g1.u1.s1",
+      "title": {
+        "id": "Menjaga lingkungan sekitar",
+        "en": "Caring for our surroundings"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ke mana kita membuang sampah?",
+                  "en": "Where do we throw rubbish?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tempat sampah",
+                      "en": "The bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sungai",
+                      "en": "The river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jalan",
+                      "en": "The road"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolong meja",
+                      "en": "Under the table"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Setelah memakai air, apa yang harus kita lakukan?",
+                  "en": "After using water, what should we do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menutup keran",
+                      "en": "Turn off the tap"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkan keran terbuka",
+                      "en": "Leave the tap open"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang air ke jalan",
+                      "en": "Pour water on the road"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain air terus",
+                      "en": "Keep playing with water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanaman butuh apa untuk tumbuh?",
+                  "en": "What do plants need to grow?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air dan cahaya matahari",
+                      "en": "Water and sunlight"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Permen",
+                      "en": "Sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mainan",
+                      "en": "Toys"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gelap terus",
+                      "en": "Darkness all the time"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Apa yang membantu membuat udara bersih?",
+                  "en": "What helps make the air clean?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pohon",
+                      "en": "Trees"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Asap",
+                      "en": "Smoke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sampah",
+                      "en": "Rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Debu",
+                      "en": "Dust"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lampu kamar tidak dipakai. Apa yang kita lakukan?",
+                  "en": "The bedroom light is not being used. What do we do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mematikan lampu",
+                      "en": "Turn it off"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkan menyala",
+                      "en": "Leave it on"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan kipas",
+                      "en": "Turn on the fan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup pintu",
+                      "en": "Close the door"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan mana yang hidup di laut?",
+                  "en": "Which animal lives in the sea?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ikan",
+                      "en": "Fish"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kucing",
+                      "en": "Cat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ayam",
+                      "en": "Chicken"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sapi",
+                      "en": "Cow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanaman di pot kering. Apa yang kita lakukan?",
+                  "en": "The plant in the pot is dry. What do we do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyiramnya",
+                      "en": "Water it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuangnya",
+                      "en": "Throw it away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignore it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menginjaknya",
+                      "en": "Step on it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol plastik kosong sebaiknya...",
+                  "en": "An empty plastic bottle is best..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dipakai ulang atau didaur ulang",
+                      "en": "Reused or recycled"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibuang ke sungai",
+                      "en": "Thrown in the river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibakar di halaman",
+                      "en": "Burned in the yard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibiarkan di jalan",
+                      "en": "Left on the road"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang tidak baik bagi lingkungan?",
+                  "en": "Which is bad for the environment?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuang sampah di sungai",
+                      "en": "Throwing rubbish in the river"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menanam pohon",
+                      "en": "Planting a tree"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memungut sampah",
+                      "en": "Picking up rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghemat air",
+                      "en": "Saving water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa keran dimatikan saat menyikat gigi?",
+                  "en": "Why do we turn off the tap while brushing teeth?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar air tidak terbuang",
+                      "en": "So water is not wasted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar sikat gigi basah",
+                      "en": "So the brush gets wet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar busanya banyak",
+                      "en": "To make more foam"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar air jadi dingin",
+                      "en": "To make the water cold"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang sampah organik?",
+                  "en": "Which one is organic waste?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kulit pisang",
+                      "en": "A banana peel"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Botol plastik",
+                      "en": "A plastic bottle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaleng",
+                      "en": "A can"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kantong plastik",
+                      "en": "A plastic bag"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Hewan butuh apa untuk hidup?",
+                  "en": "What do animals need to live?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Makanan, air, dan tempat tinggal",
+                      "en": "Food, water and a home"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya mainan",
+                      "en": "Only toys"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya permen",
+                      "en": "Only sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya televisi",
+                      "en": "Only television"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kita membawa tas kain ke pasar. Apa manfaatnya?",
+                  "en": "We bring a cloth bag to the market. What is the benefit?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi kantong plastik",
+                      "en": "Fewer plastic bags"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pasar jadi lebih ramai",
+                      "en": "The market gets busier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Belanja jadi lebih mahal",
+                      "en": "Shopping costs more"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sampah jadi lebih banyak",
+                      "en": "There is more rubbish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Siapa yang harus menjaga bumi?",
+                  "en": "Who should take care of Earth?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kita semua",
+                      "en": "All of us"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya orang dewasa",
+                      "en": "Only adults"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya guru",
+                      "en": "Only teachers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya petugas kebersihan",
+                      "en": "Only cleaners"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pohon memberi kita udara bersih.",
+                  "en": "Trees give us clean air."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Boleh membuang sampah di sungai.",
+                  "en": "It is okay to throw rubbish in the river."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mematikan lampu yang tidak dipakai menghemat listrik.",
+                  "en": "Turning off unused lights saves electricity."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Keran boleh dibiarkan mengalir terus.",
+                  "en": "The tap can be left running all the time."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tanaman butuh air.",
+                  "en": "Plants need water."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Plastik hilang dalam satu hari bila dibuang ke tanah.",
+                  "en": "Plastic disappears in one day when thrown on the ground."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Buang sampah di tempatnya, hemat air dan listrik, dan sayangi tanaman.",
+        "en": "Put rubbish in the bin, save water and electricity, and care for plants."
+      }
+    },
+    {
+      "id": "gp.g1.u1.s2",
+      "title": {
+        "id": "Hewan dan tumbuhan di sekitar kita",
+        "en": "Animals and plants around us"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang makhluk hidup?",
+                  "en": "Which is a living thing?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kucing",
+                      "en": "A cat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "A stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meja",
+                      "en": "A table"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepatu",
+                      "en": "A shoe"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ayam mendapat makan dari...",
+                  "en": "A chicken gets food from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemiliknya atau mencari sendiri",
+                      "en": "Its owner or by searching"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tembok",
+                      "en": "A wall"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lampu",
+                      "en": "A lamp"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "A cloud"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bagian tanaman yang menyerap air adalah...",
+                  "en": "The part of a plant that takes in water is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Akar",
+                      "en": "Roots"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bunga",
+                      "en": "Flower"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Buah",
+                      "en": "Fruit"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Daun saja",
+                      "en": "Leaves only"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bunga biasanya berwarna...",
+                  "en": "Flowers usually are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cerah dan beraneka warna",
+                      "en": "Bright and colourful"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya hitam",
+                      "en": "Only black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak berwarna",
+                      "en": "Colourless"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya abu-abu",
+                      "en": "Only grey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ikan bernapas dengan...",
+                  "en": "A fish breathes with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Insang",
+                      "en": "Gills"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Telinga",
+                      "en": "Ears"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ekor",
+                      "en": "Its tail"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sirip saja",
+                      "en": "Fins only"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Burung bisa...",
+                  "en": "Birds can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terbang",
+                      "en": "Fly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengetik",
+                      "en": "Type"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menulis",
+                      "en": "Write"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berenang di pasir",
+                      "en": "Swim in sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita boleh memetik bunga di taman umum?",
+                  "en": "May we pick flowers in a public park?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak, biarkan semua orang menikmatinya",
+                      "en": "No, let everyone enjoy them"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ya, semuanya",
+                      "en": "Yes, all of them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ya, lalu dibuang",
+                      "en": "Yes, then throw them away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ya, diinjak",
+                      "en": "Yes, step on them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan peliharaan butuh...",
+                  "en": "A pet needs..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Makan, minum, dan kasih sayang",
+                      "en": "Food, water and love"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya mainan",
+                      "en": "Only toys"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibiarkan lapar",
+                      "en": "To be left hungry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipukul",
+                      "en": "To be hit"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pohon memberi kita...",
+                  "en": "Trees give us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Buah, kayu, dan tempat teduh",
+                      "en": "Fruit, wood and shade"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sepatu",
+                      "en": "Shoes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mobil",
+                      "en": "Cars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pensil plastik",
+                      "en": "Plastic pencils"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sapi memberi kita...",
+                  "en": "Cows give us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Susu",
+                      "en": "Milk"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kertas",
+                      "en": "Paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Telur",
+                      "en": "Eggs"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Madu",
+                      "en": "Honey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Ulat berubah menjadi...",
+                  "en": "A caterpillar changes into a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kupu-kupu",
+                      "en": "Butterfly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuda",
+                      "en": "Horse"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kucing",
+                      "en": "Cat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Burung",
+                      "en": "Bird"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita tidak boleh melempar batu ke hewan?",
+                  "en": "Why should we not throw stones at animals?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena bisa menyakiti mereka",
+                      "en": "Because it can hurt them"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena batu mahal",
+                      "en": "Because stones are expensive"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena hewan suka batu",
+                      "en": "Because animals like stones"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena itu permainan",
+                      "en": "Because it is a game"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Biji yang ditanam dan disiram akan...",
+                  "en": "A seed that is planted and watered will..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tumbuh",
+                      "en": "Grow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berubah jadi batu",
+                      "en": "Turn into stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi sepatu",
+                      "en": "Become a shoe"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghilang jadi kaca",
+                      "en": "Become glass"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kamu menemukan burung kecil terluka. Apa yang kamu lakukan?",
+                  "en": "You find a small injured bird. What do you do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi tahu orang dewasa",
+                      "en": "Tell an adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melemparnya",
+                      "en": "Throw it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignore it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menakut-nakutinya",
+                      "en": "Scare it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hewan punya kaki, tanaman punya akar.",
+                  "en": "Animals have legs, plants have roots."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batu adalah makhluk hidup.",
+                  "en": "A stone is a living thing."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menyiram tanaman membantunya tumbuh.",
+                  "en": "Watering a plant helps it grow."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh menyakiti hewan.",
+                  "en": "We may hurt animals."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ikan hidup di air.",
+                  "en": "Fish live in water."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tanaman tidak butuh cahaya sama sekali.",
+                  "en": "Plants need no light at all."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Hewan dan tumbuhan adalah makhluk hidup. Kita menyayangi dan merawatnya.",
+        "en": "Animals and plants are living things. We love and care for them."
+      }
+    },
+    {
+      "id": "gp.g1.u1.s3",
+      "title": {
+        "id": "Hemat air dan listrik",
+        "en": "Saving water and electricity"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat keluar kamar, lampunya kita...",
+                  "en": "When leaving the room, we ... the light."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Matikan",
+                      "en": "Turn off"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nyalakan",
+                      "en": "Turn on"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pecahkan",
+                      "en": "Break"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lepaskan",
+                      "en": "Throw away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Keran yang menetes sebaiknya...",
+                  "en": "A dripping tap should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Diperbaiki",
+                      "en": "Fixed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibiarkan",
+                      "en": "Left alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibuka lebih besar",
+                      "en": "Opened wider"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilupakan",
+                      "en": "Forgotten"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Listrik membuat...",
+                  "en": "Electricity makes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lampu menyala",
+                      "en": "Lamps light up"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air jadi es batu",
+                      "en": "Water turn into ice cubes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pohon tumbuh cepat",
+                      "en": "Trees grow fast"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan menghilang",
+                      "en": "Clouds disappear"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mandi sebaiknya...",
+                  "en": "Showers should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Secukupnya",
+                      "en": "Just long enough"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berjam-jam",
+                      "en": "Hours long"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dengan keran terbuka lebar",
+                      "en": "With the tap wide open"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sambil bermain air",
+                      "en": "While splashing around"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Televisi yang tidak ditonton sebaiknya...",
+                  "en": "A television nobody is watching should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dimatikan",
+                      "en": "Turned off"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dinyalakan keras",
+                      "en": "Turned up loud"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dinyalakan sepanjang hari",
+                      "en": "On all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipindah ke jalan",
+                      "en": "Moved to the road"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita boleh bermain colokan listrik?",
+                  "en": "May we play with electric sockets?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak, berbahaya",
+                      "en": "No, it is dangerous"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ya, seru",
+                      "en": "Yes, it is fun"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ya, dengan paku",
+                      "en": "Yes, with a nail"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ya, dengan air",
+                      "en": "Yes, with water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Siapa yang menolong menyalakan alat listrik besar?",
+                  "en": "Who helps with big electric appliances?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Orang dewasa",
+                      "en": "An adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hewan",
+                      "en": "Animals"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Boneka",
+                      "en": "Dolls"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Teman kecil",
+                      "en": "A little friend"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menggunakan air untuk menyiram tanaman sebaiknya pada...",
+                  "en": "The best time to water plants is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pagi atau sore",
+                      "en": "Morning or evening"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tengah malam",
+                      "en": "Midnight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saat hujan deras",
+                      "en": "In heavy rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siang yang sangat terik",
+                      "en": "In the scorching midday"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Air bekas cuci sayur bisa dipakai untuk...",
+                  "en": "Water used to wash vegetables can be used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyiram tanaman",
+                      "en": "Water plants"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Diminum",
+                      "en": "Drink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mencuci gigi",
+                      "en": "Rinse teeth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibuang saja",
+                      "en": "Just be thrown away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita harus menghemat air?",
+                  "en": "Why should we save water?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar air bersih tidak cepat habis",
+                      "en": "So clean water does not run out"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar air menjadi lebih panas",
+                      "en": "To make water hotter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar kita kotor",
+                      "en": "To get dirty"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar keran rusak",
+                      "en": "To break taps"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita harus menghemat listrik?",
+                  "en": "Why should we save electricity?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar sumber energi tidak cepat habis",
+                      "en": "So energy sources last longer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar lampu tidak ada",
+                      "en": "So there are no lamps"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar rumah gelap",
+                      "en": "To make the house dark"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar kulkas rusak",
+                      "en": "To break the fridge"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Agar lampu kamar tidak terus menyala, kita...",
+                  "en": "To stop the room light staying on, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menekan saklar",
+                      "en": "Press the switch"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menekan dinding",
+                      "en": "Press the wall"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menarik kabel dengan kuat",
+                      "en": "Pull the wire hard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memukul lampu",
+                      "en": "Hit the bulb"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kipas angin menyala tapi tidak ada orang di kamar. Sebaiknya...",
+                  "en": "The fan is on but nobody is in the room. We should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dimatikan",
+                      "en": "Turn it off"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibiarkan",
+                      "en": "Leave it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ditambah kecepatannya",
+                      "en": "Turn it faster"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipindah ke luar",
+                      "en": "Move it outside"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Setelah mencuci tangan, keran...",
+                  "en": "After washing hands, the tap..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ditutup rapat",
+                      "en": "Is closed tightly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibiarkan menyala",
+                      "en": "Is left running"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibuka lebar",
+                      "en": "Is opened wide"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diganti",
+                      "en": "Is replaced"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mematikan keran saat menyabuni tangan menghemat air.",
+                  "en": "Turning off the tap while soaping hands saves water."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lampu boleh menyala sepanjang hari tanpa dipakai.",
+                  "en": "Lights may stay on all day when not used."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak kecil boleh memasukkan jari ke colokan.",
+                  "en": "Small children may put fingers into sockets."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menghemat air juga menghemat uang.",
+                  "en": "Saving water also saves money."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita bisa mematikan TV bila tidak ditonton.",
+                  "en": "We can switch off the TV when we are not watching."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Keran menetes terus tidak membuang air.",
+                  "en": "A constantly dripping tap wastes no water."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Matikan lampu dan keran saat tidak dipakai.",
+        "en": "Turn off lights and taps when not in use."
+      }
+    }
+  ]
+}

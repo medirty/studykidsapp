@@ -1,0 +1,33 @@
+{
+  "id": "gp.g5",
+  "units": [
+    {
+      "id": "gp.g5.u1",
+      "title": {
+        "id": "Keanekaragaman hayati",
+        "en": "Biodiversity"
+      }
+    },
+    {
+      "id": "gp.g5.u2",
+      "title": {
+        "id": "Hak anak dan kesehatan dunia",
+        "en": "Children's rights and world health"
+      }
+    },
+    {
+      "id": "gp.g5.u3",
+      "title": {
+        "id": "Air dan makanan dunia",
+        "en": "The world's water and food"
+      }
+    },
+    {
+      "id": "gp.g5.u4",
+      "title": {
+        "id": "Berita dan informasi",
+        "en": "News and information"
+      }
+    }
+  ]
+}

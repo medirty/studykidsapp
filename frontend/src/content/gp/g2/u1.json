@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g2.u1",
+  "title": {
+    "id": "Air bersih dan sampah",
+    "en": "Clean water and waste"
+  },
+  "skills": [
+    {
+      "id": "gp.g2.u1.s1",
+      "title": {
+        "id": "Air dan sampah",
+        "en": "Water and waste"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Air untuk minum harus...",
+                  "en": "Drinking water must be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bersih dan dimasak",
+                      "en": "Clean and boiled"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Keruh",
+                      "en": "Muddy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbau",
+                      "en": "Smelly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berwarna cokelat",
+                      "en": "Brown"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dari mana air hujan berasal?",
+                  "en": "Where does rain come from?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pohon",
+                      "en": "Trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanah",
+                      "en": "The ground"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Rocks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita mencuci tangan dengan...",
+                  "en": "We wash our hands with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air dan sabun",
+                      "en": "Water and soap"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tanah",
+                      "en": "Soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Debu",
+                      "en": "Dust"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir kering",
+                      "en": "Dry sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang sampah plastik?",
+                  "en": "Which one is plastic waste?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Botol minum sekali pakai",
+                      "en": "A single-use drink bottle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kulit jeruk",
+                      "en": "An orange peel"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Daun kering",
+                      "en": "A dry leaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tulang ikan",
+                      "en": "A fish bone"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang bisa didaur ulang?",
+                  "en": "Which one can be recycled?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kertas bekas",
+                      "en": "Used paper"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sisa makanan basi",
+                      "en": "Rotten food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Popok bekas",
+                      "en": "A used nappy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tisu basah",
+                      "en": "A wet tissue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Air sungai kotor karena...",
+                  "en": "River water gets dirty because of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sampah yang dibuang ke sungai",
+                      "en": "Rubbish thrown into it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikan berenang",
+                      "en": "Fish swimming"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hujan turun",
+                      "en": "Rain falling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin bertiup",
+                      "en": "Wind blowing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tempat sampah berwarna hijau biasanya untuk sampah...",
+                  "en": "A green bin is usually for ... waste."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Organik",
+                      "en": "Organic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Baterai",
+                      "en": "Battery"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca pecah",
+                      "en": "Broken glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Obat",
+                      "en": "Medicine"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menghemat air saat mandi bisa dilakukan dengan...",
+                  "en": "We can save water while showering by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mandi dengan gayung atau waktu singkat",
+                      "en": "Showering quickly or using a scoop"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkan shower menyala",
+                      "en": "Leaving the shower on"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mandi berjam-jam",
+                      "en": "Showering for hours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang air",
+                      "en": "Pouring water away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita tidak boleh minum air sungai langsung?",
+                  "en": "Why should we not drink river water directly?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mungkin mengandung kuman",
+                      "en": "It may have germs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena terlalu manis",
+                      "en": "Because it is too sweet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena terlalu dingin",
+                      "en": "Because it is too cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena berwarna biru",
+                      "en": "Because it is blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sampah yang dikubur di tanah paling lama hancur adalah...",
+                  "en": "The waste that takes longest to break down in soil is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Daun",
+                      "en": "A leaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kulit pisang",
+                      "en": "A banana peel"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sisa sayur",
+                      "en": "Vegetable scraps"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Apa itu daur ulang?",
+                  "en": "What is recycling?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengolah barang bekas jadi barang baru",
+                      "en": "Turning used things into new things"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membakar sampah",
+                      "en": "Burning rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang barang ke laut",
+                      "en": "Throwing things in the sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli barang baru",
+                      "en": "Buying new things"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Air bocor dari pipa di rumah. Apa yang sebaiknya dilakukan?",
+                  "en": "A pipe at home is leaking. What should we do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi tahu orang dewasa agar diperbaiki",
+                      "en": "Tell an adult so it is fixed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkannya",
+                      "en": "Leave it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain di genangan",
+                      "en": "Play in the puddle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meminumnya",
+                      "en": "Drink it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Air bersih disimpan di wadah...",
+                  "en": "Clean water is stored in a ... container."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tertutup",
+                      "en": "Covered"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terbuka dan kotor",
+                      "en": "Open and dirty"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bekas oli",
+                      "en": "Old oil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bekas cat",
+                      "en": "Old paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Apa yang dimaksud mengurangi sampah?",
+                  "en": "What does reducing waste mean?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai lebih sedikit barang sekali pakai",
+                      "en": "Using fewer single-use things"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membeli lebih banyak plastik",
+                      "en": "Buying more plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang lebih banyak",
+                      "en": "Throwing away more"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menumpuk sampah",
+                      "en": "Piling up rubbish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hujan membantu tanaman tumbuh.",
+                  "en": "Rain helps plants grow."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Air sungai yang keruh selalu aman diminum.",
+                  "en": "Muddy river water is always safe to drink."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kertas bekas bisa didaur ulang.",
+                  "en": "Used paper can be recycled."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sampah plastik cepat hancur di tanah.",
+                  "en": "Plastic waste breaks down quickly in soil."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mencuci tangan dengan sabun membantu mencegah sakit.",
+                  "en": "Washing hands with soap helps prevent illness."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membuang sampah ke selokan itu baik.",
+                  "en": "Throwing rubbish into the drain is good."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Air bersih itu berharga. Pilah sampah dan kurangi pemakaian plastik.",
+        "en": "Clean water is precious. Sort rubbish and use less plastic."
+      }
+    },
+    {
+      "id": "gp.g2.u1.s2",
+      "title": {
+        "id": "Sumber air dan hemat air",
+        "en": "Water sources and saving water"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Air bersih bisa kita dapat dari...",
+                  "en": "We can get clean water from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sumur atau PDAM yang bersih",
+                      "en": "A clean well or the water company"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selokan",
+                      "en": "A drain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kubangan",
+                      "en": "A puddle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Got",
+                      "en": "A gutter"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sumber air alami adalah...",
+                  "en": "A natural water source is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mata air",
+                      "en": "A spring"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ember",
+                      "en": "A bucket"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Botol",
+                      "en": "A bottle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gelas",
+                      "en": "A glass"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sungai mengalir ke...",
+                  "en": "Rivers flow to the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Laut",
+                      "en": "Sea"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gunung",
+                      "en": "Mountain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Langit",
+                      "en": "Sky"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wujud air yang beku adalah...",
+                  "en": "Frozen water is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Uap",
+                      "en": "Steam"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Embun",
+                      "en": "Dew"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "A cloud"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wujud air yang menguap adalah...",
+                  "en": "Water that evaporates becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Uap",
+                      "en": "Vapour"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Embun biasanya terlihat di...",
+                  "en": "Dew is usually seen in the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pagi hari",
+                      "en": "Morning"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Siang terik",
+                      "en": "Hot noon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tengah hari",
+                      "en": "Midday"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sore terik",
+                      "en": "Hot afternoon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mandi dengan gayung lebih hemat daripada...",
+                  "en": "Bathing with a scoop uses less water than..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Shower yang dibiarkan lama",
+                      "en": "A long running shower"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mandi cepat",
+                      "en": "A quick wash"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengepel",
+                      "en": "Mopping"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mencuci tangan",
+                      "en": "Washing hands"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menampung air hujan bisa dipakai untuk...",
+                  "en": "Collected rainwater can be used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyiram tanaman",
+                      "en": "Water plants"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Diminum langsung",
+                      "en": "Drink directly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memasak langsung",
+                      "en": "Cook directly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyikat gigi langsung",
+                      "en": "Brush teeth directly"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Siklus air dimulai ketika air laut...",
+                  "en": "The water cycle starts when sea water..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menguap karena panas matahari",
+                      "en": "Evaporates from the Sun's heat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjadi pasir",
+                      "en": "Turns into sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi batu",
+                      "en": "Turns into rock"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang begitu saja",
+                      "en": "Simply vanishes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Awan yang berat berisi air akan menjadi...",
+                  "en": "A heavy cloud full of water will give..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hujan",
+                      "en": "Rain"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pelangi saja",
+                      "en": "Only a rainbow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gunung",
+                      "en": "A mountain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salju di Indonesia",
+                      "en": "Snow in Indonesia"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Hutan membantu menyimpan air tanah karena...",
+                  "en": "Forests help keep groundwater because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Akar pohon menahan air",
+                      "en": "Tree roots hold water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pohon menghisap semua air",
+                      "en": "Trees drink all the water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hutan menghentikan hujan",
+                      "en": "Forests stop rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hutan membuat tanah kering",
+                      "en": "Forests dry the soil"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Air kotor bisa membuat kita...",
+                  "en": "Dirty water can make us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sakit perut",
+                      "en": "Ill with stomach ache"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih kuat",
+                      "en": "Stronger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih tinggi",
+                      "en": "Taller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih pintar",
+                      "en": "Cleverer"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Air yang dididihkan menjadi...",
+                  "en": "Boiled water becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih aman diminum",
+                      "en": "Safer to drink"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berbahaya",
+                      "en": "Dangerous"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Beracun",
+                      "en": "Poisonous"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keruh",
+                      "en": "Muddy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kebocoran air perlu diperbaiki karena...",
+                  "en": "Water leaks must be fixed because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air terbuang percuma",
+                      "en": "Water is wasted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air menjadi manis",
+                      "en": "The water becomes sweet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air menjadi es",
+                      "en": "The water freezes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air berubah warna",
+                      "en": "The water changes colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Air hujan datang dari awan.",
+                  "en": "Rain comes from clouds."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Air sungai yang berwarna keruh dan berbau pasti aman diminum.",
+                  "en": "Muddy, smelly river water is surely safe to drink."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Es adalah air yang beku.",
+                  "en": "Ice is frozen water."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh membuang air bersih sembarangan.",
+                  "en": "We may waste clean water."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menutup keran rapat menghemat air.",
+                  "en": "Closing the tap tightly saves water."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Uap air tidak berasal dari air.",
+                  "en": "Water vapour does not come from water."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Air berasal dari hujan, sungai, dan tanah. Air bersih harus dihemat.",
+        "en": "Water comes from rain, rivers and the ground. Clean water must be saved."
+      }
+    },
+    {
+      "id": "gp.g2.u1.s3",
+      "title": {
+        "id": "Kurangi, pakai ulang, daur ulang",
+        "en": "Reduce, reuse, recycle"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "3R adalah...",
+                  "en": "The 3Rs are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Reduce, Reuse, Recycle",
+                      "en": "Reduce, Reuse, Recycle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Run, Read, Rest",
+                      "en": "Run, Read, Rest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Red, Round, Rough",
+                      "en": "Red, Round, Rough"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rock, Rope, Rain",
+                      "en": "Rock, Rope, Rain"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Reduce berarti...",
+                  "en": "Reduce means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi",
+                      "en": "Using less"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah",
+                      "en": "Adding"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar",
+                      "en": "Burning"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghilangkan",
+                      "en": "Losing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Reuse berarti...",
+                  "en": "Reuse means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai ulang",
+                      "en": "Using again"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang",
+                      "en": "Throwing away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyobek",
+                      "en": "Tearing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengubur",
+                      "en": "Burying"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Recycle berarti...",
+                  "en": "Recycle means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengolah menjadi barang baru",
+                      "en": "Making into something new"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membeli baru",
+                      "en": "Buying new"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan terus",
+                      "en": "Keeping forever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang ke laut",
+                      "en": "Throwing in the sea"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol kaca bekas bisa kita...",
+                  "en": "A used glass bottle can be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pakai lagi untuk tempat air",
+                      "en": "Reused to hold water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibuang ke sungai",
+                      "en": "Thrown into the river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipecahkan di jalan",
+                      "en": "Broken on the road"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dikubur di taman",
+                      "en": "Buried in the garden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengurangi sampah bisa dengan membawa...",
+                  "en": "We can reduce waste by bringing..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Botol minum sendiri",
+                      "en": "Our own water bottle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banyak botol plastik",
+                      "en": "Lots of plastic bottles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kantong plastik baru",
+                      "en": "New plastic bags"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sedotan plastik",
+                      "en": "Plastic straws"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kardus bekas bisa dijadikan...",
+                  "en": "An old cardboard box can become..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tempat pensil atau mainan",
+                      "en": "A pencil holder or toy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Racun",
+                      "en": "Poison"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air",
+                      "en": "Water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kertas bekas dapat didaur ulang menjadi...",
+                  "en": "Used paper can be recycled into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kertas baru",
+                      "en": "New paper"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Besi",
+                      "en": "Iron"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Ember bocor sebaiknya dijadikan...",
+                  "en": "A leaky bucket could be turned into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pot tanaman",
+                      "en": "A plant pot"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Racun",
+                      "en": "Poison"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es krim",
+                      "en": "Ice cream"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makanan",
+                      "en": "Food"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa memakai tas belanja kain lebih baik?",
+                  "en": "Why is a cloth shopping bag better?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bisa dipakai berkali-kali",
+                      "en": "It can be used many times"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekali pakai",
+                      "en": "Single use"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cepat sobek",
+                      "en": "It tears fast"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mudah hilang",
+                      "en": "Easy to lose"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang termasuk reuse?",
+                  "en": "Which is reuse?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai kembali botol bekas untuk pot",
+                      "en": "Using an old bottle as a plant pot"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang botol",
+                      "en": "Throwing away the bottle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar botol",
+                      "en": "Burning the bottle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli botol baru",
+                      "en": "Buying a new bottle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang termasuk reduce?",
+                  "en": "Which is reduce?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak memakai sedotan plastik",
+                      "en": "Not using plastic straws"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang sedotan",
+                      "en": "Throwing away straws"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar sedotan",
+                      "en": "Burning straws"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli banyak sedotan",
+                      "en": "Buying lots of straws"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pakaian kecil yang masih bagus sebaiknya...",
+                  "en": "Clothes that are too small but still good should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Disumbangkan",
+                      "en": "Donated"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibakar",
+                      "en": "Burned"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibuang ke sungai",
+                      "en": "Thrown in the river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dikubur",
+                      "en": "Buried"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pilah sampah dilakukan untuk...",
+                  "en": "Sorting rubbish is done to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memudahkan daur ulang",
+                      "en": "Make recycling easier"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat sampah bercampur",
+                      "en": "Mix rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengotori lingkungan",
+                      "en": "Dirty the area"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Make more rubbish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memakai kotak makan sendiri mengurangi sampah.",
+                  "en": "Using your own lunch box reduces waste."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua sampah harus dibakar.",
+                  "en": "All rubbish must be burned."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Botol bekas bisa dibuat menjadi pot tanaman.",
+                  "en": "Old bottles can be made into plant pots."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Reduce berarti memakai lebih banyak barang.",
+                  "en": "Reduce means using more things."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kertas bekas boleh didaur ulang.",
+                  "en": "Used paper may be recycled."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Reuse berarti membuang barang setelah sekali pakai.",
+                  "en": "Reuse means throwing things away after one use."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "3R: kurangi sampah, pakai ulang barang, daur ulang bahan.",
+        "en": "The 3Rs: reduce waste, reuse things, recycle materials."
+      }
+    }
+  ]
+}

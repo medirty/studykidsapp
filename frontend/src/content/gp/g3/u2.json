@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g3.u2",
+  "title": {
+    "id": "Tradisi dan hari besar",
+    "en": "Traditions and celebrations"
+  },
+  "skills": [
+    {
+      "id": "gp.g3.u2.s1",
+      "title": {
+        "id": "Tradisi dan perayaan di Indonesia",
+        "en": "Traditions and celebrations in Indonesia"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Kemerdekaan Indonesia diperingati tanggal...",
+                  "en": "Indonesian Independence Day is on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1 Januari",
+                      "en": "1 January"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25 Desember",
+                      "en": "25 December"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "10 November",
+                      "en": "10 November"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pada 17 Agustus kita biasa mengadakan...",
+                  "en": "On 17 August we usually hold..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Upacara dan lomba",
+                      "en": "Ceremonies and games"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ujian akhir",
+                      "en": "Final exams"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pesta salju",
+                      "en": "A snow party"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lomba lari di bulan",
+                      "en": "A race on the Moon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit adalah...",
+                  "en": "Wayang kulit is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pertunjukan boneka dari kulit",
+                      "en": "A shadow puppet show"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Alat masak",
+                      "en": "A cooking tool"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis nasi",
+                      "en": "A type of rice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis kendaraan",
+                      "en": "A vehicle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat musik gamelan berasal dari...",
+                  "en": "The gamelan comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jawa dan Bali",
+                      "en": "Java and Bali"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Eropa",
+                      "en": "Europe"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kutub utara",
+                      "en": "The North Pole"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Benua Afrika",
+                      "en": "Africa"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tarian Kecak berasal dari...",
+                  "en": "The Kecak dance comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sumatra Barat",
+                      "en": "West Sumatra"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Idul Fitri dirayakan umat...",
+                  "en": "Eid al-Fitr is celebrated by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Islam",
+                      "en": "Muslims"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hindu",
+                      "en": "Hindus"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Buddha",
+                      "en": "Buddhists"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kristen",
+                      "en": "Christians"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah Gadang adalah rumah adat dari...",
+                  "en": "Rumah Gadang is a traditional house from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sumatra Barat",
+                      "en": "West Sumatra"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jawa Timur",
+                      "en": "East Java"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat tetangga merayakan hari besar agamanya, kita...",
+                  "en": "When neighbours celebrate their religious day, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghormati dan mengucapkan selamat",
+                      "en": "Respect them and offer greetings"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengganggu mereka",
+                      "en": "Disturb them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejek mereka",
+                      "en": "Tease them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikan mereka dengan marah",
+                      "en": "Angrily ignore them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Semboyan negara Indonesia adalah...",
+                  "en": "Indonesia's national motto is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bhinneka Tunggal Ika",
+                      "en": "Unity in Diversity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu untuk semua",
+                      "en": "One for all"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Maju terus",
+                      "en": "Keep going"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ayo belajar",
+                      "en": "Let's learn"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Arti Bhinneka Tunggal Ika adalah...",
+                  "en": "Bhinneka Tunggal Ika means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbeda-beda tetapi tetap satu",
+                      "en": "Different yet one"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua harus sama",
+                      "en": "Everyone must be the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya satu suku",
+                      "en": "Only one group"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak boleh berbeda",
+                      "en": "No differences allowed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa tradisi perlu dijaga?",
+                  "en": "Why should traditions be kept?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena menjadi identitas dan warisan kita",
+                      "en": "They are our identity and heritage"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena membuat sekolah tutup",
+                      "en": "They close schools"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak berguna",
+                      "en": "They are useless"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena harus dilupakan",
+                      "en": "They must be forgotten"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Batik diakui oleh UNESCO sebagai warisan budaya sejak...",
+                  "en": "Batik was recognised by UNESCO as heritage in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2009",
+                      "en": "2009"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1900",
+                      "en": "1900"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1700",
+                      "en": "1700"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2050",
+                      "en": "2050"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Gotong royong berarti...",
+                  "en": "Gotong royong means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bekerja sama untuk kepentingan bersama",
+                      "en": "Working together for the common good"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bekerja sendiri",
+                      "en": "Working alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlomba menang sendiri",
+                      "en": "Competing for yourself"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menonton saja",
+                      "en": "Only watching"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Angklung adalah alat musik dari bambu yang berasal dari...",
+                  "en": "The angklung is a bamboo instrument from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jawa Barat",
+                      "en": "West Java"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kalimantan",
+                      "en": "Kalimantan"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bendera dikibarkan saat upacara.",
+                  "en": "The flag is raised during the ceremony."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua daerah di Indonesia punya tradisi yang sama persis.",
+                  "en": "Every region in Indonesia has exactly the same traditions."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gotong royong membuat pekerjaan lebih ringan.",
+                  "en": "Gotong royong makes work lighter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita boleh mengejek tradisi daerah lain.",
+                  "en": "We may mock traditions of other regions."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Angklung terbuat dari bambu.",
+                  "en": "The angklung is made of bamboo."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rumah Gadang berasal dari Papua.",
+                  "en": "Rumah Gadang comes from Papua."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Tiap daerah punya tradisi. Kita merayakan hari besar dengan saling menghormati.",
+        "en": "Each region has traditions. We celebrate special days with mutual respect."
+      }
+    },
+    {
+      "id": "gp.g3.u2.s2",
+      "title": {
+        "id": "Pakaian, makanan, dan rumah adat",
+        "en": "Traditional clothes, foods and houses"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pakaian adat Jawa untuk perempuan disebut...",
+                  "en": "Traditional Javanese clothing for women includes the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kebaya",
+                      "en": "Kebaya"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jas hujan",
+                      "en": "Raincoat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jaket kulit",
+                      "en": "Leather jacket"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Seragam bola",
+                      "en": "Football kit"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Makanan khas Padang yang terkenal adalah...",
+                  "en": "A famous Padang dish is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rendang",
+                      "en": "Rendang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pizza",
+                      "en": "Pizza"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hamburger",
+                      "en": "Hamburger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sushi",
+                      "en": "Sushi"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Makanan khas Yogyakarta yang manis adalah...",
+                  "en": "A sweet specialty from Yogyakarta is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gudeg",
+                      "en": "Gudeg"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papeda",
+                      "en": "Papeda"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rawon",
+                      "en": "Rawon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pempek",
+                      "en": "Pempek"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pempek berasal dari...",
+                  "en": "Pempek comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Palembang",
+                      "en": "Palembang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Manado",
+                      "en": "Manado"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ambon",
+                      "en": "Ambon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah adat Aceh disebut...",
+                  "en": "The traditional Acehnese house is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rumoh Aceh",
+                      "en": "Rumoh Aceh"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Honai",
+                      "en": "Honai"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Joglo",
+                      "en": "Joglo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tongkonan",
+                      "en": "Tongkonan"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah adat Papua yang berbentuk bulat adalah...",
+                  "en": "The round traditional Papuan house is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Honai",
+                      "en": "Honai"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumah Gadang",
+                      "en": "Rumah Gadang"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Joglo",
+                      "en": "Joglo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah Panggung",
+                      "en": "Stilt house"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah Joglo berasal dari...",
+                  "en": "The Joglo house comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jawa",
+                      "en": "Java"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sumatra Barat",
+                      "en": "West Sumatra"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tongkonan adalah rumah adat dari...",
+                  "en": "The Tongkonan is a traditional house from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Toraja, Sulawesi",
+                      "en": "Toraja, Sulawesi"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Maluku",
+                      "en": "Maluku"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lampung",
+                      "en": "Lampung"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kain tenun ikat banyak dibuat di...",
+                  "en": "Ikat weaving is widely made in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nusa Tenggara",
+                      "en": "Nusa Tenggara"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kutub",
+                      "en": "The poles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gurun",
+                      "en": "Deserts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Antartika",
+                      "en": "Antarctica"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Songket terkenal berasal dari...",
+                  "en": "Famous songket comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sumatra, seperti Palembang",
+                      "en": "Sumatra, such as Palembang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Maluku",
+                      "en": "Maluku"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kalimantan Utara",
+                      "en": "North Kalimantan"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tempe dibuat dari...",
+                  "en": "Tempeh is made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kedelai",
+                      "en": "Soybeans"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Beras",
+                      "en": "Rice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jagung",
+                      "en": "Corn"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kacang tanah",
+                      "en": "Peanuts"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa pakaian adat dipakai saat acara tertentu?",
+                  "en": "Why is traditional clothing worn at special events?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Untuk menghargai budaya",
+                      "en": "To honour culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena murah",
+                      "en": "Because it is cheap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena lucu",
+                      "en": "Because it is funny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena wajib setiap hari",
+                      "en": "Because it is daily wear"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Papeda biasanya dimakan dengan...",
+                  "en": "Papeda is usually eaten with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ikan kuah kuning",
+                      "en": "Yellow fish soup"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Es krim",
+                      "en": "Ice cream"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Roti manis",
+                      "en": "Sweet bread"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Susu",
+                      "en": "Milk"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kita menunjukkan rasa hormat pada budaya daerah lain dengan...",
+                  "en": "We show respect to other regions' cultures by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mau belajar dan menghargai",
+                      "en": "Learning and appreciating"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengejek",
+                      "en": "Mocking"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menolak mencoba tanpa alasan",
+                      "en": "Refusing without reason"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menertawakan",
+                      "en": "Laughing at it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik, tenun, dan songket adalah kain tradisional Indonesia.",
+                  "en": "Batik, woven cloth and songket are traditional Indonesian fabrics."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Honai adalah rumah adat dari Aceh.",
+                  "en": "Honai is a traditional house from Aceh."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rendang berasal dari Sumatra Barat.",
+                  "en": "Rendang comes from West Sumatra."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Joglo berasal dari Papua.",
+                  "en": "Joglo comes from Papua."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tempe terbuat dari kedelai.",
+                  "en": "Tempeh is made from soybeans."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua daerah memakai pakaian adat yang sama.",
+                  "en": "All regions wear the same traditional clothes."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Setiap daerah punya pakaian, makanan, dan rumah adat yang khas.",
+        "en": "Each region has its own traditional clothes, foods and houses."
+      }
+    },
+    {
+      "id": "gp.g3.u2.s3",
+      "title": {
+        "id": "Pahlawan dan semangat kebangsaan",
+        "en": "Heroes and national spirit"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Proklamator kemerdekaan Indonesia adalah...",
+                  "en": "The proclaimers of Indonesian independence were..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Soekarno dan Mohammad Hatta",
+                      "en": "Soekarno and Mohammad Hatta"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Raden Ajeng Kartini",
+                      "en": "Kartini"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ki Hajar Dewantara",
+                      "en": "Ki Hajar Dewantara"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cut Nyak Dhien",
+                      "en": "Cut Nyak Dhien"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kemerdekaan Indonesia diproklamasikan pada...",
+                  "en": "Indonesia's independence was proclaimed in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "1945",
+                      "en": "1945"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1900",
+                      "en": "1900"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1980",
+                      "en": "1980"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2000",
+                      "en": "2000"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Pahlawan diperingati tanggal...",
+                  "en": "Heroes' Day is on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "10 November",
+                      "en": "10 November"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "21 April",
+                      "en": "21 April"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2 Mei",
+                      "en": "2 May"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "R.A. Kartini memperjuangkan...",
+                  "en": "R.A. Kartini fought for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pendidikan bagi perempuan",
+                      "en": "Education for girls"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Perang",
+                      "en": "War"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perdagangan",
+                      "en": "Trade"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Olahraga",
+                      "en": "Sport"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Kartini jatuh pada tanggal...",
+                  "en": "Kartini Day is on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "21 April",
+                      "en": "21 April"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "10 November",
+                      "en": "10 November"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1 Juni",
+                      "en": "1 June"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ki Hajar Dewantara dikenal sebagai...",
+                  "en": "Ki Hajar Dewantara is known as..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bapak Pendidikan Nasional",
+                      "en": "Father of National Education"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bapak Pembangunan",
+                      "en": "Father of Development"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelukis terkenal",
+                      "en": "A famous painter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penyanyi",
+                      "en": "A singer"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lagu kebangsaan Indonesia adalah...",
+                  "en": "Indonesia's national anthem is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Indonesia Raya",
+                      "en": "Indonesia Raya"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Halo-Halo Bandung",
+                      "en": "Halo-Halo Bandung"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garuda Pancasila",
+                      "en": "Garuda Pancasila"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ibu Kita Kartini",
+                      "en": "Ibu Kita Kartini"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat lagu Indonesia Raya dinyanyikan, kita...",
+                  "en": "When Indonesia Raya is sung, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berdiri tegak dan hormat",
+                      "en": "Stand upright and show respect"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bermain",
+                      "en": "Play"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengobrol",
+                      "en": "Chat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlari",
+                      "en": "Run"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sikap meneladani pahlawan adalah...",
+                  "en": "A way to follow heroes is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berani, jujur, dan rajin belajar",
+                      "en": "Being brave, honest and studious"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Malas",
+                      "en": "Being lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Curang",
+                      "en": "Cheating"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mudah menyerah",
+                      "en": "Giving up easily"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Belajar dengan rajin termasuk mengisi kemerdekaan karena...",
+                  "en": "Studying hard fills independence because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuat negara maju",
+                      "en": "It helps the country progress"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat bosan",
+                      "en": "It bores us"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat negara mundur",
+                      "en": "It sets the country back"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada hubungannya",
+                      "en": "It has no link"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Cara anak SD menghargai jasa pahlawan adalah...",
+                  "en": "A way primary students honour heroes is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengikuti upacara dengan tertib",
+                      "en": "Taking part in ceremonies respectfully"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengganggu upacara",
+                      "en": "Disturbing ceremonies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang bunga",
+                      "en": "Throwing flowers away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merusak monumen",
+                      "en": "Damaging monuments"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sumpah Pemuda diikrarkan pada tahun...",
+                  "en": "The Youth Pledge was declared in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "1928",
+                      "en": "1928"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1945",
+                      "en": "1945"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1998",
+                      "en": "1998"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2008",
+                      "en": "2008"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Isi Sumpah Pemuda mencakup satu tanah air, satu bangsa, dan...",
+                  "en": "The Youth Pledge includes one homeland, one nation and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Satu bahasa, yaitu Indonesia",
+                      "en": "One language, Indonesian"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu agama",
+                      "en": "One religion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu suku",
+                      "en": "One ethnic group"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu makanan",
+                      "en": "One food"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pahlawan tidak hanya yang berperang, tetapi juga...",
+                  "en": "Heroes are not only those who fought, but also..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Orang yang berjasa bagi masyarakat",
+                      "en": "People who serve their community"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Orang yang malas",
+                      "en": "Lazy people"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Orang yang curang",
+                      "en": "Cheaters"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Orang yang pelit",
+                      "en": "Misers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Soekarno dan Hatta memproklamasikan kemerdekaan Indonesia.",
+                  "en": "Soekarno and Hatta proclaimed Indonesia's independence."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hari Pahlawan diperingati setiap 21 April.",
+                  "en": "Heroes' Day is every 21 April."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kartini memperjuangkan pendidikan untuk perempuan.",
+                  "en": "Kartini fought for girls' education."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sumpah Pemuda dilakukan tahun 1999.",
+                  "en": "The Youth Pledge was made in 1999."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menghormati bendera adalah sikap cinta tanah air.",
+                  "en": "Respecting the flag shows love for the homeland."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengganggu upacara bendera itu baik.",
+                  "en": "Disturbing the flag ceremony is good."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Pahlawan berjuang untuk bangsa. Kita meneladani sikap berani, jujur, dan peduli.",
+        "en": "Heroes fought for the nation. We follow their courage, honesty and care."
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gp.g6",
+  "units": [
+    {
+      "id": "gp.g6.u1",
+      "title": {
+        "id": "Perubahan iklim dan aksi kita",
+        "en": "Climate change and our action"
+      }
+    },
+    {
+      "id": "gp.g6.u2",
+      "title": {
+        "id": "Warga dunia",
+        "en": "Global citizens"
+      }
+    },
+    {
+      "id": "gp.g6.u3",
+      "title": {
+        "id": "Tugas bersama dan hak asasi",
+        "en": "Shared duties and human rights"
+      }
+    },
+    {
+      "id": "gp.g6.u4",
+      "title": {
+        "id": "Masa depan kita",
+        "en": "Our future"
+      }
+    }
+  ]
+}

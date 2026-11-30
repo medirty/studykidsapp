@@ -1,0 +1,33 @@
+{
+  "id": "gp.g1",
+  "units": [
+    {
+      "id": "gp.g1.u1",
+      "title": {
+        "id": "Menjaga bumi",
+        "en": "Caring for Earth"
+      }
+    },
+    {
+      "id": "gp.g1.u2",
+      "title": {
+        "id": "Keluarga dan budaya kita",
+        "en": "Our families and cultures"
+      }
+    },
+    {
+      "id": "gp.g1.u3",
+      "title": {
+        "id": "Hewan dan tumbuhan",
+        "en": "Animals and plants"
+      }
+    },
+    {
+      "id": "gp.g1.u4",
+      "title": {
+        "id": "Membantu sesama",
+        "en": "Helping others"
+      }
+    }
+  ]
+}
