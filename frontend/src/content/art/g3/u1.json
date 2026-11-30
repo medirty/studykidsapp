@@ -1,0 +1,1764 @@
+{
+  "id": "art.g3.u1",
+  "title": {
+    "id": "Garis, bentuk, dan warna",
+    "en": "Line, shape and colour"
+  },
+  "skills": [
+    {
+      "id": "art.g3.u1.s1",
+      "title": {
+        "id": "Garis dan bentuk",
+        "en": "Lines and shapes"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah bentuk geometris?",
+                  "en": "Which is a geometric shape?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Cloud"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Daun",
+                      "en": "Leaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Genangan air",
+                      "en": "Puddle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah bentuk organik?",
+                  "en": "Which is an organic shape?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Daun",
+                      "en": "Leaf"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lingkaran sempurna",
+                      "en": "Perfect circle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk geometris biasanya dibuat dengan bantuan...",
+                  "en": "Geometric shapes are usually made with the help of a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penggaris atau jangka",
+                      "en": "Ruler or compass"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air hujan",
+                      "en": "Rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis yang membentuk batas luar suatu bentuk disebut...",
+                  "en": "The line around the outside of a shape is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garis tepi (kontur)",
+                      "en": "Outline"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Latar",
+                      "en": "Background"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis tebal membuat gambar terlihat...",
+                  "en": "Thick lines make a drawing look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuat dan tegas",
+                      "en": "Strong and bold"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat halus",
+                      "en": "Very delicate"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak terlihat",
+                      "en": "Invisible"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbau",
+                      "en": "Smelly"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis tipis membuat gambar terlihat...",
+                  "en": "Thin lines make a drawing look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Halus dan ringan",
+                      "en": "Delicate and light"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kasar dan berat",
+                      "en": "Rough and heavy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sangat besar",
+                      "en": "Huge"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gelap sekali",
+                      "en": "Very dark"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sebuah bentuk yang tidak teratur dan mengalir disebut...",
+                  "en": "A free-flowing, irregular shape is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Organik",
+                      "en": "Organic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Geometris",
+                      "en": "Geometric"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bangunan gedung sering terlihat dari bentuk...",
+                  "en": "Buildings are often seen as ... shapes."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Geometris",
+                      "en": "Geometric"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Organik",
+                      "en": "Organic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Cloud"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Api",
+                      "en": "Fire"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis apa yang membuat gambar terasa bergerak cepat?",
+                  "en": "Which line makes a drawing feel fast-moving?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garis miring panjang",
+                      "en": "Long slanted lines"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Garis datar pendek",
+                      "en": "Short flat lines"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu titik",
+                      "en": "One dot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada garis",
+                      "en": "No lines"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis datar yang panjang memberi kesan...",
+                  "en": "Long flat lines give a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tenang",
+                      "en": "Calm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ribut",
+                      "en": "Chaos"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cepat",
+                      "en": "Speed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Petir",
+                      "en": "Lightning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina menggambar gunung dan pohon. Bentuk gunung paling mirip...",
+                  "en": "Rina draws a mountain and a tree. The mountain is most like a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi panjang datar",
+                      "en": "Flat rectangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito menggambar awan dengan garis mengalir bebas. Bentuk awannya...",
+                  "en": "Dito draws a cloud with free-flowing lines. The cloud shape is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Organik",
+                      "en": "Organic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Geometris",
+                      "en": "Geometric"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Bentuk dua dimensi (datar) memiliki...",
+                  "en": "A two-dimensional (flat) shape has..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panjang dan lebar",
+                      "en": "Length and width"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panjang, lebar, dan tinggi",
+                      "en": "Length, width and height"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya tinggi",
+                      "en": "Height only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Isi seperti kubus",
+                      "en": "Volume like a cube"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kubus adalah bentuk...",
+                  "en": "A cube is a ... shape."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tiga dimensi",
+                      "en": "Three-dimensional"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dua dimensi",
+                      "en": "Two-dimensional"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu dimensi",
+                      "en": "One-dimensional"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa dimensi",
+                      "en": "No dimension"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Persegi adalah bentuk geometris.",
+                  "en": "A square is a geometric shape."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Daun biasanya berbentuk geometris sempurna.",
+                  "en": "Leaves are usually perfect geometric shapes."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis tepi membatasi sebuah bentuk.",
+                  "en": "An outline marks the edge of a shape."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis datar panjang memberi kesan tenang.",
+                  "en": "Long flat lines feel calm."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kubus adalah bentuk dua dimensi.",
+                  "en": "A cube is a two-dimensional shape."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bentuk organik cenderung mengalir tidak beraturan.",
+                  "en": "Organic shapes tend to flow irregularly."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Bentuk geometris (persegi, lingkaran) bersudut rapi. Bentuk organik (daun, awan) mengalir bebas. Garis membuat batas bentuk.",
+        "en": "Geometric shapes (square, circle) are neat. Organic shapes (leaves, clouds) flow freely. Lines make the edges of shapes."
+      }
+    },
+    {
+      "id": "art.g3.u1.s2",
+      "title": {
+        "id": "Tekstur dan ruang",
+        "en": "Texture and space"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Permukaan kaca terasa...",
+                  "en": "The surface of glass feels..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Halus",
+                      "en": "Smooth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kasar",
+                      "en": "Rough"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbulu",
+                      "en": "Furry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berduri",
+                      "en": "Spiky"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kulit pohon terasa...",
+                  "en": "Tree bark feels..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kasar",
+                      "en": "Rough"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Halus seperti kaca",
+                      "en": "Smooth like glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Basah",
+                      "en": "Wet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dingin seperti es",
+                      "en": "Cold like ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bulu kucing terasa...",
+                  "en": "A cat's fur feels..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lembut",
+                      "en": "Soft"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Keras",
+                      "en": "Hard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tajam",
+                      "en": "Sharp"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kasar seperti batu",
+                      "en": "Rough like stone"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tekstur adalah...",
+                  "en": "Texture is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rasa atau kesan permukaan",
+                      "en": "How a surface feels or looks"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama warna",
+                      "en": "A colour name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis garis",
+                      "en": "A kind of line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jumlah bentuk",
+                      "en": "Number of shapes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tekstur kasar bisa dibuat dengan gosokan krayon di atas...",
+                  "en": "A rough texture can be made by rubbing a crayon over..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Daun atau permukaan bergurat",
+                      "en": "A leaf or ridged surface"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca halus",
+                      "en": "Smooth glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air",
+                      "en": "Water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Udara",
+                      "en": "Air"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Benda yang tampak lebih jauh dalam gambar biasanya digambar...",
+                  "en": "An object that looks farther away in a picture is usually drawn..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih kecil",
+                      "en": "Smaller"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih besar",
+                      "en": "Bigger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih tebal",
+                      "en": "Thicker"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak digambar",
+                      "en": "Not drawn"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Benda yang dekat dengan kita (latar depan) tampak...",
+                  "en": "A near object (foreground) looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih besar dan jelas",
+                      "en": "Bigger and clearer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih kecil dan samar",
+                      "en": "Smaller and fainter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Missing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbalik",
+                      "en": "Upside down"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bagian gambar yang paling jauh disebut...",
+                  "en": "The farthest part of a picture is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Latar belakang",
+                      "en": "Background"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Latar depan",
+                      "en": "Foreground"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis tepi",
+                      "en": "Outline"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pigura",
+                      "en": "Frame"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Bagian gambar yang paling dekat disebut...",
+                  "en": "The nearest part of a picture is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Latar depan",
+                      "en": "Foreground"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Latar belakang",
+                      "en": "Background"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cakrawala",
+                      "en": "Horizon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dalam lukisan sawah, gunung yang jauh digambar...",
+                  "en": "In a rice-field painting, a faraway mountain is drawn..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kecil dan pudar",
+                      "en": "Small and faint"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Besar dan tegas",
+                      "en": "Big and bold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melebihi pigura",
+                      "en": "Beyond the frame"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mungkin digambar",
+                      "en": "Impossible to draw"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin kain karung terlihat kasar. Ia bisa menggambar...",
+                  "en": "Rina wants a sack to look rough. She can draw..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garis-garis pendek bersilangan",
+                      "en": "Short crossing lines"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna putih polos",
+                      "en": "Plain white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lingkaran sempurna",
+                      "en": "Perfect circles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis lurus panjang halus",
+                      "en": "Long smooth straight lines"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito membuat gambar tekstur dengan menggosok krayon di atas koin. Ini disebut...",
+                  "en": "Dito makes a texture drawing by rubbing a crayon over a coin. This is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Frottage (gosok)",
+                      "en": "Rubbing (frottage)"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjahit",
+                      "en": "Sewing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalin",
+                      "en": "Copying"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memahat",
+                      "en": "Carving"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Garis cakrawala (horison) adalah tempat...",
+                  "en": "The horizon is where..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Langit seolah bertemu daratan atau laut",
+                      "en": "Sky seems to meet land or sea"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bumi berakhir",
+                      "en": "The earth ends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari terbit",
+                      "en": "The sun rises"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan berhenti",
+                      "en": "Clouds stop"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Bila dua pohon sama tinggi tetapi satu tampak lebih kecil, pohon kecil itu tampak...",
+                  "en": "If two trees are equally tall but one looks smaller, that one looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih jauh",
+                      "en": "Farther away"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih dekat",
+                      "en": "Nearer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rusak",
+                      "en": "Broken"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih tua",
+                      "en": "Older"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kaca terasa halus.",
+                  "en": "Glass feels smooth."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kulit pohon terasa licin seperti kaca.",
+                  "en": "Tree bark feels as slippery as glass."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Benda yang jauh tampak lebih kecil.",
+                  "en": "Faraway things look smaller."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Latar depan adalah bagian yang paling jauh.",
+                  "en": "The foreground is the farthest part."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tekstur adalah kesan permukaan benda.",
+                  "en": "Texture is how a surface feels or looks."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gosokan krayon di atas permukaan bergurat dapat menampilkan tekstur.",
+                  "en": "Rubbing crayon over a ridged surface can show texture."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Tekstur adalah rasa permukaan: halus, kasar, lembut. Gambar bisa terlihat dekat (depan) atau jauh (belakang).",
+        "en": "Texture is how a surface feels: smooth, rough, soft. A drawing can look near (foreground) or far (background)."
+      }
+    },
+    {
+      "id": "art.g3.u1.s3",
+      "title": {
+        "id": "Warna dalam lukisan",
+        "en": "Colour in paintings"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna kontras dengan oranye adalah...",
+                  "en": "The colour that contrasts with orange is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah-oranye",
+                      "en": "Red-orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna kontras dengan merah adalah...",
+                  "en": "The colour that contrasts with red is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna kontras dengan kuning adalah...",
+                  "en": "The colour that contrasts with yellow is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau muda",
+                      "en": "Light green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Emas",
+                      "en": "Gold"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna kontras membuat gambar...",
+                  "en": "Contrasting colours make a picture..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menonjol",
+                      "en": "Stand out"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Samar",
+                      "en": "Fade"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Disappear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu kecil",
+                      "en": "Too small"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna yang bersebelahan pada roda warna, misalnya biru dan hijau, tampak...",
+                  "en": "Neighbouring colours on the colour wheel, like blue and green, look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Serasi",
+                      "en": "Harmonious"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bertabrakan",
+                      "en": "Clashing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berkilau",
+                      "en": "Shiny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Roda warna menunjukkan...",
+                  "en": "A colour wheel shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Susunan dan hubungan warna",
+                      "en": "The order and relations of colours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jam",
+                      "en": "The time"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama kota",
+                      "en": "City names"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jumlah anak",
+                      "en": "Number of children"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hitam, putih, dan abu-abu disebut warna...",
+                  "en": "Black, white and grey are called ... colours."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Netral",
+                      "en": "Neutral"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Primer",
+                      "en": "Primary"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sekunder",
+                      "en": "Secondary"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hangat",
+                      "en": "Warm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat tulisan kuning terbaca jelas, latar yang cocok adalah...",
+                  "en": "To make yellow lettering easy to read, a good background is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu tua",
+                      "en": "Dark purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuning muda",
+                      "en": "Light yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Krem",
+                      "en": "Cream"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Poster dengan tulisan putih di atas biru tua terbaca...",
+                  "en": "A poster with white lettering on dark blue is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jelas",
+                      "en": "Clear"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sulit",
+                      "en": "Hard to read"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak terlihat",
+                      "en": "Invisible"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbalik",
+                      "en": "Upside down"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Poster dengan tulisan kuning di atas putih terbaca...",
+                  "en": "A poster with yellow lettering on white is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sulit karena kurang kontras",
+                      "en": "Hard because of low contrast"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat jelas",
+                      "en": "Very clear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak bisa dicetak",
+                      "en": "Impossible to print"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berkilau",
+                      "en": "Shiny"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina melukis bunga oranye. Latar yang membuatnya menonjol adalah...",
+                  "en": "Rina paints an orange flower. A background that makes it stand out is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning muda",
+                      "en": "Light yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito ingin lukisan terasa tenang. Ia memakai warna yang...",
+                  "en": "Dito wants a calm painting. He uses colours that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berdekatan dan lembut",
+                      "en": "Neighbouring and soft"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat kontras dan terang",
+                      "en": "Highly contrasting and bright"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyala semua",
+                      "en": "All glaring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Acak",
+                      "en": "Random"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Warna sekunder yang kontras dengan biru adalah...",
+                  "en": "The secondary colour that contrasts with blue is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Lawan warna hijau pada roda warna adalah...",
+                  "en": "The opposite of green on the colour wheel is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Biru dan oranye adalah warna yang kontras.",
+                  "en": "Blue and orange are contrasting colours."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hitam termasuk warna primer.",
+                  "en": "Black is a primary colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tulisan kuning di atas putih terbaca jelas.",
+                  "en": "Yellow lettering on white is clear."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna yang berdekatan terlihat serasi.",
+                  "en": "Neighbouring colours look harmonious."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah dan hijau saling berlawanan pada roda warna.",
+                  "en": "Red and green are opposite on the colour wheel."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Putih dan hitam disebut warna netral.",
+                  "en": "White and black are called neutral colours."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Warna yang berlawanan (misalnya biru–oranye) membuat gambar menonjol. Warna yang berdekatan terlihat serasi.",
+        "en": "Opposite colours (like blue–orange) make a picture stand out. Neighbouring colours look harmonious."
+      }
+    }
+  ]
+}

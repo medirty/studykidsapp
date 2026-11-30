@@ -1,0 +1,1764 @@
+{
+  "id": "art.g2.u1",
+  "title": {
+    "id": "Warna dan perasaan",
+    "en": "Colour and feeling"
+  },
+  "skills": [
+    {
+      "id": "art.g2.u1.s1",
+      "title": {
+        "id": "Warna primer dan sekunder",
+        "en": "Primary and secondary colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna primer?",
+                  "en": "Which is a primary colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna sekunder?",
+                  "en": "Which is a secondary colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ada berapa warna primer?",
+                  "en": "How many primary colours are there?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tiga",
+                      "en": "Three"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dua",
+                      "en": "Two"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Empat",
+                      "en": "Four"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Enam",
+                      "en": "Six"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Biru + kuning = ...",
+                  "en": "Blue + yellow = ..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah + biru = ...",
+                  "en": "Red + blue = ..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah + kuning = ...",
+                  "en": "Red + yellow = ..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna sekunder dibuat dari...",
+                  "en": "Secondary colours are made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dua warna primer",
+                      "en": "Two primary colours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu warna saja",
+                      "en": "One colour only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam dan putih",
+                      "en": "Black and white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak dicampur apa pun",
+                      "en": "Nothing mixed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah daftar yang berisi semua warna primer?",
+                  "en": "Which list has all the primary colours?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah, kuning, biru",
+                      "en": "Red, yellow, blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau, oranye, ungu",
+                      "en": "Green, orange, purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah, hijau, ungu",
+                      "en": "Red, green, purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam, putih, abu-abu",
+                      "en": "Black, white, grey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang warna sekunder?",
+                  "en": "Which one is a secondary colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina punya cat biru dan kuning saja. Warna apa yang bisa ia tambah?",
+                  "en": "Rina has only blue and yellow paint. What new colour can she make?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito punya cat merah dan kuning. Ia ingin ungu. Apa yang kurang?",
+                  "en": "Dito has red and yellow paint. He wants purple. What is missing?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa merah, kuning, dan biru disebut warna dasar?",
+                  "en": "Why are red, yellow and blue called basic colours?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak bisa dibuat dari campuran warna lain",
+                      "en": "They cannot be made by mixing other colours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena paling mahal",
+                      "en": "Because they cost most"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena paling terang saja",
+                      "en": "Because they are only the brightest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena dibuat dari hijau",
+                      "en": "Because they are made from green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Warna sekunder yang berasal dari merah dan biru adalah...",
+                  "en": "The secondary colour that comes from red and blue is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Agar mendapatkan warna oranye yang lebih merah, tambahkan lebih banyak...",
+                  "en": "For a redder orange, add more..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hijau adalah warna primer.",
+                  "en": "Green is a primary colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna sekunder berasal dari campuran dua warna primer.",
+                  "en": "Secondary colours come from mixing two primaries."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ungu berasal dari merah dan biru.",
+                  "en": "Purple comes from red and blue."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Oranye berasal dari biru dan hijau.",
+                  "en": "Orange comes from blue and green."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ada tiga warna primer.",
+                  "en": "There are three primary colours."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Biru termasuk warna sekunder.",
+                  "en": "Blue is a secondary colour."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Warna primer: merah, kuning, biru. Warna sekunder (hijau, oranye, ungu) dibuat dari campuran dua warna primer.",
+        "en": "Primary colours: red, yellow, blue. Secondary colours (green, orange, purple) are made by mixing two primaries."
+      }
+    },
+    {
+      "id": "art.g2.u1.s2",
+      "title": {
+        "id": "Warna hangat dan dingin",
+        "en": "Warm and cool colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna hangat?",
+                  "en": "Which is a warm colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah warna dingin (sejuk)?",
+                  "en": "Which is a cool colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Api biasanya digambar dengan warna...",
+                  "en": "Fire is usually drawn with ... colours."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hangat",
+                      "en": "Warm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dingin",
+                      "en": "Cool"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya hijau",
+                      "en": "Only green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya biru",
+                      "en": "Only blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Laut biasanya digambar dengan warna...",
+                  "en": "The sea is usually drawn with ... colours."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dingin",
+                      "en": "Cool"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hangat",
+                      "en": "Warm"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya merah",
+                      "en": "Only red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya kuning",
+                      "en": "Only yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Matahari terbenam sering berwarna...",
+                  "en": "A sunset is often..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye dan merah",
+                      "en": "Orange and red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau dan biru",
+                      "en": "Green and blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam dan putih",
+                      "en": "Black and white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Abu-abu dan ungu",
+                      "en": "Grey and purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna kuning termasuk warna...",
+                  "en": "Yellow is a ... colour."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hangat",
+                      "en": "Warm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dingin",
+                      "en": "Cool"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Netral",
+                      "en": "Neutral"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "Neither"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna hijau termasuk warna...",
+                  "en": "Green is a ... colour."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dingin",
+                      "en": "Cool"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hangat",
+                      "en": "Warm"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panas",
+                      "en": "Hot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membara",
+                      "en": "Burning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kamar yang ingin terasa sejuk, cocok dicat...",
+                  "en": "A room that should feel cool suits..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru muda",
+                      "en": "Light blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah menyala",
+                      "en": "Bright red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye terang",
+                      "en": "Bright orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning tua",
+                      "en": "Deep yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Untuk menggambar api unggun, pilih...",
+                  "en": "To draw a campfire, pick..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah, oranye, kuning",
+                      "en": "Red, orange, yellow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru, hijau, ungu",
+                      "en": "Blue, green, purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih saja",
+                      "en": "Only white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Abu-abu saja",
+                      "en": "Only grey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Untuk menggambar hutan yang teduh, pilih...",
+                  "en": "To draw a shady forest, pick..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau dan biru",
+                      "en": "Green and blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah dan oranye",
+                      "en": "Red and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning dan oranye",
+                      "en": "Yellow and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah dan kuning",
+                      "en": "Red and yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina melukis hari yang panas. Warna apa yang paling cocok?",
+                  "en": "Rina paints a hot day. Which colours suit most?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning dan oranye",
+                      "en": "Yellow and orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru tua dan ungu",
+                      "en": "Dark blue and purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau tua dan biru",
+                      "en": "Dark green and blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Abu-abu dan putih",
+                      "en": "Grey and white"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito melukis es dan salju. Warna apa yang paling cocok?",
+                  "en": "Dito paints ice and snow. Which colours suit most?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru muda dan putih",
+                      "en": "Light blue and white"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah dan oranye",
+                      "en": "Red and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning dan oranye",
+                      "en": "Yellow and orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah tua",
+                      "en": "Dark red"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Lukisan dengan banyak oranye dan merah membuat kita merasa...",
+                  "en": "A painting with lots of orange and red makes us feel..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hangat dan semangat",
+                      "en": "Warm and lively"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dingin dan tenang",
+                      "en": "Cold and calm"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sedih saja",
+                      "en": "Only sad"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengantuk",
+                      "en": "Sleepy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Lukisan dengan banyak biru muda dan hijau membuat kita merasa...",
+                  "en": "A painting with lots of light blue and green makes us feel..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tenang dan sejuk",
+                      "en": "Calm and cool"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panas dan ramai",
+                      "en": "Hot and busy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Marah",
+                      "en": "Angry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Takut",
+                      "en": "Scared"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah adalah warna hangat.",
+                  "en": "Red is a warm colour."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Biru adalah warna hangat.",
+                  "en": "Blue is a warm colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hijau termasuk warna dingin.",
+                  "en": "Green is a cool colour."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Api digambar dengan warna dingin.",
+                  "en": "Fire is drawn with cool colours."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kuning dan oranye termasuk warna hangat.",
+                  "en": "Yellow and orange are warm colours."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna dingin membuat lukisan terasa seperti panas terik.",
+                  "en": "Cool colours make a painting feel like scorching heat."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Merah, oranye, dan kuning terasa hangat seperti api dan matahari. Biru, hijau, dan ungu terasa sejuk seperti air dan daun.",
+        "en": "Red, orange and yellow feel warm like fire and the sun. Blue, green and purple feel cool like water and leaves."
+      }
+    },
+    {
+      "id": "art.g2.u1.s3",
+      "title": {
+        "id": "Warna terang dan gelap",
+        "en": "Light and dark colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Biru + putih = biru ...",
+                  "en": "Blue + white = ... blue"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Muda (terang)",
+                      "en": "Light"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tua (gelap)",
+                      "en": "Dark"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah + hitam = merah ...",
+                  "en": "Red + black = ... red"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tua (gelap)",
+                      "en": "Dark"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Muda (terang)",
+                      "en": "Light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Muda sekali",
+                      "en": "Very light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berkilau",
+                      "en": "Shiny"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat hijau lebih terang, tambahkan...",
+                  "en": "To make green lighter, add..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru tua",
+                      "en": "Dark blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat biru lebih gelap, tambahkan...",
+                  "en": "To make blue darker, add..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sedikit hitam",
+                      "en": "A little black"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banyak putih",
+                      "en": "Lots of white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Langit malam lebih tepat digambar dengan biru...",
+                  "en": "A night sky is better drawn with ... blue."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tua (gelap)",
+                      "en": "Dark"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Muda (terang)",
+                      "en": "Light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah muda dibuat dari merah dan...",
+                  "en": "Pink is made from red and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna yang paling terang adalah...",
+                  "en": "The lightest colour is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru tua",
+                      "en": "Dark blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Coklat tua",
+                      "en": "Dark brown"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna yang paling gelap adalah...",
+                  "en": "The darkest colour is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning muda",
+                      "en": "Light yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Awan putih akan terlihat jelas bila latarnya...",
+                  "en": "A white cloud shows clearly when the background is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru tua",
+                      "en": "Dark blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning muda",
+                      "en": "Light yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih tulang",
+                      "en": "Off-white"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Gelap-terang suatu warna disebut...",
+                  "en": "How light or dark a colour is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nilai warna",
+                      "en": "Value"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama warna",
+                      "en": "Colour name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis",
+                      "en": "Line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bentuk",
+                      "en": "Shape"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin membuat bayangan pohon di rumput hijau. Apa yang ia lakukan?",
+                  "en": "Rina wants to paint a tree's shadow on green grass. What does she do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menambah sedikit hitam ke hijau",
+                      "en": "Add a little black to green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah putih ke hijau",
+                      "en": "Add white to green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai kuning terang",
+                      "en": "Use bright yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai merah muda",
+                      "en": "Use pink"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito ingin warna langit pagi yang lembut. Apa yang cocok?",
+                  "en": "Dito wants soft morning sky colours. What suits?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru + banyak putih",
+                      "en": "Blue + lots of white"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru + banyak hitam",
+                      "en": "Blue + lots of black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah tua",
+                      "en": "Dark red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam saja",
+                      "en": "Only black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Cat yang dicampur terlalu banyak hitam akan menjadi...",
+                  "en": "Paint mixed with too much black becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sangat gelap",
+                      "en": "Very dark"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat terang",
+                      "en": "Very light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bening",
+                      "en": "Clear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berkilau",
+                      "en": "Shiny"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Hitam dan putih disebut warna netral. Mengapa?",
+                  "en": "Black and white are neutral colours. Why?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bukan warna hangat atau dingin",
+                      "en": "They are neither warm nor cool"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena sangat mahal",
+                      "en": "Because they are expensive"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena hanya dipakai di sekolah",
+                      "en": "Because only schools use them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada di alam",
+                      "en": "Because they are not in nature"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Putih membuat warna lebih terang.",
+                  "en": "White makes a colour lighter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hitam membuat warna lebih terang.",
+                  "en": "Black makes a colour lighter."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah muda adalah merah ditambah putih.",
+                  "en": "Pink is red plus white."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Langit malam biasanya dilukis biru tua.",
+                  "en": "A night sky is usually painted dark blue."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Putih adalah warna yang paling gelap.",
+                  "en": "White is the darkest colour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Terang atau gelapnya warna disebut nilai warna.",
+                  "en": "How light or dark a colour is called value."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Menambah putih membuat warna lebih terang. Menambah hitam membuat warna lebih gelap.",
+        "en": "Adding white makes a colour lighter. Adding black makes it darker."
+      }
+    }
+  ]
+}

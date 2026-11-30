@@ -1,0 +1,33 @@
+{
+  "id": "art.g3",
+  "units": [
+    {
+      "id": "art.g3.u1",
+      "title": {
+        "id": "Garis, bentuk, dan warna",
+        "en": "Line, shape and colour"
+      }
+    },
+    {
+      "id": "art.g3.u2",
+      "title": {
+        "id": "Seni tradisional Indonesia",
+        "en": "Traditional Indonesian art"
+      }
+    },
+    {
+      "id": "art.g3.u3",
+      "title": {
+        "id": "Seni tiga dimensi",
+        "en": "Three-dimensional art"
+      }
+    },
+    {
+      "id": "art.g3.u4",
+      "title": {
+        "id": "Melihat dan menilai karya",
+        "en": "Looking at and judging art"
+      }
+    }
+  ]
+}

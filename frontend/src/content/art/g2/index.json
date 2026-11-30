@@ -1,0 +1,33 @@
+{
+  "id": "art.g2",
+  "units": [
+    {
+      "id": "art.g2.u1",
+      "title": {
+        "id": "Warna dan perasaan",
+        "en": "Colour and feeling"
+      }
+    },
+    {
+      "id": "art.g2.u2",
+      "title": {
+        "id": "Pola dan kerajinan",
+        "en": "Patterns and crafts"
+      }
+    },
+    {
+      "id": "art.g2.u3",
+      "title": {
+        "id": "Menggambar bentuk",
+        "en": "Drawing shapes"
+      }
+    },
+    {
+      "id": "art.g2.u4",
+      "title": {
+        "id": "Seni di daerahku",
+        "en": "Art in my region"
+      }
+    }
+  ]
+}
