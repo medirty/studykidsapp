@@ -31,6 +31,6 @@ test('Map: mapel di luar demo terkunci; mapel tak dikenal = 404 ramah', async ()
 });
 
 test('Map: mapel demo tanpa konten kelas ini = "segera hadir"', async () => {
-  render(Map, { params: { subject: 'gp' } });
+  render(Map, { params: { subject: 'art' } });
   expect(await screen.findByText(/segera hadir/)).toBeTruthy();
 });

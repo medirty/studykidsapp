@@ -1,0 +1,33 @@
+{
+  "id": "gp.g3",
+  "units": [
+    {
+      "id": "gp.g3.u1",
+      "title": {
+        "id": "Hemat energi",
+        "en": "Saving energy"
+      }
+    },
+    {
+      "id": "gp.g3.u2",
+      "title": {
+        "id": "Tradisi dan hari besar",
+        "en": "Traditions and celebrations"
+      }
+    },
+    {
+      "id": "gp.g3.u3",
+      "title": {
+        "id": "Hewan dan tempat hidupnya",
+        "en": "Animals and their habitats"
+      }
+    },
+    {
+      "id": "gp.g3.u4",
+      "title": {
+        "id": "Warga yang baik",
+        "en": "Being a good citizen"
+      }
+    }
+  ]
+}

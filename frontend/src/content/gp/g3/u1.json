@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g3.u1",
+  "title": {
+    "id": "Hemat energi",
+    "en": "Saving energy"
+  },
+  "skills": [
+    {
+      "id": "gp.g3.u1.s1",
+      "title": {
+        "id": "Energi di sekitar kita",
+        "en": "Energy around us"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sumber energi yang tidak akan habis adalah...",
+                  "en": "An energy source that will not run out is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Matahari",
+                      "en": "The Sun"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu bara",
+                      "en": "Coal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Minyak bumi",
+                      "en": "Oil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gas alam",
+                      "en": "Natural gas"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batu bara termasuk energi...",
+                  "en": "Coal is a ... energy source."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tak terbarukan",
+                      "en": "Non-renewable"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terbarukan",
+                      "en": "Renewable"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari",
+                      "en": "Solar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Panel surya mengubah ... menjadi listrik.",
+                  "en": "Solar panels turn ... into electricity."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sinar matahari",
+                      "en": "Sunlight"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Rocks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air kotor",
+                      "en": "Dirty water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara menghemat listrik di rumah adalah...",
+                  "en": "A way to save electricity at home is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mematikan alat yang tidak dipakai",
+                      "en": "Turning off unused devices"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalakan semua lampu",
+                      "en": "Switching on all lights"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuka kulkas lama-lama",
+                      "en": "Leaving the fridge open"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan TV tanpa menonton",
+                      "en": "Leaving the TV on unwatched"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kincir angin menghasilkan listrik dari...",
+                  "en": "Wind turbines make electricity from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hujan",
+                      "en": "Rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gempa",
+                      "en": "Earthquakes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lampu LED lebih hemat daripada lampu pijar karena...",
+                  "en": "LED lamps are better than old bulbs because they..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai listrik lebih sedikit",
+                      "en": "Use less electricity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memakai lebih banyak listrik",
+                      "en": "Use more electricity"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih panas",
+                      "en": "Are hotter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cepat rusak",
+                      "en": "Break quickly"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan bakar yang berasal dari fosil adalah...",
+                  "en": "A fuel that comes from fossils is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Minyak bumi",
+                      "en": "Oil"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sinar matahari",
+                      "en": "Sunlight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air terjun",
+                      "en": "Waterfalls"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kendaraan yang paling hemat energi untuk jarak dekat adalah...",
+                  "en": "The most energy-saving way to travel a short distance is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berjalan kaki atau bersepeda",
+                      "en": "Walking or cycling"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mobil sendirian",
+                      "en": "Driving alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pesawat",
+                      "en": "Plane"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Truk",
+                      "en": "Truck"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Air terjun bisa dipakai untuk membuat listrik. Ini disebut energi...",
+                  "en": "Waterfalls can make electricity. This is ... energy."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air",
+                      "en": "Hydro"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nuklir",
+                      "en": "Nuclear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu bara",
+                      "en": "Coal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gas",
+                      "en": "Gas"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita harus menghemat energi?",
+                  "en": "Why should we save energy?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar sumber energi tidak cepat habis",
+                      "en": "So energy sources last longer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar lampu rusak",
+                      "en": "So lamps break"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar rumah gelap",
+                      "en": "To make homes dark"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar listrik mahal",
+                      "en": "To make electricity expensive"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pada siang hari, cara menghemat listrik di kelas adalah...",
+                  "en": "In the daytime, a way to save electricity in class is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuka jendela dan mematikan lampu",
+                      "en": "Opening windows and turning off lights"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalakan semua lampu",
+                      "en": "Switching on every light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup semua gorden",
+                      "en": "Closing all curtains"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan AC dingin",
+                      "en": "Using cold AC"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengisi daya HP lalu melepas kabel saat penuh...",
+                  "en": "Unplugging the phone when it is full..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghemat listrik",
+                      "en": "Saves electricity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memboroskan listrik",
+                      "en": "Wastes electricity"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merusak bumi",
+                      "en": "Harms Earth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat HP meledak pasti",
+                      "en": "Always makes the phone explode"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Energi biomassa berasal dari...",
+                  "en": "Biomass energy comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sisa tumbuhan dan hewan",
+                      "en": "Plant and animal waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Besi",
+                      "en": "Iron"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Energi terbarukan lebih ramah lingkungan karena...",
+                  "en": "Renewable energy is greener because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak cepat habis dan sedikit polusi",
+                      "en": "It does not run out and pollutes less"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selalu menghasilkan asap",
+                      "en": "It always makes smoke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berasal dari plastik",
+                      "en": "It comes from plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak butuh alat",
+                      "en": "It needs no equipment"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Matahari adalah sumber energi terbarukan.",
+                  "en": "The Sun is a renewable energy source."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Minyak bumi akan terus ada selamanya.",
+                  "en": "Oil will last forever."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bersepeda tidak memakai bensin.",
+                  "en": "Cycling does not use petrol."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membiarkan lampu menyala saat tidak dipakai menghemat listrik.",
+                  "en": "Leaving lights on when not used saves electricity."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Angin bisa menghasilkan listrik.",
+                  "en": "Wind can produce electricity."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batu bara adalah energi terbarukan.",
+                  "en": "Coal is a renewable energy."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Listrik berasal dari sumber energi. Menghemat energi membantu bumi dan dompet.",
+        "en": "Electricity comes from energy sources. Saving energy helps Earth and our wallets."
+      }
+    },
+    {
+      "id": "gp.g3.u1.s2",
+      "title": {
+        "id": "Listrik dan keselamatan",
+        "en": "Electricity and safety"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Listrik berbahaya bila...",
+                  "en": "Electricity is dangerous when..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dipegang dengan tangan basah",
+                      "en": "Touched with wet hands"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dipakai untuk lampu",
+                      "en": "Used for a lamp"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipakai untuk kipas",
+                      "en": "Used for a fan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengalir di kabel tertutup",
+                      "en": "Flowing in an insulated wire"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan yang menghantarkan listrik dengan baik adalah...",
+                  "en": "A material that conducts electricity well is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tembaga",
+                      "en": "Copper"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karet",
+                      "en": "Rubber"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kayu kering",
+                      "en": "Dry wood"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan isolator adalah...",
+                  "en": "An insulator is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karet",
+                      "en": "Rubber"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tembaga",
+                      "en": "Copper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Besi",
+                      "en": "Iron"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aluminium",
+                      "en": "Aluminium"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kabel biasanya dibungkus plastik agar...",
+                  "en": "Wires are covered with plastic so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Aman dari sengatan listrik",
+                      "en": "They are safe from shocks"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih berat",
+                      "en": "They are heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih panas",
+                      "en": "They are hotter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih mahal",
+                      "en": "They cost more"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat ada kabel yang terkelupas, kita...",
+                  "en": "When a wire is exposed, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjauhi dan memberi tahu orang dewasa",
+                      "en": "Stay away and tell an adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyentuhnya",
+                      "en": "Touch it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menggigitnya",
+                      "en": "Bite it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memegang dengan basah",
+                      "en": "Hold it with wet hands"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Colokan listrik di dinding sebaiknya...",
+                  "en": "Wall sockets should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak diisi benda logam",
+                      "en": "Not have metal objects inserted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Diisi paku",
+                      "en": "Be filled with nails"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dimainkan anak",
+                      "en": "Be played with by kids"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ditiup",
+                      "en": "Be blown into"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat hujan petir, sebaiknya kita...",
+                  "en": "During a thunderstorm, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berlindung di dalam bangunan",
+                      "en": "Shelter indoors"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berdiri di bawah pohon tinggi",
+                      "en": "Stand under a tall tree"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain di lapangan",
+                      "en": "Play in the field"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berenang",
+                      "en": "Swim"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kita memutus aliran listrik dengan...",
+                  "en": "We stop the flow of electricity with a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Saklar",
+                      "en": "Switch"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selang",
+                      "en": "Hose"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gelas",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kunci",
+                      "en": "Key"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rangkaian listrik sederhana membutuhkan...",
+                  "en": "A simple circuit needs..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Baterai, kabel, dan lampu",
+                      "en": "A battery, wire and a bulb"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya baterai",
+                      "en": "Only a battery"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya lampu",
+                      "en": "Only a bulb"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya saklar",
+                      "en": "Only a switch"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Lampu tidak menyala. Kemungkinan penyebabnya adalah...",
+                  "en": "A bulb does not light. One possible cause is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rangkaian terputus",
+                      "en": "The circuit is broken"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lampu terlalu terang",
+                      "en": "The bulb is too bright"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kabel terlalu bersih",
+                      "en": "The wire is too clean"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Baterai terlalu penuh",
+                      "en": "The battery is too full"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Alat listrik yang dipakai bersamaan di satu colokan bisa...",
+                  "en": "Using too many appliances on one socket can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terlalu panas dan berbahaya",
+                      "en": "Overheat and be dangerous"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjadi hemat",
+                      "en": "Save power"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi dingin",
+                      "en": "Cool down"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih aman",
+                      "en": "Be safer"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita tidak boleh memasang listrik sendiri?",
+                  "en": "Why should we not wire electricity ourselves?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perlu keahlian dan berisiko",
+                      "en": "It needs skills and is risky"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena tidak seru",
+                      "en": "Because it is boring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena kabel mahal",
+                      "en": "Because wire is expensive"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada lampu",
+                      "en": "Because there are no bulbs"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Menjemur pakaian di dekat kabel listrik...",
+                  "en": "Drying clothes near electrical wires is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbahaya",
+                      "en": "Dangerous"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Aman",
+                      "en": "Safe"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Disarankan",
+                      "en": "Recommended"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghemat",
+                      "en": "Saving"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Baterai bekas sebaiknya...",
+                  "en": "Used batteries should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dikumpulkan di tempat khusus",
+                      "en": "Taken to a special collection point"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibakar",
+                      "en": "Burned"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibuang ke sungai",
+                      "en": "Thrown into a river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dikubur di kebun",
+                      "en": "Buried in a garden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Karet adalah isolator listrik.",
+                  "en": "Rubber is an electrical insulator."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memegang kabel dengan tangan basah itu aman.",
+                  "en": "Touching wires with wet hands is safe."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Saklar dapat memutus dan menyambung arus listrik.",
+                  "en": "A switch can break and connect the current."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak kecil boleh memperbaiki listrik sendiri.",
+                  "en": "Small children may repair wiring themselves."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tembaga menghantarkan listrik dengan baik.",
+                  "en": "Copper conducts electricity well."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Baterai bekas boleh dibuang ke sungai.",
+                  "en": "Used batteries may be thrown into rivers."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Listrik berguna tetapi berbahaya. Gunakan dengan hati-hati dan hemat.",
+        "en": "Electricity is useful but dangerous. Use it carefully and save it."
+      }
+    },
+    {
+      "id": "gp.g3.u1.s3",
+      "title": {
+        "id": "Transportasi dan energi",
+        "en": "Transport and energy"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan bakar kendaraan bermotor biasanya...",
+                  "en": "Motor vehicles usually run on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bensin atau solar",
+                      "en": "Petrol or diesel"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air biasa",
+                      "en": "Ordinary water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertas",
+                      "en": "Paper"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kendaraan yang tidak memakai bahan bakar adalah...",
+                  "en": "A vehicle that uses no fuel is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sepeda",
+                      "en": "Bicycle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Truk",
+                      "en": "Truck"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pesawat",
+                      "en": "Plane"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mobil",
+                      "en": "Car"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kendaraan umum yang membawa banyak penumpang adalah...",
+                  "en": "A public vehicle that carries many passengers is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bus",
+                      "en": "Bus"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sepeda",
+                      "en": "Bicycle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Skuter",
+                      "en": "Scooter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Becak mini",
+                      "en": "Small trishaw"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Asap kendaraan menyebabkan...",
+                  "en": "Vehicle smoke causes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Polusi udara",
+                      "en": "Air pollution"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Udara bersih",
+                      "en": "Clean air"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hujan manis",
+                      "en": "Sweet rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Langit biru terus",
+                      "en": "Always blue skies"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mobil listrik memakai energi dari...",
+                  "en": "An electric car uses energy from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Baterai",
+                      "en": "A battery"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kayu",
+                      "en": "Wood"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stones"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk jarak dekat ke warung, cara yang baik adalah...",
+                  "en": "For a short trip to the shop, a good way is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berjalan kaki",
+                      "en": "Walking"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Naik mobil sendirian",
+                      "en": "Driving alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Naik pesawat",
+                      "en": "Flying"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Naik kapal pesiar",
+                      "en": "Taking a cruise"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kereta api adalah transportasi yang...",
+                  "en": "Trains are transport that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengangkut banyak orang sekaligus",
+                      "en": "Carry many people at once"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya satu orang",
+                      "en": "Carry one person"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak punya rel",
+                      "en": "Have no rails"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbang",
+                      "en": "Fly"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa carpool atau berbagi tumpangan baik?",
+                  "en": "Why is carpooling good?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi jumlah kendaraan",
+                      "en": "It reduces the number of vehicles"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah macet",
+                      "en": "It adds traffic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah asap",
+                      "en": "It adds smoke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memboroskan bensin",
+                      "en": "It wastes petrol"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rambu lalu lintas berfungsi untuk...",
+                  "en": "Traffic signs are used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengatur dan menjaga keselamatan",
+                      "en": "Guide and keep us safe"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghias jalan",
+                      "en": "Decorate roads"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menakut-nakuti",
+                      "en": "Scare people"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup jalan",
+                      "en": "Close roads"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Lampu lalu lintas merah berarti...",
+                  "en": "A red traffic light means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berhenti",
+                      "en": "Stop"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jalan",
+                      "en": "Go"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlari",
+                      "en": "Run"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mundur",
+                      "en": "Reverse"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Menyeberang jalan yang aman dilakukan di...",
+                  "en": "Safe places to cross the road are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Zebra cross atau jembatan penyeberangan",
+                      "en": "A zebra crossing or footbridge"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tikungan",
+                      "en": "Bends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tengah jalan raya",
+                      "en": "The middle of the road"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Di antara mobil melaju",
+                      "en": "Between moving cars"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kendaraan yang paling banyak menghasilkan gas buang per orang adalah...",
+                  "en": "Per person, the vehicle that produces most exhaust is usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mobil yang diisi satu orang",
+                      "en": "A car with one person"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bus penuh",
+                      "en": "A full bus"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepeda",
+                      "en": "A bicycle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kereta penuh",
+                      "en": "A full train"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Helm dipakai saat naik sepeda motor untuk...",
+                  "en": "We wear helmets on motorbikes to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melindungi kepala",
+                      "en": "Protect the head"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terlihat gaya saja",
+                      "en": "Just look cool"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup telinga",
+                      "en": "Cover the ears"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghalangi angin saja",
+                      "en": "Only block wind"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Sabuk pengaman di mobil berguna untuk...",
+                  "en": "Seat belts in cars are used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga keselamatan",
+                      "en": "Keep us safe"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menahan mobil",
+                      "en": "Hold the car"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghias",
+                      "en": "Decorate"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengunci pintu",
+                      "en": "Lock doors"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bersepeda menyehatkan dan tidak menghasilkan asap.",
+                  "en": "Cycling is healthy and makes no smoke."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mobil dengan satu penumpang paling hemat energi.",
+                  "en": "A car with one passenger is the most energy-efficient."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lampu merah berarti berhenti.",
+                  "en": "A red light means stop."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menyeberang di tengah jalan raya itu aman.",
+                  "en": "Crossing in the middle of a busy road is safe."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Naik bus mengurangi jumlah mobil di jalan.",
+                  "en": "Taking a bus reduces the number of cars on the road."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Helm tidak diperlukan saat naik motor.",
+                  "en": "Helmets are not needed on motorbikes."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Kendaraan memakai energi. Pilih transportasi yang hemat energi dan ramah lingkungan.",
+        "en": "Vehicles use energy. Choose transport that saves energy and is eco-friendly."
+      }
+    }
+  ]
+}
