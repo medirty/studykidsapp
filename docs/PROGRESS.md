@@ -66,6 +66,16 @@
   - Bukti (30 Nov 2026): `art/g4–g6` `index.json` (u1–u4, u3–u4 judul saja) + `u1`/`u2` masing-masing 3 skill × 20 item bank (14 mcq berlevel 1–3 + 6 tf, ID/EN, `explain`) = 360 soal; tema komposisi, warna, garis/tekstur, poster/logo, kemasan, rambu (g4); perspektif, bayangan, proporsi, seni Nusantara/dunia, aliran (g5); desain inklusif, infografis, daur ulang, simbol, seni & sejarah, apresiasi (g6). Harness E1 + skema + 15 KB lolos. Tes "segera hadir" dipindah ke `Map.soon.component.test.ts` (loader dimock, karena semua mapel demo kini punya konten kelas 1–6). `npm run check` hijau (vitest 929, JS awal 37,93 KB gzip, budget OK). **Belum:** fakta/bahasa soal perlu dibaca Bimo/guru; cek visual 360 px belum.
 - [ ] T3.22 `[sonnet]` Mini game Balon Angka + dunia (≤ 60 KB gzip)
 - [ ] T3.23 `[sonnet]` Mini game Pola Batik
+- [ ] T3.23b `[opus]` CR-011 ADR Explore: route `#/explore/:skillId`, skema blok `explore` (alat/generik + langkah ID/EN), kontrak alat (`{ params, onchange }`, tanpa akses Dexie), aturan tidak menulis progres, `content-check`
+- [ ] T3.23c `[sonnet]` CR-011 mockup Explore (alat benda/kotak sepuluh, kisi susun, coba-coba generik; 360/1280, axe) → **persetujuan visual Bimo (B14)**
+- [ ] B14 Bimo menyetujui mockup Explore (T3.23c)
+- [ ] T3.23d `[sonnet]` CR-011 route Explore + alur peta → Explore → "⭐ Tantang aku!" → Challenge (+ kembali ke Explore), i18n ID/EN, judul tab
+- [ ] T3.23e `[sonnet]` CR-011 alat benda + kotak sepuluh (tambah/kurang), lazy chunk ≤ ~10 KB gzip
+- [ ] T3.23f `[sonnet]` CR-011 alat kisi susun (kali/bagi), lazy chunk
+- [ ] T3.23g `[sonnet]` CR-011 mode coba-coba generik (bank, tanpa skor, umpan balik + `explain`)
+- [ ] T3.23h `[sonnet]` CR-011 konten `explore` Math demo (g1–g6 u1–u2)
+- [ ] T3.23i `[sonnet]` CR-011 konten `explore` GP + Art demo (g1–g6 u1–u2)
+- [ ] T3.23j `[sonnet]` CR-011 E2E 360 px (peta → Explore → Challenge, Explore tidak menulis Dexie, axe) + cek bundle
 - [ ] T3.24 `[sonnet]` Laporan anak ringkas + "Data belum cukup" (FR-9)
 - [ ] T3.25 `[sonnet]` Verifikasi akhir + rilis demo Pages + tabel bukti E1–E4
 - [ ] B13 Bimo + 3–5 anak mencoba demo (tanpa data anak) → masukan jadi task perbaikan
