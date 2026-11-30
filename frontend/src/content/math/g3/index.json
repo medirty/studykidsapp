@@ -1,0 +1,15 @@
+{
+  "id": "math.g3",
+  "units": [
+    {
+      "id": "math.g3.u1",
+      "title": {
+        "id": "Penjumlahan & pengurangan sampai 1000",
+        "en": "Addition & subtraction to 1000"
+      }
+    },
+    { "id": "math.g3.u2", "title": { "id": "Perkalian", "en": "Multiplication" } },
+    { "id": "math.g3.u3", "title": { "id": "Pembagian", "en": "Division" } },
+    { "id": "math.g3.u4", "title": { "id": "Pecahan sederhana", "en": "Simple fractions" } }
+  ]
+}
