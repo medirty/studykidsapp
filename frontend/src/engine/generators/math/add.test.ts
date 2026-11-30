@@ -34,6 +34,11 @@ describe('arith.add', () => {
     expect(sums({ digits: 2, regroup: false }, 3).every(({ a, b }) => !carries(a, b))).toBe(true);
   });
 
+  it('max caps the sum', () => {
+    for (const { a, b } of sums({ digits: 2, max: 100 }, 3)) expect(a + b).toBeLessThanOrEqual(100);
+    expect(sums({ digits: 2 }, 3).some(({ a, b }) => a + b > 100)).toBe(true);
+  });
+
   it('mcq: 4 unique choices, correct one included, "forgot to carry" distractor first-class', () => {
     for (let i = 0; i < 200; i++) {
       const m = q(i, { digits: 2, regroup: true }, 2, 'mcq') as QuestionOf<'mcq'>;

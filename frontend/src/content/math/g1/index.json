@@ -1,6 +1,33 @@
 {
   "id": "math.g1",
   "units": [
-    { "id": "math.g1.u1", "title": { "id": "Penjumlahan sampai 20", "en": "Addition to 20" } }
+    {
+      "id": "math.g1.u1",
+      "title": {
+        "id": "Penjumlahan sampai 20",
+        "en": "Addition to 20"
+      }
+    },
+    {
+      "id": "math.g1.u2",
+      "title": {
+        "id": "Pengurangan sampai 20",
+        "en": "Subtraction to 20"
+      }
+    },
+    {
+      "id": "math.g1.u3",
+      "title": {
+        "id": "Membandingkan bilangan",
+        "en": "Comparing numbers"
+      }
+    },
+    {
+      "id": "math.g1.u4",
+      "title": {
+        "id": "Bentuk bangun datar",
+        "en": "Flat shapes"
+      }
+    }
   ]
 }

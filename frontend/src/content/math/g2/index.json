@@ -1,0 +1,33 @@
+{
+  "id": "math.g2",
+  "units": [
+    {
+      "id": "math.g2.u1",
+      "title": {
+        "id": "Penjumlahan sampai 100",
+        "en": "Addition to 100"
+      }
+    },
+    {
+      "id": "math.g2.u2",
+      "title": {
+        "id": "Pengurangan sampai 100",
+        "en": "Subtraction to 100"
+      }
+    },
+    {
+      "id": "math.g2.u3",
+      "title": {
+        "id": "Nilai tempat",
+        "en": "Place value"
+      }
+    },
+    {
+      "id": "math.g2.u4",
+      "title": {
+        "id": "Bangun ruang sederhana",
+        "en": "Simple solid shapes"
+      }
+    }
+  ]
+}

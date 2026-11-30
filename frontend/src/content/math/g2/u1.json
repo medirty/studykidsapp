@@ -1,0 +1,698 @@
+{
+  "id": "math.g2.u1",
+  "title": {
+    "id": "Penjumlahan sampai 100",
+    "en": "Addition to 100"
+  },
+  "skills": [
+    {
+      "id": "math.g2.u1.s1",
+      "title": {
+        "id": "Menjumlah tanpa menyimpan",
+        "en": "Adding without carrying"
+      },
+      "generators": [
+        {
+          "type": "arith.add",
+          "params": {
+            "digits": 2,
+            "regroup": false,
+            "max": 100
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Jumlahkan satuan dengan satuan, lalu puluhan dengan puluhan.",
+        "en": "Add the ones to the ones, then the tens to the tens."
+      }
+    },
+    {
+      "id": "math.g2.u1.s2",
+      "title": {
+        "id": "Menjumlah dengan menyimpan",
+        "en": "Adding with carrying"
+      },
+      "generators": [
+        {
+          "type": "arith.add",
+          "params": {
+            "digits": 2,
+            "regroup": true,
+            "max": 100
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Jika satuan lebih dari 9, simpan 1 puluhan ke kolom puluhan.",
+        "en": "If the ones add up to more than 9, carry 1 ten to the tens column."
+      }
+    },
+    {
+      "id": "math.g2.u1.s3",
+      "title": {
+        "id": "Cerita penjumlahan sampai 100",
+        "en": "Addition stories to 100"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ani mengumpulkan 23 kelereng pagi hari dan 14 kelereng sore hari. Berapa semua kelereng Ani?",
+                  "en": "Ani collects 23 marbles in the morning and 14 in the afternoon. How many marbles does Ani have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "37",
+                      "en": "37"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "36",
+                      "en": "36"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "38",
+                      "en": "38"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "27",
+                      "en": "27"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di toko ada 31 apel. Datang 25 apel lagi. Berapa apel di toko sekarang?",
+                  "en": "There are 31 apples in the shop. 25 more arrive. How many apples are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "56",
+                      "en": "56"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "55",
+                      "en": "55"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "57",
+                      "en": "57"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "46",
+                      "en": "46"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Citra mengumpulkan 42 buku pagi hari dan 36 buku sore hari. Berapa semua buku Citra?",
+                  "en": "Citra collects 42 books in the morning and 36 in the afternoon. How many books does Citra have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "78",
+                      "en": "78"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "77",
+                      "en": "77"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "79",
+                      "en": "79"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "68",
+                      "en": "68"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di toko ada 50 pensil. Datang 27 pensil lagi. Berapa pensil di toko sekarang?",
+                  "en": "There are 50 pencils in the shop. 27 more arrive. How many pencils are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "77",
+                      "en": "77"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "76",
+                      "en": "76"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "78",
+                      "en": "78"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "67",
+                      "en": "67"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "tf",
+                "prompt": {
+                  "id": "61 balon ditambah 18 balon sama dengan 79 balon.",
+                  "en": "61 balloons plus 18 balloons makes 79 balloons."
+                },
+                "answer": true
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di toko ada 34 jeruk. Datang 45 jeruk lagi. Berapa jeruk di toko sekarang?",
+                  "en": "There are 34 oranges in the shop. 45 more arrive. How many oranges are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "79",
+                      "en": "79"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "78",
+                      "en": "78"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "80",
+                      "en": "80"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "69",
+                      "en": "69"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gita mengumpulkan 22 kue pagi hari dan 53 kue sore hari. Berapa semua kue Gita?",
+                  "en": "Gita collects 22 cakes in the morning and 53 in the afternoon. How many cakes does Gita have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "75",
+                      "en": "75"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "74",
+                      "en": "74"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "76",
+                      "en": "76"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "65",
+                      "en": "65"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di toko ada 70 layang-layang. Datang 29 layang-layang lagi. Berapa layang-layang di toko sekarang?",
+                  "en": "There are 70 kites in the shop. 29 more arrive. How many kites are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "99",
+                      "en": "99"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "98",
+                      "en": "98"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "100",
+                      "en": "100"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "89",
+                      "en": "89"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Indah mengumpulkan 38 bunga pagi hari dan 47 bunga sore hari. Berapa semua bunga Indah?",
+                  "en": "Indah collects 38 flowers in the morning and 47 in the afternoon. How many flowers does Indah have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "85",
+                      "en": "85"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "84",
+                      "en": "84"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "86",
+                      "en": "86"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "75",
+                      "en": "75"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "46 telur ditambah 35 telur sama dengan 91 telur.",
+                  "en": "46 eggs plus 35 eggs makes 91 eggs."
+                },
+                "answer": false
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kirana mengumpulkan 59 kerang pagi hari dan 28 kerang sore hari. Berapa semua kerang Kirana?",
+                  "en": "Kirana collects 59 shells in the morning and 28 in the afternoon. How many shells does Kirana have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "87",
+                      "en": "87"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "86",
+                      "en": "86"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "88",
+                      "en": "88"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "77",
+                      "en": "77"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Di toko ada 64 stiker. Datang 26 stiker lagi. Berapa stiker di toko sekarang?",
+                  "en": "There are 64 stickers in the shop. 26 more arrive. How many stickers are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "90",
+                      "en": "90"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "89",
+                      "en": "89"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "91",
+                      "en": "91"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "80",
+                      "en": "80"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Made mengumpulkan 37 mangga pagi hari dan 45 mangga sore hari. Berapa semua mangga Made?",
+                  "en": "Made collects 37 mangoes in the morning and 45 in the afternoon. How many mangoes does Made have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "82",
+                      "en": "82"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "81",
+                      "en": "81"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "83",
+                      "en": "83"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "72",
+                      "en": "72"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Di toko ada 48 topi. Datang 39 topi lagi. Berapa topi di toko sekarang?",
+                  "en": "There are 48 hats in the shop. 39 more arrive. How many hats are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "87",
+                      "en": "87"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "86",
+                      "en": "86"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "88",
+                      "en": "88"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "77",
+                      "en": "77"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "level": 2,
+                "prompt": {
+                  "id": "55 kartu ditambah 36 kartu sama dengan 91 kartu.",
+                  "en": "55 cards plus 36 cards makes 91 cards."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Di toko ada 67 sendok. Datang 24 sendok lagi. Berapa sendok di toko sekarang?",
+                  "en": "There are 67 spoons in the shop. 24 more arrive. How many spoons are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "91",
+                      "en": "91"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "90",
+                      "en": "90"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "92",
+                      "en": "92"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "81",
+                      "en": "81"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i17",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rudi mengumpulkan 76 ikan pagi hari dan 18 ikan sore hari. Berapa semua ikan Rudi?",
+                  "en": "Rudi collects 76 fish in the morning and 18 in the afternoon. How many fish does Rudi have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "94",
+                      "en": "94"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "93",
+                      "en": "93"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "95",
+                      "en": "95"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "84",
+                      "en": "84"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i18",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Di toko ada 58 pisang. Datang 25 pisang lagi. Berapa pisang di toko sekarang?",
+                  "en": "There are 58 bananas in the shop. 25 more arrive. How many bananas are in the shop now?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "83",
+                      "en": "83"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "82",
+                      "en": "82"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "84",
+                      "en": "84"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "73",
+                      "en": "73"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i19",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tono mengumpulkan 44 batu pagi hari dan 49 batu sore hari. Berapa semua batu Tono?",
+                  "en": "Tono collects 44 stones in the morning and 49 in the afternoon. How many stones does Tono have in all?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "93",
+                      "en": "93"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "92",
+                      "en": "92"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "94",
+                      "en": "94"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "83",
+                      "en": "83"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "level": 3,
+                "prompt": {
+                  "id": "69 bola ditambah 27 bola sama dengan 106 bola.",
+                  "en": "69 balls plus 27 balls makes 106 balls."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Cari dua bilangan di cerita, lalu jumlahkan.",
+        "en": "Find the two numbers in the story, then add them."
+      }
+    }
+  ]
+}
