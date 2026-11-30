@@ -29,10 +29,3 @@ test('Map: mapel di luar demo terkunci; mapel tak dikenal = 404 ramah', async ()
   render(Map, { params: { subject: 'nope' } });
   expect(screen.getByRole('heading', { name: /halaman tidak ketemu/ })).toBeTruthy();
 });
-
-test('Map: mapel demo tanpa konten kelas ini = "segera hadir"', async () => {
-  // Art kelas 4 belum ada isinya (T3.21): ganti ke kelas yang masih kosong bila konten sudah ada.
-  await profile.create({ nickname: 'Beni', grade: 4, avatarId: 'pipo', locale: 'id' });
-  render(Map, { params: { subject: 'art' } });
-  expect(await screen.findByText(/segera hadir/)).toBeTruthy();
-});

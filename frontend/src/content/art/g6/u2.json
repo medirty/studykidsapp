@@ -1,0 +1,1767 @@
+{
+  "id": "art.g6.u2",
+  "title": {
+    "id": "Seni sebagai pesan",
+    "en": "Art as a message"
+  },
+  "skills": [
+    {
+      "id": "art.g6.u2.s1",
+      "title": {
+        "id": "Simbol dan makna warna",
+        "en": "Symbols and the meaning of colour"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar yang mewakili gagasan lain disebut...",
+                  "en": "A picture that stands for another idea is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Simbol",
+                      "en": "Symbol"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bingkai",
+                      "en": "Frame"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Burung Garuda adalah lambang negara...",
+                  "en": "The Garuda bird is the emblem of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Indonesia",
+                      "en": "Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jepang",
+                      "en": "Japan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesir",
+                      "en": "Egypt"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Brasil",
+                      "en": "Brazil"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bendera Indonesia berwarna...",
+                  "en": "The Indonesian flag is coloured..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah dan putih",
+                      "en": "Red and white"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah dan biru",
+                      "en": "Red and blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau dan putih",
+                      "en": "Green and white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning dan hitam",
+                      "en": "Yellow and black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Burung merpati putih sering menjadi simbol...",
+                  "en": "A white dove is often a symbol of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perdamaian",
+                      "en": "Peace"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Perang",
+                      "en": "War"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lomba",
+                      "en": "A contest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harga",
+                      "en": "Price"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lampu lalu lintas hijau berarti...",
+                  "en": "A green traffic light means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Boleh jalan",
+                      "en": "Go"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berhenti",
+                      "en": "Stop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Parkir",
+                      "en": "Park"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putar balik",
+                      "en": "Turn back"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna merah pada tanda bahaya dipakai karena...",
+                  "en": "Red on danger signs is used because it..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mudah menarik perhatian",
+                      "en": "Easily catches attention"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna paling lembut",
+                      "en": "Is the softest colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Murah",
+                      "en": "Is cheap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tak terlihat",
+                      "en": "Cannot be seen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pohon dengan banyak daun sering menjadi simbol...",
+                  "en": "A tree with many leaves is often a symbol of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kehidupan dan pertumbuhan",
+                      "en": "Life and growth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kematian",
+                      "en": "Death"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perang",
+                      "en": "War"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kecepatan",
+                      "en": "Speed"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Hati berwarna merah sering menjadi simbol...",
+                  "en": "A red heart is often a symbol of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kasih sayang",
+                      "en": "Love and care"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kemarahan saja",
+                      "en": "Anger only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kemacetan",
+                      "en": "Traffic jam"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Musim hujan",
+                      "en": "Rainy season"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Di banyak budaya, putih dipakai saat pernikahan, tetapi di beberapa budaya putih dipakai saat berduka. Ini menunjukkan...",
+                  "en": "In many cultures white is worn at weddings, but in some it is worn in mourning. This shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Makna warna berbeda antar budaya",
+                      "en": "Colour meaning differs between cultures"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Putih tidak punya arti",
+                      "en": "White has no meaning"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna selalu sama di mana pun",
+                      "en": "Colours always mean the same anywhere"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih selalu berarti sedih",
+                      "en": "White always means sad"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seniman menggambar awan gelap besar untuk kesan...",
+                  "en": "An artist paints big dark clouds to give a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cemas atau badai akan datang",
+                      "en": "Worry or an approaching storm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pesta ulang tahun",
+                      "en": "A birthday party"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hari cerah",
+                      "en": "A sunny day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rasa kenyang",
+                      "en": "Fullness"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Poster kampanye lingkungan memakai warna hijau karena melambangkan...",
+                  "en": "An environment campaign poster uses green because it stands for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Alam dan lingkungan",
+                      "en": "Nature and the environment"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Api",
+                      "en": "Fire"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahaya",
+                      "en": "Danger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Malam",
+                      "en": "Night"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua lukisan sama-sama menampilkan matahari terbit. Satu berwarna oranye hangat, satu abu-abu kebiruan. Perbedaan pesan yang muncul...",
+                  "en": "Two paintings show a sunrise. One is warm orange, one blue-grey. The message difference is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penuh harapan versus sepi atau muram",
+                      "en": "Hopeful versus lonely or gloomy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "None"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama persis",
+                      "en": "Exactly the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya beda ukuran",
+                      "en": "Only a different size"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Simbol sebaiknya dipilih yang mudah dipahami karena...",
+                  "en": "Symbols should be easy to understand because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pesan harus sampai kepada penonton",
+                      "en": "The message must reach the audience"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penonton tidak boleh paham",
+                      "en": "The audience must not understand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Simbol harus rahasia",
+                      "en": "Symbols must be secret"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar gambar kecil",
+                      "en": "To keep the picture small"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Siapa yang menentukan arti sebuah simbol?",
+                  "en": "Who decides what a symbol means?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Budaya dan kesepakatan banyak orang",
+                      "en": "Culture and what many people agree on"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu orang di dunia",
+                      "en": "One person in the world"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cuaca",
+                      "en": "The weather"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat",
+                      "en": "The paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna selalu memiliki arti yang sama di semua budaya.",
+                  "en": "Colours always have the same meaning in all cultures."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merpati putih sering melambangkan perdamaian.",
+                  "en": "A white dove often symbolises peace."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garuda adalah lambang negara Indonesia.",
+                  "en": "Garuda is Indonesia national emblem."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Simbol tidak bisa dipakai dalam seni.",
+                  "en": "Symbols cannot be used in art."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna dapat memengaruhi suasana sebuah karya.",
+                  "en": "Colour can affect the mood of a work."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna hijau pada poster lingkungan melambangkan api.",
+                  "en": "Green on an environment poster stands for fire."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Seniman memakai simbol dan warna untuk menyampaikan pesan. Makna warna dapat berbeda antar budaya.",
+        "en": "Artists use symbols and colour to carry a message. The meaning of colour can differ between cultures."
+      }
+    },
+    {
+      "id": "art.g6.u2.s2",
+      "title": {
+        "id": "Seni dan sejarah",
+        "en": "Art and history"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan besar di dinding bangunan disebut...",
+                  "en": "A large painting on a building wall is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mural",
+                      "en": "Mural"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Origami",
+                      "en": "Origami"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Patung di taman kota sering dibuat untuk...",
+                  "en": "A statue in a city park is often made to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengenang tokoh atau peristiwa",
+                      "en": "Remember a person or event"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyimpan air",
+                      "en": "Store water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual makanan",
+                      "en": "Sell food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup jalan",
+                      "en": "Block the road"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Monumen Nasional (Monas) berada di kota...",
+                  "en": "The National Monument (Monas) is in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jakarta",
+                      "en": "Jakarta"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Surabaya",
+                      "en": "Surabaya"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Medan",
+                      "en": "Medan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makassar",
+                      "en": "Makassar"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Candi Prambanan adalah candi...",
+                  "en": "Prambanan is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hindu",
+                      "en": "Hindu temple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kristen",
+                      "en": "Christian church"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Islam",
+                      "en": "Mosque"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Konghucu",
+                      "en": "Confucian temple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Museum berfungsi untuk...",
+                  "en": "A museum is for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyimpan dan memamerkan benda bersejarah",
+                      "en": "Keeping and showing historic objects"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjual pakaian",
+                      "en": "Selling clothes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menanam padi",
+                      "en": "Growing rice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memasak",
+                      "en": "Cooking"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Foto lama dan lukisan lama membantu kita...",
+                  "en": "Old photos and paintings help us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengetahui keadaan masa lalu",
+                      "en": "Learn about the past"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memprediksi cuaca",
+                      "en": "Predict weather"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghitung uang",
+                      "en": "Count money"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat makanan",
+                      "en": "Make food"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mural di tembok kampung bisa menyampaikan...",
+                  "en": "A mural on a village wall can express..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pesan atau cerita warga",
+                      "en": "A message or story of residents"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Aturan matematika",
+                      "en": "Maths rules"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Resep kue",
+                      "en": "A cake recipe"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jadwal kereta",
+                      "en": "Train timetable"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Candi Borobudur dibangun pada masa...",
+                  "en": "Borobudur was built in the time of the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dinasti Syailendra",
+                      "en": "Syailendra dynasty"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Era digital",
+                      "en": "Digital era"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penjajahan Jepang",
+                      "en": "Japanese occupation"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Orde Baru",
+                      "en": "New Order"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita perlu menjaga karya seni bersejarah?",
+                  "en": "Why should we protect historic artworks?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena menyimpan cerita dan identitas bangsa",
+                      "en": "Because they hold stories and national identity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena hiasan murah",
+                      "en": "Because they are cheap decorations"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena membosankan",
+                      "en": "Because they are boring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena bisa dijual ke mana saja",
+                      "en": "Because they can be sold anywhere"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seorang pelukis menggambar suasana perjuangan kemerdekaan. Lukisan itu menjadi sumber...",
+                  "en": "A painter depicts the struggle for independence. The painting becomes a source of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengetahuan tentang sejarah",
+                      "en": "Knowledge about history"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Resep",
+                      "en": "Recipes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumus",
+                      "en": "Formulas"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cuaca",
+                      "en": "Weather"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa mencoret-coret candi merugikan?",
+                  "en": "Why is scribbling on a temple harmful?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merusak peninggalan yang tidak tergantikan",
+                      "en": "It damages irreplaceable heritage"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuatnya lebih indah",
+                      "en": "It makes it prettier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah warna",
+                      "en": "It adds colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menolong penjaga",
+                      "en": "It helps guards"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua lukisan suasana pasar, satu tahun 1900 dan satu sekarang. Membandingkannya menunjukkan...",
+                  "en": "Two paintings of a market, one from 1900 and one today. Comparing them shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perubahan cara hidup",
+                      "en": "Changes in way of life"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak ada apa-apa",
+                      "en": "Nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat yang sama",
+                      "en": "The same paint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasar tidak pernah berubah",
+                      "en": "Markets never change"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Wayang kulit sering dipakai untuk menyampaikan...",
+                  "en": "Wayang kulit is often used to convey..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cerita dan nilai kehidupan",
+                      "en": "Stories and life values"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tabel angka",
+                      "en": "Number tables"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelajaran olahraga",
+                      "en": "Sports lessons"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Iklan sabun saja",
+                      "en": "Only soap ads"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Salinan digital karya seni tua membantu...",
+                  "en": "A digital copy of an old artwork helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melestarikan dan membagikan karya",
+                      "en": "Preserve and share the work"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghapus aslinya",
+                      "en": "Erase the original"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memalsukan sejarah",
+                      "en": "Fake history"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual tiket palsu",
+                      "en": "Sell fake tickets"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mural hanya boleh dibuat dengan izin pemilik dinding.",
+                  "en": "A mural should only be made with the wall owner permission."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Karya seni lama tidak punya nilai sejarah.",
+                  "en": "Old artworks have no historical value."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Museum menyimpan dan memamerkan benda bersejarah.",
+                  "en": "Museums keep and display historic objects."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Prambanan adalah candi Buddha.",
+                  "en": "Prambanan is a Buddhist temple."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Seni dapat mencatat peristiwa dan nilai suatu masa.",
+                  "en": "Art can record events and values of a time."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menjaga cagar budaya adalah tugas semua orang.",
+                  "en": "Protecting heritage sites is everyone responsibility."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Seni merekam peristiwa dan nilai suatu masa. Mural, patung, dan lukisan sering dipakai untuk mengenang tokoh dan kejadian.",
+        "en": "Art records events and values of a time. Murals, statues and paintings often remember people and events."
+      }
+    },
+    {
+      "id": "art.g6.u2.s3",
+      "title": {
+        "id": "Mengapresiasi karya",
+        "en": "Appreciating artwork"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Langkah pertama mengapresiasi karya adalah...",
+                  "en": "The first step in appreciating a work is to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendeskripsikan apa yang terlihat",
+                      "en": "Describe what you see"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung mengejek",
+                      "en": "Mock it immediately"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membandingkan harga",
+                      "en": "Compare the price"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menebak nama pembuat",
+                      "en": "Guess the artist name"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menjelaskan warna, garis, dan komposisi adalah langkah...",
+                  "en": "Explaining colour, line and composition is the step of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menganalisis",
+                      "en": "Analysing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengabaikan",
+                      "en": "Ignoring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual",
+                      "en": "Selling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapus",
+                      "en": "Erasing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "\"Karya ini terasa sedih karena didominasi warna biru tua.\" Kalimat ini adalah...",
+                  "en": "\"This work feels sad because dark blue dominates.\" This sentence is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penafsiran dengan alasan",
+                      "en": "An interpretation with a reason"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya perintah",
+                      "en": "Only a command"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pertanyaan",
+                      "en": "A question"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ejekan",
+                      "en": "A mockery"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana komentar yang membangun?",
+                  "en": "Which comment is constructive?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "\"Komposisinya menarik; coba beri ruang lebih di kanan.\"",
+                      "en": "\"The composition is interesting; try more space on the right.\""
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "\"Jelek sekali.\"",
+                      "en": "\"So ugly.\""
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "\"Siapa yang membuat ini? Payah.\"",
+                      "en": "\"Who made this? Terrible.\""
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "\"Aku tidak mau lihat.\"",
+                      "en": "\"I refuse to look.\""
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat temanmu menunjukkan karyanya, sikap terbaik adalah...",
+                  "en": "When a friend shows their work, the best attitude is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghargai usahanya",
+                      "en": "Respect their effort"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menertawakan",
+                      "en": "Laugh at it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengambilnya",
+                      "en": "Take it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pergi tanpa melihat",
+                      "en": "Leave without looking"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pernyataan \"Aku suka karena warnanya cerah dan ceria\" lebih baik daripada \"Aku suka\" karena...",
+                  "en": "\"I like it because the colours are bright and cheerful\" is better than \"I like it\" because it..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi alasan",
+                      "en": "Gives a reason"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih pendek",
+                      "en": "Is shorter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih keras",
+                      "en": "Is louder"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak jujur",
+                      "en": "Is not honest"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bagian yang menjadi pusat perhatian dalam sebuah lukisan menunjukkan...",
+                  "en": "The focal point in a painting shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hal yang ingin ditonjolkan seniman",
+                      "en": "What the artist wants to stress"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bagian terjelek",
+                      "en": "The ugliest part"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harga",
+                      "en": "The price"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Umur seniman",
+                      "en": "The artist age"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Judul karya dapat membantu penonton untuk...",
+                  "en": "A title can help viewers to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memahami maksud karya",
+                      "en": "Understand the idea of the work"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghitung warna",
+                      "en": "Count the colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menaksir harga",
+                      "en": "Guess the price"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapus gambar",
+                      "en": "Erase the image"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua orang menilai karya yang sama dengan berbeda. Hal itu...",
+                  "en": "Two people judge the same work differently. That is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Wajar asalkan ada alasan",
+                      "en": "Normal as long as they give reasons"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak boleh terjadi",
+                      "en": "Not allowed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salah satunya pasti bohong",
+                      "en": "One is surely lying"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanda karya rusak",
+                      "en": "A sign the work is broken"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Temanmu bertanya pendapatmu tentang lukisannya yang kurang rapi. Jawaban terbaik...",
+                  "en": "A friend asks your opinion about their messy painting. The best answer is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sebut yang bagus dulu lalu beri saran yang santun",
+                      "en": "Say what is good first, then give polite suggestions"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Katakan itu sampah",
+                      "en": "Say it is rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diam dan pergi",
+                      "en": "Stay silent and leave"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bohong bahwa itu sempurna",
+                      "en": "Lie that it is perfect"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Menafsirkan karya berarti...",
+                  "en": "Interpreting an artwork means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menduga makna atau pesannya",
+                      "en": "Guessing its meaning or message"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalinnya persis",
+                      "en": "Copying it exactly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghitung warna",
+                      "en": "Counting colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memindahkannya",
+                      "en": "Moving it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebelum menilai karya abstrak, sebaiknya kita...",
+                  "en": "Before judging an abstract work, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengamati dulu cukup lama",
+                      "en": "Look at it for long enough first"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung berkomentar",
+                      "en": "Comment right away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup mata",
+                      "en": "Close our eyes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapusnya",
+                      "en": "Delete it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Karya yang mirip sekali dengan foto belum tentu lebih baik karena...",
+                  "en": "A work that looks exactly like a photo is not necessarily better because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nilai seni juga ada pada gagasan dan perasaan",
+                      "en": "Art value is also in ideas and feeling"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Foto selalu jelek",
+                      "en": "Photos are always bad"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna tidak penting",
+                      "en": "Colour does not matter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Seni harus abstrak",
+                      "en": "Art must be abstract"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pameran sekolah menjadi tempat untuk...",
+                  "en": "A school exhibition is a place to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menunjukkan dan menghargai karya",
+                      "en": "Show and appreciate works"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengejek karya",
+                      "en": "Mock the works"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual ijazah",
+                      "en": "Sell certificates"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan sepatu",
+                      "en": "Store shoes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kritik yang baik harus santun dan memberi alasan.",
+                  "en": "Good feedback should be polite and give reasons."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua orang harus memiliki pendapat yang sama tentang sebuah karya.",
+                  "en": "Everyone must have the same opinion about an artwork."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mendeskripsikan adalah langkah awal mengapresiasi.",
+                  "en": "Describing is an early step in appreciating."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengejek karya teman termasuk mengapresiasi.",
+                  "en": "Mocking a friend work counts as appreciating."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Judul karya dapat membantu memahami maksudnya.",
+                  "en": "A title can help us understand the work."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Karya abstrak tidak boleh dinilai.",
+                  "en": "Abstract works may not be judged."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Mengapresiasi karya dilakukan dengan mendeskripsikan apa yang terlihat, menganalisis cara pembuatannya, menafsirkan maknanya, lalu menilai dengan alasan. Kritik yang baik santun dan membangun.",
+        "en": "To appreciate a work, describe what you see, analyse how it was made, interpret its meaning and then judge with reasons. Good feedback is polite and constructive."
+      }
+    }
+  ]
+}

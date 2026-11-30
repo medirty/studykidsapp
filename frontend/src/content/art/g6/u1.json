@@ -1,0 +1,1767 @@
+{
+  "id": "art.g6.u1",
+  "title": {
+    "id": "Desain untuk manusia",
+    "en": "Design for people"
+  },
+  "skills": [
+    {
+      "id": "art.g6.u1.s1",
+      "title": {
+        "id": "Fungsi dan kenyamanan",
+        "en": "Function and comfort"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Langkah pertama dalam mendesain sesuatu sebaiknya...",
+                  "en": "The first step in designing something should be to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memahami siapa pemakainya dan kebutuhannya",
+                      "en": "Understand who will use it and what they need"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memilih warna favorit",
+                      "en": "Pick a favourite colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli cat",
+                      "en": "Buy paint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menentukan harga jual",
+                      "en": "Set the selling price"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gagang pintu dipasang setinggi jangkauan tangan karena desain memikirkan...",
+                  "en": "Door handles are placed at hand height because design considers..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kenyamanan pemakai",
+                      "en": "User comfort"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna langit",
+                      "en": "Colour of the sky"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bentuk awan",
+                      "en": "Shape of clouds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis ikan",
+                      "en": "Types of fish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kursi yang bagus untuk anak SD dibuat...",
+                  "en": "A good chair for primary children is made..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Setinggi tubuh anak",
+                      "en": "At a child height"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Setinggi orang dewasa",
+                      "en": "At adult height"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa sandaran",
+                      "en": "With no back"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu rendah",
+                      "en": "Too low"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ukuran tombol pada alat untuk kakek-nenek sebaiknya...",
+                  "en": "Button size on a device for grandparents should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cukup besar dan jelas",
+                      "en": "Big and clear enough"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sangat kecil",
+                      "en": "Very small"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa tulisan",
+                      "en": "Without any text"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Disembunyikan",
+                      "en": "Hidden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tepi meja bundar pada ruang bermain anak berfungsi untuk...",
+                  "en": "Rounded table edges in a children play area help..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencegah luka",
+                      "en": "Prevent injuries"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah berat",
+                      "en": "Add weight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi cahaya",
+                      "en": "Reduce light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghemat cat",
+                      "en": "Save paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Desain yang mudah dipakai semua orang, termasuk penyandang disabilitas, disebut...",
+                  "en": "Design that everyone can use, including people with disabilities, is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Desain inklusif",
+                      "en": "Inclusive design"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Desain eksklusif",
+                      "en": "Exclusive design"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Desain rumit",
+                      "en": "Complicated design"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Desain tersembunyi",
+                      "en": "Hidden design"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jalur miring (ramp) di gedung sekolah membantu...",
+                  "en": "A ramp at school helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengguna kursi roda naik",
+                      "en": "Wheelchair users get up"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tikus berlari",
+                      "en": "Mice run"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat cepat kering",
+                      "en": "Paint dry faster"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lampu menyala",
+                      "en": "Lights turn on"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Huruf Braille pada tombol lift ditujukan untuk...",
+                  "en": "Braille on lift buttons is meant for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penyandang tunanetra",
+                      "en": "People who are blind"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penyandang tunarungu",
+                      "en": "People who are deaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Anak balita",
+                      "en": "Toddlers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Montir",
+                      "en": "Mechanics"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah tas sekolah terlalu berat dan talinya tipis. Perbaikan paling masuk akal...",
+                  "en": "A school bag is too heavy with thin straps. The most sensible fix is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tali lebar berbantalan dan bahan ringan",
+                      "en": "Wide padded straps and lighter material"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tali dipersempit",
+                      "en": "Narrower straps"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tambah isi bahan berat",
+                      "en": "Add heavy material"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hapus tali",
+                      "en": "Remove the straps"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah teko cantik tetapi tutupnya terlepas dan air tumpah saat menuang. Kekurangannya pada...",
+                  "en": "A teapot looks beautiful but its lid falls off and water spills. The weakness is in its..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Fungsi",
+                      "en": "Function"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna",
+                      "en": "Colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama",
+                      "en": "Name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merek",
+                      "en": "Brand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Desainer mengamati cara orang memakai sebuah alat. Ini berguna untuk...",
+                  "en": "A designer watches how people use a tool. This is useful to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menemukan masalah yang perlu diperbaiki",
+                      "en": "Find problems that need fixing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalin karya orang",
+                      "en": "Copy others work"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menaikkan harga",
+                      "en": "Raise the price"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapus gambar",
+                      "en": "Delete pictures"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sepatu untuk lari dibuat ringan dan lentur karena fungsinya adalah...",
+                  "en": "Running shoes are light and flexible because their function is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membantu gerak cepat",
+                      "en": "Helping fast movement"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menahan es",
+                      "en": "Holding ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan air",
+                      "en": "Storing water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi hiasan dinding",
+                      "en": "Being wall decoration"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Prototipe adalah...",
+                  "en": "A prototype is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Contoh percobaan sebelum produk jadi",
+                      "en": "A trial model before the final product"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Produk yang sudah dijual",
+                      "en": "A product already on sale"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama merek",
+                      "en": "A brand name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat khusus",
+                      "en": "A special paint"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Setelah menguji prototipe dan ada yang kurang nyaman, desainer biasanya...",
+                  "en": "After testing a prototype and finding it uncomfortable, a designer usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memperbaikinya lalu mencoba lagi",
+                      "en": "Improves it and tests again"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung menjual",
+                      "en": "Sells it straight away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuangnya tanpa belajar",
+                      "en": "Throws it away without learning"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalahkan pemakai",
+                      "en": "Blames the user"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Desain yang baik hanya soal tampilan indah.",
+                  "en": "Good design is only about a beautiful look."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Desain inklusif mempertimbangkan beragam pemakai.",
+                  "en": "Inclusive design considers many kinds of users."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Prototipe dibuat untuk diuji dan diperbaiki.",
+                  "en": "A prototype is made to be tested and improved."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ukuran produk anak tidak perlu disesuaikan dengan tubuh anak.",
+                  "en": "Products for children need not fit a child body."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ramp membantu pengguna kursi roda.",
+                  "en": "A ramp helps wheelchair users."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengamati pemakai tidak berguna bagi desainer.",
+                  "en": "Watching users is useless to designers."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Desain yang baik memikirkan siapa pemakainya dan untuk apa. Fungsi, keamanan, kenyamanan, dan tampilan harus seimbang.",
+        "en": "Good design thinks about who will use it and why. Function, safety, comfort and looks must be balanced."
+      }
+    },
+    {
+      "id": "art.g6.u1.s2",
+      "title": {
+        "id": "Infografis dan poster",
+        "en": "Infographics and posters"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Infografis adalah...",
+                  "en": "An infographic is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Informasi dalam bentuk gambar dan data ringkas",
+                      "en": "Information shown as pictures and brief data"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dongeng panjang",
+                      "en": "A long fairy tale"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lagu daerah",
+                      "en": "A regional song"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lukisan abstrak",
+                      "en": "An abstract painting"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Urutan penting-tidaknya informasi dalam desain disebut...",
+                  "en": "The order of importance of information in a design is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hierarki visual",
+                      "en": "Visual hierarchy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna sekunder",
+                      "en": "Secondary colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pola berulang",
+                      "en": "Repeating pattern"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perspektif",
+                      "en": "Perspective"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dalam infografis, bagian yang paling penting biasanya...",
+                  "en": "In an infographic the most important part is usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Paling besar atau mencolok",
+                      "en": "The biggest or most eye-catching"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Paling kecil",
+                      "en": "The smallest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak diberi warna",
+                      "en": "Not coloured"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diletakkan tersembunyi",
+                      "en": "Hidden away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Data persentase sampah paling mudah ditampilkan dengan...",
+                  "en": "Percentages of rubbish are easiest to show with a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Diagram lingkaran atau batang",
+                      "en": "Pie or bar chart"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Foto candi",
+                      "en": "Photo of a temple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lagu",
+                      "en": "Song"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Puisi",
+                      "en": "Poem"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ikon dalam infografis sebaiknya...",
+                  "en": "Icons in an infographic should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Seragam gayanya",
+                      "en": "Consistent in style"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Beda gaya semua",
+                      "en": "All in different styles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu kecil",
+                      "en": "Too tiny"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa makna",
+                      "en": "Meaningless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jumlah warna yang baik untuk infografis sederhana adalah...",
+                  "en": "A good number of colours for a simple infographic is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sedikit dan konsisten",
+                      "en": "Few and consistent"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Puluhan warna",
+                      "en": "Dozens of colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna berganti tiap baris",
+                      "en": "A new colour every line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa warna dan tanpa teks",
+                      "en": "No colour and no text"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Judul infografis harus...",
+                  "en": "An infographic title must be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jelas menyebut topiknya",
+                      "en": "Clear about its topic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Samar",
+                      "en": "Vague"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terpisah dari isi",
+                      "en": "Unrelated to the content"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ditulis terbalik",
+                      "en": "Written upside down"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Diagram batang membandingkan...",
+                  "en": "A bar chart compares..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Besar nilai antar kategori",
+                      "en": "The size of values between categories"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Suhu cat",
+                      "en": "Paint temperature"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bunyi musik",
+                      "en": "Music sound"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rasa makanan",
+                      "en": "Food taste"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sumber data pada infografis perlu dicantumkan agar...",
+                  "en": "The data source on an infographic should be given so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pembaca bisa memeriksa kebenarannya",
+                      "en": "Readers can check it is true"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gambar lebih berat",
+                      "en": "The picture is heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna lebih cerah",
+                      "en": "Colours are brighter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Huruf lebih besar",
+                      "en": "Letters are larger"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kamu membuat infografis tentang jam tidur. Mana yang paling tepat?",
+                  "en": "You make an infographic about sleep hours. Which is best?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ikon bulan, angka jam, dan diagram sederhana",
+                      "en": "A moon icon, hours and a simple chart"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Paragraf panjang tanpa gambar",
+                      "en": "A long paragraph with no pictures"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dua puluh jenis huruf",
+                      "en": "Twenty different fonts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gambar acak tanpa angka",
+                      "en": "Random pictures without numbers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah poster berisi 10 pesan sama besar. Pembaca bingung karena...",
+                  "en": "A poster has 10 messages of equal size. Readers are confused because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak ada hierarki visual",
+                      "en": "There is no visual hierarchy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terlalu sedikit pesan",
+                      "en": "There are too few messages"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna kurang banyak",
+                      "en": "Too few colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertasnya putih",
+                      "en": "The paper is white"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kampanye \"Hemat Air\" paling efektif jika postermu...",
+                  "en": "A \"Save Water\" campaign poster is most effective if it..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi pesan singkat dan satu ajakan jelas",
+                      "en": "Gives a short message and one clear call to action"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berisi sepuluh topik berbeda",
+                      "en": "Covers ten different topics"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai huruf hampir tak terbaca",
+                      "en": "Uses barely readable letters"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa gambar dan tanpa teks",
+                      "en": "Has no picture and no text"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Infografis yang menampilkan angka tanpa satuan, misalnya \"30\", membingungkan karena...",
+                  "en": "An infographic showing a number with no unit, like \"30\", is confusing because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak jelas 30 apa",
+                      "en": "It is unclear 30 of what"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angkanya terlalu bagus",
+                      "en": "The number is too good"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warnanya merah",
+                      "en": "The colour is red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ukurannya A4",
+                      "en": "It is A4 size"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Menyederhanakan banyak data menjadi satu gambar membantu pembaca...",
+                  "en": "Turning lots of data into one picture helps readers..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memahami dengan cepat",
+                      "en": "Understand quickly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghafal tanpa mengerti",
+                      "en": "Memorise without understanding"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lupa isinya",
+                      "en": "Forget the content"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berhenti membaca",
+                      "en": "Stop reading"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Infografis memakai gambar dan angka untuk menjelaskan informasi.",
+                  "en": "Infographics use pictures and numbers to explain information."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua bagian poster harus sama besarnya.",
+                  "en": "All parts of a poster must be the same size."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Diagram batang cocok untuk membandingkan jumlah.",
+                  "en": "A bar chart suits comparing amounts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Data tanpa satuan sudah jelas bagi semua orang.",
+                  "en": "Data without units is clear to everyone."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sumber data sebaiknya dicantumkan.",
+                  "en": "The data source should be shown."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Infografis yang baik memakai puluhan jenis huruf.",
+                  "en": "A good infographic uses dozens of fonts."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Infografis menyajikan data dengan gambar, ikon, dan angka agar mudah dipahami. Hierarki visual mengatur mana yang dibaca lebih dulu.",
+        "en": "An infographic shows data with pictures, icons and numbers so it is easy to understand. Visual hierarchy decides what is read first."
+      }
+    },
+    {
+      "id": "art.g6.u1.s3",
+      "title": {
+        "id": "Daur ulang dan desain berkelanjutan",
+        "en": "Recycling and sustainable design"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengubah barang bekas menjadi barang yang lebih bernilai disebut...",
+                  "en": "Turning used things into something more valuable is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Upcycling",
+                      "en": "Upcycling"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang",
+                      "en": "Dumping"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar",
+                      "en": "Burning"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menimbun",
+                      "en": "Stockpiling"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tiga prinsip 3R adalah Reduce, Reuse, dan...",
+                  "en": "The three Rs are Reduce, Reuse and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Recycle",
+                      "en": "Recycle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Repaint",
+                      "en": "Repaint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rewind",
+                      "en": "Rewind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rebuild",
+                      "en": "Rebuild"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol plastik bekas dijadikan pot tanaman. Ini contoh...",
+                  "en": "Used plastic bottles made into plant pots is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Reuse atau upcycling",
+                      "en": "Reuse or upcycling"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pemborosan",
+                      "en": "Waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar sampah",
+                      "en": "Burning rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menimbun",
+                      "en": "Dumping"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana bahan yang paling mudah terurai alami?",
+                  "en": "Which material breaks down most easily in nature?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Daun pisang",
+                      "en": "Banana leaf"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Styrofoam",
+                      "en": "Styrofoam"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Desain berkelanjutan sebaiknya memakai bahan...",
+                  "en": "Sustainable design should use materials that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Awet dan bisa didaur ulang",
+                      "en": "Durable and recyclable"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekali pakai",
+                      "en": "Single-use"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Langka",
+                      "en": "Rare"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Beracun",
+                      "en": "Toxic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tas dari kain perca sisa penjahit contoh...",
+                  "en": "A bag made of fabric scraps from a tailor is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memanfaatkan sisa bahan",
+                      "en": "Using leftover material"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Adding waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang bahan",
+                      "en": "Throwing away material"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mencemari air",
+                      "en": "Polluting water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengurangi sampah berarti kita...",
+                  "en": "Reducing waste means we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai secukupnya",
+                      "en": "Use only what we need"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membeli sebanyak-banyaknya",
+                      "en": "Buy as much as possible"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang cepat",
+                      "en": "Throw away quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan semua sampah di kelas",
+                      "en": "Keep all rubbish in class"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Barang yang mudah diperbaiki membuat desain lebih...",
+                  "en": "Products that are easy to repair make design more..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berkelanjutan",
+                      "en": "Sustainable"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cepat rusak",
+                      "en": "Quick to break"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berat",
+                      "en": "Heavy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mahal sekali",
+                      "en": "Very expensive"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kemasan sekali pakai menjadi masalah?",
+                  "en": "Why is single-use packaging a problem?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cepat jadi sampah",
+                      "en": "It quickly becomes waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terlalu awet",
+                      "en": "It lasts too long in shops"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu murah",
+                      "en": "It is too cheap to sell"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu berwarna",
+                      "en": "It is too colourful"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kamu ingin membuat karya seni kelas dari bahan bekas. Langkah awal terbaik...",
+                  "en": "You want to make a class artwork from used things. The best first step is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengumpulkan dan membersihkan bahan bekas aman",
+                      "en": "Collect and clean safe used materials"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membeli bahan baru semua",
+                      "en": "Buy all new materials"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai bahan berbahaya",
+                      "en": "Use dangerous materials"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menunggu sampai ada pameran",
+                      "en": "Wait for an exhibition"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Desainer memilih kayu dari hutan yang ditanam kembali. Alasannya...",
+                  "en": "A designer picks wood from replanted forests. The reason is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bahan terbarukan",
+                      "en": "It is a renewable material"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kayu tidak pernah habis di mana pun",
+                      "en": "Wood never runs out anywhere"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kayu lebih berat",
+                      "en": "Wood is heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kayu berwarna",
+                      "en": "Wood is coloured"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah kursi dari ban bekas dibuat awet dan nyaman. Nilai tambahnya...",
+                  "en": "A chair from old tyres is made durable and comfy. Its added value is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi limbah dan tetap berfungsi",
+                      "en": "Cuts waste and still works"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Adds waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mencemari tanah",
+                      "en": "Pollutes soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak berguna",
+                      "en": "Is useless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengompos sisa sayur adalah cara mengembalikan...",
+                  "en": "Composting vegetable scraps is a way of returning..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Zat hara ke tanah",
+                      "en": "Nutrients to the soil"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cat ke dinding",
+                      "en": "Paint to the wall"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik ke laut",
+                      "en": "Plastic to the sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca ke pabrik",
+                      "en": "Glass to the factory"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Tempat sampah yang dipisah warna membantu...",
+                  "en": "Colour-coded waste bins help..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memilah sampah dengan benar",
+                      "en": "Sort rubbish correctly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Create more rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyembunyikan sampah",
+                      "en": "Hide rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengubah warna sampah",
+                      "en": "Change rubbish colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Barang bekas bisa menjadi karya seni.",
+                  "en": "Used items can become artworks."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Styrofoam lebih cepat terurai daripada daun pisang.",
+                  "en": "Styrofoam breaks down faster than banana leaf."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Reduce berarti mengurangi pemakaian.",
+                  "en": "Reduce means using less."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Desain berkelanjutan tidak memikirkan sampah.",
+                  "en": "Sustainable design does not think about waste."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Barang yang mudah diperbaiki lebih ramah lingkungan.",
+                  "en": "Products that are easy to repair are friendlier to the environment."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Karya dari bahan bekas tidak boleh dipamerkan.",
+                  "en": "Artworks from used materials may not be exhibited."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Desain berkelanjutan memakai bahan yang awet dan bisa didaur ulang. Upcycling mengubah barang bekas menjadi barang bernilai lebih.",
+        "en": "Sustainable design uses durable, recyclable materials. Upcycling turns used things into something of higher value."
+      }
+    }
+  ]
+}

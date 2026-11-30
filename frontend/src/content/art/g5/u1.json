@@ -1,0 +1,1767 @@
+{
+  "id": "art.g5.u1",
+  "title": {
+    "id": "Ruang, bayangan, dan proporsi",
+    "en": "Space, shadow and proportion"
+  },
+  "skills": [
+    {
+      "id": "art.g5.u1.s1",
+      "title": {
+        "id": "Perspektif",
+        "en": "Perspective"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Apa fungsi perspektif dalam gambar?",
+                  "en": "What does perspective do in a picture?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi kesan kedalaman",
+                      "en": "Gives a feeling of depth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengubah warna",
+                      "en": "Changes the colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapus bayangan",
+                      "en": "Removes the shadows"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah berat kertas",
+                      "en": "Makes the paper heavier"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Benda yang jauh dalam gambar tampak...",
+                  "en": "Faraway objects in a picture look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih kecil",
+                      "en": "Smaller"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih besar",
+                      "en": "Bigger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama besar",
+                      "en": "The same size"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak berbentuk",
+                      "en": "Shapeless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Titik tempat garis-garis seolah bertemu di kejauhan disebut...",
+                  "en": "The point where lines seem to meet in the distance is called the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Titik hilang",
+                      "en": "Vanishing point"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Titik beku",
+                      "en": "Freezing point"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Titik didih",
+                      "en": "Boiling point"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Titik akhir",
+                      "en": "Full stop"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rel kereta yang tampak makin menyempit ke kejauhan adalah contoh...",
+                  "en": "Railway tracks that seem to narrow into the distance are an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perspektif",
+                      "en": "Perspective"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Pattern"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis datar jauh tempat langit bertemu bumi disebut...",
+                  "en": "The faraway flat line where sky meets land is called the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cakrawala",
+                      "en": "Horizon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Latar",
+                      "en": "Frame"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sudut",
+                      "en": "Corner"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tepi",
+                      "en": "Border"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Benda yang tumpang tindih tampak...",
+                  "en": "An object that overlaps another looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih dekat",
+                      "en": "Closer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih jauh",
+                      "en": "Farther away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Transparan",
+                      "en": "Transparent"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kecil sekali",
+                      "en": "Tiny"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warna yang lebih pucat dan kabur pada latar belakang gunung memberi kesan...",
+                  "en": "Paler, hazier colour on a mountain in the background gives a feeling of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jauh",
+                      "en": "Distance"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dekat",
+                      "en": "Closeness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panas",
+                      "en": "Heat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berat",
+                      "en": "Weight"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dalam gambar jalan lurus, lebar jalan di dekat kita tampak...",
+                  "en": "In a picture of a straight road, the road near us looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih lebar",
+                      "en": "Wider"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih sempit",
+                      "en": "Narrower"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama sempit",
+                      "en": "Equally narrow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Gone"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Tiga pohon sama tinggi di dunia nyata, tetapi dalam gambar yang paling kecil...",
+                  "en": "Three trees are equally tall in real life, but in the picture the smallest one is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Yang paling jauh",
+                      "en": "The farthest"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Yang paling dekat",
+                      "en": "The nearest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Yang paling hijau",
+                      "en": "The greenest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Yang paling tua",
+                      "en": "The oldest"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Perspektif satu titik hilang cocok untuk menggambar...",
+                  "en": "One-point perspective suits drawing..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lorong panjang lurus",
+                      "en": "A long straight corridor"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bola yang menggelinding",
+                      "en": "A rolling ball"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "A cloud"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ombak",
+                      "en": "A wave"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita menaruh benda kecil dan pucat di bagian atas gambar jalan?",
+                  "en": "Why put small, pale things higher up in a road picture?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar tampak jauh",
+                      "en": "So they look far away"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar tampak dekat",
+                      "en": "So they look near"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar kertas lebih rapi",
+                      "en": "To keep the paper tidy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar gambar basah",
+                      "en": "To make the picture wet"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua rumah sama besar di dunia nyata. Di gambar, rumah A lebih besar dari B. Kesimpulannya...",
+                  "en": "Two houses are equally big in real life. In the picture house A is larger than B. So..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "A tampak lebih dekat",
+                      "en": "A looks nearer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "B lebih dekat",
+                      "en": "B is nearer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "A lebih tua",
+                      "en": "A is older"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "B lebih mahal",
+                      "en": "B costs more"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Teknik perspektif mulai dipakai besar-besaran dalam lukisan di Eropa pada masa...",
+                  "en": "Perspective began to be used widely in European painting during the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Renaisans",
+                      "en": "Renaissance"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Zaman es",
+                      "en": "Ice Age"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zaman batu",
+                      "en": "Stone Age"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zaman digital",
+                      "en": "Digital age"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dalam menggambar lorong, semua garis dinding menuju...",
+                  "en": "When drawing a corridor, all wall lines lead to the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Titik hilang",
+                      "en": "Vanishing point"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tepi kertas",
+                      "en": "Paper edge"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tengah langit",
+                      "en": "Middle of the sky"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pojok kiri atas",
+                      "en": "Top-left corner"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Benda dekat tampak lebih besar daripada benda jauh.",
+                  "en": "Near objects look bigger than faraway ones."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Titik hilang berada di dasar kertas.",
+                  "en": "The vanishing point is at the bottom of the paper."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Warna pucat dapat memberi kesan jauh.",
+                  "en": "Pale colours can give a feeling of distance."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Perspektif membuat gambar tampak datar.",
+                  "en": "Perspective makes a picture look flat."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Cakrawala adalah garis tempat langit dan bumi tampak bertemu.",
+                  "en": "The horizon is where the sky and land seem to meet."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Benda yang menutupi benda lain tampak lebih jauh.",
+                  "en": "An object covering another looks farther away."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Perspektif membuat gambar datar tampak punya kedalaman. Benda yang jauh tampak lebih kecil dan semua garis menuju titik hilang di cakrawala.",
+        "en": "Perspective makes a flat picture look deep. Faraway things look smaller and lines lead to a vanishing point on the horizon."
+      }
+    },
+    {
+      "id": "art.g5.u1.s2",
+      "title": {
+        "id": "Cahaya dan bayangan",
+        "en": "Light and shadow"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bayangan jatuh di sisi...",
+                  "en": "A shadow falls on the side..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berlawanan dengan sumber cahaya",
+                      "en": "Opposite the light source"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Searah sumber cahaya",
+                      "en": "Same as the light source"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Di atas cahaya",
+                      "en": "Above the light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak punya sisi",
+                      "en": "With no side"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gelap-terang pada bola membuatnya tampak...",
+                  "en": "Light and dark on a ball make it look..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bulat dan bervolume",
+                      "en": "Round and solid"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Flat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Transparan",
+                      "en": "Transparent"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Teknik menambah gelap-terang dengan goresan disebut...",
+                  "en": "Adding light and dark with strokes is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengarsiran",
+                      "en": "Shading"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pemotongan",
+                      "en": "Cutting"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelipatan",
+                      "en": "Folding"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penjahitan",
+                      "en": "Sewing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar bayangan hitam penuh tanpa detail disebut...",
+                  "en": "A solid black shape with no detail is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mozaik",
+                      "en": "Mosaic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sketsa",
+                      "en": "Sketch"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Matahari berada di sebelah kanan. Bayangan pohon jatuh ke...",
+                  "en": "The sun is on the right. The tree shadow falls to the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kiri",
+                      "en": "Left"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kanan",
+                      "en": "Right"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Atas",
+                      "en": "Top"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "Nowhere"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat siang tepat di atas kepala, bayangan menjadi...",
+                  "en": "At midday, with the sun right overhead, the shadow becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pendek",
+                      "en": "Short"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panjang sekali",
+                      "en": "Very long"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang selamanya",
+                      "en": "Gone forever"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bayangan paling panjang biasanya terjadi saat...",
+                  "en": "Shadows are usually longest at..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pagi dan sore",
+                      "en": "Morning and late afternoon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tepat siang",
+                      "en": "Exactly noon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tengah malam",
+                      "en": "Midnight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah",
+                      "en": "Never"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Bagian bola yang paling terang adalah bagian yang...",
+                  "en": "The brightest part of a ball is the part..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghadap cahaya",
+                      "en": "Facing the light"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghadap lantai",
+                      "en": "Facing the floor"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Paling jauh dari cahaya",
+                      "en": "Farthest from the light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tertutup bayangan",
+                      "en": "Covered by the shadow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pelukis ingin kesan dramatis malam hari. Perbedaan gelap-terang yang tepat...",
+                  "en": "A painter wants dramatic night. The right difference of light and dark is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sangat tajam",
+                      "en": "Very sharp"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hampir tidak ada",
+                      "en": "Hardly any"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama rata",
+                      "en": "All equal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa warna",
+                      "en": "Colourless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sumber cahaya dari bawah, misalnya senter di dagu, membuat bayangan wajah...",
+                  "en": "Light from below, like a torch under the chin, makes face shadows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tampak aneh dan seram",
+                      "en": "Look odd and spooky"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sama seperti biasa",
+                      "en": "The same as usual"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Vanish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi biru",
+                      "en": "Turn blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa gambar tanpa bayangan terlihat datar?",
+                  "en": "Why does a picture without shadows look flat?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak ada petunjuk volume",
+                      "en": "There are no clues of volume"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena kertasnya tipis",
+                      "en": "Because the paper is thin"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena pensilnya patah",
+                      "en": "Because the pencil broke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena terlalu berwarna",
+                      "en": "Because it is too colourful"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dalam gambar, benda ditaruh di meja dengan lampu di kiri. Arsiran paling gelap ada di sisi...",
+                  "en": "In a drawing an object sits on a table with a lamp on the left. The darkest shading is on the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kanan",
+                      "en": "Right"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kiri",
+                      "en": "Left"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Atas",
+                      "en": "Top"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "Nowhere"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dua sumber cahaya dari arah berbeda biasanya menghasilkan...",
+                  "en": "Two light sources from different directions usually give..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dua bayangan",
+                      "en": "Two shadows"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tanpa bayangan",
+                      "en": "No shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan di atas",
+                      "en": "A shadow above"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan berwarna",
+                      "en": "A coloured shadow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengarsir dengan goresan rapat menghasilkan warna...",
+                  "en": "Shading with close strokes makes the area..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih gelap",
+                      "en": "Darker"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih terang",
+                      "en": "Lighter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih hangat",
+                      "en": "Warmer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih besar",
+                      "en": "Larger"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bayangan dan benda selalu searah.",
+                  "en": "The shadow and the object always point the same way."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Siluet adalah bentuk gelap tanpa detail.",
+                  "en": "A silhouette is a dark shape without detail."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pengarsiran dapat membuat gambar tampak bervolume.",
+                  "en": "Shading can make a drawing look solid."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bayangan paling panjang terjadi tepat tengah hari.",
+                  "en": "Shadows are longest at exactly noon."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sisi yang menghadap cahaya lebih terang.",
+                  "en": "The side facing the light is brighter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tanpa bayangan, gambar benda tampak lebih bervolume.",
+                  "en": "Without shadows, a drawing of an object looks more solid."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Cahaya dari satu arah membuat sisi benda lain menjadi gelap. Bayangan jatuh berlawanan dengan arah cahaya. Gelap-terang membuat benda tampak bervolume.",
+        "en": "Light from one direction makes the other side of an object dark. Shadows fall opposite to the light. Light and dark make objects look solid."
+      }
+    },
+    {
+      "id": "art.g5.u1.s3",
+      "title": {
+        "id": "Proporsi",
+        "en": "Proportion"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Proporsi berarti...",
+                  "en": "Proportion means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perbandingan ukuran antar bagian",
+                      "en": "Comparing the size of parts"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna campuran",
+                      "en": "A mixture of colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis kertas",
+                      "en": "The type of paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama pelukis",
+                      "en": "The painter name"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dalam gambar orang, kepala dewasa kira-kira berapa kali masuk ke tinggi badan?",
+                  "en": "In drawing a person, about how many times does an adult head fit into the body height?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sekitar 6 sampai 8 kali",
+                      "en": "About 6 to 8 times"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekitar 2 kali",
+                      "en": "About 2 times"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sekitar 20 kali",
+                      "en": "About 20 times"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tepat 1 kali",
+                      "en": "Exactly once"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar orang dengan kepala sangat besar dan badan kecil sering disebut...",
+                  "en": "A drawing of a person with a huge head and small body is often called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karikatur",
+                      "en": "Caricature"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mozaik",
+                      "en": "Mosaic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Relief",
+                      "en": "Relief"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa karikatur sengaja mengubah proporsi?",
+                  "en": "Why does caricature change proportion on purpose?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Untuk menonjolkan ciri khas atau lucu",
+                      "en": "To stress a trait or be funny"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena pelukis tidak bisa menggambar",
+                      "en": "Because the artist cannot draw"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar gambar lebih berat",
+                      "en": "To make it heavier"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar kertas hemat",
+                      "en": "To save paper"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tangan yang direntangkan penuh kira-kira sama panjang dengan...",
+                  "en": "Fully stretched arms are about as wide as the person..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tinggi badan",
+                      "en": "Height"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panjang kaki saja",
+                      "en": "Length of the leg only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panjang jari",
+                      "en": "Length of a finger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebar kepala",
+                      "en": "Width of the head"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Skala 1:10 pada gambar rumah berarti...",
+                  "en": "A scale of 1:10 on a house drawing means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gambar 10 kali lebih kecil dari aslinya",
+                      "en": "The drawing is 10 times smaller than real"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gambar 10 kali lebih besar",
+                      "en": "The drawing is 10 times bigger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah ada 10",
+                      "en": "There are 10 houses"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah berumur 10 tahun",
+                      "en": "The house is 10 years old"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sebuah gambar kucing berukuran lebih besar daripada rumahnya, bukan karena dekat. Masalahnya ada pada...",
+                  "en": "A cat is drawn bigger than the house, not because it is near. The problem is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Proporsi",
+                      "en": "Proportion"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna",
+                      "en": "Colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tekstur",
+                      "en": "Texture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Irama",
+                      "en": "Rhythm"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Anak kecil umumnya memiliki kepala yang...",
+                  "en": "Young children generally have heads that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih besar dibanding badannya",
+                      "en": "Larger compared with their bodies"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih kecil dibanding badannya",
+                      "en": "Smaller than their bodies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "Absent"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama persis dengan orang dewasa",
+                      "en": "Exactly like an adult"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Untuk membuat proporsi wajah yang pas, garis bantu biasanya dimulai dari...",
+                  "en": "To get the face right, guide lines usually start with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garis tengah dan garis mata",
+                      "en": "A centre line and an eye line"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna bibir",
+                      "en": "Lip colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan hidung",
+                      "en": "Nose shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bingkai gambar",
+                      "en": "The picture frame"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mata biasanya berada kira-kira di... wajah.",
+                  "en": "The eyes are usually about at the... of the head."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tengah",
+                      "en": "Middle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dahi paling atas",
+                      "en": "Very top"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dagu",
+                      "en": "Chin"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Telinga bawah",
+                      "en": "Bottom of the ears"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seniman patung membesarkan tangan sebuah arca supaya terlihat kuat. Itu contoh...",
+                  "en": "A sculptor enlarges the hands of a statue to look strong. This is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Proporsi yang diubah dengan sengaja",
+                      "en": "Deliberately changed proportion"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kesalahan ukur",
+                      "en": "A measuring mistake"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perspektif",
+                      "en": "Perspective"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Peta dan denah rumah memakai skala agar...",
+                  "en": "Maps and floor plans use a scale so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ukuran tetap sebanding dengan aslinya",
+                      "en": "Sizes stay proportional to the real thing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warnanya cerah",
+                      "en": "The colours are bright"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harganya murah",
+                      "en": "They are cheap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertasnya tebal",
+                      "en": "The paper is thick"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dalam sebuah gambar, pohon tampak lebih kecil dari manusia di sebelahnya padahal di dunia nyata pohon lebih tinggi. Itu mungkin karena pohon...",
+                  "en": "In a picture a tree looks smaller than the nearby person although the real tree is taller. That may be because the tree is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Digambar lebih jauh",
+                      "en": "Drawn farther away"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lebih tua",
+                      "en": "Older"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih hijau",
+                      "en": "Greener"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbuat dari plastik",
+                      "en": "Made of plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengukur dengan pensil yang dipegang lurus ke depan membantu...",
+                  "en": "Measuring with a pencil held out helps to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membandingkan ukuran bagian-bagian",
+                      "en": "Compare the sizes of parts"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghapus bayangan",
+                      "en": "Erase the shadows"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengubah warna",
+                      "en": "Change colours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah cahaya",
+                      "en": "Add light"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Proporsi hanya penting dalam gambar orang.",
+                  "en": "Proportion only matters in drawings of people."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Karikatur boleh melebih-lebihkan ukuran bagian tertentu.",
+                  "en": "Caricature may exaggerate the size of some parts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Skala menunjukkan perbandingan ukuran gambar dengan aslinya.",
+                  "en": "Scale shows how drawing size compares with the real thing."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kepala anak kecil lebih kecil dibanding badannya daripada kepala orang dewasa.",
+                  "en": "A small child head is smaller relative to the body than an adult head."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis bantu membantu mendapatkan proporsi yang tepat.",
+                  "en": "Guide lines help to get the proportions right."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Proporsi tidak bisa diukur.",
+                  "en": "Proportion cannot be measured."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Proporsi adalah perbandingan ukuran antar bagian. Kepala orang dewasa kira-kira seperenam sampai seperdelapan tinggi badan. Proporsi bisa sengaja diubah untuk karikatur.",
+        "en": "Proportion compares the size of parts. An adult head is roughly one sixth to one eighth of body height. Proportion can be changed on purpose for caricature."
+      }
+    }
+  ]
+}

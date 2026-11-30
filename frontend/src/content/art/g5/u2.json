@@ -1,0 +1,1767 @@
+{
+  "id": "art.g5.u2",
+  "title": {
+    "id": "Seni dari berbagai budaya",
+    "en": "Art from many cultures"
+  },
+  "skills": [
+    {
+      "id": "art.g5.u2.s1",
+      "title": {
+        "id": "Seni rupa Nusantara",
+        "en": "Art of the Indonesian archipelago"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kota di Jawa Tengah yang terkenal dengan ukiran kayu...",
+                  "en": "The Central Java town famous for wood carving is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jepara",
+                      "en": "Jepara"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Medan",
+                      "en": "Medan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Manado",
+                      "en": "Manado"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ambon",
+                      "en": "Ambon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Suku Asmat di Papua terkenal dengan...",
+                  "en": "The Asmat people of Papua are famous for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ukiran kayu",
+                      "en": "Wood carving"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tenun ulos",
+                      "en": "Ulos weaving"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Songket",
+                      "en": "Songket"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batik tulis",
+                      "en": "Hand-drawn batik"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah adat Toraja yang atapnya melengkung seperti perahu disebut...",
+                  "en": "The Toraja house with a boat-shaped curved roof is called the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tongkonan",
+                      "en": "Tongkonan"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Joglo",
+                      "en": "Joglo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gadang",
+                      "en": "Gadang"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Honai",
+                      "en": "Honai"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kain ulos berasal dari suku...",
+                  "en": "Ulos cloth comes from the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batak",
+                      "en": "Batak"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dayak",
+                      "en": "Dayak"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bugis",
+                      "en": "Bugis"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Minang",
+                      "en": "Minang"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kain tenun ikat yang benangnya diikat dan dicelup sebelum ditenun banyak dibuat di...",
+                  "en": "Ikat cloth, whose threads are tied and dyed before weaving, is widely made in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nusa Tenggara",
+                      "en": "Nusa Tenggara"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kalimantan Utara saja",
+                      "en": "North Kalimantan only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jakarta saja",
+                      "en": "Jakarta only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bali saja",
+                      "en": "Bali only"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah gadang dengan atap bertanduk berasal dari...",
+                  "en": "The gadang house with a horn-shaped roof comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Minangkabau",
+                      "en": "Minangkabau"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Maluku",
+                      "en": "Maluku"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Seni anyaman biasanya memakai bahan alami seperti...",
+                  "en": "Plaiting art often uses natural materials like..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bambu dan pandan",
+                      "en": "Bamboo and pandan"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca dan logam",
+                      "en": "Glass and metal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik dan karet",
+                      "en": "Plastic and rubber"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Beton",
+                      "en": "Concrete"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Motif tenun daerah biasanya terinspirasi dari...",
+                  "en": "Regional weaving motifs are usually inspired by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Alam dan kepercayaan setempat",
+                      "en": "Nature and local beliefs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pesawat terbang",
+                      "en": "Aeroplanes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papan iklan",
+                      "en": "Billboards"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesin kendaraan",
+                      "en": "Car engines"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kain songket sering ditenun dengan benang...",
+                  "en": "Songket is often woven with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Emas atau perak",
+                      "en": "Gold or silver thread"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic thread"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kawat besi",
+                      "en": "Iron wire"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tali karet",
+                      "en": "Rubber string"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa ukiran suku Asmat sering menggambarkan leluhur?",
+                  "en": "Why do Asmat carvings often show ancestors?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena menghormati leluhur",
+                      "en": "Because they honour ancestors"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena kayunya mudah patah",
+                      "en": "Because the wood breaks easily"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena murah",
+                      "en": "Because it is cheap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena dilarang membuat hewan",
+                      "en": "Because animals are forbidden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa rumah adat tiap daerah berbeda bentuk?",
+                  "en": "Why do traditional houses differ by region?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyesuaikan iklim, bahan, dan budaya",
+                      "en": "They suit the climate, materials and culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua orang suka acak",
+                      "en": "Everyone likes randomness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada aturan",
+                      "en": "Because there are no rules"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena harga cat",
+                      "en": "Because of paint prices"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rumah panggung di daerah rawa dan hutan membantu...",
+                  "en": "Houses on stilts in swampy or forest areas help..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terhindar dari banjir dan binatang",
+                      "en": "Avoid floods and animals"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyimpan hujan",
+                      "en": "Store rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat lebih gelap",
+                      "en": "Make it darker"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghemat atap",
+                      "en": "Save the roof"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kita menemukan sehelai kain dengan motif geometris, bahan alami, dan pewarna tumbuhan. Paling mungkin berasal dari...",
+                  "en": "We find cloth with geometric motifs, natural fibres and plant dyes. It most likely comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tenun tradisional daerah",
+                      "en": "Traditional regional weaving"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pabrik sintetis modern",
+                      "en": "A modern synthetic factory"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hasil cetak digital",
+                      "en": "A digital print"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik daur ulang",
+                      "en": "Recycled plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pelestarian seni daerah membantu...",
+                  "en": "Preserving regional art helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Budaya tetap hidup",
+                      "en": "Keep the culture alive"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengubur budaya",
+                      "en": "Bury the culture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghapus sejarah",
+                      "en": "Erase the history"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menutup sekolah",
+                      "en": "Close schools"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ukiran Jepara hanya dibuat dari batu.",
+                  "en": "Jepara carving is made only from stone."
+                },
+                "answer": false
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tongkonan adalah rumah adat Toraja.",
+                  "en": "Tongkonan is a Toraja traditional house."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ulos adalah kain tenun khas suku Batak.",
+                  "en": "Ulos is a woven cloth typical of the Batak."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Motif seni daerah tidak pernah berhubungan dengan alam.",
+                  "en": "Regional art motifs never relate to nature."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rumah gadang berasal dari Minangkabau.",
+                  "en": "The gadang house comes from Minangkabau."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua kain tradisional Indonesia dibuat dengan cara yang sama.",
+                  "en": "All traditional Indonesian cloths are made the same way."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Indonesia kaya seni rupa daerah, seperti ukiran Jepara dan Asmat, tenun ikat Nusa Tenggara, serta rumah adat Toraja. Tiap karya memakai bahan dan motif dari lingkungannya.",
+        "en": "Indonesia is rich in regional arts such as Jepara and Asmat carving, Nusa Tenggara ikat weaving and Toraja houses. Each work uses materials and motifs from its surroundings."
+      }
+    },
+    {
+      "id": "art.g5.u2.s2",
+      "title": {
+        "id": "Seni dunia dan masa lalu",
+        "en": "World art and the past"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan di dinding gua dibuat oleh manusia pada zaman...",
+                  "en": "Paintings on cave walls were made by people in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Prasejarah",
+                      "en": "Prehistoric times"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Digital",
+                      "en": "The digital age"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Modern",
+                      "en": "Modern times"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kerajaan Eropa",
+                      "en": "European kingdoms"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar telapak tangan dan hewan di Leang-Leang, Sulawesi, termasuk...",
+                  "en": "The hand and animal pictures at Leang-Leang, Sulawesi, are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lukisan gua kuno",
+                      "en": "Ancient cave paintings"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Poster modern",
+                      "en": "Modern posters"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kartun",
+                      "en": "Cartoons"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Foto digital",
+                      "en": "Digital photos"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Seni melipat kertas dari Jepang disebut...",
+                  "en": "The Japanese art of folding paper is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Origami",
+                      "en": "Origami"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikebana",
+                      "en": "Ikebana"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Haiku",
+                      "en": "Haiku"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sumi-e",
+                      "en": "Sumi-e"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Seni tulisan indah, populer di dunia Islam, disebut...",
+                  "en": "The art of beautiful writing, popular in the Islamic world, is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kaligrafi",
+                      "en": "Calligraphy"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karikatur",
+                      "en": "Caricature"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolase",
+                      "en": "Collage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Fotografi",
+                      "en": "Photography"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar yang tersusun dari kepingan kecil keramik atau batu disebut...",
+                  "en": "A picture made of small pieces of ceramic or stone is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mozaik",
+                      "en": "Mosaic"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sketsa",
+                      "en": "Sketch"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Poster",
+                      "en": "Poster"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Piramida adalah bangunan kuno dari negara...",
+                  "en": "Pyramids are ancient structures from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mesir",
+                      "en": "Egypt"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jepang",
+                      "en": "Japan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Brasil",
+                      "en": "Brazil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kanada",
+                      "en": "Canada"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Candi Borobudur dibuat sebagai...",
+                  "en": "Borobudur temple was built as a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bangunan keagamaan Buddha",
+                      "en": "Buddhist religious monument"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pasar modern",
+                      "en": "Modern market"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pabrik",
+                      "en": "Factory"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Stadion",
+                      "en": "Stadium"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Relief pada dinding candi berfungsi untuk...",
+                  "en": "Reliefs on temple walls were used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menceritakan kisah",
+                      "en": "Tell stories"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyimpan air",
+                      "en": "Store water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan lampu",
+                      "en": "Light lamps"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual karcis",
+                      "en": "Sell tickets"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa seniman zaman dulu memakai tanah dan arang untuk mewarnai?",
+                  "en": "Why did ancient artists use earth and charcoal for colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bahan itu tersedia di alam",
+                      "en": "Those materials were available in nature"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cat pabrik sudah ada",
+                      "en": "Factory paint already existed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mereka tidak suka warna",
+                      "en": "They disliked colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena larangan",
+                      "en": "Because it was forbidden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Lukisan gua sering menggambarkan hewan buruan. Kemungkinan alasannya...",
+                  "en": "Cave paintings often show hunted animals. A likely reason is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berhubungan dengan kehidupan dan kepercayaan mereka",
+                      "en": "It linked to their life and beliefs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Untuk iklan",
+                      "en": "For advertising"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Untuk pelajaran komputer",
+                      "en": "For computer lessons"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya untuk warna",
+                      "en": "Only for colour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua karya sama-sama menggambar matahari. Satu dari Mesir kuno, satu dari Jawa kuno. Perbedaan gayanya terjadi karena...",
+                  "en": "Two works both show the sun, one from ancient Egypt, one from ancient Java. The style differs because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Budaya dan kepercayaan berbeda",
+                      "en": "Cultures and beliefs differed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Matahari berbeda",
+                      "en": "The suns are different"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salah gambar",
+                      "en": "One was a mistake"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Beda cat",
+                      "en": "Different paint brands"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seni kolase menggunakan...",
+                  "en": "The art of collage uses..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Potongan bahan yang ditempel",
+                      "en": "Pieces of material glued together"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya pensil",
+                      "en": "Only a pencil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya tanah liat",
+                      "en": "Only clay"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya cat air",
+                      "en": "Only watercolour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Sebuah lukisan gua ditemukan memakai warna merah dan hitam. Itu tidak mengejutkan karena...",
+                  "en": "A cave painting was found with red and black. That is unsurprising because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tanah merah dan arang mudah didapat",
+                      "en": "Red earth and charcoal were easy to find"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cat neon sudah ada",
+                      "en": "Neon paint existed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cat air tersedia di toko",
+                      "en": "Watercolour was sold in shops"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mereka hanya punya dua mata",
+                      "en": "They only had two eyes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Seni zaman dulu membantu kita memahami...",
+                  "en": "Art of the past helps us understand..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cara hidup manusia dulu",
+                      "en": "How people lived long ago"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Harga bensin",
+                      "en": "Petrol prices"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nilai ujian",
+                      "en": "Exam scores"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cuaca besok",
+                      "en": "Tomorrow weather"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Origami berasal dari Jepang.",
+                  "en": "Origami comes from Japan."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lukisan gua dibuat dengan cat plastik.",
+                  "en": "Cave paintings were made with plastic paint."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mozaik disusun dari kepingan kecil.",
+                  "en": "A mosaic is made from small pieces."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kaligrafi adalah seni menyanyi.",
+                  "en": "Calligraphy is the art of singing."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Relief candi sering menceritakan kisah.",
+                  "en": "Temple reliefs often tell stories."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Seni hanya ada setelah komputer ditemukan.",
+                  "en": "Art only exists since computers were invented."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Manusia membuat seni sejak zaman prasejarah, misalnya lukisan gua. Setiap budaya punya cara sendiri: kaligrafi, origami, mosaik, dan masih banyak lagi.",
+        "en": "People have made art since prehistoric times, such as cave paintings. Every culture has its own ways: calligraphy, origami, mosaic and many more."
+      }
+    },
+    {
+      "id": "art.g5.u2.s3",
+      "title": {
+        "id": "Aliran dan gaya",
+        "en": "Styles and movements"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gaya yang menggambar benda semirip aslinya disebut...",
+                  "en": "The style that draws things as close to real life as possible is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Realisme",
+                      "en": "Realism"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Abstrak",
+                      "en": "Abstract"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Surealisme",
+                      "en": "Surrealism"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kubisme",
+                      "en": "Cubism"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan yang memakai bentuk dan warna tanpa meniru benda nyata disebut...",
+                  "en": "A painting that uses shape and colour without copying real objects is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Abstrak",
+                      "en": "Abstract"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Realisme",
+                      "en": "Realism"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Potret",
+                      "en": "Portrait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pemandangan",
+                      "en": "Landscape"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan wajah seseorang disebut...",
+                  "en": "A painting of a person face is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Potret",
+                      "en": "Portrait"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pemandangan",
+                      "en": "Landscape"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Benda mati",
+                      "en": "Still life"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Poster",
+                      "en": "Poster"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan alam seperti gunung dan sawah disebut...",
+                  "en": "A painting of nature such as mountains and rice fields is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemandangan",
+                      "en": "Landscape"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Potret",
+                      "en": "Portrait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Abstrak",
+                      "en": "Abstract"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siluet",
+                      "en": "Silhouette"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lukisan buah dan vas di atas meja disebut...",
+                  "en": "A painting of fruit and a vase on a table is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Benda mati",
+                      "en": "Still life"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Potret",
+                      "en": "Portrait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pemandangan",
+                      "en": "Landscape"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karikatur",
+                      "en": "Caricature"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pelukis Indonesia abad ke-19 pembuat lukisan Penangkapan Pangeran Diponegoro adalah...",
+                  "en": "The 19th-century Indonesian painter of The Arrest of Prince Diponegoro is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Raden Saleh",
+                      "en": "Raden Saleh"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Leonardo da Vinci",
+                      "en": "Leonardo da Vinci"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Picasso",
+                      "en": "Picasso"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Vincent van Gogh",
+                      "en": "Vincent van Gogh"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pelukis Mona Lisa adalah...",
+                  "en": "The painter of the Mona Lisa is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Leonardo da Vinci",
+                      "en": "Leonardo da Vinci"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Raden Saleh",
+                      "en": "Raden Saleh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Affandi",
+                      "en": "Affandi"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Basuki Abdullah",
+                      "en": "Basuki Abdullah"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Affandi terkenal dengan lukisan yang dikerjakan...",
+                  "en": "Affandi is known for paintings made..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Langsung dengan tube cat dan jari",
+                      "en": "Straight from the paint tube and with his fingers"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dengan komputer",
+                      "en": "With a computer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dengan mesin cetak",
+                      "en": "With a printing machine"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dengan kamera",
+                      "en": "With a camera"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Seniman impresionis suka melukis di luar ruangan karena ingin menangkap...",
+                  "en": "Impressionist artists liked painting outdoors because they wanted to capture..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kesan cahaya yang berubah",
+                      "en": "Changing effects of light"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Harga cat",
+                      "en": "The price of paint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Suhu kelas",
+                      "en": "Room temperature"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama warna",
+                      "en": "Colour names"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Karya yang hanya berisi garis dan warna acak tanpa benda yang dikenali termasuk gaya...",
+                  "en": "A work with only lines and colours and no recognisable objects belongs to the style..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Abstrak",
+                      "en": "Abstract"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Realisme",
+                      "en": "Realism"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Potret",
+                      "en": "Portrait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pemandangan",
+                      "en": "Landscape"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua orang menggambar mangga yang sama. Satu mirip foto, satu hanya berupa bentuk bulat berwarna cerah. Perbedaannya adalah...",
+                  "en": "Two people draw the same mango. One looks like a photo, the other is a bright round shape. The difference is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gaya: realisme dan abstrak",
+                      "en": "Style: realism and abstract"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya warna kertas",
+                      "en": "Only the colour of the paper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya ukuran",
+                      "en": "Only the size"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya nama",
+                      "en": "Only the name"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa dua seniman bisa melukis objek yang sama tetapi hasilnya berbeda?",
+                  "en": "Why can two artists paint the same thing yet make different works?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena pandangan dan gaya tiap seniman berbeda",
+                      "en": "Because each has a different view and style"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena salah satu menyontek",
+                      "en": "Because one copied"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena objeknya berubah sendiri",
+                      "en": "Because the object changes by itself"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena bukan seniman",
+                      "en": "Because they are not artists"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Sebuah lukisan menampilkan gunung dengan detail dan warna alami. Paling tepat dikelompokkan sebagai...",
+                  "en": "A painting shows a mountain in detail with natural colours. It is best grouped as..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemandangan realis",
+                      "en": "A realistic landscape"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Potret abstrak",
+                      "en": "An abstract portrait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Benda mati",
+                      "en": "A still life"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Poster",
+                      "en": "A poster"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Suka atau tidak suka pada suatu gaya seni...",
+                  "en": "Liking or disliking an art style is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Boleh, asalkan dengan alasan",
+                      "en": "Allowed, as long as you give reasons"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dilarang",
+                      "en": "Forbidden"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Selalu salah",
+                      "en": "Always wrong"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mungkin",
+                      "en": "Impossible"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lukisan realis berusaha meniru benda seperti aslinya.",
+                  "en": "A realistic painting tries to copy things as they really look."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lukisan abstrak harus selalu menampilkan benda nyata.",
+                  "en": "An abstract painting must always show real objects."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lukisan wajah orang disebut potret.",
+                  "en": "A painting of a face is called a portrait."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Raden Saleh adalah pelukis Indonesia.",
+                  "en": "Raden Saleh was an Indonesian painter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hanya ada satu gaya seni yang benar.",
+                  "en": "There is only one correct art style."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Impresionisme berfokus pada kesan cahaya dan suasana.",
+                  "en": "Impressionism focuses on the effect of light and mood."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Seniman punya gaya berbeda. Realisme menggambar seperti terlihat, abstrak memakai bentuk dan warna tanpa meniru benda, dan impresionisme menangkap kesan cahaya.",
+        "en": "Artists have different styles. Realism draws things as seen, abstract uses shape and colour without copying objects, and impressionism captures the effect of light."
+      }
+    }
+  ]
+}
