@@ -1762,6 +1762,26 @@
         "id": "Ikon dan rambu memakai gambar sederhana supaya dipahami semua orang, termasuk yang belum bisa membaca. Warna dan bentuk rambu punya arti.",
         "en": "Icons and signs use simple pictures so everyone can understand them, even those who cannot read yet. The colour and shape of a sign have meaning."
       }
+    },
+    {
+      "id": "art.g4.u2.s4",
+      "title": {
+        "id": "Lanjutkan pola",
+        "en": "Continue the pattern"
+      },
+      "generators": [
+        {
+          "type": "art.pattern",
+          "formats": ["mcq"],
+          "params": {
+            "maxPeriod": 3
+          }
+        }
+      ],
+      "explain": {
+        "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
+        "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      }
     }
   ]
 }

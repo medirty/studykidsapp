@@ -130,6 +130,13 @@
   "session.backToMap": "Kembali ke peta",
   "session.again": "Main lagi",
   "session.xp": "+{n} XP",
+  "game.batik": "Pola Batik",
+  "game.round": "Pola {n}/{total}",
+  "game.batikPrompt": "Lanjutkan pola batiknya!",
+  "game.pattern": "Pola",
+  "game.empty": "Kotak kosong",
+  "game.shapes": "Pilihan bentuk",
+  "game.almostShape": "Hampir! Bentuk yang benar ditandai.",
   "game.balloon": "Balon Angka",
   "game.play": "Main {name}",
   "game.balloons": "Balon jawaban",
@@ -147,5 +154,5 @@
   "game.loading": "Menyiapkan game…",
   "game.locked": "Game ini belum bisa dibuka.",
   "game.done": "Seru sekali, {name}!",
-  "game.rightCount": "{n} balon benar"
+  "game.rightCount": "{n} jawaban benar"
 }

@@ -29,6 +29,8 @@
   let { params = {} }: { params?: { subject?: string } } = $props();
 
   const subject = $derived(params.subject as SubjectId);
+  const game = $derived(gameFor(subject));
+  const gameName = $derived(game ? t(`game.${game.id}` as MessageKey) : '');
   const me = $derived(profile.active);
   type View = 'loading' | 'subjectLocked' | 'soon' | 'ready';
   let view = $state<View>('loading');
@@ -85,10 +87,11 @@
       <li><span aria-hidden="true">▶</span> {t('map.open')}</li>
       <li><Icon name="lock" size={16} /> {t('ui.locked')}</li>
     </ul>
-    {#if gameFor(subject)}
+    {#if game}
       <p>
-        <a class="game" href={`#/game/${gameFor(subject)!.id}`}>
-          🎈 {t('game.play', { name: t('game.balloon') })}
+        <a class="game" href={`#/game/${game.id}`}>
+          {game.icon}
+          {t('game.play', { name: gameName })}
         </a>
       </p>
     {/if}

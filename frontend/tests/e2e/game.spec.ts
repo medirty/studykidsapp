@@ -36,3 +36,34 @@ test('Balon Angka: peta → main → jeda → selesai → hasil', async ({ page 
   await expect(page.getByText(/\+\d+ XP/)).toBeVisible();
   expect(await overflow()).toBe(false);
 });
+
+// FR-6: Pola Batik — peta Art → main → jeda → selesai → hasil; 360 px, axe bersih.
+test('Pola Batik: peta → main → jeda → selesai → hasil', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto('/#/start');
+  await page.getByText('Kelas 1', { exact: true }).click();
+  await page.getByLabel('Nama panggilan').fill('Dina');
+  await page.getByRole('button', { name: 'Mulai belajar' }).click();
+  await page.getByRole('button', { name: /Art/ }).click();
+  await page.getByRole('link', { name: /Main Pola Batik/ }).click();
+
+  await expect(page.getByRole('heading', { name: 'Lanjutkan pola batiknya!' })).toBeVisible();
+  const overflow = () =>
+    page.evaluate(
+      () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
+    );
+  expect(await overflow()).toBe(false);
+  const { violations } = await new AxeBuilder({ page }).analyze();
+  expect(violations.filter((v) => v.impact === 'serious' || v.impact === 'critical')).toEqual([]);
+
+  await page
+    .getByRole('button', { name: /Lingkaran|Belah ketupat|Segitiga|Persegi|Bintang|Hati/ })
+    .first()
+    .click();
+  await page.getByRole('button', { name: /Jeda/ }).click();
+  await page.getByRole('button', { name: 'Selesai sekarang' }).click();
+  await expect(page.getByRole('heading', { name: 'Seru sekali, Dina!' })).toBeVisible();
+  await expect(page.getByText(/\+\d+ XP/)).toBeVisible();
+  expect(await overflow()).toBe(false);
+});

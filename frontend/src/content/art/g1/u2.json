@@ -1759,6 +1759,26 @@
         "id": "Batik adalah kain dengan gambar dari lilin dan pewarna. Wayang adalah boneka bayangan dari kulit yang dimainkan dalang.",
         "en": "Batik is cloth with drawings made from wax and dye. Wayang is a shadow puppet made of leather, played by a puppeteer."
       }
+    },
+    {
+      "id": "art.g1.u2.s4",
+      "title": {
+        "id": "Lanjutkan pola",
+        "en": "Continue the pattern"
+      },
+      "generators": [
+        {
+          "type": "art.pattern",
+          "formats": ["mcq"],
+          "params": {
+            "maxPeriod": 2
+          }
+        }
+      ],
+      "explain": {
+        "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
+        "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      }
     }
   ]
 }

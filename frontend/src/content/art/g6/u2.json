@@ -1762,6 +1762,26 @@
         "id": "Mengapresiasi karya dilakukan dengan mendeskripsikan apa yang terlihat, menganalisis cara pembuatannya, menafsirkan maknanya, lalu menilai dengan alasan. Kritik yang baik santun dan membangun.",
         "en": "To appreciate a work, describe what you see, analyse how it was made, interpret its meaning and then judge with reasons. Good feedback is polite and constructive."
       }
+    },
+    {
+      "id": "art.g6.u2.s4",
+      "title": {
+        "id": "Lanjutkan pola",
+        "en": "Continue the pattern"
+      },
+      "generators": [
+        {
+          "type": "art.pattern",
+          "formats": ["mcq"],
+          "params": {
+            "maxPeriod": 4
+          }
+        }
+      ],
+      "explain": {
+        "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
+        "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      }
     }
   ]
 }
