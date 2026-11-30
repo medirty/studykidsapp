@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.16 · **Tanggal:** 28 Nov 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.17 · **Tanggal:** 30 Nov 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -193,7 +193,8 @@ Konten disimpan sebagai **JSON** di `src/content/{subject}/g{grade}/u{unit}.json
       "generators": [
         { "type": "arith.add", "params": { "digits": 3, "regroup": true }, "formats": ["mcq", "input", "dragdrop"] }
       ],
-      "explain": { "id": "Jumlahkan dari satuan dulu...", "en": "Add the ones first..." }
+      "explain": { "id": "Jumlahkan dari satuan dulu...", "en": "Add the ones first..." },
+      "explore": { "tool": "counters", "steps": [{ "id": "Taruh benda...", "en": "Put the objects..." }] }
     }
   ]
 }
@@ -234,11 +235,19 @@ Format: setiap FR punya **Acceptance Criteria (AC)**. Fitur dianggap selesai han
 
 - Tampilan peta/jalur per mapel per kelas: unit sebagai "pulau", skill sebagai titik. Status: terkunci / tersedia / bintang 1–3.
 - Unit terkunci pada demo menampilkan gembok + CTA "Buka semua materi".
+- Mengetuk skill yang terbuka membuka **Explore** skill itu (CR-011, FR-5); Challenge dimulai dari tombol "⭐ Tantang aku!".
 - AC: peta tampil < 1 detik setelah navigasi (data lokal); bisa di-scroll lancar 60fps di HP target.
 
 ### FR-5 Sesi belajar & engine soal (inti produk)
 
-**Alur sesi:** pilih skill → 8–10 soal → feedback tiap soal → ringkasan (bintang, XP, skill yang naik/turun).
+**Alur sesi:** pilih skill → **Explore** (opsional) → **Challenge** = 8–10 soal → feedback tiap soal → ringkasan (bintang, XP, skill yang naik/turun).
+
+**Explore (CR-011):** mode coba-dulu sebelum Challenge. Anak bebas mencoba **tanpa benar/salah dan tanpa skor**, sambil konsep dijelaskan (teks pendek ID/EN + 🔊, Kiko bereaksi). Dua bentuk:
+- **Alat manipulatif (Math, generator `arith.*`):** benda + kotak sepuluh (tambah/kurang) dan kisi susun (kali/bagi). Berbasis ketuk (bukan seret), label per kotak, target ≥ 48 px, hormati `prefers-reduced-motion`. Benda boleh apel (larangan §9.4 hanya untuk logo & ikon mapel).
+- **Coba-coba generik (bank GP & Art, skill tanpa alat):** anak menjawab soal bank, langsung dapat umpan balik + `explain`, boleh ganti soal sesukanya, tanpa tombol Periksa/skor.
+- Explore **tidak** mengubah bintang, XP, mastery, streak, `skillHistory`, dan tidak diantrekan ke sinkron. Boleh dilewati (tombol "⭐ Tantang aku!" selalu terlihat). Dari Challenge anak bisa kembali ke Explore.
+- Konten: blok `explore` opsional per skill (§6.4). Fase 3 hanya skill demo (unit 1–2); sisanya Fase 5. Setiap alat = chunk lazy terpisah (JS awal tidak naik, §8.1).
+- AC: Explore tidak menulis ke Dexie progres; E2E 360 px: peta → Explore → Challenge; axe bersih.
 
 **Format soal (minimal):**
 
@@ -464,7 +473,7 @@ Token disimpan di `src/styles/tokens.css` sebagai CSS variables. **TIDAK BOLEH**
 2. Pilih kelas / pilih profil anak
 3. Beranda anak (mapel, streak, lanjutkan belajar)
 4. Peta belajar mapel
-5. Layar soal (tiap format soal)
+5. Layar soal (tiap format soal) + **layar Explore** (CR-011: alat manipulatif Math & mode coba-coba generik)
 6. Feedback benar / salah
 7. Ringkasan sesi
 8. Mini game (1 contoh)
@@ -688,7 +697,7 @@ Detail request/response tiap endpoint HARUS ditulis di `backend/API.md` sebelum 
 | **0** | Setup | Beli domain `studykids.id`; clone repo `medirty/studykidsapp` & pindahkan PRD/CLAUDE.md/`claude-setup` ke dalamnya; setup Git & GitHub (§17.5); struktur folder; setup dev lokal XAMPP (§17.1); tooling (lint, format, test); CI dasar; `CLAUDE.md`, `PROGRESS.md`; **konfigurasi routing model `.claude/` (§16.2)**; install skills/plugin/MCP (§16.4) | `npm run check` & `composer test` hijau di CI; `npm run dev` menjalankan frontend + API + koneksi DB lokal; hello-world tampil di GitHub Pages; `/next` berjalan dan mendelegasikan task bertanda `[opus]` ke subagent architect |
 | **1** | Mockup & Brand | Logo final, design tokens, mockup HTML statis semua layar §9.3 (mobile & desktop) di `docs/mockups/` | Bimo menyetujui mockup & logo secara tertulis |
 | **2** | Fondasi Frontend | Komponen UI, i18n, routing, Dexie, PWA, speech wrapper, mode lokal | Unit test komponen; Lighthouse ≥ 90; i18n test lolos; install PWA berfungsi |
-| **3** | Engine Soal + Demo | **Awal fase: penyegaran visual CR-008** (mockup baru disetujui Bimo, token teks/tint per mapel, `data-grade-band`, ubin mapel + ilustrasi, Kiko di Beranda). Seeded RNG, session engine, adaptif, anti-repeat, mastery, semua format soal, konten **3 mapel demo** kelas 1–6, 2 mini game (dengan "dunia"), peta belajar berupa jalur, laporan ringkas | Generator test (≥ 50 unik, 100% jawaban valid); E2E: anak menyelesaikan sesi offline; **demo dirilis ke GitHub Pages** untuk diuji Bimo & 3–5 anak |
+| **3** | Engine Soal + Demo | **Awal fase: penyegaran visual CR-008** (mockup baru disetujui Bimo, token teks/tint per mapel, `data-grade-band`, ubin mapel + ilustrasi, Kiko di Beranda). Seeded RNG, session engine, adaptif, anti-repeat, mastery, semua format soal, konten **3 mapel demo** kelas 1–6, 2 mini game (dengan "dunia"), peta belajar berupa jalur, **mode Explore (CR-011: alat Math + coba-coba generik untuk skill demo)**, laporan ringkas | Generator test (≥ 50 unik, 100% jawaban valid); E2E: anak menyelesaikan sesi offline (juga alur peta → Explore → Challenge); **demo dirilis ke GitHub Pages** untuk diuji Bimo & 3–5 anak |
 | **4** | Backend & Akun | **Beli hosting (keputusan K8 final)**; DB + migrasi, auth ortu, profil anak, Parent Gate, sinkron, laporan ortu, kode aktivasi (+ durasi), **skema `subscriptions`/`entitlements.expires_at` & `EntitlementService` yang mengecek masa aktif**, kritik & saran | PHPUnit & E2E lolos; uji keamanan dasar (§15.3) lolos; deploy staging di hosting berhasil |
 | **5** | Konten Full + Admin + Marketing | 5 mapel sisanya, semua mini game, gamifikasi lengkap, admin panel, marketing tools, auto-posting IG/FB (+ TikTok; CR-009) | Konten minimum §6.5 terpenuhi (laporan otomatis); admin dashboard angka cocok dengan data uji; auto-posting: item `required` tidak terkirim tanpa persetujuan, tanpa dobel posting, token tidak bocor, `security-review` bersih |
 | **6** | Pembayaran | `PAYMENT_SETUP.md`, integrasi gateway (sandbox → production), **logika early bird 100 slot**, **langganan bulanan/tahunan (perpanjangan manual, harga terkunci, masa tenggang, batal)**, cron pengingat email, voucher, referral, email kuitansi | Semua skenario FR-11 lolos di sandbox; **test konkurensi: 20 order bersamaan saat sisa 3 slot → tepat 3 dapat harga early bird**; perpanjangan memakai harga terkunci & tidak memakai slot; langganan terputus > masa tenggang → harga normal; 1 transaksi nyata nominal kecil berhasil end-to-end |
@@ -1140,3 +1149,4 @@ Masih terbuka:
 | 1.14 | 26 Nov 2026 | CR-008: arah visual "ceria penuh warna" untuk anak SD. §9.1 poin 6, §9.2 (token turunan: tint & teks per mapel; token lama tidak berubah), §14 baris Fase 3 (task awal penyegaran visual). Larangan visual §9.4 berlaku juga untuk ikon mapel. |
 | 1.15 | 27 Nov 2026 | CR-009: auto-posting media sosial (Instagram, Facebook, lalu TikTok) lewat adapter per platform. §5.2 (Out of Scope disempitkan), FR-14 poin 5 diubah + poin 6 baru (aturan persetujuan `auto`/`required`, kuota hanya di caption, pembatalan otomatis). Skema (`social_posts`, `social_accounts`), §11–§13, §8.3, §17.2 dirinci di task pertama Fase 5. |
 | 1.16 | 28 Nov 2026 | CR-010: latar titik-titik krem jadi latar global semua layar (termasuk soal/feedback). §9.2: Background `#FFF8F2` → `#FFFDF7`, token baru `--color-bg-dot` `#E8DEC8`, paragraf latar bertitik. Tidak ada FR/DB/API yang berubah. |
+| 1.17 | 30 Nov 2026 | CR-011: mode **Explore** (coba dulu sambil dijelaskan) sebelum Challenge. FR-4, FR-5 (alur + aturan Explore tidak memengaruhi progres), §6.4 (blok `explore`), §9.3, §14 (Fase 3). Alat manipulatif Math + coba-coba generik GP/Art; skill demo saja. Tidak ada tabel DB/API yang berubah. |

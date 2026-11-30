@@ -207,3 +207,33 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Rekomendasi:** **terima, jadwalkan di Fase 3, digabung dengan T3.8** (token sudah dijadwalkan di sana; ± 2 task `[sonnet]`, risiko rendah). Ditunda ke Fase 4+ berarti layar soal T3.12–T3.13 dibangun solid lalu diulang. Mockup tampilan berubah, jadi persetujuan visual Bimo tetap wajib sebelum kode.
 - **Keputusan Bimo:** diterima, dijadwalkan di Fase 3 (28 Nov 2026, "setuju semua rekomendasi"). Jawaban: (1) dasar `#fffdf7`; (2) titik sama di semua kelas; (3) titik juga di layar soal, panel jawaban solid; (4) semua mockup v1 diseragamkan.
 - **Status:** diterapkan di dokumen: PRD v1.16 (§9.2, riwayat) dan `PROGRESS.md` (T3.8 diperluas + T3.8b). Kode menyusul di Fase 3. Persetujuan visual Bimo atas mockup yang diseragamkan tetap wajib sebelum kode app diubah.
+
+## CR-011 — Mode Explore (coba dulu sambil dijelaskan) sebelum Challenge
+- **Tanggal / Pengaju:** 30 Nov 2026 / Bimo
+- **Deskripsi:** Tambah mode **Explore** sebelum sesi soal (**Challenge**). Alur: peta → skill → Explore → tombol "⭐ Tantang aku!" → sesi 8 soal yang sudah ada (FR-5). Explore = anak bebas mencoba **tanpa benar/salah, tanpa skor**, sambil konsep **dijelaskan** (teks pendek + 🔊 + Kiko bereaksi). Pendekatan **B+A**:
+  - **B (Math, generator `arith.*`):** alat manipulatif yang dipakai ulang: (1) benda + kotak sepuluh untuk tambah/kurang, (2) kisi susun (array) untuk kali/bagi. Angka berubah langsung saat anak menaruh/mengambil benda.
+  - **A (bank GP & Art, juga skill lain tanpa alat):** mode coba-coba generik: anak menjawab soal bank, langsung dapat umpan balik + penjelasan (`explain`), boleh ganti soal sesukanya, tanpa tombol Periksa/skor.
+  - Explore **tidak** mengubah bintang, XP, mastery, streak, maupun `skillHistory`. Dapat dilewati (anak boleh langsung Tantang). Referensi UX: versi lama `medirty.github.io/StudyKids/#/k/1/math/count20/explore` (repo `medirty/StudyKids`).
+- **Alasan:** Sesi sekarang terasa "harus belajar" (ujian terus). Anak butuh ruang mencoba tanpa takut salah, lalu Challenge, supaya lebih seru dan konsep dipahami sebelum dinilai (masukan Bimo setelah melihat versi lama).
+- **Prioritas:** penting (memengaruhi rasa produk di uji anak E3)
+- **Analisis dampak:** *(draf sesi Sonnet; belum ditinjau Opus, PRD §18 langkah 2)*
+  - **PRD:** FR-5 (tambah alur Explore → Challenge, aturan "tidak memengaruhi mastery/XP"), FR-4 (ketuk skill → Explore), §6.4 (format konten: blok `explore` per skill), §9.3 (layar baru), §14 (Fase 3 + Exit Criteria E2/E3), riwayat versi (v1.17). FR-6/FR-7 tidak berubah.
+  - **File/area:** route baru lazy `#/explore/:skillId`; komponen alat (`Counters`, `Array`) + `ExploreGeneric` sebagai chunk lazy; `routes/Map.svelte` (tautan), `routes/Session.svelte` (CTA balik ke Explore); `engine/content-check.ts` + skema JSON (blok `explore`); i18n ID/EN; judul tab. **Tabel DB / API: tidak ada** (tidak ada data progres baru).
+  - **Konten:** setiap skill butuh blok `explore` (id alat atau mode generik + 2–4 langkah penjelasan ID/EN). Cakupan usulan: hanya skill **demo** (unit 1–2 × 3 mapel × kelas 1–6, ±108 skill = 36 unit) sekarang; sisanya di Fase 5. Aturan ≤ 15 KB gzip/unit tetap berlaku.
+  - **Jumlah task (perkiraan 8–9):** `[opus]` ADR kontrak Explore + skema konten (1); `[sonnet]` mockup Explore + persetujuan Bimo (1), route + alur peta/Challenge + i18n (1), alat benda/kotak sepuluh (1), alat kisi susun (1), mode generik (1), konten penjelasan Math demo (1), konten GP + Art demo (1), E2E 360 px + cek akhir (1).
+  - **Risiko:**
+    1. Tambahan konten besar dan perlu dibaca guru/Bimo untuk kewajaran penjelasan.
+    2. Bundle: tiap alat harus lazy ≤ ~10 KB gzip; JS awal tidak boleh naik (budget §8.1).
+    3. Aksesibilitas: alat berbasis ketuk (bukan seret), label per kotak, target ≥ 48 px, reduced-motion.
+    4. Anak terjebak di Explore dan tidak pernah Challenge → CTA "Tantang aku!" jelas, tanpa memaksa.
+    5. Mockup baru → persetujuan visual Bimo wajib sebelum kode. Benda manipulatif: larangan §9.4 (apel dll.) mengacu logo/ikon mapel; versi lama memakai apel, perlu keputusan.
+    6. Mengganggu jadwal: menggeser T3.24–T3.25 (±8 task); Exit Criteria E3 (uji anak) sebaiknya setelah Explore ada.
+  - **Fase aktif (3):** mengganggu ringan (menambah ±8 task); tidak membuka fase yang sudah disetujui.
+- **Pertanyaan untuk Bimo:**
+  1. **Benda alat Math:** apel seperti versi lama (rekomendasi: boleh, larangan §9.4 hanya untuk logo/ikon mapel) atau benda lain (bintang, balon)?
+  2. **XP Explore:** tidak ada sama sekali (rekomendasi, sesuai CR) atau XP kecil hanya untuk motivasi?
+  3. **Urutan:** Explore boleh dilewati (rekomendasi) atau wajib sekali per skill?
+  4. **Cakupan Fase 3:** hanya skill demo unit 1–2 (rekomendasi) atau semua skill yang sudah ada?
+- **Rekomendasi:** **terima, jadwalkan di Fase 3** setelah T3.23 dan sebelum T3.24, supaya uji anak E3 menilai pengalaman lengkap. Ditunda ke Fase 5 berarti demo diuji dengan rasa "ujian". Mockup dulu, kode menunggu persetujuan visual Bimo.
+- **Keputusan Bimo:** diterima, dijadwalkan di Fase 3 setelah T3.23 (30 Nov 2026, "setuju semua rekomendasi"). Jawaban: (1) benda apel; (2) tanpa XP; (3) Explore boleh dilewati; (4) hanya skill demo unit 1–2.
+- **Status:** diterapkan di dokumen: PRD v1.17 (FR-4, FR-5, §6.4, §9.3, §14, riwayat) dan `PROGRESS.md` (T3.23b–T3.23j). Kode menyusul di Fase 3 setelah T3.23. Mockup Explore wajib disetujui Bimo sebelum kode.
