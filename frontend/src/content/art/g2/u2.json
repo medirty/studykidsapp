@@ -1,0 +1,1764 @@
+{
+  "id": "art.g2.u2",
+  "title": {
+    "id": "Pola dan kerajinan",
+    "en": "Patterns and crafts"
+  },
+  "skills": [
+    {
+      "id": "art.g2.u2.s1",
+      "title": {
+        "id": "Pola ABAB dan AABB",
+        "en": "ABAB and AABB patterns"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: merah, hijau, merah, hijau, ... berikutnya?",
+                  "en": "Pattern: red, green, red, green, ... next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: ○ ○ □ □ ○ ○ □ □ ○ ... berikutnya?",
+                  "en": "Pattern: ○ ○ □ □ ○ ○ □ □ ○ ... next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "○",
+                      "en": "○"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "□",
+                      "en": "□"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "△",
+                      "en": "△"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "☆",
+                      "en": "☆"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola ABAB yang benar adalah...",
+                  "en": "A correct ABAB pattern is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bulat, kotak, bulat, kotak",
+                      "en": "Round, square, round, square"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bulat, bulat, kotak, kotak",
+                      "en": "Round, round, square, square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulat, kotak, kotak, bulat",
+                      "en": "Round, square, square, round"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulat, bulat, bulat",
+                      "en": "Round, round, round"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola AABB yang benar adalah...",
+                  "en": "A correct AABB pattern is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah, merah, biru, biru",
+                      "en": "Red, red, blue, blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah, biru, merah, biru",
+                      "en": "Red, blue, red, blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah, biru, biru, merah",
+                      "en": "Red, blue, blue, red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah, merah, merah",
+                      "en": "Red, red, red"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: bunga, bunga, daun, daun, bunga, bunga, ... berikutnya?",
+                  "en": "Pattern: flower, flower, leaf, leaf, flower, flower, ... next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Daun",
+                      "en": "Leaf"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bunga",
+                      "en": "Flower"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Cloud"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stone"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bagian yang berulang pada pola disebut...",
+                  "en": "The part that repeats in a pattern is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Satuan pola",
+                      "en": "Pattern unit"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Garis tepi",
+                      "en": "Border line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bayangan",
+                      "en": "Shadow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Latar",
+                      "en": "Background"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: kuning, biru, kuning, biru, kuning, biru. Satuan polanya adalah...",
+                  "en": "Pattern: yellow, blue, yellow, blue, yellow, blue. The unit is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning, biru",
+                      "en": "Yellow, blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru saja",
+                      "en": "Blue only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning saja",
+                      "en": "Yellow only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning, kuning, biru",
+                      "en": "Yellow, yellow, blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: △ □ □ △ □ □ △ ... berikutnya?",
+                  "en": "Pattern: △ □ □ △ □ □ △ ... next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "□",
+                      "en": "□"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "△",
+                      "en": "△"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "○",
+                      "en": "○"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "☆",
+                      "en": "☆"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola ABC: merah, kuning, biru, merah, kuning, ... berikutnya?",
+                  "en": "ABC pattern: red, yellow, blue, red, yellow, ... next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kain bergaris merah, putih, merah, putih menggunakan pola...",
+                  "en": "Cloth with red, white, red, white stripes uses pattern..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "ABAB",
+                      "en": "ABAB"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "AABB",
+                      "en": "AABB"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "ABC",
+                      "en": "ABC"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa pola",
+                      "en": "No pattern"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina menyusun manik: biru, biru, kuning, kuning, biru, biru. Manik ketujuh adalah...",
+                  "en": "Rina strings beads: blue, blue, yellow, yellow, blue, blue. The seventh bead is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito menyusun ubin: ○ □ ○ □ ○ □. Ubin kedelapan adalah...",
+                  "en": "Dito lays tiles: ○ □ ○ □ ○ □. The eighth tile is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "□",
+                      "en": "□"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "○",
+                      "en": "○"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "△",
+                      "en": "△"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "☆",
+                      "en": "☆"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mana yang BUKAN pola berulang?",
+                  "en": "Which is NOT a repeating pattern?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah, biru, hijau, ungu, kuning, hitam",
+                      "en": "Red, blue, green, purple, yellow, black"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah, biru, merah, biru",
+                      "en": "Red, blue, red, blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "A, A, B, B, A, A",
+                      "en": "A, A, B, B, A, A"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "△ □ △ □",
+                      "en": "△ □ △ □"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pola dipakai untuk menghias, misalnya pada...",
+                  "en": "Patterns are used to decorate, for example on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kain dan keramik",
+                      "en": "Cloth and ceramics"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya angka",
+                      "en": "Numbers only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya kursi",
+                      "en": "Only chairs"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "A, B, A, B adalah pola ABAB.",
+                  "en": "A, B, A, B is an ABAB pattern."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "A, A, B, B adalah pola ABAB.",
+                  "en": "A, A, B, B is an ABAB pattern."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola dapat diteruskan bila satuan polanya terlihat.",
+                  "en": "A pattern can be continued when its unit is clear."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola AABB berulang tiap empat gambar.",
+                  "en": "An AABB pattern repeats every four pictures."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setiap deretan gambar acak adalah pola.",
+                  "en": "Every row of random pictures is a pattern."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola sering dipakai untuk menghias kain.",
+                  "en": "Patterns are often used to decorate cloth."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Pola ABAB: A, B, A, B. Pola AABB: A, A, B, B. Lihat bagian yang berulang untuk meneruskannya.",
+        "en": "ABAB pattern: A, B, A, B. AABB pattern: A, A, B, B. Look at the part that repeats to continue it."
+      }
+    },
+    {
+      "id": "art.g2.u2.s2",
+      "title": {
+        "id": "Batik",
+        "en": "Batik"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan yang dipakai untuk menahan warna pada batik adalah...",
+                  "en": "The material used to resist dye on batik is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Malam (lilin)",
+                      "en": "Wax"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Minyak goreng",
+                      "en": "Cooking oil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lem kertas",
+                      "en": "Paper glue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tepung",
+                      "en": "Flour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kain yang sudah digambar malam kemudian...",
+                  "en": "After wax is drawn, the cloth is then..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dicelup ke pewarna",
+                      "en": "Dipped in dye"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibakar",
+                      "en": "Burned"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dipotong kecil",
+                      "en": "Cut into small bits"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibekukan",
+                      "en": "Frozen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat untuk menulis malam di batik tulis adalah...",
+                  "en": "The tool for drawing wax on batik tulis is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Canting",
+                      "en": "Canting"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuas besar",
+                      "en": "Big brush"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penghapus",
+                      "en": "Eraser"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penggaris",
+                      "en": "Ruler"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik cap dibuat dengan...",
+                  "en": "Batik cap is made with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Stempel (cap)",
+                      "en": "A stamp"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Canting saja",
+                      "en": "A canting only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamera",
+                      "en": "A camera"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pensil",
+                      "en": "A pencil"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mega mendung adalah pola batik yang bergambar...",
+                  "en": "Mega mendung is a batik pattern showing..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikan",
+                      "en": "Fish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ayam",
+                      "en": "Chickens"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mobil",
+                      "en": "Cars"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mega mendung terkenal berasal dari kota...",
+                  "en": "Mega mendung is famous from the city of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cirebon",
+                      "en": "Cirebon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Medan",
+                      "en": "Medan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makassar",
+                      "en": "Makassar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ambon",
+                      "en": "Ambon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Batik Nasional jatuh pada tanggal...",
+                  "en": "National Batik Day falls on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2 Oktober",
+                      "en": "2 October"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1 Mei",
+                      "en": "1 May"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "28 Oktober",
+                      "en": "28 October"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik tulis dikerjakan dengan...",
+                  "en": "Batik tulis is done by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tangan",
+                      "en": "Hand"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Printer",
+                      "en": "A printer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesin pabrik saja",
+                      "en": "A factory machine only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamera",
+                      "en": "A camera"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola batik yang berupa garis miring bergelombang dan memanjang dinamakan...",
+                  "en": "The batik pattern of long slanted wavy lines is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Parang",
+                      "en": "Parang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kawung",
+                      "en": "Kawung"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mega mendung",
+                      "en": "Mega mendung"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Truntum",
+                      "en": "Truntum"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola batik Kawung terdiri dari bentuk...",
+                  "en": "The Kawung batik pattern is made of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran yang tersusun rapi",
+                      "en": "Neatly arranged circles"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Segitiga raksasa",
+                      "en": "Giant triangles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Garis lurus saja",
+                      "en": "Straight lines only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi panjang besar",
+                      "en": "Large rectangles"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Batik diakui UNESCO sebagai warisan budaya dunia dari...",
+                  "en": "UNESCO recognised batik as world heritage of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Indonesia",
+                      "en": "Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Brasil",
+                      "en": "Brazil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kanada",
+                      "en": "Canada"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Swedia",
+                      "en": "Sweden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina melihat batik dengan motif berulang yang rapi. Ini menunjukkan batik memakai...",
+                  "en": "Rina sees batik with neat repeated motifs. This shows batik uses..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Patterns"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Foto",
+                      "en": "Photos"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Huruf saja",
+                      "en": "Letters only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angka saja",
+                      "en": "Numbers only"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengapa batik perlu dijaga dan dipakai?",
+                  "en": "Why should we look after and wear batik?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Agar budaya Indonesia tetap hidup",
+                      "en": "So Indonesian culture stays alive"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Agar tidak ada yang tahu",
+                      "en": "So nobody knows about it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar disimpan di gudang selamanya",
+                      "en": "So it is stored forever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Agar diganti dengan plastik",
+                      "en": "So it is replaced with plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Setelah dicelup pewarna, malam pada kain batik...",
+                  "en": "After dyeing, the wax on batik cloth is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dihilangkan (dilorod)",
+                      "en": "Removed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ditambah terus",
+                      "en": "Added more"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibiarkan menempel selamanya",
+                      "en": "Left on forever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dicat hitam",
+                      "en": "Painted black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik dibuat dengan malam dan pewarna.",
+                  "en": "Batik is made with wax and dye."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mega mendung bergambar awan.",
+                  "en": "Mega mendung shows clouds."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik cap dibuat dengan stempel.",
+                  "en": "Batik cap is made with a stamp."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Canting dipakai untuk memotong kain.",
+                  "en": "A canting is used to cut cloth."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hari Batik Nasional adalah 17 Agustus.",
+                  "en": "National Batik Day is 17 August."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola batik bisa punya nama, seperti parang dan kawung.",
+                  "en": "Batik patterns can have names, like parang and kawung."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Batik dibuat dengan malam dan pewarna. Pola batik punya nama, misalnya parang, kawung, dan mega mendung.",
+        "en": "Batik is made with wax and dye. Batik patterns have names, such as parang, kawung and mega mendung."
+      }
+    },
+    {
+      "id": "art.g2.u2.s3",
+      "title": {
+        "id": "Kerajinan dari bahan bekas dan alam",
+        "en": "Crafts from used and natural materials"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kardus bekas dapat dibuat menjadi...",
+                  "en": "Used cardboard can be made into a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kotak pensil",
+                      "en": "Pencil box"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air minum",
+                      "en": "Drinking water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makanan",
+                      "en": "Food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pohon",
+                      "en": "Tree"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol plastik bekas dapat dibuat menjadi...",
+                  "en": "Used plastic bottles can be made into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pot bunga",
+                      "en": "A flower pot"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sup",
+                      "en": "Soup"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kain batik",
+                      "en": "Batik cloth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Janur (daun kelapa muda) dapat dianyam menjadi...",
+                  "en": "Young coconut leaf (janur) can be woven into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ketupat",
+                      "en": "A ketupat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mobil",
+                      "en": "A car"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepatu logam",
+                      "en": "Metal shoes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bambu dapat dibuat menjadi...",
+                  "en": "Bamboo can be made into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Keranjang",
+                      "en": "A basket"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Layar ponsel",
+                      "en": "A phone screen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es krim",
+                      "en": "Ice cream"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Roket",
+                      "en": "A rocket"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Memakai kembali barang bekas membantu...",
+                  "en": "Reusing things helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi sampah",
+                      "en": "Reduce rubbish"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Make more rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengotori sungai",
+                      "en": "Pollute rivers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menebang pohon",
+                      "en": "Cut down trees"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sebelum menggunting kardus bekas, kita harus...",
+                  "en": "Before cutting used cardboard we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berhati-hati atau minta bantuan orang dewasa",
+                      "en": "Be careful or ask an adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berlari sambil membawa gunting",
+                      "en": "Run with scissors"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menggunting sambil bercanda",
+                      "en": "Cut while joking"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menggunting tanpa melihat",
+                      "en": "Cut without looking"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan alam yang dapat dipakai untuk kerajinan adalah...",
+                  "en": "A natural material for crafts is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Daun kering",
+                      "en": "Dry leaves"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik baru",
+                      "en": "New plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Logam",
+                      "en": "Metal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gulungan kertas toilet bekas dapat menjadi...",
+                  "en": "An empty toilet-paper roll can become..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Teropong mainan",
+                      "en": "A toy telescope"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Es batu",
+                      "en": "Ice cubes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Buku sungguhan",
+                      "en": "A real book"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepeda",
+                      "en": "A bicycle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Barang bekas yang aman dipakai untuk menghias adalah...",
+                  "en": "A used item that is safe to decorate with is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kardus bersih",
+                      "en": "Clean cardboard"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pecahan kaca",
+                      "en": "Broken glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Paku berkarat",
+                      "en": "Rusty nails"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaleng tajam",
+                      "en": "A sharp can"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kerajinan dari bahan bekas baik untuk bumi?",
+                  "en": "Why are crafts from used things good for Earth?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sampah dipakai lagi, bukan dibuang",
+                      "en": "Rubbish is reused, not thrown away"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena semua kerajinan mahal",
+                      "en": "Because all crafts are costly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena membuat sampah lebih banyak",
+                      "en": "Because it makes more rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena membuang bumi",
+                      "en": "Because it throws Earth away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin membuat bingkai foto. Bahan bekas apa yang cocok?",
+                  "en": "Rina wants to make a photo frame. Which used material suits?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kardus tebal",
+                      "en": "Thick cardboard"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air",
+                      "en": "Water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito membuat mobil mainan dari botol bekas. Roda dapat dibuat dari...",
+                  "en": "Dito makes a toy car from a bottle. The wheels can be made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tutup botol",
+                      "en": "Bottle caps"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertas tisu basah",
+                      "en": "Wet tissue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Cara terbaik memperlakukan barang bekas sebelum dipakai membuat kerajinan adalah...",
+                  "en": "The best way to treat used items before crafting is to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencucinya sampai bersih",
+                      "en": "Wash them clean"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuangnya ke sungai",
+                      "en": "Throw them in a river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpannya kotor",
+                      "en": "Keep them dirty"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakarnya",
+                      "en": "Burn them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Kerajinan anyaman dibuat dengan cara...",
+                  "en": "Woven crafts are made by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyilangkan helai-helai bahan",
+                      "en": "Crossing strips of material"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyemprot cat",
+                      "en": "Spraying paint"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merebus",
+                      "en": "Boiling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membekukan",
+                      "en": "Freezing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kardus bekas dapat dipakai untuk membuat kerajinan.",
+                  "en": "Used cardboard can be used for crafts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menggunakan kembali barang bekas menambah sampah.",
+                  "en": "Reusing things adds rubbish."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bambu dapat dianyam menjadi keranjang.",
+                  "en": "Bamboo can be woven into a basket."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pecahan kaca aman dipakai anak untuk kerajinan.",
+                  "en": "Broken glass is safe for children's crafts."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita perlu hati-hati atau minta bantuan saat memakai gunting.",
+                  "en": "We should be careful or ask for help with scissors."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Daun kering termasuk bahan alam.",
+                  "en": "Dry leaves are a natural material."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Kerajinan dapat dibuat dari bahan bekas (kardus, botol) atau bahan alam (daun, bambu). Kita juga menjaga bumi saat memakainya kembali.",
+        "en": "Crafts can be made from used materials (cardboard, bottles) or natural ones (leaves, bamboo). Reusing also looks after the Earth."
+      }
+    }
+  ]
+}

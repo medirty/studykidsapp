@@ -1,0 +1,1764 @@
+{
+  "id": "art.g1.u2",
+  "title": {
+    "id": "Garis dan pola",
+    "en": "Lines and patterns"
+  },
+  "skills": [
+    {
+      "id": "art.g1.u2.s1",
+      "title": {
+        "id": "Jenis garis",
+        "en": "Kinds of lines"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis yang tidak membelok disebut garis...",
+                  "en": "A line that does not bend is a ... line."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis yang bentuknya seperti ombak disebut garis...",
+                  "en": "A line shaped like a wave is a ... line."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Flat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tegak",
+                      "en": "Upright"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis yang naik turun tajam seperti gunung kecil disebut garis...",
+                  "en": "A line that goes sharply up and down like small mountains is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melingkar",
+                      "en": "Circular"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis yang terdiri dari titik-titik kecil disebut garis...",
+                  "en": "A line made of small dots is a ... line."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tebal",
+                      "en": "Thick"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis dari atas ke bawah disebut garis...",
+                  "en": "A line from top to bottom is a ... line."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tegak",
+                      "en": "Vertical"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Horizontal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Miring",
+                      "en": "Slanted"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melingkar",
+                      "en": "Circular"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis dari kiri ke kanan yang datar disebut garis...",
+                  "en": "A flat line from left to right is a ... line."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Horizontal"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tegak",
+                      "en": "Vertical"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis apa yang cocok untuk menggambar rambut keriting?",
+                  "en": "Which line suits drawing curly hair?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Horizontal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tegak",
+                      "en": "Vertical"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Garis apa yang cocok untuk menggambar tiang bendera?",
+                  "en": "Which line suits drawing a flagpole?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tegak lurus",
+                      "en": "Straight and vertical"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis apa yang cocok untuk menggambar petir?",
+                  "en": "Which line suits drawing lightning?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Horizontal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melingkar",
+                      "en": "Circular"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Garis apa yang cocok untuk menggambar permukaan air yang tenang?",
+                  "en": "Which line suits drawing calm water?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Datar",
+                      "en": "Horizontal"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tegak",
+                      "en": "Vertical"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melingkar",
+                      "en": "Circular"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito menggambar ombak laut. Garis yang ia pakai berulang-ulang dan...",
+                  "en": "Dito draws sea waves. The lines he uses repeat and are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melengkung",
+                      "en": "Curved"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tegak lurus",
+                      "en": "Straight up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kotak-kotak",
+                      "en": "Boxy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin menandai jalan di peta dengan garis yang bisa terlihat seperti langkah kaki. Garis apa?",
+                  "en": "Rina wants to mark a path on a map like footsteps. Which line?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tebal sekali",
+                      "en": "Very thick"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melingkar",
+                      "en": "Circular"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada garis",
+                      "en": "No line"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Garis lurus bisa diberi nama berdasarkan arahnya. Garis miring condong ke...",
+                  "en": "A straight line can be named by direction. A slanted line leans to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Samping, tidak tegak dan tidak datar",
+                      "en": "The side, neither upright nor flat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selalu ke atas",
+                      "en": "Always up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Selalu ke bawah",
+                      "en": "Always down"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berputar",
+                      "en": "Turning round"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Garis apa yang membuat bentuk lingkaran?",
+                  "en": "Which line makes a circle?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melengkung dan menutup",
+                      "en": "Curved and closed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lurus",
+                      "en": "Straight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Zig-zag",
+                      "en": "Zig-zag"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putus-putus",
+                      "en": "Dotted"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis lurus tidak membelok.",
+                  "en": "A straight line does not bend."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis zig-zag adalah garis yang lurus sempurna.",
+                  "en": "A zig-zag line is perfectly straight."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis putus-putus terdiri dari bagian-bagian kecil.",
+                  "en": "A dotted line is made of small parts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis melengkung dapat dipakai untuk menggambar ombak.",
+                  "en": "A curved line can be used to draw waves."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis tegak berjalan dari kiri ke kanan.",
+                  "en": "A vertical line goes from left to right."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Garis datar mirip permukaan air tenang.",
+                  "en": "A horizontal line looks like calm water."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Garis bisa lurus, melengkung, zig-zag, atau putus-putus. Garis dipakai untuk menggambar.",
+        "en": "Lines can be straight, curved, zig-zag or dotted. We use lines to draw."
+      }
+    },
+    {
+      "id": "art.g1.u2.s2",
+      "title": {
+        "id": "Pola berulang",
+        "en": "Repeating patterns"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: merah, biru, merah, biru, ... Selanjutnya?",
+                  "en": "Pattern: red, blue, red, blue, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: lingkaran, persegi, lingkaran, persegi, ... Selanjutnya?",
+                  "en": "Pattern: circle, square, circle, square, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: kuning, kuning, hijau, kuning, kuning, ... Selanjutnya?",
+                  "en": "Pattern: yellow, yellow, green, yellow, yellow, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola yang berulang terus disebut...",
+                  "en": "Something that repeats again and again is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola",
+                      "en": "Pattern"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Garis",
+                      "en": "Line"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna",
+                      "en": "Colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Cetakan",
+                      "en": "Print"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: bintang, bulan, bintang, bulan, ... Selanjutnya?",
+                  "en": "Pattern: star, moon, star, moon, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bulan",
+                      "en": "Moon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari",
+                      "en": "Sun"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Cloud"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola: segitiga, lingkaran, segitiga, lingkaran, segitiga, ... Selanjutnya?",
+                  "en": "Pattern: triangle, circle, triangle, circle, triangle, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hati",
+                      "en": "Heart"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Manakah yang membentuk pola?",
+                  "en": "Which one makes a pattern?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah, biru, merah, biru",
+                      "en": "Red, blue, red, blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah, biru, hijau, kuning, hitam",
+                      "en": "Red, blue, green, yellow, black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya satu titik",
+                      "en": "Just one dot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Coretan acak",
+                      "en": "Random scribbles"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola pada pagar rumah: tegak, tegak, tegak, ... bentuknya...",
+                  "en": "A fence pattern: upright, upright, upright, ... is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berulang",
+                      "en": "Repeating"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Acak",
+                      "en": "Random"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Missing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berputar",
+                      "en": "Spinning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola: A, B, A, B, A, ... Selanjutnya?",
+                  "en": "Pattern: A, B, A, B, A, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "B",
+                      "en": "B"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "A",
+                      "en": "A"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "C",
+                      "en": "C"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "D",
+                      "en": "D"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola: A, A, B, A, A, B, A, ... Selanjutnya?",
+                  "en": "Pattern: A, A, B, A, A, B, A, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "A",
+                      "en": "A"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "B",
+                      "en": "B"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "C",
+                      "en": "C"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "AB",
+                      "en": "AB"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola: merah, kuning, biru, merah, kuning, ... Selanjutnya?",
+                  "en": "Pattern: red, yellow, blue, red, yellow, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola: kecil, besar, kecil, besar, kecil, ... Selanjutnya?",
+                  "en": "Pattern: small, big, small, big, small, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Besar",
+                      "en": "Big"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kecil",
+                      "en": "Small"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sedang",
+                      "en": "Medium"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada",
+                      "en": "None"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rina menggambar pola bunga, daun, bunga, daun. Dua gambar berikutnya adalah...",
+                  "en": "Rina draws a flower, leaf, flower, leaf pattern. The next two are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bunga, daun",
+                      "en": "Flower, leaf"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Daun, daun",
+                      "en": "Leaf, leaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bunga, bunga",
+                      "en": "Flower, flower"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari, bulan",
+                      "en": "Sun, moon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pola: satu titik, dua titik, satu titik, dua titik, ... Selanjutnya?",
+                  "en": "Pattern: one dot, two dots, one dot, two dots, ... What is next?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Satu titik",
+                      "en": "One dot"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dua titik",
+                      "en": "Two dots"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tiga titik",
+                      "en": "Three dots"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nol titik",
+                      "en": "No dots"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola adalah susunan yang berulang.",
+                  "en": "A pattern is an arrangement that repeats."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah, biru, merah, biru adalah pola.",
+                  "en": "Red, blue, red, blue is a pattern."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setelah merah, biru, merah, biru, yang berikutnya adalah biru.",
+                  "en": "After red, blue, red, blue, the next is blue."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Coretan acak selalu membentuk pola.",
+                  "en": "Random scribbles always make a pattern."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola A, B, A, B berulang tiap dua gambar.",
+                  "en": "The pattern A, B, A, B repeats every two pictures."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pola tidak boleh berulang.",
+                  "en": "A pattern may not repeat."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Pola adalah susunan yang berulang. Kita bisa meneruskan pola dengan melihat urutannya.",
+        "en": "A pattern is an arrangement that repeats. We continue a pattern by looking at its order."
+      }
+    },
+    {
+      "id": "art.g1.u2.s3",
+      "title": {
+        "id": "Mengenal batik dan wayang",
+        "en": "Meeting batik and wayang"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik berasal dari negara...",
+                  "en": "Batik comes from the country of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Indonesia",
+                      "en": "Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jepang",
+                      "en": "Japan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesir",
+                      "en": "Egypt"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Brasil",
+                      "en": "Brazil"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik dibuat di atas...",
+                  "en": "Batik is made on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kain",
+                      "en": "Cloth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Logam",
+                      "en": "Metal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gambar pada batik dibuat dengan bantuan...",
+                  "en": "The drawing on batik is made with the help of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lilin (malam)",
+                      "en": "Wax"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tepung",
+                      "en": "Flour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat kecil untuk menulis malam di kain batik adalah...",
+                  "en": "The small tool for drawing wax on batik cloth is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Canting",
+                      "en": "Canting"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Palu",
+                      "en": "Hammer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gunting",
+                      "en": "Scissors"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sendok",
+                      "en": "Spoon"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit dibuat dari bahan...",
+                  "en": "Wayang kulit is made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kulit",
+                      "en": "Leather"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertas tisu",
+                      "en": "Tissue paper"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orang yang memainkan wayang disebut...",
+                  "en": "The person who plays wayang is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dalang",
+                      "en": "Dalang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dokter",
+                      "en": "Doctor"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Petani",
+                      "en": "Farmer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pilot",
+                      "en": "Pilot"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pada pertunjukan wayang kulit, kita melihat...",
+                  "en": "At a wayang kulit show, we see..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bayangan di layar",
+                      "en": "Shadows on a screen"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hewan sungguhan",
+                      "en": "Real animals"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Roket",
+                      "en": "A rocket"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kembang api saja",
+                      "en": "Only fireworks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik sering dipakai sebagai...",
+                  "en": "Batik is often worn as..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Baju dan kain",
+                      "en": "Clothes and cloth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sepatu karet",
+                      "en": "Rubber shoes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Topi baja",
+                      "en": "A helmet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Payung kaca",
+                      "en": "A glass umbrella"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Pola batik sering memakai gambar...",
+                  "en": "Batik patterns often use pictures of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bunga dan daun",
+                      "en": "Flowers and leaves"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mobil balap",
+                      "en": "Race cars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Robot",
+                      "en": "Robots"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Komputer",
+                      "en": "Computers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Hari Batik Nasional dirayakan setiap tanggal...",
+                  "en": "National Batik Day is celebrated every..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2 Oktober",
+                      "en": "2 October"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1 Januari",
+                      "en": "1 January"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25 Desember",
+                      "en": "25 December"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mengapa kita senang memakai batik?",
+                  "en": "Why are we proud to wear batik?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batik adalah budaya Indonesia",
+                      "en": "Batik is Indonesian culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batik tidak boleh dipakai",
+                      "en": "Batik may not be worn"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batik hanya hiasan dinding",
+                      "en": "Batik is only a wall decoration"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batik berasal dari luar angkasa",
+                      "en": "Batik comes from space"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dalang menggerakkan wayang sambil...",
+                  "en": "The dalang moves the puppets while..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bercerita",
+                      "en": "Telling a story"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berenang",
+                      "en": "Swimming"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menari di air",
+                      "en": "Dancing on water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidur",
+                      "en": "Sleeping"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Wayang dimainkan bersama musik...",
+                  "en": "Wayang is played with music from the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gamelan",
+                      "en": "Gamelan"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Radio mobil",
+                      "en": "Car radio"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Drum listrik",
+                      "en": "Electric drums"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Piano besar",
+                      "en": "Grand piano"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Batik tulis dibuat dengan...",
+                  "en": "Hand-drawn batik (batik tulis) is made by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tangan, dengan canting",
+                      "en": "Hand, with a canting"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mesin saja",
+                      "en": "A machine only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesin cuci",
+                      "en": "A washing machine"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Api unggun",
+                      "en": "A campfire"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik berasal dari Indonesia.",
+                  "en": "Batik comes from Indonesia."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Wayang kulit dibuat dari kaca.",
+                  "en": "Wayang kulit is made of glass."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Canting dipakai untuk menggambar dengan malam pada batik.",
+                  "en": "A canting is used to draw with wax on batik."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Dalang adalah orang yang memainkan wayang.",
+                  "en": "A dalang is the person who plays wayang."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik hanya ada di negara lain.",
+                  "en": "Batik only exists in other countries."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Wayang kulit dimainkan dengan iringan gamelan.",
+                  "en": "Wayang kulit is played with gamelan music."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Batik adalah kain dengan gambar dari lilin dan pewarna. Wayang adalah boneka bayangan dari kulit yang dimainkan dalang.",
+        "en": "Batik is cloth with drawings made from wax and dye. Wayang is a shadow puppet made of leather, played by a puppeteer."
+      }
+    }
+  ]
+}

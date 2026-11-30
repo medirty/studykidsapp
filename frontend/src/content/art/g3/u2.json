@@ -1,0 +1,1764 @@
+{
+  "id": "art.g3.u2",
+  "title": {
+    "id": "Seni tradisional Indonesia",
+    "en": "Traditional Indonesian art"
+  },
+  "skills": [
+    {
+      "id": "art.g3.u2.s1",
+      "title": {
+        "id": "Batik",
+        "en": "Batik"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Teknik batik memakai malam untuk...",
+                  "en": "Batik uses wax to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menahan warna agar tidak meresap",
+                      "en": "Keep dye from soaking in"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat kain wangi",
+                      "en": "Make cloth fragrant"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kain keras",
+                      "en": "Make cloth hard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengusir nyamuk",
+                      "en": "Repel mosquitoes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik tulis dibuat dengan alat...",
+                  "en": "Batik tulis is made with a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Canting",
+                      "en": "Canting"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Stempel tembaga saja",
+                      "en": "Copper stamp only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Printer",
+                      "en": "Printer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesin jahit",
+                      "en": "Sewing machine"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Batik cap dibuat dengan...",
+                  "en": "Batik cap is made with a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Stempel (cap)",
+                      "en": "Stamp"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Canting saja",
+                      "en": "Canting only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pensil",
+                      "en": "Pencil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penghapus",
+                      "en": "Eraser"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang biasanya lebih lama dikerjakan?",
+                  "en": "Which usually takes longer to make?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batik tulis",
+                      "en": "Batik tulis"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batik cap",
+                      "en": "Batik cap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama saja",
+                      "en": "The same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kain polos",
+                      "en": "Plain cloth"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "UNESCO mengakui batik sebagai warisan budaya Indonesia pada tahun...",
+                  "en": "UNESCO recognised batik as Indonesian heritage in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2009",
+                      "en": "2009"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1945",
+                      "en": "1945"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1999",
+                      "en": "1999"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2020",
+                      "en": "2020"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pola batik Parang dikenal sebagai pola...",
+                  "en": "The Parang batik pattern is known as..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garis miring bergelombang",
+                      "en": "Wavy slanted lines"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Awan",
+                      "en": "Clouds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lingkaran-lingkaran",
+                      "en": "Circles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Stars"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mega mendung berasal dari daerah...",
+                  "en": "Mega mendung comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cirebon",
+                      "en": "Cirebon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Selain Jawa, batik juga dibuat di...",
+                  "en": "Besides Java, batik is also made in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sumatra dan Bali",
+                      "en": "Sumatra and Bali"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya Jawa",
+                      "en": "Java only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada tempat lain",
+                      "en": "Nowhere else"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya kota besar",
+                      "en": "Only big cities"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Setiap daerah punya motif batik yang...",
+                  "en": "Each region has batik motifs that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbeda-beda",
+                      "en": "Different"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sama semua",
+                      "en": "All the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya hitam",
+                      "en": "Only black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak punya nama",
+                      "en": "Without names"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Motif batik dapat terinspirasi dari...",
+                  "en": "Batik motifs can be inspired by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Alam dan budaya setempat",
+                      "en": "Local nature and culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya mesin",
+                      "en": "Only machines"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya angka",
+                      "en": "Only numbers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya plastik",
+                      "en": "Only plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebuah kain berpola cap dari pabrik dijual lebih murah dari kain tulis karena...",
+                  "en": "A factory stamped cloth is cheaper than hand-drawn because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dikerjakan lebih cepat",
+                      "en": "It is made faster"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memakai emas",
+                      "en": "It uses gold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih tua",
+                      "en": "It is older"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak memakai kain",
+                      "en": "It has no cloth"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina memakai batik di Hari Batik Nasional. Tanggalnya...",
+                  "en": "Rina wears batik on National Batik Day. The date is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2 Oktober",
+                      "en": "2 October"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1 Juni",
+                      "en": "1 June"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "21 April",
+                      "en": "21 April"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Cara yang baik menghargai batik adalah...",
+                  "en": "A good way to value batik is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakainya dan belajar maknanya",
+                      "en": "Wearing it and learning its meaning"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyembunyikannya",
+                      "en": "Hiding it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjualnya habis",
+                      "en": "Selling it all"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak peduli",
+                      "en": "Not caring"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Proses melepaskan malam dari kain setelah pewarnaan disebut...",
+                  "en": "Removing wax from cloth after dyeing is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melorod",
+                      "en": "Nglorod"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mencap",
+                      "en": "Stamping"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membordir",
+                      "en": "Embroidering"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyablon",
+                      "en": "Screen printing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Malam dipakai pada batik untuk menahan pewarna.",
+                  "en": "Wax is used in batik to resist dye."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik cap dibuat dengan canting saja.",
+                  "en": "Batik cap is made with a canting only."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik tulis dikerjakan dengan tangan.",
+                  "en": "Batik tulis is made by hand."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hanya satu daerah di Indonesia yang punya batik.",
+                  "en": "Only one region in Indonesia has batik."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "UNESCO mengakui batik pada tahun 2009.",
+                  "en": "UNESCO recognised batik in 2009."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Motif batik dapat berasal dari alam sekitar.",
+                  "en": "Batik motifs can come from nature around us."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Batik dibuat dengan malam dan pewarna di atas kain. Batik tulis memakai canting; batik cap memakai stempel. UNESCO mengakui batik pada 2009.",
+        "en": "Batik is made with wax and dye on cloth. Batik tulis uses a canting; batik cap uses a stamp. UNESCO recognised batik in 2009."
+      }
+    },
+    {
+      "id": "art.g3.u2.s2",
+      "title": {
+        "id": "Wayang kulit",
+        "en": "Wayang kulit"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit dibuat dari kulit...",
+                  "en": "Wayang kulit is made from the skin of a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kerbau atau sapi",
+                      "en": "Buffalo or cow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikan paus",
+                      "en": "Whale"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ular besar",
+                      "en": "Large snake"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Burung hantu",
+                      "en": "Owl"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orang yang memainkan wayang adalah...",
+                  "en": "The person who plays wayang is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dalang",
+                      "en": "Dalang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pelukis",
+                      "en": "Painter"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Petani",
+                      "en": "Farmer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pemadam",
+                      "en": "Firefighter"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Layar putih tempat bayangan wayang disebut...",
+                  "en": "The white screen for wayang shadows is called the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kelir",
+                      "en": "Kelir"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Canting",
+                      "en": "Canting"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kentongan",
+                      "en": "Kentongan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kebaya",
+                      "en": "Kebaya"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Musik pengiring wayang adalah...",
+                  "en": "The music that accompanies wayang is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gamelan",
+                      "en": "Gamelan"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rock",
+                      "en": "Rock"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dangdut elektrik",
+                      "en": "Electric dangdut"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Piano",
+                      "en": "Piano"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tokoh wayang punya bentuk yang...",
+                  "en": "Wayang characters have shapes that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Khas, dengan hiasan halus",
+                      "en": "Distinctive, with delicate patterns"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sederhana seperti persegi",
+                      "en": "Plain like squares"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama semua",
+                      "en": "All identical"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa wajah",
+                      "en": "Faceless"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit bercerita tentang...",
+                  "en": "Wayang kulit tells stories about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kebaikan, kepahlawanan, dan nasihat",
+                      "en": "Goodness, heroism and advice"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya iklan",
+                      "en": "Only adverts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya olahraga",
+                      "en": "Only sport"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya makanan",
+                      "en": "Only food"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit sering dimainkan pada waktu...",
+                  "en": "Wayang kulit is often played..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Malam hari, sampai larut",
+                      "en": "At night, until late"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya saat hujan",
+                      "en": "Only in the rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya di pagi buta",
+                      "en": "Only at dawn"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah dimainkan",
+                      "en": "Never"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Boneka wayang digerakkan dengan...",
+                  "en": "Wayang puppets are moved with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tangkai (gapit) dari tanduk atau kayu",
+                      "en": "Handles (gapit) of horn or wood"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Remote",
+                      "en": "A remote"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Baterai",
+                      "en": "Batteries"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Magnet",
+                      "en": "Magnets"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Wayang kulit membutuhkan sumber cahaya, yaitu...",
+                  "en": "Wayang kulit needs a light source, which is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lampu (blencong)",
+                      "en": "Lamp (blencong)"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Radio",
+                      "en": "Radio"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kipas",
+                      "en": "Fan"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Payung",
+                      "en": "Umbrella"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "UNESCO mengakui wayang Indonesia pada tahun...",
+                  "en": "UNESCO recognised Indonesian wayang in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2003",
+                      "en": "2003"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1900",
+                      "en": "1900"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "2030",
+                      "en": "2030"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1985",
+                      "en": "1985"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Sebelum wayang kulit dihias, kulit perlu...",
+                  "en": "Before wayang kulit is decorated the leather needs to be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ditatah dan diwarnai dengan sabar",
+                      "en": "Carefully carved and painted"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Direbus",
+                      "en": "Boiled"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilempar",
+                      "en": "Thrown"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibekukan",
+                      "en": "Frozen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito menonton wayang dan melihat bentuk tokoh yang ramping. Ia melihat...",
+                  "en": "Dito watches wayang and sees slender characters. He sees..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bentuk khas yang berbeda tiap tokoh",
+                      "en": "Distinct shapes for each character"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Robot",
+                      "en": "Robots"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mobil",
+                      "en": "Cars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hewan nyata",
+                      "en": "Real animals"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Rina ingin membuat wayang dari karton. Bagian yang ia lakukan lebih dulu adalah...",
+                  "en": "Rina wants to make a cardboard wayang. What does she do first?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menggambar dan menggunting bentuknya",
+                      "en": "Draw and cut out the shape"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjemur di luar",
+                      "en": "Dry it outside"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merebus karton",
+                      "en": "Boil the cardboard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual",
+                      "en": "Sell it"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengapa kita perlu merawat wayang?",
+                  "en": "Why should we care for wayang?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ia budaya dan cerita bangsa kita",
+                      "en": "It is our culture and story"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ia untuk dibuang",
+                      "en": "It is to be thrown away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ia hanya mainan baru",
+                      "en": "It is only a new toy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ia tidak punya arti",
+                      "en": "It has no meaning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Wayang kulit dibuat dari kulit hewan.",
+                  "en": "Wayang kulit is made from animal leather."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Dalang memainkan wayang tanpa cerita.",
+                  "en": "A dalang plays wayang with no story."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gamelan mengiringi wayang kulit.",
+                  "en": "Gamelan accompanies wayang kulit."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kelir adalah alat untuk menggambar batik.",
+                  "en": "A kelir is a tool for drawing batik."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Wayang kulit membutuhkan lampu agar bayangan terlihat.",
+                  "en": "Wayang kulit needs a lamp so the shadows can be seen."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "UNESCO mengakui wayang pada tahun 2003.",
+                  "en": "UNESCO recognised wayang in 2003."
+                },
+                "answer": true
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Wayang kulit adalah boneka kulit yang dimainkan dalang di balik layar (kelir) dengan iringan gamelan. UNESCO mengakui wayang pada 2003.",
+        "en": "Wayang kulit is a leather puppet played by a dalang behind a screen (kelir) with gamelan. UNESCO recognised wayang in 2003."
+      }
+    },
+    {
+      "id": "art.g3.u2.s3",
+      "title": {
+        "id": "Kerajinan daerah",
+        "en": "Regional crafts"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ukiran Jepara dibuat dari...",
+                  "en": "Jepara carving is made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kayu",
+                      "en": "Wood"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kertas",
+                      "en": "Paper"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jepara terkenal dengan seni...",
+                  "en": "Jepara is famous for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ukir kayu",
+                      "en": "Wood carving"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tenun ikat",
+                      "en": "Ikat weaving"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Topeng kulit",
+                      "en": "Leather masks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perhiasan perak saja",
+                      "en": "Only silver jewellery"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tenun ikat dibuat dengan...",
+                  "en": "Ikat weaving is made with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Benang yang ditenun",
+                      "en": "Threads that are woven"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu",
+                      "en": "Stone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanah liat",
+                      "en": "Clay"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es",
+                      "en": "Ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Songket adalah kain tenun yang bertabur benang...",
+                  "en": "Songket is woven cloth with threads of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Emas atau perak",
+                      "en": "Gold or silver"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karet",
+                      "en": "Rubber"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kawat berkarat",
+                      "en": "Rusty wire"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Topeng dipakai pada pertunjukan untuk...",
+                  "en": "Masks are used in performances to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menggambarkan tokoh atau watak",
+                      "en": "Show a character"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyembunyikan buku",
+                      "en": "Hide books"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mencuci tangan",
+                      "en": "Wash hands"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menahan hujan",
+                      "en": "Keep off rain"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gerabah dibuat dari...",
+                  "en": "Pottery (gerabah) is made from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tanah liat",
+                      "en": "Clay"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Besi tuang",
+                      "en": "Cast iron"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kain",
+                      "en": "Cloth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air saja",
+                      "en": "Water only"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anyaman bambu bisa menjadi...",
+                  "en": "Woven bamboo can become..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Keranjang atau tikar",
+                      "en": "A basket or mat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Layar komputer",
+                      "en": "A computer screen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanah liat",
+                      "en": "Clay"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kapal terbang",
+                      "en": "An aeroplane"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perak Kotagede terkenal sebagai kerajinan...",
+                  "en": "Kotagede is famous for ... crafts."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perak",
+                      "en": "Silver"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kayu jati",
+                      "en": "Teak"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tenun ikat",
+                      "en": "Ikat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kulit kerang",
+                      "en": "Shell"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kerajinan tradisional dibuat dengan...",
+                  "en": "Traditional crafts are made with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tangan dan keterampilan",
+                      "en": "Hands and skill"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak perlu apa pun",
+                      "en": "Nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya mesin besar",
+                      "en": "Only huge machines"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sihir",
+                      "en": "Magic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Kerajinan daerah memperlihatkan...",
+                  "en": "Regional crafts show..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kekayaan budaya Indonesia",
+                      "en": "The richness of Indonesian culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bahwa semua daerah sama",
+                      "en": "That all places are the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahwa tidak ada seni",
+                      "en": "That there is no art"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahwa budaya hilang",
+                      "en": "That culture is gone"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin membeli ukiran dari kayu. Ia sebaiknya mencari barang dari...",
+                  "en": "Rina wants a wood carving. She should look for items from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jepara",
+                      "en": "Jepara"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Laut dalam",
+                      "en": "The deep sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulan",
+                      "en": "The Moon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kutub",
+                      "en": "The poles"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito ingin kain tenun bertabur benang emas. Ia dapat memilih...",
+                  "en": "Dito wants woven cloth with gold thread. He can choose..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Songket",
+                      "en": "Songket"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batik cap",
+                      "en": "Batik cap"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaos polos",
+                      "en": "Plain T-shirt"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karung",
+                      "en": "A sack"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mengapa pengrajin tenun ikat membutuhkan banyak kesabaran?",
+                  "en": "Why do ikat weavers need patience?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Benang diikat dan diwarnai bertahap sebelum ditenun",
+                      "en": "Threads are tied and dyed in steps before weaving"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena kainnya jatuh sendiri",
+                      "en": "Because cloth falls by itself"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada benang",
+                      "en": "Because there is no thread"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena dilakukan tanpa tangan",
+                      "en": "Because it is done without hands"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Bila kita membeli kerajinan daerah, kita...",
+                  "en": "If we buy regional crafts, we..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membantu pengrajin dan budaya",
+                      "en": "Help the makers and culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merugikan pengrajin",
+                      "en": "Harm the makers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghancurkan budaya",
+                      "en": "Destroy the culture"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak membantu siapa pun",
+                      "en": "Help nobody"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Ukiran Jepara dibuat dari kayu.",
+                  "en": "Jepara carvings are made of wood."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gerabah dibuat dari tanah liat.",
+                  "en": "Pottery is made from clay."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Songket tidak pernah memakai benang emas atau perak.",
+                  "en": "Songket never uses gold or silver thread."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setiap daerah punya kerajinan khas.",
+                  "en": "Every region has its own special crafts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tenun ikat dibuat dengan menenun benang.",
+                  "en": "Ikat is made by weaving threads."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anyaman bambu dapat menjadi komputer.",
+                  "en": "Woven bamboo can become a computer."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Setiap daerah punya kerajinan: ukiran kayu Jepara, tenun ikat Nusa Tenggara, topeng, dan songket. Semua dibuat dengan tangan dan keterampilan.",
+        "en": "Every region has crafts: Jepara wood carving, Nusa Tenggara ikat weaving, masks and songket. All need hands and skill."
+      }
+    }
+  ]
+}

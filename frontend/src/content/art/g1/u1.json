@@ -1,0 +1,1764 @@
+{
+  "id": "art.g1.u1",
+  "title": {
+    "id": "Warna dan bentuk",
+    "en": "Colours and shapes"
+  },
+  "skills": [
+    {
+      "id": "art.g1.u1.s1",
+      "title": {
+        "id": "Mengenal warna",
+        "en": "Knowing colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Daun yang segar biasanya berwarna apa?",
+                  "en": "What colour are fresh leaves usually?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Langit cerah pada siang hari berwarna apa?",
+                  "en": "What colour is a clear sky in the daytime?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Buah pisang yang matang berwarna apa?",
+                  "en": "What colour is a ripe banana?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Buah tomat yang matang berwarna apa?",
+                  "en": "What colour is a ripe tomato?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau tua",
+                      "en": "Dark green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Abu-abu",
+                      "en": "Grey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Awan di langit biasanya berwarna apa?",
+                  "en": "What colour are clouds usually?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Arang berwarna apa?",
+                  "en": "What colour is charcoal?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Buah jeruk berwarna apa?",
+                  "en": "What colour is an orange?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bendera Indonesia berwarna merah dan apa?",
+                  "en": "The Indonesian flag is red and what?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Mana yang berwarna merah dan putih?",
+                  "en": "Which one is red and white?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bendera Indonesia",
+                      "en": "The Indonesian flag"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pelangi",
+                      "en": "A rainbow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Daun pisang",
+                      "en": "A banana leaf"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Langit malam",
+                      "en": "The night sky"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Matahari di gambar anak-anak biasanya diwarnai...",
+                  "en": "The sun in a child's drawing is usually coloured..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru tua",
+                      "en": "Dark blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina ingin melukis rumput. Cat warna apa yang paling cocok?",
+                  "en": "Rina wants to paint grass. Which paint suits best?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito ingin melukis laut. Cat warna apa yang paling cocok?",
+                  "en": "Dito wants to paint the sea. Which paint suits best?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Ada berapa warna pada bendera Indonesia?",
+                  "en": "How many colours are on the Indonesian flag?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dua",
+                      "en": "Two"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu",
+                      "en": "One"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tiga",
+                      "en": "Three"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Empat",
+                      "en": "Four"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Pelangi mempunyai warna yang...",
+                  "en": "A rainbow has colours that are..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Banyak dan berurutan",
+                      "en": "Many, in order"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya hitam",
+                      "en": "Only black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya putih",
+                      "en": "Only white"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya satu",
+                      "en": "Only one"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Daun yang segar berwarna hijau.",
+                  "en": "Fresh leaves are green."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Buah pisang matang berwarna biru.",
+                  "en": "A ripe banana is blue."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Awan sering berwarna putih.",
+                  "en": "Clouds are often white."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Arang berwarna putih.",
+                  "en": "Charcoal is white."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pelangi punya banyak warna.",
+                  "en": "A rainbow has many colours."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bendera Indonesia berwarna hijau dan ungu.",
+                  "en": "The Indonesian flag is green and purple."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Ada banyak warna di sekitar kita. Kita bisa menyebut nama warna dan mencarinya di benda sekitar.",
+        "en": "There are many colours around us. We can name colours and find them on things nearby."
+      }
+    },
+    {
+      "id": "art.g1.u1.s2",
+      "title": {
+        "id": "Mencampur warna",
+        "en": "Mixing colours"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kuning dicampur biru menjadi warna apa?",
+                  "en": "Yellow mixed with blue makes what colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah dicampur kuning menjadi warna apa?",
+                  "en": "Red mixed with yellow makes what colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah dicampur biru menjadi warna apa?",
+                  "en": "Red mixed with blue makes what colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Merah dicampur putih menjadi warna apa?",
+                  "en": "Red mixed with white makes what colour?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tiga warna dasar adalah merah, kuning, dan...",
+                  "en": "The three basic colours are red, yellow, and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat hijau, kita butuh kuning dan...",
+                  "en": "To make green we need yellow and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat oranye, kita butuh merah dan...",
+                  "en": "To make orange we need red and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Untuk membuat ungu, kita butuh merah dan...",
+                  "en": "To make purple we need red and..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru",
+                      "en": "Blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Biru ditambah sedikit putih menjadi...",
+                  "en": "Blue with a little white becomes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Biru muda",
+                      "en": "Light blue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau tua",
+                      "en": "Dark green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Cat kuning habis. Rina punya cat merah dan putih. Apa yang bisa ia buat?",
+                  "en": "The yellow paint is finished. Rina has red and white. What can she make?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah muda",
+                      "en": "Pink"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dito mencampur kuning dan biru lalu menambah banyak kuning. Hasilnya...",
+                  "en": "Dito mixes yellow and blue then adds lots more yellow. The result is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hijau kekuningan",
+                      "en": "Yellowish green"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Warna apa yang TIDAK bisa dibuat dari campuran warna lain, menurut tiga warna dasar?",
+                  "en": "Which colour is NOT made by mixing, among the basic three?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merah",
+                      "en": "Red"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Oranye",
+                      "en": "Orange"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ungu",
+                      "en": "Purple"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Dito ingin membuat jeruk. Ia mencampur merah dan kuning. Bagaimana hasilnya?",
+                  "en": "Dito wants to paint an orange. He mixes red and yellow. How is it?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Oranye, cocok untuk jeruk",
+                      "en": "Orange, good for an orange"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hijau, tidak cocok",
+                      "en": "Green, not right"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Biru, tidak cocok",
+                      "en": "Blue, not right"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hitam, tidak cocok",
+                      "en": "Black, not right"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Agar ungu menjadi lebih muda, tambahkan...",
+                  "en": "To make purple lighter, add..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Putih",
+                      "en": "White"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hitam",
+                      "en": "Black"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kuning",
+                      "en": "Yellow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hijau",
+                      "en": "Green"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kuning dicampur biru menjadi hijau.",
+                  "en": "Yellow mixed with blue makes green."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah dicampur kuning menjadi biru.",
+                  "en": "Red mixed with yellow makes blue."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah dicampur biru menjadi ungu.",
+                  "en": "Red mixed with blue makes purple."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Putih membuat warna menjadi lebih muda.",
+                  "en": "White makes a colour lighter."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Merah dicampur putih menjadi hijau.",
+                  "en": "Red mixed with white makes green."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hijau adalah salah satu tiga warna dasar.",
+                  "en": "Green is one of the three basic colours."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Kuning + biru = hijau. Merah + kuning = oranye. Merah + biru = ungu. Putih membuat warna lebih muda.",
+        "en": "Yellow + blue = green. Red + yellow = orange. Red + blue = purple. White makes a colour lighter."
+      }
+    },
+    {
+      "id": "art.g1.u1.s3",
+      "title": {
+        "id": "Mengenal bentuk",
+        "en": "Knowing shapes"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "formats": ["mcq", "tf"],
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk roda sepeda adalah...",
+                  "en": "A bicycle wheel is shaped like a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi panjang",
+                      "en": "Rectangle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk sisi dadu adalah...",
+                  "en": "A side of a dice is shaped like a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk topi ulang tahun dilihat dari samping adalah...",
+                  "en": "A party hat seen from the side is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hati",
+                      "en": "Heart"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk pintu biasanya...",
+                  "en": "A door is usually a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persegi panjang",
+                      "en": "Rectangle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulan sabit",
+                      "en": "Crescent"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk bola adalah...",
+                  "en": "A ball is shaped like a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bulat",
+                      "en": "Round"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kotak",
+                      "en": "Boxy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Runcing",
+                      "en": "Pointed"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panjang",
+                      "en": "Long"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Segitiga mempunyai berapa sisi?",
+                  "en": "How many sides does a triangle have?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tiga",
+                      "en": "Three"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dua",
+                      "en": "Two"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Empat",
+                      "en": "Four"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lima",
+                      "en": "Five"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Persegi mempunyai berapa sisi?",
+                  "en": "How many sides does a square have?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Empat",
+                      "en": "Four"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tiga",
+                      "en": "Three"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dua",
+                      "en": "Two"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nol",
+                      "en": "None"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bentuk yang tidak punya sudut adalah...",
+                  "en": "The shape with no corners is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persegi",
+                      "en": "Square"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi panjang",
+                      "en": "Rectangle"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Piring makan biasanya berbentuk...",
+                  "en": "A dinner plate is usually a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Persegi panjang",
+                      "en": "Rectangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Jendela kelas biasanya berbentuk...",
+                  "en": "A classroom window is usually a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persegi panjang",
+                      "en": "Rectangle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Segitiga",
+                      "en": "Triangle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang",
+                      "en": "Star"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Rina menyusun tiga segitiga menjadi bentuk gunung. Bentuk gunung itu terlihat...",
+                  "en": "Rina puts triangles together into a mountain. The mountain looks..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Runcing di atas",
+                      "en": "Pointed at the top"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bulat seperti bola",
+                      "en": "Round like a ball"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Datar seperti meja",
+                      "en": "Flat like a table"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak punya sudut",
+                      "en": "Without corners"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "level": 2,
+                "prompt": {
+                  "id": "Dua segitiga yang sama ditempel pada sisi panjangnya dapat membentuk...",
+                  "en": "Two same triangles joined along a long side can make a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persegi atau persegi panjang",
+                      "en": "Square or rectangle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lingkaran",
+                      "en": "Circle"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bulan",
+                      "en": "Moon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bintang laut",
+                      "en": "Starfish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Mana yang paling mirip lingkaran?",
+                  "en": "Which is most like a circle?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Koin",
+                      "en": "A coin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Buku",
+                      "en": "A book"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Atap rumah (samping)",
+                      "en": "A house roof (side view)"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papan tulis",
+                      "en": "A whiteboard"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "level": 3,
+                "prompt": {
+                  "id": "Persegi panjang berbeda dari persegi karena...",
+                  "en": "A rectangle differs from a square because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sisinya tidak semua sama panjang",
+                      "en": "Its sides are not all the same length"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ia bulat",
+                      "en": "It is round"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ia punya tiga sisi",
+                      "en": "It has three sides"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ia tidak punya sudut",
+                      "en": "It has no corners"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Roda sepeda berbentuk lingkaran.",
+                  "en": "A bicycle wheel is a circle."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Segitiga mempunyai empat sisi.",
+                  "en": "A triangle has four sides."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Persegi mempunyai empat sisi.",
+                  "en": "A square has four sides."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lingkaran mempunyai tiga sudut.",
+                  "en": "A circle has three corners."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pintu biasanya berbentuk persegi panjang.",
+                  "en": "A door is usually a rectangle."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bola berbentuk kotak.",
+                  "en": "A ball is shaped like a box."
+                },
+                "answer": false
+              }
+            ]
+          }
+        }
+      ],
+      "explain": {
+        "id": "Bentuk dasar ada lingkaran, persegi, segitiga, dan persegi panjang. Kita bisa menemukannya di benda sekitar.",
+        "en": "Basic shapes are circle, square, triangle and rectangle. We can find them in things around us."
+      }
+    }
+  ]
+}

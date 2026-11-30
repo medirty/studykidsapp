@@ -1,0 +1,33 @@
+{
+  "id": "art.g1",
+  "units": [
+    {
+      "id": "art.g1.u1",
+      "title": {
+        "id": "Warna dan bentuk",
+        "en": "Colours and shapes"
+      }
+    },
+    {
+      "id": "art.g1.u2",
+      "title": {
+        "id": "Garis dan pola",
+        "en": "Lines and patterns"
+      }
+    },
+    {
+      "id": "art.g1.u3",
+      "title": {
+        "id": "Bahan dan alat",
+        "en": "Materials and tools"
+      }
+    },
+    {
+      "id": "art.g1.u4",
+      "title": {
+        "id": "Seni di sekitarku",
+        "en": "Art around me"
+      }
+    }
+  ]
+}
