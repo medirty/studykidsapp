@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g6.u1",
+  "title": {
+    "id": "Perubahan iklim dan aksi kita",
+    "en": "Climate change and our action"
+  },
+  "skills": [
+    {
+      "id": "gp.g6.u1.s1",
+      "title": {
+        "id": "Penyebab, dampak, dan aksi iklim",
+        "en": "Causes, impacts and climate action"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penyebab utama pemanasan global adalah...",
+                  "en": "The main cause of global warming is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Meningkatnya gas rumah kaca dari kegiatan manusia",
+                      "en": "More greenhouse gases from human activity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berkurangnya bintang",
+                      "en": "Fewer stars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasang surut",
+                      "en": "The tides"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gerhana",
+                      "en": "Eclipses"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahan bakar fosil jika dibakar menghasilkan...",
+                  "en": "Burning fossil fuels produces..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karbon dioksida",
+                      "en": "Carbon dioxide"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oksigen murni",
+                      "en": "Pure oxygen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air tawar",
+                      "en": "Fresh water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Suara",
+                      "en": "Sound"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sumber energi bersih adalah...",
+                  "en": "A clean energy source is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tenaga surya dan angin",
+                      "en": "Solar and wind power"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu bara",
+                      "en": "Coal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bensin",
+                      "en": "Petrol"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembakaran sampah",
+                      "en": "Burning rubbish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perjanjian iklim internasional yang terkenal adalah...",
+                  "en": "A well-known international climate agreement is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perjanjian Paris",
+                      "en": "Paris Agreement"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Perjanjian Pizza",
+                      "en": "Pizza Agreement"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perjanjian Kelas",
+                      "en": "Class Agreement"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perjanjian Pasar",
+                      "en": "Market Agreement"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tujuan Perjanjian Paris adalah menahan kenaikan suhu bumi di bawah sekitar...",
+                  "en": "The Paris Agreement aims to keep warming well below about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "2 derajat Celsius",
+                      "en": "2 degrees Celsius"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "20 derajat Celsius",
+                      "en": "20 degrees Celsius"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "50 derajat Celsius",
+                      "en": "50 degrees Celsius"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "100 derajat Celsius",
+                      "en": "100 degrees Celsius"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengurangi jejak karbon bisa dilakukan dengan...",
+                  "en": "We can reduce our carbon footprint by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai transportasi umum dan menghemat listrik",
+                      "en": "Using public transport and saving electricity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memakai mobil untuk jarak dekat",
+                      "en": "Driving short distances"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membiarkan lampu menyala",
+                      "en": "Leaving lights on"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli barang berlebihan",
+                      "en": "Buying excess things"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Naiknya muka air laut terutama disebabkan oleh...",
+                  "en": "Rising sea levels are mainly caused by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Es mencair dan air laut memuai",
+                      "en": "Melting ice and expanding sea water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banyaknya ikan",
+                      "en": "Many fish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Banyaknya pulau",
+                      "en": "Many islands"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Banyaknya kapal",
+                      "en": "Many ships"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ekosistem mangrove berguna untuk...",
+                  "en": "Mangrove ecosystems help..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menahan abrasi dan menyimpan karbon",
+                      "en": "Hold back erosion and store carbon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Add rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengeringkan laut",
+                      "en": "Dry the sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi ikan",
+                      "en": "Reduce fish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Daur ulang membantu iklim karena...",
+                  "en": "Recycling helps the climate because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi energi untuk membuat barang baru",
+                      "en": "It cuts energy needed to make new things"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah pabrik",
+                      "en": "It adds factories"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memperbanyak sampah",
+                      "en": "It creates more waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghabiskan hutan",
+                      "en": "It uses up forests"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengurangi makan makanan yang diimpor jauh bisa...",
+                  "en": "Eating less food that is imported from far away can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi emisi transportasi",
+                      "en": "Reduce transport emissions"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menaikkan emisi",
+                      "en": "Raise emissions"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi pohon",
+                      "en": "Reduce trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Add waste"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kebakaran hutan memperburuk iklim karena...",
+                  "en": "Forest fires worsen climate change because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melepas banyak karbon ke udara",
+                      "en": "They release lots of carbon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah hujan",
+                      "en": "They add rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menanam pohon",
+                      "en": "They plant trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mendinginkan bumi",
+                      "en": "They cool Earth"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Adaptasi iklim berarti...",
+                  "en": "Climate adaptation means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyesuaikan diri dengan dampak perubahan iklim",
+                      "en": "Adjusting to the effects of climate change"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyangkal perubahan iklim",
+                      "en": "Denying climate change"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak melakukan apa pun",
+                      "en": "Doing nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah emisi",
+                      "en": "Increasing emissions"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ketika membuat proyek peduli iklim di sekolah, langkah awal yang baik adalah...",
+                  "en": "When starting a climate project at school, a good first step is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengamati masalah dan mengumpulkan data",
+                      "en": "Observing the problem and collecting data"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menebak saja",
+                      "en": "Just guessing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menunggu orang lain",
+                      "en": "Waiting for others"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang sampah dulu",
+                      "en": "Throwing rubbish first"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perubahan kecil yang dilakukan banyak orang...",
+                  "en": "Small changes made by many people..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bisa berdampak besar",
+                      "en": "Can have a big impact"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak berarti apa-apa",
+                      "en": "Mean nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat iklim lebih buruk",
+                      "en": "Make climate worse"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya berlaku di rumah",
+                      "en": "Only apply at home"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Suhu bumi naik karena gas rumah kaca menahan panas.",
+                  "en": "Earth warms because greenhouse gases trap heat."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Energi surya menghasilkan banyak karbon dioksida.",
+                  "en": "Solar energy produces lots of carbon dioxide."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mangrove membantu melindungi pantai.",
+                  "en": "Mangroves help protect coasts."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Perubahan iklim hanya berdampak di kutub.",
+                  "en": "Climate change only affects the poles."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hemat listrik mengurangi jejak karbon.",
+                  "en": "Saving electricity reduces the carbon footprint."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Satu orang tidak mungkin ikut membantu iklim.",
+                  "en": "One person cannot help the climate at all."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Perubahan iklim punya penyebab dan dampak. Kita bisa beraksi dari hal kecil sampai bersama-sama.",
+        "en": "Climate change has causes and impacts. We can act from small steps to together."
+      }
+    },
+    {
+      "id": "gp.g6.u1.s2",
+      "title": {
+        "id": "Energi bersih",
+        "en": "Clean energy"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Energi yang berasal dari sinar matahari disebut energi...",
+                  "en": "Energy from sunlight is called ... energy."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Surya",
+                      "en": "Solar"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nuklir",
+                      "en": "Nuclear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panas bumi",
+                      "en": "Geothermal"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat yang mengubah sinar matahari menjadi listrik adalah...",
+                  "en": "A device that turns sunlight into electricity is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panel surya",
+                      "en": "Solar panel"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dinamo sepeda",
+                      "en": "Bicycle dynamo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kompor",
+                      "en": "Stove"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lensa",
+                      "en": "Lens"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kincir angin menghasilkan listrik dari...",
+                  "en": "Wind turbines make electricity from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Gerak angin",
+                      "en": "Moving wind"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Api",
+                      "en": "Fire"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu bara",
+                      "en": "Coal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Minyak",
+                      "en": "Oil"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pembangkit listrik tenaga air memakai...",
+                  "en": "A hydroelectric power plant uses..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Aliran air",
+                      "en": "Flowing water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panas matahari",
+                      "en": "Sunshine"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Asap",
+                      "en": "Smoke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bensin",
+                      "en": "Petrol"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Energi panas bumi diperoleh dari...",
+                  "en": "Geothermal energy comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panas di dalam bumi",
+                      "en": "Heat inside the Earth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sinar bulan",
+                      "en": "Moonlight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin laut",
+                      "en": "Sea wind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es kutub",
+                      "en": "Polar ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Energi terbarukan adalah energi yang...",
+                  "en": "Renewable energy is energy that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak habis atau bisa diperbarui",
+                      "en": "Does not run out or can be renewed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cepat habis",
+                      "en": "Runs out quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya ada di kutub",
+                      "en": "Exists only at the poles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibakar dari fosil",
+                      "en": "Is burned from fossils"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Contoh energi tak terbarukan adalah...",
+                  "en": "An example of non-renewable energy is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batu bara",
+                      "en": "Coal"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angin",
+                      "en": "Wind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Surya",
+                      "en": "Solar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air",
+                      "en": "Water"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa energi fosil tidak ramah iklim?",
+                  "en": "Why are fossil fuels not climate friendly?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pembakarannya melepas banyak karbon dioksida",
+                      "en": "Burning them releases lots of carbon dioxide"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terlalu dingin",
+                      "en": "They are too cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu ringan",
+                      "en": "They are too light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak bisa dibakar",
+                      "en": "They cannot burn"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Negara yang punya banyak gunung api cocok mengembangkan energi...",
+                  "en": "A country with many volcanoes suits developing ... energy."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panas bumi",
+                      "en": "Geothermal"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pasang surut es",
+                      "en": "Ice tide"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kutub",
+                      "en": "Polar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kendaraan listrik membantu iklim bila listriknya dari...",
+                  "en": "Electric vehicles help the climate if their power comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sumber terbarukan",
+                      "en": "Renewable sources"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Batu bara saja",
+                      "en": "Coal only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembakaran sampah liar",
+                      "en": "Open burning of rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kayu hutan",
+                      "en": "Forest timber"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lampu LED lebih hemat karena...",
+                  "en": "LED lamps save more because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai daya listrik lebih kecil",
+                      "en": "They use less electric power"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memakai daya lebih besar",
+                      "en": "They use more power"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak butuh listrik",
+                      "en": "They need no electricity"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Selalu padam",
+                      "en": "They are always off"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Biogas dihasilkan dari...",
+                  "en": "Biogas is produced from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kotoran ternak dan sisa organik",
+                      "en": "Animal dung and organic waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Besi tua",
+                      "en": "Scrap iron"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir",
+                      "en": "Sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kekurangan energi surya adalah...",
+                  "en": "A drawback of solar energy is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bergantung pada cuaca dan siang hari",
+                      "en": "It depends on weather and daylight"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghasilkan banyak asap",
+                      "en": "It produces lots of smoke"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghabiskan matahari",
+                      "en": "It uses up the Sun"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Meracuni udara",
+                      "en": "It poisons the air"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara menghemat energi di rumah adalah...",
+                  "en": "A way to save energy at home is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencabut charger yang tidak dipakai",
+                      "en": "Unplugging chargers not in use"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalakan semua lampu",
+                      "en": "Turning on every light"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuka kulkas lama",
+                      "en": "Leaving the fridge open"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan AC saat pintu terbuka",
+                      "en": "Running the AC with the door open"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Energi angin tidak menghasilkan asap pembakaran.",
+                  "en": "Wind energy does not produce combustion smoke."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batu bara adalah energi terbarukan.",
+                  "en": "Coal is a renewable energy."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Panel surya bisa dipasang di atap rumah.",
+                  "en": "Solar panels can be installed on a roof."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menghemat listrik tidak ada hubungannya dengan iklim.",
+                  "en": "Saving electricity has nothing to do with the climate."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Aliran sungai bisa dipakai untuk menghasilkan listrik.",
+                  "en": "River flow can be used to make electricity."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Energi fosil tidak pernah habis.",
+                  "en": "Fossil fuels never run out."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Energi terbarukan seperti surya, angin, dan air membantu mengurangi emisi karbon.",
+        "en": "Renewable energy such as solar, wind and water helps cut carbon emissions."
+      }
+    },
+    {
+      "id": "gp.g6.u1.s3",
+      "title": {
+        "id": "Dampak iklim pada manusia",
+        "en": "How climate affects people"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perubahan iklim bisa memengaruhi hasil panen karena...",
+                  "en": "Climate change can affect harvests because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola hujan dan suhu berubah",
+                      "en": "Rain patterns and temperatures change"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Petani tidak mau bekerja",
+                      "en": "Farmers refuse to work"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanah menjadi laut",
+                      "en": "Soil turns to sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari mati",
+                      "en": "The Sun dies"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kenaikan muka air laut mengancam...",
+                  "en": "Rising sea levels threaten..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kota dan desa pesisir",
+                      "en": "Coastal towns and villages"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Puncak gunung",
+                      "en": "Mountain peaks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gurun",
+                      "en": "Deserts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hutan di dataran tinggi",
+                      "en": "Highland forests"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orang yang harus pindah karena iklim berubah disebut pengungsi...",
+                  "en": "People who must move because the climate changes are called ... refugees."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Iklim",
+                      "en": "Climate"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Olahraga",
+                      "en": "Sports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Musik",
+                      "en": "Music"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Wisata",
+                      "en": "Tourist"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kekeringan panjang bisa menyebabkan...",
+                  "en": "A long drought can cause..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kelangkaan air bersih",
+                      "en": "A shortage of clean water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air berlimpah",
+                      "en": "Plenty of water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Banjir bandang",
+                      "en": "Flash floods"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penyakit tertentu menyebar lebih mudah saat suhu...",
+                  "en": "Some diseases spread more easily when temperatures..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Naik dan hujan tidak menentu",
+                      "en": "Rise and rain is unpredictable"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Turun terus",
+                      "en": "Keep falling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tetap dingin",
+                      "en": "Stay cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi beku",
+                      "en": "Freeze"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Adaptasi terhadap perubahan iklim contohnya...",
+                  "en": "An example of adapting to climate change is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membangun tanggul dan menanam padi tahan kering",
+                      "en": "Building sea walls and growing drought-resistant rice"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menutup mata",
+                      "en": "Closing our eyes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menebang hutan",
+                      "en": "Cutting forests"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar lahan",
+                      "en": "Burning land"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mitigasi iklim berarti...",
+                  "en": "Climate mitigation means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi penyebab perubahan iklim",
+                      "en": "Reducing the causes of climate change"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyerah pada perubahan",
+                      "en": "Giving up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignoring it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah emisi",
+                      "en": "Adding emissions"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Negara kepulauan seperti Indonesia rentan terhadap...",
+                  "en": "Island countries like Indonesia are vulnerable to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Naiknya air laut",
+                      "en": "Rising seas"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Salju abadi",
+                      "en": "Permanent snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gurun pasir",
+                      "en": "Sand deserts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembekuan sungai",
+                      "en": "Frozen rivers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Terumbu karang bisa memutih (bleaching) bila...",
+                  "en": "Coral reefs can bleach when..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air laut terlalu hangat",
+                      "en": "The sea water is too warm"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air laut dingin",
+                      "en": "The sea water is cold"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ada banyak ikan",
+                      "en": "There are many fish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ada banyak pasir",
+                      "en": "There is lots of sand"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Nelayan terdampak iklim karena...",
+                  "en": "Fishers are affected by climate because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Cuaca laut dan jumlah ikan berubah",
+                      "en": "Sea weather and fish numbers change"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mereka tidak suka laut",
+                      "en": "They dislike the sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perahu mereka hilang sendiri",
+                      "en": "Their boats vanish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ikan selalu bertambah",
+                      "en": "Fish always increase"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orang yang paling terdampak biasanya...",
+                  "en": "The people most affected are usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mereka yang punya sumber daya sedikit",
+                      "en": "Those with few resources"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua sama persis",
+                      "en": "Everyone exactly equally"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya orang kaya",
+                      "en": "Only rich people"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya turis",
+                      "en": "Only tourists"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sumber kabar iklim yang dapat dipercaya adalah...",
+                  "en": "A trustworthy source of climate news is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lembaga ilmiah resmi",
+                      "en": "Official scientific agencies"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kabar burung",
+                      "en": "Rumours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pesan berantai tanpa sumber",
+                      "en": "Chain messages with no source"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tebakan teman",
+                      "en": "A friend's guess"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sekolah bisa ikut beraksi iklim dengan...",
+                  "en": "A school can take climate action by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuat kebun dan memilah sampah",
+                      "en": "Making a garden and sorting waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membakar sampah",
+                      "en": "Burning waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memboroskan air",
+                      "en": "Wasting water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghilangkan taman",
+                      "en": "Removing the garden"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengajak keluarga hemat energi adalah contoh...",
+                  "en": "Encouraging family to save energy is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Aksi nyata di rumah",
+                      "en": "Real action at home"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyerah",
+                      "en": "Giving up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak peduli",
+                      "en": "Not caring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menunda terus",
+                      "en": "Always delaying"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Perubahan iklim memengaruhi kehidupan manusia.",
+                  "en": "Climate change affects human lives."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Beradaptasi artinya tidak melakukan apa pun.",
+                  "en": "Adapting means doing nothing."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mitigasi berusaha mengurangi emisi gas rumah kaca.",
+                  "en": "Mitigation tries to reduce greenhouse gas emissions."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hanya negara kutub yang terdampak perubahan iklim.",
+                  "en": "Only polar countries are affected by climate change."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Informasi iklim sebaiknya dicek dari sumber terpercaya.",
+                  "en": "Climate information should be checked with trusted sources."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Naiknya air laut tidak berbahaya bagi pulau kecil.",
+                  "en": "Rising seas are not dangerous for small islands."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Perubahan iklim memengaruhi makanan, air, dan tempat tinggal. Kita bisa beradaptasi dan membantu orang lain.",
+        "en": "Climate change affects food, water and homes. We can adapt and help others."
+      }
+    }
+  ]
+}

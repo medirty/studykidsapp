@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g4.u1",
+  "title": {
+    "id": "Cuaca dan iklim",
+    "en": "Weather and climate"
+  },
+  "skills": [
+    {
+      "id": "gp.g4.u1.s1",
+      "title": {
+        "id": "Cuaca, iklim, dan perubahan bumi",
+        "en": "Weather, climate and a changing Earth"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cuaca adalah...",
+                  "en": "Weather is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Keadaan udara pada waktu dan tempat tertentu",
+                      "en": "The condition of the air at a certain time and place"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pola udara selama puluhan tahun",
+                      "en": "The air pattern over decades"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama musim",
+                      "en": "The name of a season"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis awan saja",
+                      "en": "Only a type of cloud"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Iklim adalah...",
+                  "en": "Climate is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pola cuaca dalam waktu yang lama",
+                      "en": "The weather pattern over a long time"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cuaca hari ini",
+                      "en": "Today's weather"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hujan sehari",
+                      "en": "One day of rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin sepoi",
+                      "en": "A light breeze"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indonesia punya dua musim, yaitu...",
+                  "en": "Indonesia has two seasons:"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hujan dan kemarau",
+                      "en": "Rainy and dry"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Panas dan salju",
+                      "en": "Hot and snowy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Semi dan gugur",
+                      "en": "Spring and autumn"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dingin dan beku",
+                      "en": "Cold and frozen"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat untuk mengukur suhu udara adalah...",
+                  "en": "A tool to measure air temperature is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Termometer",
+                      "en": "A thermometer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penggaris",
+                      "en": "A ruler"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Timbangan",
+                      "en": "Scales"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jam",
+                      "en": "A clock"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gas yang menahan panas di atmosfer disebut gas...",
+                  "en": "A gas that traps heat in the atmosphere is called a ... gas."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rumah kaca",
+                      "en": "Greenhouse"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumah tangga",
+                      "en": "Household"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dapur",
+                      "en": "Kitchen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Taman",
+                      "en": "Garden"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gas rumah kaca yang banyak dihasilkan kendaraan adalah...",
+                  "en": "A greenhouse gas that vehicles produce a lot of is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karbon dioksida",
+                      "en": "Carbon dioxide"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Oksigen",
+                      "en": "Oxygen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nitrogen murni",
+                      "en": "Pure nitrogen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Helium",
+                      "en": "Helium"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Meningkatnya suhu rata-rata bumi disebut...",
+                  "en": "The rise in Earth's average temperature is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pemanasan global",
+                      "en": "Global warming"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pendinginan global",
+                      "en": "Global cooling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hujan global",
+                      "en": "Global rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gerhana",
+                      "en": "An eclipse"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hutan membantu iklim karena pohon...",
+                  "en": "Forests help the climate because trees..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyerap karbon dioksida",
+                      "en": "Absorb carbon dioxide"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghasilkan karbon dioksida banyak sekali",
+                      "en": "Produce lots of carbon dioxide"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghilangkan air",
+                      "en": "Remove water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah panas",
+                      "en": "Add heat"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Banjir lebih sering terjadi bila...",
+                  "en": "Floods happen more often when..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hutan ditebang dan sampah menyumbat saluran",
+                      "en": "Forests are cut and rubbish blocks drains"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hutan dijaga",
+                      "en": "Forests are protected"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sungai bersih",
+                      "en": "Rivers are clean"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pohon ditanam",
+                      "en": "Trees are planted"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Es di kutub mencair karena...",
+                  "en": "Polar ice melts because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bumi memanas",
+                      "en": "Earth is warming"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bumi mendingin",
+                      "en": "Earth is cooling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air laut surut",
+                      "en": "The sea retreats"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari mati",
+                      "en": "The Sun dies"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Naiknya permukaan laut bisa mengancam...",
+                  "en": "Rising sea levels can threaten..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kota dan desa di pesisir",
+                      "en": "Coastal cities and villages"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gunung tinggi",
+                      "en": "High mountains"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gurun pasir",
+                      "en": "Deserts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kutub selatan saja",
+                      "en": "Only the South Pole"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana yang tindakan ramah iklim?",
+                  "en": "Which is a climate-friendly action?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Naik angkutan umum",
+                      "en": "Taking public transport"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membakar sampah",
+                      "en": "Burning rubbish"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menebang hutan",
+                      "en": "Cutting forests"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalakan AC seharian",
+                      "en": "Leaving the AC on all day"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pak Tani menanam padi di musim hujan. Mengapa?",
+                  "en": "A farmer plants rice in the rainy season. Why?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Padi butuh banyak air",
+                      "en": "Rice needs lots of water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Padi tidak suka air",
+                      "en": "Rice does not like water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena hujan membuatnya manis",
+                      "en": "Because rain makes it sweet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena musim kemarau terlalu sejuk",
+                      "en": "Because the dry season is too cool"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perubahan iklim bisa mengubah pola hujan sehingga...",
+                  "en": "Climate change can alter rainfall so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panen petani bisa terganggu",
+                      "en": "Farmers' harvests may suffer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua orang jadi kaya",
+                      "en": "Everyone becomes rich"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada air di laut",
+                      "en": "There is no sea water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Matahari berhenti",
+                      "en": "The Sun stops"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Cuaca bisa berubah dalam satu hari.",
+                  "en": "Weather can change in one day."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Iklim berubah setiap jam.",
+                  "en": "Climate changes every hour."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menanam pohon membantu mengurangi karbon dioksida.",
+                  "en": "Planting trees helps reduce carbon dioxide."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Pemanasan global membuat bumi makin dingin.",
+                  "en": "Global warming makes Earth colder."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Indonesia berada di wilayah tropis.",
+                  "en": "Indonesia is in the tropics."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menebang hutan tanpa batas baik untuk iklim.",
+                  "en": "Unlimited logging is good for the climate."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Cuaca berubah tiap hari, iklim adalah pola cuaca jangka panjang. Aktivitas manusia memengaruhi iklim.",
+        "en": "Weather changes daily, climate is the long-term pattern. Human activity affects climate."
+      }
+    },
+    {
+      "id": "gp.g4.u1.s2",
+      "title": {
+        "id": "Bencana alam dan cuaca ekstrem",
+        "en": "Natural disasters and extreme weather"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Angin sangat kencang yang berputar disebut...",
+                  "en": "Very strong spinning wind is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Angin puting beliung",
+                      "en": "A whirlwind"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Angin sepoi-sepoi",
+                      "en": "A light breeze"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin laut",
+                      "en": "A sea breeze"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Angin pagi",
+                      "en": "A morning wind"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Musim kemarau yang sangat panjang bisa menyebabkan...",
+                  "en": "A very long dry season can cause..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kekeringan",
+                      "en": "A drought"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banjir",
+                      "en": "A flood"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelangi",
+                      "en": "A rainbow"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hujan sangat deras terus-menerus bisa menyebabkan...",
+                  "en": "Very heavy rain that keeps falling can cause..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Banjir",
+                      "en": "A flood"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kekeringan",
+                      "en": "A drought"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gunung meletus",
+                      "en": "A volcanic eruption"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gerhana",
+                      "en": "An eclipse"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat ada petir, tempat yang aman adalah...",
+                  "en": "During lightning, a safe place is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Di dalam gedung",
+                      "en": "Inside a building"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Di bawah pohon tinggi",
+                      "en": "Under a tall tree"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Di lapangan terbuka",
+                      "en": "In an open field"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Di tepi sungai",
+                      "en": "By the river"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tanah longsor sering terjadi di daerah...",
+                  "en": "Landslides often happen in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lereng bukit yang gundul",
+                      "en": "Bare hillsides"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pantai berpasir",
+                      "en": "Sandy beaches"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Padang rumput datar",
+                      "en": "Flat grasslands"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolam ikan",
+                      "en": "Fish ponds"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Peringatan dini bencana berguna agar kita...",
+                  "en": "An early warning for a disaster helps us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sempat menyelamatkan diri",
+                      "en": "Have time to get to safety"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak perlu waspada",
+                      "en": "Not need to be careful"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menunggu saja",
+                      "en": "Just wait"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain di luar",
+                      "en": "Play outside"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat banjir datang, sebaiknya kita...",
+                  "en": "When a flood comes, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Naik ke tempat yang lebih tinggi",
+                      "en": "Move to higher ground"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berenang di air banjir",
+                      "en": "Swim in the flood water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyentuh kabel listrik",
+                      "en": "Touch electric wires"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain di sungai",
+                      "en": "Play in the river"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cuaca hari ini bisa dilihat di...",
+                  "en": "We can check today's weather in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Prakiraan cuaca",
+                      "en": "A weather forecast"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Buku cerita",
+                      "en": "A storybook"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamus",
+                      "en": "A dictionary"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Peta jalan",
+                      "en": "A road map"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lembaga di Indonesia yang memberi informasi cuaca disingkat...",
+                  "en": "The agency in Indonesia that gives weather information is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "BMKG",
+                      "en": "BMKG"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "PLN",
+                      "en": "PLN"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "BUMN",
+                      "en": "BUMN"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "PBB",
+                      "en": "The UN"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tas siaga bencana sebaiknya berisi...",
+                  "en": "A disaster emergency bag should contain..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air minum, senter, dan obat",
+                      "en": "Drinking water, a torch and medicine"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mainan besar",
+                      "en": "Large toys"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Televisi",
+                      "en": "A television"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepeda",
+                      "en": "A bicycle"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Titik kumpul dipakai untuk...",
+                  "en": "An assembly point is used to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berkumpul dengan aman saat darurat",
+                      "en": "Gather safely in an emergency"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bermain petak umpet",
+                      "en": "Play hide and seek"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyimpan sepatu",
+                      "en": "Store shoes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berjualan",
+                      "en": "Sell things"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Awan gelap tebal biasanya pertanda akan turun...",
+                  "en": "Thick dark clouds usually mean ... is coming."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hujan",
+                      "en": "Rain"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Salju tebal",
+                      "en": "Heavy snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gerhana",
+                      "en": "An eclipse"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gempa",
+                      "en": "An earthquake"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat panas sangat terik, kita sebaiknya...",
+                  "en": "When it is very hot, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Minum air dan berteduh",
+                      "en": "Drink water and stay in the shade"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berlari di bawah matahari",
+                      "en": "Run in the sun"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak minum seharian",
+                      "en": "Not drink all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memakai jaket tebal",
+                      "en": "Wear a thick jacket"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orang yang membantu korban bencana disebut...",
+                  "en": "A person who helps disaster victims is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Relawan",
+                      "en": "Volunteer"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penonton",
+                      "en": "Spectator"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pedagang",
+                      "en": "Trader"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Wasit",
+                      "en": "Referee"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hujan deras bisa membuat sungai meluap.",
+                  "en": "Heavy rain can make a river overflow."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Saat petir, aman bermain layang-layang di lapangan.",
+                  "en": "During lightning, it is safe to fly a kite in a field."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Peringatan dini membantu orang bersiap menghadapi bencana.",
+                  "en": "Early warnings help people prepare for disasters."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menebang pohon di lereng bukit mencegah longsor.",
+                  "en": "Cutting trees on a hillside prevents landslides."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kekeringan terjadi saat hujan sangat jarang turun.",
+                  "en": "A drought happens when rain is very rare."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tas siaga bencana tidak berguna.",
+                  "en": "A disaster emergency bag is useless."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Cuaca ekstrem dan bencana bisa terjadi. Mengenali tandanya dan tahu cara selamat membuat kita siap.",
+        "en": "Extreme weather and disasters can happen. Knowing the signs and how to stay safe keeps us ready."
+      }
+    },
+    {
+      "id": "gp.g4.u1.s3",
+      "title": {
+        "id": "Aksi ramah lingkungan",
+        "en": "Eco-friendly actions"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "3R adalah singkatan dari...",
+                  "en": "3R stands for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Reduce, Reuse, Recycle",
+                      "en": "Reduce, Reuse, Recycle"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Run, Read, Rest",
+                      "en": "Run, Read, Rest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rain, Rock, River",
+                      "en": "Rain, Rock, River"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Red, Rose, Ring",
+                      "en": "Red, Rose, Ring"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Reuse berarti...",
+                  "en": "Reuse means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memakai kembali barang",
+                      "en": "Using things again"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang barang",
+                      "en": "Throwing things away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar barang",
+                      "en": "Burning things"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membeli barang baru",
+                      "en": "Buying new things"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengurangi sampah plastik bisa dilakukan dengan...",
+                  "en": "We can reduce plastic waste by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membawa tas belanja sendiri",
+                      "en": "Bringing our own shopping bag"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memakai kantong plastik baru tiap hari",
+                      "en": "Using a new plastic bag every day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang plastik ke sungai",
+                      "en": "Throwing plastic into the river"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar plastik",
+                      "en": "Burning plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sampah daun dan sisa sayur bisa diolah menjadi...",
+                  "en": "Leaves and vegetable scraps can be turned into..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kompos",
+                      "en": "Compost"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Besi",
+                      "en": "Iron"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tempat sampah organik biasanya untuk...",
+                  "en": "An organic waste bin is usually for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sisa makanan dan daun",
+                      "en": "Food scraps and leaves"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Botol plastik",
+                      "en": "Plastic bottles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaleng",
+                      "en": "Cans"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Baterai",
+                      "en": "Batteries"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mematikan lampu saat tidak dipakai bertujuan...",
+                  "en": "Turning off lights when not in use is meant to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghemat listrik",
+                      "en": "Save electricity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat ruangan panas",
+                      "en": "Make the room hot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Add waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengganggu tidur",
+                      "en": "Disturb sleep"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pergi ke sekolah dengan jalan kaki atau sepeda...",
+                  "en": "Going to school on foot or by bike..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi asap kendaraan",
+                      "en": "Reduces vehicle fumes"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah asap kendaraan",
+                      "en": "Adds vehicle fumes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memboroskan bensin",
+                      "en": "Wastes petrol"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merusak jalan",
+                      "en": "Damages the road"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Botol minum yang bisa diisi ulang membantu...",
+                  "en": "A refillable water bottle helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi sampah botol",
+                      "en": "Reduce bottle waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "Add waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghabiskan air",
+                      "en": "Use up water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merusak tas",
+                      "en": "Damage the bag"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menanam pohon di halaman sekolah baik karena...",
+                  "en": "Planting trees in the schoolyard is good because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi udara segar dan teduh",
+                      "en": "It gives fresh air and shade"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat panas",
+                      "en": "It makes things hot"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah debu",
+                      "en": "It adds dust"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghabiskan air tanah",
+                      "en": "It uses up groundwater"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Barang bekas yang diolah menjadi barang baru disebut...",
+                  "en": "Used items turned into new items are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Didaur ulang",
+                      "en": "Recycled"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibuang",
+                      "en": "Thrown away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibakar",
+                      "en": "Burned"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dihilangkan",
+                      "en": "Lost"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menutup keran saat menggosok gigi berguna untuk...",
+                  "en": "Turning off the tap while brushing teeth helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghemat air",
+                      "en": "Save water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah air",
+                      "en": "Add water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengotori gigi",
+                      "en": "Dirty the teeth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat keran rusak",
+                      "en": "Break the tap"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tindakan paling ramah lingkungan di antara ini adalah...",
+                  "en": "The most eco-friendly action here is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memilah sampah",
+                      "en": "Sorting waste"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang sampah sembarangan",
+                      "en": "Littering"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membiarkan keran menyala",
+                      "en": "Leaving the tap on"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar sampah",
+                      "en": "Burning rubbish"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tas kain lebih baik daripada kantong plastik sekali pakai karena...",
+                  "en": "A cloth bag is better than a single-use plastic bag because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bisa dipakai berkali-kali",
+                      "en": "It can be used many times"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cepat rusak",
+                      "en": "It breaks quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lebih mahal terus",
+                      "en": "It always costs more"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah sampah",
+                      "en": "It adds waste"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kamu bisa mengajak teman menjaga lingkungan dengan...",
+                  "en": "You can invite friends to protect the environment by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memberi contoh yang baik",
+                      "en": "Setting a good example"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memarahi mereka",
+                      "en": "Scolding them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikan mereka",
+                      "en": "Ignoring them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyuruh mereka diam",
+                      "en": "Telling them to be quiet"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memilah sampah memudahkan proses daur ulang.",
+                  "en": "Sorting waste makes recycling easier."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membuang sampah ke sungai itu baik.",
+                  "en": "Throwing rubbish into a river is fine."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menanam pohon membantu mengurangi karbon dioksida.",
+                  "en": "Planting trees helps reduce carbon dioxide."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Lampu yang menyala terus saat tidak dipakai menghemat listrik.",
+                  "en": "Lights left on when not used save electricity."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Barang yang masih bagus bisa dipakai lagi atau diberikan ke orang lain.",
+                  "en": "Things still in good shape can be reused or given to others."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Daur ulang tidak ada gunanya.",
+                  "en": "Recycling is useless."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Hemat energi, kurangi sampah, dan tanam pohon. Tindakan kecil kita membantu iklim.",
+        "en": "Save energy, reduce waste and plant trees. Our small actions help the climate."
+      }
+    }
+  ]
+}

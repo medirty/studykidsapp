@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g6.u2",
+  "title": {
+    "id": "Warga dunia",
+    "en": "Global citizens"
+  },
+  "skills": [
+    {
+      "id": "gp.g6.u2.s1",
+      "title": {
+        "id": "Menjadi warga dunia yang peduli",
+        "en": "Being a caring global citizen"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Warga dunia adalah orang yang...",
+                  "en": "A global citizen is someone who..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Peduli pada masalah bersama di dunia",
+                      "en": "Cares about shared world problems"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya memikirkan diri sendiri",
+                      "en": "Thinks only of themselves"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya peduli kelasnya",
+                      "en": "Cares only about their class"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak peduli",
+                      "en": "Does not care"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "PBB didirikan untuk...",
+                  "en": "The UN was founded to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga perdamaian dan kerja sama dunia",
+                      "en": "Keep peace and global cooperation"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjual makanan",
+                      "en": "Sell food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat film",
+                      "en": "Make films"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengadakan lomba lari",
+                      "en": "Hold running races"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perdagangan antarnegara disebut...",
+                  "en": "Trade between countries is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perdagangan internasional",
+                      "en": "International trade"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Gotong royong",
+                      "en": "Mutual help"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Upacara",
+                      "en": "A ceremony"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karnaval",
+                      "en": "A carnival"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Barang yang dibeli dari luar negeri disebut...",
+                  "en": "Goods bought from abroad are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Impor",
+                      "en": "Imports"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ekspor",
+                      "en": "Exports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Panen",
+                      "en": "Harvest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sampah",
+                      "en": "Waste"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Barang yang dijual ke luar negeri disebut...",
+                  "en": "Goods sold abroad are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ekspor",
+                      "en": "Exports"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Impor",
+                      "en": "Imports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hadiah",
+                      "en": "Gifts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pajak",
+                      "en": "Taxes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Salah satu hasil ekspor Indonesia adalah...",
+                  "en": "One of Indonesia's exports is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kelapa sawit dan kopi",
+                      "en": "Palm oil and coffee"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es batu",
+                      "en": "Ice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Batu es kutub",
+                      "en": "Polar ice"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahasa yang banyak dipakai untuk berkomunikasi antarbangsa adalah...",
+                  "en": "A language widely used between nations is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bahasa Inggris",
+                      "en": "English"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bahasa kucing",
+                      "en": "Cat language"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahasa daerah saja",
+                      "en": "Only local languages"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bahasa isyarat saja",
+                      "en": "Only sign language"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bantuan kemanusiaan setelah bencana alam menunjukkan...",
+                  "en": "Humanitarian aid after a disaster shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Solidaritas antarbangsa",
+                      "en": "Solidarity between nations"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persaingan",
+                      "en": "Rivalry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ketidakpedulian",
+                      "en": "Indifference"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Permusuhan",
+                      "en": "Hostility"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Informasi di internet sebaiknya...",
+                  "en": "Information on the internet should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dicek kebenarannya sebelum dibagikan",
+                      "en": "Checked before sharing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung disebar",
+                      "en": "Shared right away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dianggap selalu benar",
+                      "en": "Treated as always true"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diabaikan semua",
+                      "en": "Ignored entirely"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Berita palsu disebut...",
+                  "en": "False news is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hoaks",
+                      "en": "A hoax"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Fakta",
+                      "en": "A fact"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ilmu",
+                      "en": "Science"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dongeng nyata",
+                      "en": "A true tale"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa kita perlu menghargai budaya negara lain?",
+                  "en": "Why should we respect other countries' cultures?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena setiap budaya berharga dan membuat kita saling memahami",
+                      "en": "Every culture is valuable and helps us understand each other"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena budaya sendiri paling buruk",
+                      "en": "Because our own is worst"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada gunanya",
+                      "en": "Because it is pointless"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena harus ditiru semua",
+                      "en": "Because we must copy everything"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lomba olahraga internasional seperti Olimpiade mempertemukan...",
+                  "en": "International sports like the Olympics bring together..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Atlet dari banyak negara",
+                      "en": "Athletes from many countries"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya satu sekolah",
+                      "en": "One school only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya satu kota",
+                      "en": "One city only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya orang tua",
+                      "en": "Only old people"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tujuan Pembangunan Berkelanjutan (SDGs) mencakup...",
+                  "en": "The Sustainable Development Goals (SDGs) include..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tanpa kemiskinan, pendidikan bermutu, dan aksi iklim",
+                      "en": "No poverty, quality education and climate action"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memperbanyak sampah",
+                      "en": "More waste"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi sekolah",
+                      "en": "Fewer schools"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah polusi",
+                      "en": "More pollution"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara anak SD ikut mewujudkan SDGs adalah...",
+                  "en": "A way primary children can help SDGs is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghemat air, memilah sampah, dan membantu teman",
+                      "en": "Saving water, sorting waste and helping friends"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menunggu dewasa",
+                      "en": "Waiting to grow up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak melakukan apa-apa",
+                      "en": "Doing nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuang sampah sembarangan",
+                      "en": "Littering"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Negara-negara bekerja sama untuk mengatasi masalah bersama.",
+                  "en": "Countries cooperate to solve shared problems."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua informasi di internet pasti benar.",
+                  "en": "All information on the internet is certainly true."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Impor adalah barang yang masuk dari luar negeri.",
+                  "en": "Imports are goods that come in from abroad."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kopi Indonesia tidak pernah dijual ke negara lain.",
+                  "en": "Indonesian coffee is never sold to other countries."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menghargai budaya lain membantu perdamaian.",
+                  "en": "Respecting other cultures helps peace."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bantuan kemanusiaan hanya boleh diberikan ke satu negara saja.",
+                  "en": "Humanitarian aid may only be given to one country."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Dunia saling terhubung lewat perdagangan, teknologi, dan kerja sama. Kita bertanggung jawab bersama.",
+        "en": "The world is connected by trade, technology and cooperation. We share responsibility."
+      }
+    },
+    {
+      "id": "gp.g6.u2.s2",
+      "title": {
+        "id": "Ekonomi dan perdagangan dunia",
+        "en": "The world economy and trade"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Barang yang dikirim dan dijual ke negara lain disebut...",
+                  "en": "Goods sent and sold to other countries are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ekspor",
+                      "en": "Exports"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Impor",
+                      "en": "Imports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hadiah",
+                      "en": "Gifts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sampah",
+                      "en": "Waste"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Barang yang didatangkan dari negara lain disebut...",
+                  "en": "Goods brought in from other countries are called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Impor",
+                      "en": "Imports"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ekspor",
+                      "en": "Exports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warisan",
+                      "en": "Inheritance"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tabungan",
+                      "en": "Savings"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Salah satu produk ekspor Indonesia adalah...",
+                  "en": "One of Indonesia's export products is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Minyak sawit",
+                      "en": "Palm oil"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Salju",
+                      "en": "Snow"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Es krim kutub",
+                      "en": "Polar ice cream"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasir gurun",
+                      "en": "Desert sand"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Negara melakukan perdagangan karena...",
+                  "en": "Countries trade because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak semua negara punya semua barang",
+                      "en": "No country has everything"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua negara punya sama",
+                      "en": "All countries have the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ingin berperang",
+                      "en": "They want to fight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak butuh apa pun",
+                      "en": "They need nothing"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mata uang yang dipakai di Indonesia adalah...",
+                  "en": "The currency used in Indonesia is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rupiah",
+                      "en": "Rupiah"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dolar",
+                      "en": "Dollar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Yen",
+                      "en": "Yen"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Euro",
+                      "en": "Euro"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mata uang Jepang adalah...",
+                  "en": "The currency of Japan is the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Yen",
+                      "en": "Yen"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rupiah",
+                      "en": "Rupiah"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ringgit",
+                      "en": "Ringgit"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Peso",
+                      "en": "Peso"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kurs adalah...",
+                  "en": "An exchange rate is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nilai tukar satu mata uang ke mata uang lain",
+                      "en": "The value of one currency in another"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Harga sepatu",
+                      "en": "The price of shoes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pajak rumah",
+                      "en": "House tax"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jam buka toko",
+                      "en": "Shop opening hours"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pasar bebas antarnegara memudahkan...",
+                  "en": "Free trade between countries makes easier..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jual beli barang antarnegara",
+                      "en": "Buying and selling goods across countries"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Penutupan sekolah",
+                      "en": "Closing schools"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembangunan taman",
+                      "en": "Building parks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelarangan semua barang",
+                      "en": "Banning all goods"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Produk lokal yang kita beli membantu...",
+                  "en": "Buying local products helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengusaha dan pekerja di sekitar kita",
+                      "en": "Local business owners and workers"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya pabrik asing",
+                      "en": "Only foreign factories"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya toko besar",
+                      "en": "Only big shops"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada siapa pun",
+                      "en": "No one"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Fair trade bertujuan agar petani kecil...",
+                  "en": "Fair trade aims for small farmers to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendapat harga yang adil",
+                      "en": "Get a fair price"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibayar sangat murah",
+                      "en": "Be paid very little"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak dibayar",
+                      "en": "Go unpaid"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilarang menjual",
+                      "en": "Be banned from selling"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kerja sama ekonomi ASEAN melibatkan negara di...",
+                  "en": "ASEAN economic cooperation involves countries in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Asia Tenggara",
+                      "en": "Southeast Asia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Eropa Utara",
+                      "en": "Northern Europe"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Afrika Barat",
+                      "en": "West Africa"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Amerika Selatan",
+                      "en": "South America"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menabung membantu kita...",
+                  "en": "Saving money helps us..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyiapkan kebutuhan masa depan",
+                      "en": "Prepare for future needs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghabiskan uang cepat",
+                      "en": "Spend money quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak punya apa-apa",
+                      "en": "Have nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Selalu berutang",
+                      "en": "Always be in debt"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perbedaan kebutuhan dan keinginan: kebutuhan adalah...",
+                  "en": "Needs versus wants: a need is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hal penting untuk hidup, seperti makanan",
+                      "en": "Something essential for life, such as food"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hal yang hanya ingin dimiliki",
+                      "en": "Something we just want"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mainan terbaru",
+                      "en": "The newest toy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hiburan",
+                      "en": "Entertainment"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perdagangan yang jujur dan adil membuat...",
+                  "en": "Honest and fair trade makes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Semua pihak dipercaya dan diuntungkan",
+                      "en": "All sides trusted and better off"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Orang dirugikan",
+                      "en": "People lose out"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pembeli ditipu",
+                      "en": "Buyers cheated"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penjual dipaksa",
+                      "en": "Sellers forced"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Indonesia pernah mengekspor rempah-rempah ke dunia.",
+                  "en": "Indonesia has exported spices to the world."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua negara bisa menghasilkan semua barang sendiri.",
+                  "en": "Every country can produce every good by itself."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Impor berarti barang masuk dari luar negeri.",
+                  "en": "Import means goods come in from abroad."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membeli produk lokal tidak ada manfaatnya bagi ekonomi.",
+                  "en": "Buying local products has no benefit for the economy."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menabung adalah kebiasaan yang baik.",
+                  "en": "Saving is a good habit."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kurs mata uang selalu sama setiap hari.",
+                  "en": "Exchange rates are always the same every day."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Negara saling berdagang. Ekspor dan impor membuat kita saling bergantung.",
+        "en": "Countries trade with each other. Exports and imports make us depend on one another."
+      }
+    },
+    {
+      "id": "gp.g6.u2.s3",
+      "title": {
+        "id": "Teknologi dan informasi yang bijak",
+        "en": "Wise use of technology and information"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kata sandi (password) yang kuat sebaiknya...",
+                  "en": "A strong password should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Panjang dan sulit ditebak",
+                      "en": "Long and hard to guess"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama sendiri",
+                      "en": "Your own name"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "123456",
+                      "en": "123456"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sama untuk semua akun",
+                      "en": "The same for every account"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kata sandi kita sebaiknya...",
+                  "en": "We should keep our password..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dirahasiakan",
+                      "en": "Secret"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dibagikan ke teman",
+                      "en": "Shared with friends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ditulis di media sosial",
+                      "en": "Posted on social media"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diberikan ke orang asing",
+                      "en": "Given to strangers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jika orang asing mengajak bertemu lewat internet, kita sebaiknya...",
+                  "en": "If a stranger online asks to meet, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menolak dan memberi tahu orang tua",
+                      "en": "Say no and tell a parent"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung datang",
+                      "en": "Go straight away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memberi alamat rumah",
+                      "en": "Give our home address"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merahasiakannya dari orang tua",
+                      "en": "Keep it secret from parents"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Data pribadi yang tidak boleh dibagikan sembarangan adalah...",
+                  "en": "Personal data we must not share carelessly is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Alamat rumah dan nomor telepon",
+                      "en": "Home address and phone number"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Warna favorit",
+                      "en": "Favourite colour"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hobi umum",
+                      "en": "General hobbies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama hewan peliharaan lucu",
+                      "en": "A funny pet name"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Berita bohong disebut...",
+                  "en": "False news is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hoaks",
+                      "en": "A hoax"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Fakta",
+                      "en": "Fact"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dongeng resmi",
+                      "en": "An official tale"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warta sekolah",
+                      "en": "School news"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sebelum membagikan berita, sebaiknya kita...",
+                  "en": "Before sharing news, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memeriksa kebenarannya",
+                      "en": "Check whether it is true"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Langsung membagikan",
+                      "en": "Share it right away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah bumbu cerita",
+                      "en": "Add spice to the story"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat versi sendiri",
+                      "en": "Make our own version"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cyberbullying adalah...",
+                  "en": "Cyberbullying is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perundungan lewat dunia maya",
+                      "en": "Bullying online"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Permainan edukasi",
+                      "en": "An educational game"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lomba menggambar",
+                      "en": "A drawing contest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Belajar daring",
+                      "en": "Online learning"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jika melihat teman diejek di grup chat, sikap yang baik adalah...",
+                  "en": "If you see a friend teased in a group chat, a good response is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membela dan melapor ke orang dewasa",
+                      "en": "Stand up for them and tell an adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikut mengejek",
+                      "en": "Join in the teasing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menertawakan",
+                      "en": "Laugh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyebarkan tangkapan layar",
+                      "en": "Share screenshots"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Waktu layar yang berlebihan bisa...",
+                  "en": "Too much screen time can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengganggu tidur dan mata",
+                      "en": "Disturb sleep and eyes"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah tinggi badan",
+                      "en": "Make you taller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kenyang",
+                      "en": "Fill you up"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menguatkan otot",
+                      "en": "Strengthen muscles"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengutip karya orang lain tanpa menyebut sumber disebut...",
+                  "en": "Copying others' work without naming the source is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Plagiarisme",
+                      "en": "Plagiarism"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kreativitas",
+                      "en": "Creativity"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penelitian",
+                      "en": "Research"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kolaborasi",
+                      "en": "Collaboration"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara yang baik memakai internet untuk belajar adalah...",
+                  "en": "A good way to use the internet for learning is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencari dari situs tepercaya dan mencatat sumbernya",
+                      "en": "Searching trusted sites and noting the source"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyalin semuanya",
+                      "en": "Copying everything"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuka situs acak",
+                      "en": "Opening random sites"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Klik semua iklan",
+                      "en": "Clicking every advert"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pesan yang meminta kamu mengklik tautan aneh dan memberi data sebaiknya...",
+                  "en": "A message asking you to click a strange link and give data should be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Diabaikan dan dilaporkan",
+                      "en": "Ignored and reported"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Diklik cepat",
+                      "en": "Clicked quickly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dibalas dengan alamat",
+                      "en": "Answered with your address"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diteruskan ke teman",
+                      "en": "Forwarded to friends"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jejak digital adalah...",
+                  "en": "A digital footprint is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rekam jejak aktivitas kita di internet",
+                      "en": "The record of our online activity"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cap kaki di pasir",
+                      "en": "A footprint in sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Foto kaki",
+                      "en": "A photo of feet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sepatu baru",
+                      "en": "New shoes"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Etika berkomunikasi daring antara lain...",
+                  "en": "Online manners include..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berbahasa sopan",
+                      "en": "Using polite language"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menggunakan kata kasar",
+                      "en": "Using rude words"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyebar rahasia teman",
+                      "en": "Spreading friends' secrets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berpura-pura jadi orang lain",
+                      "en": "Pretending to be someone else"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita perlu meminta izin sebelum mengunggah foto teman.",
+                  "en": "We should ask permission before posting a friend's photo."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua yang ada di internet pasti benar.",
+                  "en": "Everything on the internet is surely true."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Melapor kepada orang dewasa adalah langkah baik saat merasa tidak aman daring.",
+                  "en": "Telling an adult is a good step when you feel unsafe online."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membagikan kata sandi ke teman dekat itu aman.",
+                  "en": "Sharing your password with a close friend is safe."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Teknologi bisa membantu kita belajar bahasa dan budaya lain.",
+                  "en": "Technology can help us learn other languages and cultures."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengejek orang lewat internet tidak dihitung perundungan.",
+                  "en": "Mocking people online does not count as bullying."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Teknologi membantu kita belajar dan terhubung. Pakailah dengan aman, jujur, dan bijak.",
+        "en": "Technology helps us learn and connect. Use it safely, honestly and wisely."
+      }
+    }
+  ]
+}

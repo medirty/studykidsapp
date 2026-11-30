@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g4.u2",
+  "title": {
+    "id": "Keberagaman dan toleransi",
+    "en": "Diversity and tolerance"
+  },
+  "skills": [
+    {
+      "id": "gp.g4.u2.s1",
+      "title": {
+        "id": "Hidup rukun dalam keberagaman",
+        "en": "Living together in diversity"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Toleransi berarti...",
+                  "en": "Tolerance means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghargai perbedaan orang lain",
+                      "en": "Respecting other people's differences"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memaksa orang menjadi sama",
+                      "en": "Forcing others to be the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjauhi yang berbeda",
+                      "en": "Avoiding those who are different"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejek yang berbeda",
+                      "en": "Teasing those who are different"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Indonesia terdiri dari ... suku bangsa.",
+                  "en": "Indonesia has ... ethnic groups."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Ratusan",
+                      "en": "Hundreds"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu",
+                      "en": "One"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dua",
+                      "en": "Two"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tiga",
+                      "en": "Three"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mana sikap yang menunjukkan toleransi?",
+                  "en": "Which shows tolerance?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghormati teman yang beribadah berbeda",
+                      "en": "Respecting a friend who worships differently"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengejek teman yang berbeda agama",
+                      "en": "Mocking a friend of another religion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mau duduk dengan teman beda suku",
+                      "en": "Refusing to sit with a friend of another group"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Melarang teman berbicara bahasa daerahnya",
+                      "en": "Forbidding a friend's local language"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Lambang negara Indonesia adalah...",
+                  "en": "Indonesia's national emblem is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Garuda Pancasila",
+                      "en": "Garuda Pancasila"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Singa",
+                      "en": "A lion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Naga",
+                      "en": "A dragon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Harimau",
+                      "en": "A tiger"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pancasila adalah...",
+                  "en": "Pancasila is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Dasar negara Indonesia",
+                      "en": "The foundation of the Indonesian state"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Nama tarian",
+                      "en": "The name of a dance"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis makanan",
+                      "en": "A kind of food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lagu daerah",
+                      "en": "A regional song"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sila ketiga Pancasila adalah...",
+                  "en": "The third principle of Pancasila is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Persatuan Indonesia",
+                      "en": "The Unity of Indonesia"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ketuhanan Yang Maha Esa",
+                      "en": "Belief in One God"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keadilan sosial",
+                      "en": "Social justice"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kerakyatan",
+                      "en": "Democracy"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Teman baru dari daerah lain berbicara dengan logat berbeda. Kita...",
+                  "en": "A new friend from another region has a different accent. We..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendengarkan dengan sopan",
+                      "en": "Listen politely"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menertawakannya",
+                      "en": "Laugh at them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menirunya untuk mengejek",
+                      "en": "Imitate to mock"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjauhinya",
+                      "en": "Stay away"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa perbedaan itu bermanfaat?",
+                  "en": "Why are differences useful?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kita bisa belajar hal baru dari orang lain",
+                      "en": "We can learn new things from others"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat kita bertengkar",
+                      "en": "They make us fight"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kita malas",
+                      "en": "They make us lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada manfaatnya",
+                      "en": "They have no benefit"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Dalam kerja kelompok, ada teman yang pendapatnya berbeda. Sikap baik adalah...",
+                  "en": "In group work a friend has a different opinion. A good attitude is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendengarkan lalu berdiskusi",
+                      "en": "Listen, then discuss"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memaksakan pendapat sendiri",
+                      "en": "Force your own opinion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak mau bekerja sama",
+                      "en": "Refuse to cooperate"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Keluar dari kelompok",
+                      "en": "Leave the group"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Stereotip adalah...",
+                  "en": "A stereotype is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Anggapan sama terhadap semua orang dalam satu kelompok",
+                      "en": "One fixed idea about everyone in a group"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Fakta yang selalu benar",
+                      "en": "A fact that is always true"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama pulau",
+                      "en": "The name of an island"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jenis lagu",
+                      "en": "A type of song"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa stereotip bisa merugikan?",
+                  "en": "Why can stereotypes be harmful?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuat kita menilai orang tanpa mengenalnya",
+                      "en": "They make us judge people without knowing them"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat kita pintar",
+                      "en": "They make us clever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat semua orang sama",
+                      "en": "They make everyone the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kita kaya",
+                      "en": "They make us rich"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ada teman yang diejek karena berbeda. Apa yang sebaiknya kamu lakukan?",
+                  "en": "A friend is teased for being different. What should you do?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membela dan melaporkan kepada guru",
+                      "en": "Stand up for them and tell a teacher"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ikut menertawakan",
+                      "en": "Join in laughing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pura-pura tidak tahu",
+                      "en": "Pretend not to know"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memvideokan untuk lucu-lucuan",
+                      "en": "Film it for fun"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Piagam yang menjamin kebebasan beragama di Indonesia tercantum dalam...",
+                  "en": "Freedom of religion in Indonesia is guaranteed in..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Undang-Undang Dasar 1945",
+                      "en": "The 1945 Constitution"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Buku cerita",
+                      "en": "A storybook"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kamus",
+                      "en": "A dictionary"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Peta",
+                      "en": "A map"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menjaga persatuan berarti...",
+                  "en": "Keeping unity means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bekerja sama meski berbeda",
+                      "en": "Working together despite differences"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memisahkan diri",
+                      "en": "Separating ourselves"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bertengkar",
+                      "en": "Quarrelling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menang sendiri",
+                      "en": "Wanting to win alone"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setiap orang berhak dihormati.",
+                  "en": "Everyone deserves respect."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Orang yang berbeda suku tidak boleh berteman.",
+                  "en": "People of different groups may not be friends."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi satu.",
+                  "en": "Bhinneka Tunggal Ika means different yet one."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Stereotip selalu benar.",
+                  "en": "Stereotypes are always true."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mendengarkan pendapat orang lain adalah sikap toleran.",
+                  "en": "Listening to others' opinions is tolerant."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengejek bahasa daerah teman itu boleh.",
+                  "en": "Mocking a friend's regional language is fine."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Perbedaan membuat kita kaya. Toleransi berarti menghargai orang lain.",
+        "en": "Differences make us richer. Tolerance means respecting others."
+      }
+    },
+    {
+      "id": "gp.g4.u2.s2",
+      "title": {
+        "id": "Budaya dan tradisi Indonesia",
+        "en": "Indonesian cultures and traditions"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah adat Minangkabau disebut...",
+                  "en": "The traditional Minangkabau house is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rumah Gadang",
+                      "en": "Rumah Gadang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Joglo",
+                      "en": "Joglo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Honai",
+                      "en": "Honai"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tongkonan",
+                      "en": "Tongkonan"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rumah adat Toraja bernama...",
+                  "en": "The traditional Toraja house is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tongkonan",
+                      "en": "Tongkonan"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Rumah Gadang",
+                      "en": "Rumah Gadang"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Honai",
+                      "en": "Honai"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Rumah Panggung Bugis",
+                      "en": "A Bugis stilt house"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tari Kecak berasal dari pulau...",
+                  "en": "The Kecak dance comes from the island of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sumatra",
+                      "en": "Sumatra"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kalimantan",
+                      "en": "Kalimantan"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Alat musik angklung terbuat dari...",
+                  "en": "The angklung musical instrument is made of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bambu",
+                      "en": "Bamboo"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Besi",
+                      "en": "Iron"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaca",
+                      "en": "Glass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Plastik",
+                      "en": "Plastic"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kain tradisional Indonesia yang dibuat dengan malam dan canting adalah...",
+                  "en": "The traditional Indonesian cloth made with wax and a canting is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batik",
+                      "en": "Batik"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kain pel",
+                      "en": "A mop cloth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jaring",
+                      "en": "A net"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karung",
+                      "en": "A sack"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Wayang kulit berasal dari daerah...",
+                  "en": "Wayang kulit comes from the region of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jawa",
+                      "en": "Java"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nusa Tenggara",
+                      "en": "Nusa Tenggara"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Makanan khas Padang yang terkenal adalah...",
+                  "en": "A famous Padang dish is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rendang",
+                      "en": "Rendang"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pempek",
+                      "en": "Pempek"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gudeg",
+                      "en": "Gudeg"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Papeda",
+                      "en": "Papeda"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Papeda adalah makanan khas dari...",
+                  "en": "Papeda is a traditional food from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Papua dan Maluku",
+                      "en": "Papua and Maluku"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sumatra Barat",
+                      "en": "West Sumatra"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jawa Tengah",
+                      "en": "Central Java"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bahasa daerah perlu dilestarikan karena...",
+                  "en": "Regional languages should be preserved because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Itu bagian dari budaya kita",
+                      "en": "They are part of our culture"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak ada gunanya",
+                      "en": "They are useless"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat bingung",
+                      "en": "They cause confusion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sudah kuno",
+                      "en": "They are old-fashioned"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat berkunjung ke daerah lain, kita sebaiknya...",
+                  "en": "When visiting another region, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghormati adat setempat",
+                      "en": "Respect the local customs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menertawakan adat mereka",
+                      "en": "Laugh at their customs"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikan aturan",
+                      "en": "Ignore the rules"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memaksa adat kita",
+                      "en": "Force our own customs"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Upacara Ngaben adalah tradisi masyarakat...",
+                  "en": "The Ngaben ceremony is a tradition of the people of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bali",
+                      "en": "Bali"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua",
+                      "en": "Papua"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Aceh",
+                      "en": "Aceh"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Madura",
+                      "en": "Madura"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pakaian adat dipakai terutama pada...",
+                  "en": "Traditional clothes are mainly worn at..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Upacara dan perayaan",
+                      "en": "Ceremonies and celebrations"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kegiatan olahraga harian",
+                      "en": "Daily sports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Waktu tidur",
+                      "en": "Bedtime"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saat hujan",
+                      "en": "When it rains"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "UNESCO sudah menetapkan ... sebagai warisan budaya dunia dari Indonesia.",
+                  "en": "UNESCO has named ... a world cultural heritage from Indonesia."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Batik",
+                      "en": "Batik"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pizza",
+                      "en": "Pizza"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sushi",
+                      "en": "Sushi"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kimono",
+                      "en": "Kimono"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara melestarikan budaya adalah...",
+                  "en": "A way to preserve culture is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mempelajari dan memakainya",
+                      "en": "Learning it and using it"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melupakannya",
+                      "en": "Forgetting it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjualnya semua",
+                      "en": "Selling all of it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyembunyikannya",
+                      "en": "Hiding it"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setiap daerah di Indonesia punya budaya yang unik.",
+                  "en": "Every region in Indonesia has a unique culture."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Budaya daerah lain lebih buruk dari budaya kita.",
+                  "en": "Other regions' cultures are worse than ours."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Batik adalah warisan budaya Indonesia.",
+                  "en": "Batik is an Indonesian cultural heritage."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Bahasa daerah tidak perlu dipelajari.",
+                  "en": "Regional languages do not need to be learned."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menonton pertunjukan budaya adalah cara mengenal tradisi.",
+                  "en": "Watching cultural performances is a way to get to know traditions."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rendang hanya ada di Bali.",
+                  "en": "Rendang only comes from Bali."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Indonesia kaya akan budaya. Kita belajar menghargai tradisi daerah lain seperti menghargai milik sendiri.",
+        "en": "Indonesia is rich in culture. We learn to respect other regions' traditions as we do our own."
+      }
+    },
+    {
+      "id": "gp.g4.u2.s3",
+      "title": {
+        "id": "Hak dan kewajiban bersama",
+        "en": "Rights and responsibilities together"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak adalah...",
+                  "en": "A right is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sesuatu yang pantas kita terima",
+                      "en": "Something we should receive"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tugas yang harus dikerjakan",
+                      "en": "A task we must do"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hukuman",
+                      "en": "A punishment"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Barang jualan",
+                      "en": "Something for sale"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kewajiban adalah...",
+                  "en": "A responsibility is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sesuatu yang harus kita lakukan",
+                      "en": "Something we must do"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sesuatu yang boleh ditinggalkan",
+                      "en": "Something we can skip"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hadiah",
+                      "en": "A gift"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hak orang lain saja",
+                      "en": "Only other people's rights"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Contoh hak anak di sekolah adalah...",
+                  "en": "An example of a child's right at school is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mendapat pelajaran",
+                      "en": "Receiving lessons"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak masuk kelas",
+                      "en": "Skipping class"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengganggu teman",
+                      "en": "Bothering friends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membolos",
+                      "en": "Playing truant"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Contoh kewajiban siswa adalah...",
+                  "en": "An example of a student's responsibility is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengerjakan tugas",
+                      "en": "Doing assignments"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak pernah belajar",
+                      "en": "Never studying"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlambat terus",
+                      "en": "Always being late"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengotori kelas",
+                      "en": "Messing up the classroom"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak dan kewajiban harus...",
+                  "en": "Rights and responsibilities must be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Seimbang",
+                      "en": "Balanced"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dipilih salah satu",
+                      "en": "Chosen one or the other"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diabaikan",
+                      "en": "Ignored"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilupakan",
+                      "en": "Forgotten"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Piket kelas adalah contoh...",
+                  "en": "Class cleaning duty is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kewajiban",
+                      "en": "A responsibility"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hak istimewa",
+                      "en": "A special right"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hukuman berat",
+                      "en": "A heavy punishment"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hadiah",
+                      "en": "A prize"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menghormati hak teman berarti...",
+                  "en": "Respecting a friend's rights means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tidak mengganggu miliknya",
+                      "en": "Not disturbing their things"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Mengambil bekalnya",
+                      "en": "Taking their lunch"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menertawakannya",
+                      "en": "Laughing at them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mendorongnya",
+                      "en": "Pushing them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Aturan dibuat agar...",
+                  "en": "Rules are made so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Semua orang merasa aman dan adil",
+                      "en": "Everyone feels safe and treated fairly"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Orang bisa dihukum saja",
+                      "en": "People can only be punished"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hidup jadi sulit",
+                      "en": "Life becomes hard"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ada yang menang terus",
+                      "en": "Someone always wins"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengantre dengan tertib menunjukkan sikap...",
+                  "en": "Lining up in order shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menghargai orang lain",
+                      "en": "Respect for others"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Egois",
+                      "en": "Selfishness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Malas",
+                      "en": "Laziness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Marah",
+                      "en": "Anger"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jika kamu meminjam buku perpustakaan, kewajibanmu adalah...",
+                  "en": "If you borrow a library book, your responsibility is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengembalikannya tepat waktu",
+                      "en": "Returning it on time"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyimpannya selamanya",
+                      "en": "Keeping it forever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Merobeknya",
+                      "en": "Tearing it"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjualnya",
+                      "en": "Selling it"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Bermusyawarah artinya...",
+                  "en": "Deliberating together means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Berdiskusi untuk mencapai kesepakatan",
+                      "en": "Discussing to reach an agreement"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memaksakan kehendak",
+                      "en": "Forcing one's will"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bertengkar",
+                      "en": "Quarrelling"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Diam saja",
+                      "en": "Staying silent"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Keputusan kelas sebaiknya diambil dengan...",
+                  "en": "Class decisions are best made by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Musyawarah",
+                      "en": "Deliberation"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Paksaan",
+                      "en": "Force"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Undian tanpa bicara",
+                      "en": "A draw without talking"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pilihan satu orang",
+                      "en": "One person's choice"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di rumah, kewajiban anak antara lain...",
+                  "en": "At home, a child's responsibilities include..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membantu pekerjaan ringan",
+                      "en": "Helping with light chores"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak peduli",
+                      "en": "Not caring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat rumah berantakan",
+                      "en": "Making the house messy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyuruh adik terus",
+                      "en": "Always ordering a sibling around"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sikap adil adalah...",
+                  "en": "Being fair means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Memperlakukan semua orang dengan sama baik",
+                      "en": "Treating everyone equally well"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya membantu teman dekat",
+                      "en": "Only helping close friends"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memilih yang kita suka",
+                      "en": "Choosing the ones we like"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak peduli orang lain",
+                      "en": "Not caring about others"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Setiap anak berhak mendapat perlindungan.",
+                  "en": "Every child has the right to be protected."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Kita hanya punya hak, tidak punya kewajiban.",
+                  "en": "We only have rights, no responsibilities."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Musyawarah membantu mencapai keputusan bersama.",
+                  "en": "Deliberation helps reach shared decisions."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Membuang sampah sembarangan melanggar kewajiban menjaga kebersihan.",
+                  "en": "Littering breaks the duty to keep things clean."
+                },
+                "answer": true
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Aturan sekolah hanya untuk anak tertentu.",
+                  "en": "School rules are only for certain children."
+                },
+                "answer": false
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mengakui kesalahan dan minta maaf adalah sikap yang baik.",
+                  "en": "Admitting a mistake and apologising is a good attitude."
+                },
+                "answer": true
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Setiap orang punya hak dan kewajiban. Hidup rukun berarti memenuhi keduanya.",
+        "en": "Everyone has rights and responsibilities. Living in harmony means doing both."
+      }
+    }
+  ]
+}
