@@ -190,5 +190,7 @@ export interface GameInfo {
   id: string;
   subject: SubjectId;
   format: QuestionFormat;
+  generator?: string; // only skills with this generator type feed the game
+  icon: string;
   load: () => Promise<{ default: Component<GameProps> }>;
 }

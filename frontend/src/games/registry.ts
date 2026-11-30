@@ -7,7 +7,16 @@ export const games: GameInfo[] = [
     id: 'balloon',
     subject: 'math',
     format: 'mcq',
+    icon: '🎈',
     load: () => import('./balloon/Game.svelte'),
+  },
+  {
+    id: 'batik',
+    subject: 'art',
+    format: 'mcq',
+    generator: 'art.pattern',
+    icon: '🪷',
+    load: () => import('./batik/Game.svelte'),
   },
 ];
 

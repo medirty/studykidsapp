@@ -28,3 +28,14 @@ test('Game: id tidak dikenal = halaman 404 ramah', async () => {
   render(Game, { params: { gameId: 'nope' } });
   expect(await screen.findByRole('heading')).toBeTruthy();
 });
+
+test('Game batik: profil kelas 1 mendapat pola dari skill art.pattern', async () => {
+  render(Game, { params: { gameId: 'batik' } });
+  expect(await screen.findByRole('heading', { name: 'Lanjutkan pola batiknya!' })).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'Pola Batik' })).toBeTruthy();
+  await fireEvent.click(
+    screen.getAllByRole('button', { name: /Lingkaran|Belah|Segitiga|Persegi|Bintang|Hati/ })[0]!,
+  );
+  const db = await openDb();
+  await waitFor(async () => expect(await db.progressEvents.count()).toBeGreaterThanOrEqual(1));
+});

@@ -16,7 +16,7 @@
   import type { GameHost, GameProps, Skill } from '../engine/types';
   import { gameOf } from '../games/registry';
   import { scoreOf } from '../games/balloon/logic';
-  import { getLocale, t } from '../i18n';
+  import { getLocale, t, type MessageKey } from '../i18n';
   import { uuidV4 } from '../lib/uuid';
   import { api } from '../services/api';
   import type { ProgressEvent } from '../services/types';
@@ -40,7 +40,12 @@
   let pausePanel = $state<HTMLElement | null>(null);
 
   /** Skills of unlocked units (demo limit respected) that can make the game's format. */
-  async function candidates(subject: string, grade: 1 | 2 | 3 | 4 | 5 | 6, format: string) {
+  async function candidates(
+    subject: string,
+    grade: 1 | 2 | 3 | 4 | 5 | 6,
+    format: string,
+    generator?: string,
+  ) {
     const [pub] = await Promise.all([api.getPublicSettings(), entitlement.load()]);
     if (!entitlement.isFull && !pub.demo.subjects.includes(subject as never)) return [];
     const index = await loadGradeIndex(subject as never, grade);
@@ -50,6 +55,10 @@
     );
     return units
       .flatMap((u) => u?.skills ?? [])
+      .map((s) => ({
+        ...s,
+        generators: s.generators.filter((g) => !generator || g.type === generator),
+      }))
       .filter((s) => s.generators.some((g) => g.formats.includes(format as never)));
   }
 
@@ -69,7 +78,7 @@
     saveFailed = false;
     events = [];
     const [skills, mastery, histories] = await Promise.all([
-      candidates(info.subject, me.grade, info.format),
+      candidates(info.subject, me.grade, info.format, info.generator),
       api.listMastery(me.id),
       api.listSkillHistory(me.id),
     ]);
@@ -144,7 +153,7 @@
 {:else if Game && host}
   <header class="top">
     <a class="exit" href={`#/map/${subject}`} aria-label={t('game.leave')}>✕</a>
-    <h2>{t('game.balloon')}</h2>
+    <h2>{t(`game.${info.id}` as MessageKey)}</h2>
     <Button variant="secondary" onclick={() => (paused = true)}>⏸ {t('game.pause')}</Button>
   </header>
   <div inert={paused}><Game {host} {paused} /></div>

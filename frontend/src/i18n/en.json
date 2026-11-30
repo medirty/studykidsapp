@@ -130,6 +130,13 @@
   "session.backToMap": "Back to map",
   "session.again": "Play again",
   "session.xp": "+{n} XP",
+  "game.batik": "Batik Patterns",
+  "game.round": "Pattern {n}/{total}",
+  "game.batikPrompt": "Continue the batik pattern!",
+  "game.pattern": "Pattern",
+  "game.empty": "Empty slot",
+  "game.shapes": "Shape choices",
+  "game.almostShape": "Almost! The right shape is marked.",
   "game.balloon": "Number Balloons",
   "game.play": "Play {name}",
   "game.balloons": "Answer balloons",
@@ -147,5 +154,5 @@
   "game.loading": "Getting the game ready…",
   "game.locked": "This game cannot be opened yet.",
   "game.done": "Great fun, {name}!",
-  "game.rightCount": "{n} balloons right"
+  "game.rightCount": "{n} correct"
 }
