@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g5.u1",
+  "title": {
+    "id": "Keanekaragaman hayati",
+    "en": "Biodiversity"
+  },
+  "skills": [
+    {
+      "id": "gp.g5.u1.s1",
+      "title": {
+        "id": "Keanekaragaman hayati dan ancamannya",
+        "en": "Biodiversity and its threats"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Keanekaragaman hayati adalah...",
+                  "en": "Biodiversity is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Beragamnya makhluk hidup di suatu tempat",
+                      "en": "The variety of living things in a place"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banyaknya batu",
+                      "en": "The number of rocks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jumlah penduduk",
+                      "en": "The population"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Banyaknya mobil",
+                      "en": "The number of cars"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan khas Indonesia yang hidup di sekitar Pulau Komodo adalah...",
+                  "en": "An animal native to the Komodo Island area is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Komodo",
+                      "en": "The Komodo dragon"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Harimau Siberia",
+                      "en": "The Siberian tiger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Singa",
+                      "en": "The lion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Beruang kutub",
+                      "en": "The polar bear"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Orangutan hidup di hutan...",
+                  "en": "Orangutans live in the forests of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kalimantan dan Sumatra",
+                      "en": "Borneo and Sumatra"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Papua saja",
+                      "en": "Papua only"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jawa Timur",
+                      "en": "East Java"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nusa Tenggara",
+                      "en": "Nusa Tenggara"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tempat hidup alami suatu makhluk disebut...",
+                  "en": "The natural home of a living thing is its..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Habitat",
+                      "en": "Habitat"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pabrik",
+                      "en": "Factory"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kandang",
+                      "en": "Cage"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kebun binatang",
+                      "en": "Zoo"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Rantai makanan dimulai dari...",
+                  "en": "A food chain starts with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tumbuhan",
+                      "en": "Plants"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Singa",
+                      "en": "Lions"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Elang",
+                      "en": "Eagles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Ular",
+                      "en": "Snakes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan yang hampir punah disebut...",
+                  "en": "An animal that is nearly extinct is called..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terancam punah",
+                      "en": "Endangered"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berlimpah",
+                      "en": "Abundant"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jinak",
+                      "en": "Tame"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Peliharaan",
+                      "en": "A pet"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penyebab utama hilangnya habitat adalah...",
+                  "en": "A main cause of habitat loss is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penebangan dan pembukaan lahan",
+                      "en": "Logging and land clearing"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menanam pohon",
+                      "en": "Planting trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat taman",
+                      "en": "Building parks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjaga sungai",
+                      "en": "Protecting rivers"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Terumbu karang adalah rumah bagi...",
+                  "en": "Coral reefs are a home for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Banyak jenis ikan dan biota laut",
+                      "en": "Many kinds of fish and sea life"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya burung",
+                      "en": "Only birds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya sapi",
+                      "en": "Only cows"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya serangga darat",
+                      "en": "Only land insects"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa lebah penting bagi manusia?",
+                  "en": "Why are bees important for people?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membantu penyerbukan tanaman pangan",
+                      "en": "They pollinate food crops"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat hujan",
+                      "en": "They make rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghasilkan listrik",
+                      "en": "They make electricity"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghilangkan awan",
+                      "en": "They remove clouds"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Spesies asing yang merusak ekosistem asli disebut spesies...",
+                  "en": "An outside species that harms a native ecosystem is called ... species."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Invasif",
+                      "en": "Invasive"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Endemik",
+                      "en": "Endemic"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terbarukan",
+                      "en": "Renewable"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Domestik",
+                      "en": "Domestic"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan endemik adalah hewan yang...",
+                  "en": "An endemic animal is one that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hanya hidup alami di wilayah tertentu",
+                      "en": "Lives naturally only in a certain area"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ada di seluruh dunia",
+                      "en": "Lives all over the world"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya ada di kebun binatang",
+                      "en": "Lives only in zoos"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya makan daging",
+                      "en": "Eats only meat"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hutan hujan tropis dijaga karena...",
+                  "en": "Tropical rainforests are protected because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyimpan banyak jenis makhluk hidup",
+                      "en": "They hold many species"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak ada hewannya",
+                      "en": "They have no animals"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya berisi pohon mati",
+                      "en": "They only have dead trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak ada gunanya",
+                      "en": "They are useless"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jika serangga penyerbuk berkurang, yang terdampak adalah...",
+                  "en": "If pollinating insects decline, what is affected?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hasil buah dan sayur",
+                      "en": "Fruit and vegetable harvests"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jumlah bintang",
+                      "en": "The number of stars"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Warna langit",
+                      "en": "The colour of the sky"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasang surut laut",
+                      "en": "The tides"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kawasan yang dilindungi untuk menjaga alam disebut...",
+                  "en": "An area protected to safeguard nature is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Taman nasional",
+                      "en": "National park"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pasar",
+                      "en": "Market"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terminal",
+                      "en": "Bus station"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pabrik",
+                      "en": "Factory"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menjaga satu spesies juga membantu spesies lain.",
+                  "en": "Protecting one species also helps other species."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua hewan akan baik-baik saja bila hutannya ditebang.",
+                  "en": "All animals will be fine if their forest is cut down."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Komodo adalah hewan endemik Indonesia.",
+                  "en": "The Komodo dragon is native to Indonesia."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Terumbu karang tidak berhubungan dengan ikan.",
+                  "en": "Coral reefs have nothing to do with fish."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Taman nasional melindungi tumbuhan dan hewan.",
+                  "en": "National parks protect plants and animals."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memburu hewan langka itu membantu alam.",
+                  "en": "Hunting rare animals helps nature."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Makhluk hidup saling bergantung. Menjaga habitat melindungi semua.",
+        "en": "Living things depend on each other. Protecting habitats protects everyone."
+      }
+    },
+    {
+      "id": "gp.g5.u1.s2",
+      "title": {
+        "id": "Rantai makanan dan ekosistem",
+        "en": "Food chains and ecosystems"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ekosistem adalah...",
+                  "en": "An ecosystem is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Hubungan makhluk hidup dengan lingkungannya",
+                      "en": "The relationship between living things and their surroundings"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Satu jenis hewan",
+                      "en": "One kind of animal"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kumpulan batu",
+                      "en": "A group of rocks"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Nama pulau",
+                      "en": "The name of an island"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Produsen dalam rantai makanan adalah...",
+                  "en": "A producer in a food chain is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tumbuhan hijau",
+                      "en": "A green plant"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Singa",
+                      "en": "A lion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jamur",
+                      "en": "A mushroom"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Manusia",
+                      "en": "A human"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Tumbuhan membuat makanannya sendiri melalui...",
+                  "en": "Plants make their own food through..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Fotosintesis",
+                      "en": "Photosynthesis"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pernapasan",
+                      "en": "Breathing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pencernaan",
+                      "en": "Digestion"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penguapan",
+                      "en": "Evaporation"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan pemakan tumbuhan disebut...",
+                  "en": "An animal that eats plants is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Herbivora",
+                      "en": "Herbivore"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karnivora",
+                      "en": "Carnivore"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Omnivora",
+                      "en": "Omnivore"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dekomposer",
+                      "en": "Decomposer"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan pemakan daging disebut...",
+                  "en": "An animal that eats meat is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karnivora",
+                      "en": "Carnivore"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Herbivora",
+                      "en": "Herbivore"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Produsen",
+                      "en": "Producer"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penyerbuk",
+                      "en": "Pollinator"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan pemakan tumbuhan dan daging disebut...",
+                  "en": "An animal that eats both plants and meat is called an..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Omnivora",
+                      "en": "Omnivore"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Herbivora",
+                      "en": "Herbivore"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karnivora",
+                      "en": "Carnivore"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Autotrof",
+                      "en": "Autotroph"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pengurai seperti jamur berfungsi...",
+                  "en": "Decomposers such as fungi..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menguraikan sisa makhluk mati",
+                      "en": "Break down dead matter"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat hujan",
+                      "en": "Make rain"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyerbuki bunga",
+                      "en": "Pollinate flowers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memburu mangsa",
+                      "en": "Hunt prey"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Urutan rantai makanan yang benar adalah...",
+                  "en": "The correct food chain order is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Rumput - belalang - katak - ular",
+                      "en": "Grass - grasshopper - frog - snake"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Ular - katak - belalang - rumput",
+                      "en": "Snake - frog - grasshopper - grass"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Katak - rumput - ular - belalang",
+                      "en": "Frog - grass - snake - grasshopper"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Belalang - ular - rumput - katak",
+                      "en": "Grasshopper - snake - grass - frog"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Panah dalam rantai makanan menunjukkan...",
+                  "en": "The arrow in a food chain shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Arah perpindahan energi",
+                      "en": "The direction energy moves"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Arah angin",
+                      "en": "The wind direction"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Siapa yang lebih besar",
+                      "en": "Who is bigger"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Waktu makan",
+                      "en": "Mealtime"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jika semua ular punah, jumlah tikus kemungkinan akan...",
+                  "en": "If all snakes died out, the number of rats would probably..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bertambah",
+                      "en": "Increase"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Berkurang",
+                      "en": "Decrease"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tetap selalu",
+                      "en": "Always stay the same"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hilang",
+                      "en": "Vanish"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Energi pertama dalam rantai makanan berasal dari...",
+                  "en": "The first energy in a food chain comes from..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Matahari",
+                      "en": "The Sun"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bulan",
+                      "en": "The Moon"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanah",
+                      "en": "The soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air laut",
+                      "en": "Sea water"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jaring-jaring makanan adalah...",
+                  "en": "A food web is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Beberapa rantai makanan yang saling terhubung",
+                      "en": "Several food chains linked together"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Jaring penangkap ikan",
+                      "en": "A fishing net"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sarang laba-laba",
+                      "en": "A spider's web"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Satu rantai saja",
+                      "en": "Just one chain"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Contoh ekosistem air tawar adalah...",
+                  "en": "An example of a freshwater ecosystem is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Danau",
+                      "en": "A lake"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Laut",
+                      "en": "The sea"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Gurun",
+                      "en": "A desert"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hutan salju",
+                      "en": "A snowy forest"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Ekosistem bisa rusak jika...",
+                  "en": "An ecosystem can be damaged if..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Satu spesies penting hilang",
+                      "en": "An important species disappears"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Semua makhluk hidup dijaga",
+                      "en": "All living things are protected"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Air tetap bersih",
+                      "en": "The water stays clean"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hutan dilestarikan",
+                      "en": "The forest is preserved"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rumput adalah produsen.",
+                  "en": "Grass is a producer."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Singa adalah herbivora.",
+                  "en": "A lion is a herbivore."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Jamur membantu menguraikan sisa daun yang gugur.",
+                  "en": "Fungi help break down fallen leaves."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Rantai makanan tidak berhubungan dengan Matahari.",
+                  "en": "Food chains have nothing to do with the Sun."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Burung pemakan serangga ikut menjaga keseimbangan alam.",
+                  "en": "Insect-eating birds help keep nature balanced."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menghilangkan satu hewan tidak memengaruhi hewan lain.",
+                  "en": "Removing one animal does not affect other animals."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Makhluk hidup saling bergantung dalam rantai makanan. Jika satu bagian hilang, bagian lain ikut terganggu.",
+        "en": "Living things depend on each other in food chains. If one part disappears, the rest suffer."
+      }
+    },
+    {
+      "id": "gp.g5.u1.s3",
+      "title": {
+        "id": "Melindungi alam",
+        "en": "Protecting nature"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pelestarian alam berarti...",
+                  "en": "Conservation means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga alam agar tetap lestari",
+                      "en": "Protecting nature so it lasts"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menghabiskan sumber daya",
+                      "en": "Using up resources"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menebang semua pohon",
+                      "en": "Cutting down all trees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memburu hewan langka",
+                      "en": "Hunting rare animals"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cagar alam dibuat untuk...",
+                  "en": "A nature reserve is made to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Melindungi tumbuhan dan hewan",
+                      "en": "Protect plants and animals"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membangun pabrik",
+                      "en": "Build factories"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memburu satwa",
+                      "en": "Hunt wildlife"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual kayu",
+                      "en": "Sell timber"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pohon bakau (mangrove) di pantai berguna untuk...",
+                  "en": "Mangrove trees on the coast are useful for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menahan abrasi dan jadi tempat ikan berkembang biak",
+                      "en": "Holding back erosion and giving fish a place to breed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat pantai kotor",
+                      "en": "Making the beach dirty"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghabiskan pasir",
+                      "en": "Using up the sand"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menarik sampah",
+                      "en": "Attracting rubbish"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Reboisasi adalah...",
+                  "en": "Reforestation is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menanam kembali hutan yang gundul",
+                      "en": "Replanting bare forest"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menebang hutan",
+                      "en": "Cutting down forest"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membakar lahan",
+                      "en": "Burning land"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membangun jalan",
+                      "en": "Building roads"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penebangan liar berbahaya karena...",
+                  "en": "Illegal logging is dangerous because..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Merusak hutan dan habitat hewan",
+                      "en": "It destroys forests and animal habitats"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah udara bersih",
+                      "en": "It adds clean air"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyuburkan tanah",
+                      "en": "It fertilises the soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah satwa",
+                      "en": "It increases wildlife"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Menangkap ikan dengan bom merusak...",
+                  "en": "Catching fish with bombs damages..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terumbu karang dan ikan kecil",
+                      "en": "Coral reefs and small fish"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya perahu",
+                      "en": "Only the boat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya nelayan",
+                      "en": "Only the fisher"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Langit",
+                      "en": "The sky"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hewan dilindungi tidak boleh...",
+                  "en": "Protected animals must not be..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Diburu atau diperdagangkan",
+                      "en": "Hunted or traded"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Dilihat di kebun binatang",
+                      "en": "Seen at a zoo"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Difoto dari jauh",
+                      "en": "Photographed from afar"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dirawat di suaka satwa",
+                      "en": "Cared for in a sanctuary"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara paling baik membantu orangutan adalah...",
+                  "en": "The best way to help orangutans is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga hutannya",
+                      "en": "Protecting their forest"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memeliharanya di rumah",
+                      "en": "Keeping them at home"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menangkapnya",
+                      "en": "Catching them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memberinya permen",
+                      "en": "Giving them sweets"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penggunaan pestisida berlebihan bisa...",
+                  "en": "Using too much pesticide can..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencemari tanah dan air",
+                      "en": "Pollute soil and water"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menyuburkan semua tanaman",
+                      "en": "Make all plants fertile"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menambah lebah",
+                      "en": "Increase bees"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membersihkan sungai",
+                      "en": "Clean rivers"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Pertanian organik berarti bertani...",
+                  "en": "Organic farming means farming..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Tanpa bahan kimia buatan",
+                      "en": "Without artificial chemicals"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tanpa air",
+                      "en": "Without water"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa tanah",
+                      "en": "Without soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tanpa petani",
+                      "en": "Without farmers"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Bumi diperingati untuk...",
+                  "en": "Earth Day is held to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengingatkan kita menjaga bumi",
+                      "en": "Remind us to look after Earth"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Merayakan olahraga",
+                      "en": "Celebrate sports"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjual barang",
+                      "en": "Sell things"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Libur panjang",
+                      "en": "Have a long holiday"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Meminimalkan sampah plastik penting karena plastik...",
+                  "en": "Cutting plastic waste matters because plastic..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sulit terurai",
+                      "en": "Is hard to break down"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Cepat terurai jadi tanah",
+                      "en": "Quickly turns into soil"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menjadi makanan ikan",
+                      "en": "Becomes fish food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyuburkan laut",
+                      "en": "Makes the sea fertile"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sampah plastik di laut berbahaya bagi...",
+                  "en": "Plastic waste in the sea is dangerous for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Penyu dan ikan",
+                      "en": "Turtles and fish"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya kapal besar",
+                      "en": "Only big ships"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya turis",
+                      "en": "Only tourists"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya batu karang mati",
+                      "en": "Only dead rocks"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara anak SD ikut menjaga alam adalah...",
+                  "en": "One way primary school children can help nature is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Membuang sampah pada tempatnya",
+                      "en": "Putting rubbish in the bin"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Memetik semua bunga",
+                      "en": "Picking all the flowers"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menginjak tanaman",
+                      "en": "Trampling plants"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menangkap burung",
+                      "en": "Catching birds"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Hutan lindung dijaga agar air tanah tetap terjaga.",
+                  "en": "Protected forests are kept so groundwater stays available."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Memburu hewan langka dibolehkan.",
+                  "en": "Hunting rare animals is allowed."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Mangrove melindungi pantai dari abrasi.",
+                  "en": "Mangroves protect the coast from erosion."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Plastik di laut tidak membahayakan penyu.",
+                  "en": "Plastic in the sea does not harm turtles."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Reboisasi membantu memulihkan hutan.",
+                  "en": "Reforestation helps restore forests."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Satu orang tidak bisa membantu menjaga alam.",
+                  "en": "One person cannot help protect nature."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Manusia bisa merusak maupun melindungi alam. Pilihan kecil kita ikut menjaga bumi.",
+        "en": "People can damage or protect nature. Our small choices help look after Earth."
+      }
+    }
+  ]
+}

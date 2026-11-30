@@ -1,0 +1,1764 @@
+{
+  "id": "gp.g5.u2",
+  "title": {
+    "id": "Hak anak dan kesehatan dunia",
+    "en": "Children's rights and world health"
+  },
+  "skills": [
+    {
+      "id": "gp.g5.u2.s1",
+      "title": {
+        "id": "Hak anak dan hidup sehat bersama",
+        "en": "Children's rights and healthy living together"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak anak mencakup...",
+                  "en": "Children's rights include..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Belajar, bermain, dan mendapat perlindungan",
+                      "en": "Learning, playing and protection"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bekerja sepanjang hari",
+                      "en": "Working all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak sekolah",
+                      "en": "Not going to school"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dihukum tanpa alasan",
+                      "en": "Being punished for no reason"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Konvensi Hak Anak dibuat oleh...",
+                  "en": "The Convention on the Rights of the Child was made by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Perserikatan Bangsa-Bangsa (PBB)",
+                      "en": "The United Nations (UN)"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sebuah toko",
+                      "en": "A shop"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sebuah klub bola",
+                      "en": "A football club"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sebuah sekolah",
+                      "en": "One school"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Imunisasi bertujuan untuk...",
+                  "en": "Immunisation is meant to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencegah penyakit tertentu",
+                      "en": "Prevent certain diseases"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat sakit",
+                      "en": "Make us ill"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat lapar",
+                      "en": "Make us hungry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengganti makan",
+                      "en": "Replace meals"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Organisasi kesehatan dunia disingkat...",
+                  "en": "The world health organisation is abbreviated..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "WHO",
+                      "en": "WHO"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "FIFA",
+                      "en": "FIFA"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "NASA",
+                      "en": "NASA"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "UNESCO",
+                      "en": "UNESCO"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak berhak mendapatkan pendidikan. Ini disebut hak...",
+                  "en": "Children have the right to education. This is the right to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Belajar",
+                      "en": "Learn"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bekerja",
+                      "en": "Work"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menikah",
+                      "en": "Marry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berhenti sekolah",
+                      "en": "Quit school"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Gizi seimbang berarti...",
+                  "en": "A balanced diet means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Makan beragam makanan dalam jumlah cukup",
+                      "en": "Eating various foods in enough amounts"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Makan satu jenis saja",
+                      "en": "Eating only one kind"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Makan sangat banyak",
+                      "en": "Eating a huge amount"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak makan",
+                      "en": "Not eating"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Air bersih dan sanitasi penting untuk...",
+                  "en": "Clean water and sanitation are important for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencegah penyakit seperti diare",
+                      "en": "Preventing diseases like diarrhoea"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat air keruh",
+                      "en": "Making water muddy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat lalat banyak",
+                      "en": "Attracting flies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi sekolah",
+                      "en": "Reducing school"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Penyakit menular adalah penyakit yang...",
+                  "en": "An infectious disease is one that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bisa berpindah dari orang ke orang",
+                      "en": "Can pass from person to person"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya ada di buku",
+                      "en": "Exists only in books"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak pernah sembuh",
+                      "en": "Never heals"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya menyerang hewan",
+                      "en": "Only affects animals"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak mengalami perundungan (bullying). Hal yang tepat adalah...",
+                  "en": "A child is bullied. The right thing is to..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menceritakan pada orang dewasa yang dipercaya",
+                      "en": "Tell a trusted adult"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Diam dan menahan sendiri",
+                      "en": "Stay silent and cope alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membalas dengan kekerasan",
+                      "en": "Hit back"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menyalahkan diri sendiri",
+                      "en": "Blame yourself"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa kebersihan tangan penting saat pandemi?",
+                  "en": "Why was hand hygiene important during a pandemic?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mengurangi penyebaran kuman",
+                      "en": "It reduces the spread of germs"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuat tangan berwarna",
+                      "en": "It colours the hands"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat kuman bertambah",
+                      "en": "It increases germs"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak berpengaruh",
+                      "en": "It has no effect"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak anak untuk bermain berarti...",
+                  "en": "The child's right to play means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Anak butuh waktu istirahat dan bermain",
+                      "en": "Children need rest and play time"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Anak harus belajar terus",
+                      "en": "Children must study all the time"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Anak harus bekerja",
+                      "en": "Children must work"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Anak tidak boleh bermain",
+                      "en": "Children may not play"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Negara kaya membantu negara lain dengan vaksin. Ini contoh...",
+                  "en": "Richer countries help others with vaccines. This is an example of..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Kerja sama global",
+                      "en": "Global cooperation"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Persaingan",
+                      "en": "Rivalry"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Perang",
+                      "en": "War"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Permainan",
+                      "en": "A game"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak berhak atas nama dan kewarganegaraan. Bukti yang menunjukkan nama anak adalah...",
+                  "en": "A child has a right to a name and nationality. A document showing a child's name is a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Akta kelahiran",
+                      "en": "Birth certificate"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tiket bioskop",
+                      "en": "Cinema ticket"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kartu mainan",
+                      "en": "Toy card"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Brosur",
+                      "en": "Brochure"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Stunting adalah kondisi anak...",
+                  "en": "Stunting is when a child..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Lebih pendek dari usianya karena kurang gizi lama",
+                      "en": "Is shorter than their age due to long-term poor nutrition"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Terlalu tinggi",
+                      "en": "Is too tall"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu pintar",
+                      "en": "Is too clever"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Terlalu cepat berlari",
+                      "en": "Runs too fast"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua anak berhak bersekolah.",
+                  "en": "All children have the right to go to school."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Imunisasi dapat mencegah beberapa penyakit.",
+                  "en": "Immunisation can prevent some diseases."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak boleh dipaksa bekerja berat.",
+                  "en": "Children may be forced into heavy work."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Gizi seimbang berarti hanya makan nasi.",
+                  "en": "A balanced diet means eating only rice."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Air bersih membantu mencegah penyakit.",
+                  "en": "Clean water helps prevent disease."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Perundungan itu tidak apa-apa karena hanya bercanda.",
+                  "en": "Bullying is fine because it is only a joke."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Setiap anak berhak belajar, sehat, dan aman. Kesehatan dijaga bersama.",
+        "en": "Every child has the right to learn, be healthy and be safe. Health is protected together."
+      }
+    },
+    {
+      "id": "gp.g5.u2.s2",
+      "title": {
+        "id": "Hidup sehat dan kebersihan",
+        "en": "Healthy living and hygiene"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cuci tangan paling baik dilakukan dengan...",
+                  "en": "Hands are best washed with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Air mengalir dan sabun",
+                      "en": "Running water and soap"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Air saja",
+                      "en": "Water alone"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lap kotor",
+                      "en": "A dirty cloth"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Baju",
+                      "en": "Clothes"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cuci tangan sebaiknya selama kira-kira...",
+                  "en": "Hand washing should last about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "20 detik",
+                      "en": "20 seconds"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "2 detik",
+                      "en": "2 seconds"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "5 menit",
+                      "en": "5 minutes"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "1 jam",
+                      "en": "1 hour"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Waktu penting untuk mencuci tangan adalah...",
+                  "en": "An important time to wash hands is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sebelum makan dan setelah dari toilet",
+                      "en": "Before eating and after using the toilet"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya saat tangan basah",
+                      "en": "Only when hands are wet"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saat tidur",
+                      "en": "When sleeping"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saat membaca",
+                      "en": "When reading"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Makanan bergizi seimbang memuat...",
+                  "en": "A balanced diet includes..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karbohidrat, protein, sayur, dan buah",
+                      "en": "Carbohydrates, protein, vegetables and fruit"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya makanan manis",
+                      "en": "Only sweets"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya gorengan",
+                      "en": "Only fried food"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya minuman soda",
+                      "en": "Only fizzy drinks"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak SD sebaiknya tidur sekitar...",
+                  "en": "Primary school children should sleep about..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "9 sampai 11 jam",
+                      "en": "9 to 11 hours"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "3 jam",
+                      "en": "3 hours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "5 jam",
+                      "en": "5 hours"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "15 jam",
+                      "en": "15 hours"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Olahraga teratur bermanfaat untuk...",
+                  "en": "Regular exercise is good for..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menguatkan tubuh",
+                      "en": "Making the body strong"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Melemahkan otot",
+                      "en": "Weakening muscles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengurangi tenaga terus",
+                      "en": "Always lowering energy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat sakit",
+                      "en": "Causing illness"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Sikat gigi sebaiknya dilakukan...",
+                  "en": "Teeth should be brushed..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pagi dan sebelum tidur",
+                      "en": "In the morning and before bed"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Sekali seminggu",
+                      "en": "Once a week"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya saat sakit gigi",
+                      "en": "Only with a toothache"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak perlu",
+                      "en": "Never"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Kebiasaan yang membantu mencegah penyakit adalah...",
+                  "en": "A habit that helps prevent illness is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menjaga kebersihan diri dan lingkungan",
+                      "en": "Keeping ourselves and our surroundings clean"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membuang sampah ke selokan",
+                      "en": "Dumping rubbish in drains"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Jarang mandi",
+                      "en": "Rarely bathing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Bermain di tempat kotor",
+                      "en": "Playing in dirty places"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Demam berdarah ditularkan oleh...",
+                  "en": "Dengue fever is spread by..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Nyamuk",
+                      "en": "Mosquitoes"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Kucing",
+                      "en": "Cats"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Lalat hijau",
+                      "en": "Green flies"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Semut",
+                      "en": "Ants"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara mencegah demam berdarah adalah...",
+                  "en": "A way to prevent dengue is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menguras bak air dan menutupnya",
+                      "en": "Draining and covering water containers"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Membiarkan genangan air",
+                      "en": "Leaving puddles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menumpuk botol bekas",
+                      "en": "Piling up old bottles"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Memelihara nyamuk",
+                      "en": "Keeping mosquitoes"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Saat batuk atau bersin, kita sebaiknya...",
+                  "en": "When coughing or sneezing, we should..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menutup mulut dengan siku atau tisu",
+                      "en": "Cover our mouth with an elbow or tissue"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bersin ke teman",
+                      "en": "Sneeze at a friend"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak menutup apa pun",
+                      "en": "Cover nothing"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berlari",
+                      "en": "Run"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Memakai masker saat sakit flu berguna untuk...",
+                  "en": "Wearing a mask when we have flu helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Mencegah menular ke orang lain",
+                      "en": "Stop it spreading to others"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menambah penyakit",
+                      "en": "Add illness"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Menghalangi tidur",
+                      "en": "Block sleep"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Membuat lapar",
+                      "en": "Cause hunger"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Air minum yang sehat adalah air yang...",
+                  "en": "Healthy drinking water is water that is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Bersih dan sudah dimasak",
+                      "en": "Clean and boiled"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Keruh",
+                      "en": "Cloudy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Berbau",
+                      "en": "Smelly"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dari got",
+                      "en": "From a drain"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Jajanan sehat biasanya...",
+                  "en": "Healthy snacks are usually..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Segar dan bersih",
+                      "en": "Fresh and clean"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Banyak pewarna buatan",
+                      "en": "Full of artificial colouring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sudah lama terbuka",
+                      "en": "Left open for ages"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penuh lalat",
+                      "en": "Covered in flies"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Sayur dan buah mengandung vitamin.",
+                  "en": "Vegetables and fruit contain vitamins."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Tidur cukup membantu tubuh dan otak.",
+                  "en": "Enough sleep helps the body and brain."
+                },
+                "answer": true
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Cuci tangan tidak perlu pakai sabun.",
+                  "en": "Washing hands does not need soap."
+                },
+                "answer": false
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Minum minuman manis berlebihan baik untuk gigi.",
+                  "en": "Drinking too many sugary drinks is good for teeth."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Menutup bak air mencegah nyamuk berkembang biak.",
+                  "en": "Covering water containers stops mosquitoes breeding."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Olahraga itu membuang waktu saja.",
+                  "en": "Exercise is just a waste of time."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Makan bergizi, bergerak, tidur cukup, dan menjaga kebersihan membuat kita sehat.",
+        "en": "Eating well, moving, sleeping enough and staying clean keep us healthy."
+      }
+    },
+    {
+      "id": "gp.g5.u2.s3",
+      "title": {
+        "id": "Anak di berbagai negara",
+        "en": "Children around the world"
+      },
+      "generators": [
+        {
+          "type": "bank",
+          "params": {
+            "items": [
+              {
+                "id": "i01",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak anak diakui oleh banyak negara dalam...",
+                  "en": "Children's rights are recognised by many countries in the..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Konvensi Hak Anak",
+                      "en": "Convention on the Rights of the Child"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Lomba Olimpiade",
+                      "en": "Olympic Games"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Piala Dunia",
+                      "en": "World Cup"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Festival musik",
+                      "en": "Music festival"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i02",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hari Anak Sedunia diperingati pada tanggal...",
+                  "en": "World Children's Day is on..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "20 November",
+                      "en": "20 November"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "1 Januari",
+                      "en": "1 January"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "17 Agustus",
+                      "en": "17 August"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25 Desember",
+                      "en": "25 December"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i03",
+                "format": "mcq",
+                "prompt": {
+                  "id": "UNICEF adalah lembaga PBB yang membantu...",
+                  "en": "UNICEF is a UN agency that helps..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Anak-anak di seluruh dunia",
+                      "en": "Children around the world"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pemain sepak bola",
+                      "en": "Football players"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Para pelaut",
+                      "en": "Sailors"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pedagang besar",
+                      "en": "Big traders"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i04",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak yang tinggal jauh dari sekolah mungkin...",
+                  "en": "A child who lives far from school may..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Sulit mendapatkan pendidikan",
+                      "en": "Find it hard to get an education"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Selalu juara",
+                      "en": "Always be top of the class"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak butuh belajar",
+                      "en": "Not need to study"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pasti kaya",
+                      "en": "Surely be rich"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i05",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Contoh hak anak untuk bermain adalah...",
+                  "en": "An example of a child's right to play is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Punya waktu dan tempat untuk bermain",
+                      "en": "Having time and space to play"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Bekerja seharian",
+                      "en": "Working all day"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dikurung di rumah",
+                      "en": "Being locked in the house"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Dilarang berteman",
+                      "en": "Being forbidden friends"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i06",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengapa anak tidak boleh dipekerjakan berat?",
+                  "en": "Why must children not be made to do heavy work?"
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Karena mengganggu belajar dan kesehatan",
+                      "en": "It harms their learning and health"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Karena anak malas",
+                      "en": "Because children are lazy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena pekerjaan itu mudah",
+                      "en": "Because the work is easy"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Karena tidak ada gaji",
+                      "en": "Because there is no pay"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i07",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Anak yang kehilangan rumah karena perang disebut...",
+                  "en": "A child who loses their home because of war is called a..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Pengungsi",
+                      "en": "Refugee"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Turis",
+                      "en": "Tourist"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Penjual",
+                      "en": "Seller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pemenang",
+                      "en": "Winner"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i08",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Cara membantu teman yang baru pindah dari negara lain adalah...",
+                  "en": "A way to help a friend who just moved from another country is..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Menyapa dan mengajaknya bermain",
+                      "en": "Greeting them and inviting them to play"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjauhinya",
+                      "en": "Avoiding them"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengejek aksennya",
+                      "en": "Mocking their accent"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mengabaikannya",
+                      "en": "Ignoring them"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "i09",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di banyak negara, anak berhak mendapat imunisasi agar...",
+                  "en": "In many countries children have the right to vaccines so that..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Terlindung dari penyakit",
+                      "en": "They are protected from disease"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Menjadi lebih tinggi",
+                      "en": "They grow taller"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak perlu makan",
+                      "en": "They need not eat"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Tidak bisa sakit selamanya",
+                      "en": "They can never be ill"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i10",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Perbedaan bahasa antaranak sebaiknya disikapi dengan...",
+                  "en": "Differences in language between children should be met with..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Saling belajar",
+                      "en": "Learning from each other"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Saling mengejek",
+                      "en": "Mocking each other"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saling menjauh",
+                      "en": "Staying away"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Saling melarang",
+                      "en": "Forbidding each other"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i11",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Di negara bermusim dingin, anak sering memakai...",
+                  "en": "In countries with cold seasons, children often wear..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Jaket tebal",
+                      "en": "Thick jackets"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Pakaian renang",
+                      "en": "Swimwear"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kaus tipis saja",
+                      "en": "Only thin T-shirts"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Topi pantai",
+                      "en": "Beach hats"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i12",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Mengumpulkan buku bekas untuk anak desa terpencil menunjukkan sikap...",
+                  "en": "Collecting used books for children in remote villages shows..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Peduli",
+                      "en": "Care"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Tidak peduli",
+                      "en": "Not caring"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Pelit",
+                      "en": "Stinginess"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sombong",
+                      "en": "Pride"
+                    }
+                  }
+                ],
+                "level": 2
+              },
+              {
+                "id": "i13",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Negara tetangga Indonesia di Asia Tenggara antara lain...",
+                  "en": "Indonesia's neighbours in Southeast Asia include..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Malaysia dan Singapura",
+                      "en": "Malaysia and Singapore"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Brasil dan Peru",
+                      "en": "Brazil and Peru"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Kanada dan Meksiko",
+                      "en": "Canada and Mexico"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Mesir dan Kenya",
+                      "en": "Egypt and Kenya"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i14",
+                "format": "mcq",
+                "prompt": {
+                  "id": "Hak atas pendidikan berarti...",
+                  "en": "The right to education means..."
+                },
+                "correct": [
+                  {
+                    "text": {
+                      "id": "Setiap anak boleh belajar di sekolah",
+                      "en": "Every child may study at school"
+                    }
+                  }
+                ],
+                "wrong": [
+                  {
+                    "text": {
+                      "id": "Hanya anak kota boleh sekolah",
+                      "en": "Only city children may study"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Hanya anak laki-laki boleh sekolah",
+                      "en": "Only boys may study"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "Sekolah hanya untuk orang kaya",
+                      "en": "School is only for the rich"
+                    }
+                  }
+                ],
+                "level": 3
+              },
+              {
+                "id": "i15",
+                "format": "tf",
+                "prompt": {
+                  "id": "Semua anak di dunia punya hak yang sama.",
+                  "en": "All children in the world have the same rights."
+                },
+                "answer": true
+              },
+              {
+                "id": "i16",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak perempuan tidak boleh bersekolah.",
+                  "en": "Girls must not go to school."
+                },
+                "answer": false
+              },
+              {
+                "id": "i17",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak berhak dilindungi dari kekerasan.",
+                  "en": "Children have the right to be protected from violence."
+                },
+                "answer": true
+              },
+              {
+                "id": "i18",
+                "format": "tf",
+                "prompt": {
+                  "id": "Perbedaan negara membuat kita tidak bisa berteman.",
+                  "en": "Being from different countries means we cannot be friends."
+                },
+                "answer": false
+              },
+              {
+                "id": "i19",
+                "format": "tf",
+                "prompt": {
+                  "id": "Berbagi buku dan mainan bisa membantu anak lain.",
+                  "en": "Sharing books and toys can help other children."
+                },
+                "answer": true
+              },
+              {
+                "id": "i20",
+                "format": "tf",
+                "prompt": {
+                  "id": "Anak yang mengungsi tidak berhak mendapat bantuan.",
+                  "en": "Refugee children have no right to help."
+                },
+                "answer": false
+              }
+            ]
+          },
+          "formats": ["mcq", "tf"]
+        }
+      ],
+      "explain": {
+        "id": "Anak di seluruh dunia punya hak yang sama, tetapi keadaan hidup mereka berbeda-beda.",
+        "en": "Children everywhere have the same rights, but their living conditions differ."
+      }
+    }
+  ]
+}
