@@ -97,6 +97,58 @@ describe('checkUnit', () => {
   });
 });
 
+describe('explore block (D-015)', () => {
+  const steps = [t('a'), t('b')];
+  const check = (explore: unknown, extra: Partial<Skill> = {}) =>
+    checkUnit(
+      unit('math.g1.u1', [
+        skill('math.g1.u1.s1', { explore, ...extra } as Partial<Skill>),
+        skill('math.g1.u1.s2'),
+        skill('math.g1.u1.s3'),
+      ]),
+      P,
+    );
+
+  it('accepts tool and generic blocks, and skills without one', () => {
+    expect(check({ tool: 'counters', params: { op: 'sub', max: 10 }, steps })).toEqual([]);
+    expect(check({ tool: 'array', params: { op: 'div', max: 6 }, steps })).toEqual([]);
+    expect(check({ tool: 'generic', steps })).toEqual([]);
+    expect(check(undefined)).toEqual([]);
+  });
+
+  it('rejects unknown tools and bad tool params', () => {
+    expect(check({ tool: 'abacus', steps }).join()).toMatch(/unknown explore tool "abacus"/);
+    expect(check({ tool: 'counters', params: { op: 'mul', max: 20 }, steps }).join()).toMatch(
+      /counters params/,
+    );
+    expect(check({ tool: 'counters', params: { op: 'add', max: 15 }, steps }).join()).toMatch(
+      /counters params/,
+    );
+    expect(check({ tool: 'array', params: { op: 'mul', max: 11 }, steps }).join()).toMatch(
+      /array params/,
+    );
+    expect(check({ tool: 'array', steps }).join()).toMatch(/array params/);
+  });
+
+  it('needs 2–4 bilingual steps', () => {
+    expect(check({ tool: 'generic', steps: [t('a')] }).join()).toMatch(/2–4 steps/);
+    expect(check({ tool: 'generic', steps: [1, 2, 3, 4, 5].map(() => t('a')) }).join()).toMatch(
+      /2–4 steps/,
+    );
+    expect(check({ tool: 'generic', steps: [t('a'), { id: 'b', en: '' }] }).join()).toMatch(
+      /explore step 2/,
+    );
+  });
+
+  it('generic mode needs a ref with an instant-feedback format', () => {
+    const errors = check(
+      { tool: 'generic', steps },
+      { generators: [{ type: 'arith.add', params: { digits: 1 }, formats: ['input'] }] },
+    );
+    expect(errors.join()).toMatch(/generic explore needs a ref with format/);
+  });
+});
+
 describe('checkIndex', () => {
   it('accepts a valid index and rejects bad ids, duplicates and texts', () => {
     expect(checkIndex(index, IP)).toEqual([]);

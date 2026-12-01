@@ -61,12 +61,53 @@ function checkRef(ref: GeneratorRef, skillId: string): Errors {
   return ref.type === 'bank' ? [...errors, ...checkBank(ref.params, ref.formats, skillId)] : errors;
 }
 
+/** Generic Explore gives feedback as soon as the answer is complete, so no Periksa button (D-015 d). */
+export const EXPLORE_GENERIC_FORMATS: readonly string[] = [
+  'mcq',
+  'tf',
+  'listen',
+  'dragdrop',
+  'match',
+  'order',
+];
+
+const int = (n: unknown, min: number, max: number) =>
+  Number.isInteger(n) && (n as number) >= min && (n as number) <= max;
+
+const TOOL_PARAMS: Record<string, (p: Record<string, unknown>) => boolean> = {
+  counters: (p) => (p.op === 'add' || p.op === 'sub') && (p.max === 10 || p.max === 20),
+  array: (p) => (p.op === 'mul' || p.op === 'div') && int(p.max, 2, 10),
+};
+
+function checkExplore(skill: Skill): Errors {
+  const e = skill.explore as { tool: string; params?: Record<string, unknown>; steps?: unknown[] };
+  const id = skill.id;
+  const steps = Array.isArray(e.steps) ? e.steps : [];
+  const errors = steps.length >= 2 && steps.length <= 4 ? [] : [`${id}: explore needs 2–4 steps`];
+  steps.forEach((s, i) => errors.push(...text(id, `explore step ${i + 1}`, s)));
+  if (e.tool === 'generic') {
+    const ok = skill.generators.some((r) =>
+      r.formats.some((f) => EXPLORE_GENERIC_FORMATS.includes(f)),
+    );
+    if (!ok)
+      errors.push(
+        `${id}: generic explore needs a ref with format ${EXPLORE_GENERIC_FORMATS.join('/')}`,
+      );
+    return errors;
+  }
+  const valid = TOOL_PARAMS[e.tool];
+  if (!valid) return [...errors, `${id}: unknown explore tool "${e.tool}"`];
+  if (!valid(e.params ?? {})) errors.push(`${id}: bad ${e.tool} params (D-015 b)`);
+  return errors;
+}
+
 function checkSkill(skill: Skill, unitId: string): Errors {
   const errors = childId(skill.id, unitId, '.s')
     ? []
     : [`${skill.id}: skill id must be ${unitId}.s<n>`];
   errors.push(...text(skill.id, 'title', skill.title), ...text(skill.id, 'explain', skill.explain));
   if (skill.generators.length === 0) errors.push(`${skill.id}: needs ≥ 1 generator`);
+  if (skill.explore) errors.push(...checkExplore(skill));
   return [...errors, ...skill.generators.flatMap((ref) => checkRef(ref, skill.id))];
 }
 
