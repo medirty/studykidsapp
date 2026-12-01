@@ -1,6 +1,7 @@
 // Contract examples for ADR D-014: `satisfies` makes `npm run typecheck` fail when a type drifts from the ADR.
 import { describe, expect, it } from 'vitest';
 import type { QuestionFormat } from '../services/types';
+import { createRng } from './rng';
 import type { Component } from 'svelte';
 import type {
   AnswerByFormat,
@@ -95,8 +96,25 @@ const explores = [
   { tool: 'counters', params: { op: 'add', max: 20 }, steps },
   { tool: 'array', params: { op: 'mul', max: 10 }, steps },
   { tool: 'pattern', params: { maxPeriod: 3 }, steps },
-  { tool: 'generic', steps },
+  {
+    tool: 'items',
+    params: {
+      target: { icon: '♻️', label: t('tong daur ulang', 'recycling bin') },
+      things: [
+        {
+          icon: '🧴',
+          label: t('botol plastik', 'plastic bottle'),
+          result: t('Botol plastik: bisa didaur ulang!', 'Plastic bottle: can be recycled!'),
+          resultIcon: '✅',
+        },
+      ],
+    },
+    steps: [t('Ketuk benda, lihat apa yang terjadi!', 'Tap a thing and see what happens!')],
+  },
 ] satisfies ExploreBlock[];
+
+// @ts-expect-error `generic` is replaced by `items` (CR-013, D-018)
+const oldGeneric = { tool: 'generic', steps } satisfies ExploreBlock;
 
 const mathSkill = {
   id: 'math.g1.u1.s1',
@@ -115,11 +133,14 @@ const tools = {
   counters: () => Promise.resolve({ default: fakeTool }),
   array: () => Promise.resolve({ default: fakeTool }),
   pattern: () => Promise.resolve({ default: fakeTool }),
+  items: () => Promise.resolve({ default: fakeTool }),
 } satisfies ExploreTools;
 
 // `demonstrate` = the core of one Challenge question; the tool acts out the right answer (D-017 a).
+// `rng` = new seeded Rng per "Benda baru" round (D-018 c).
 const showMe = {
   params: { op: 'add', max: 10 },
+  rng: createRng(1),
   reduceMotion: true,
   onchange: () => {},
   demonstrate: { a: 3, b: 4 },
@@ -131,9 +152,10 @@ const patternDemo = { period: '0,1,2', shown: 7 } satisfies ExploreDemoCore['pat
 const wrongDemo = { period: '0,1', shown: 4 } satisfies ExploreDemoCore['counters'];
 
 describe('explore contract examples (D-015, D-017)', () => {
-  it('has one tool block per tool id plus the generic mode', () => {
-    expect(explores.map((e) => e.tool)).toEqual(['counters', 'array', 'pattern', 'generic']);
-    expect(Object.keys(tools)).toEqual(['counters', 'array', 'pattern']);
+  it('has one block and one registry entry per tool id (D-018: items, no generic)', () => {
+    expect(explores.map((e) => e.tool)).toEqual(['counters', 'array', 'pattern', 'items']);
+    expect(Object.keys(tools)).toEqual(['counters', 'array', 'pattern', 'items']);
+    expect(oldGeneric.tool).toBe('generic');
     expect(showMe.demonstrate).toEqual({ a: 3, b: 4 });
     expect(patternDemo.shown).toBe(7);
     expect(wrongDemo.shown).toBe(4);

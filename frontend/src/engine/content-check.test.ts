@@ -109,16 +109,44 @@ describe('explore block (D-015)', () => {
       P,
     );
 
-  it('accepts tool and generic blocks, and skills without one', () => {
+  const thing = (n: number) => ({ icon: '🧴', label: t(`thing ${n}`), result: t(`result ${n}`) });
+  const things = [1, 2, 3, 4, 5, 6].map(thing);
+  const items = (p: Record<string, unknown>) => ({
+    tool: 'items',
+    params: { target: { icon: '♻️', label: t('bin') }, things, ...p },
+    steps: [t('a')],
+  });
+
+  it('accepts every tool block, and skills without one', () => {
     expect(check({ tool: 'counters', params: { op: 'sub', max: 10 }, steps })).toEqual([]);
     expect(check({ tool: 'array', params: { op: 'div', max: 6 }, steps })).toEqual([]);
     expect(check({ tool: 'pattern', params: { maxPeriod: 4 }, steps })).toEqual([]);
-    expect(check({ tool: 'generic', steps })).toEqual([]);
+    expect(check(items({}))).toEqual([]);
+    expect(check(items({ things: [{ ...thing(0), resultIcon: '🟠' }, ...things] }))).toEqual([]);
     expect(check(undefined)).toEqual([]);
   });
 
-  it('rejects unknown tools and bad tool params', () => {
+  it('items: target, 6–24 things with icon + bilingual label/result, unique labels (D-018 b)', () => {
+    expect(check(items({ target: { icon: '', label: t('bin') } })).join()).toMatch(/target/);
+    expect(check(items({ target: undefined })).join()).toMatch(/target/);
+    expect(check(items({ things: things.slice(0, 5) })).join()).toMatch(/6–24 things/);
+    expect(check(items({ things: undefined })).join()).toMatch(/6–24 things/);
+    const many = Array.from({ length: 25 }, (_, n) => thing(n));
+    expect(check(items({ things: many })).join()).toMatch(/6–24 things/);
+    const noResult = [{ icon: '🍌', label: t('x'), result: { id: 'y', en: '' } }, ...things];
+    expect(check(items({ things: noResult })).join()).toMatch(/thing 1: result/);
+    const noIcon = [{ ...thing(0), icon: ' ' }, ...things];
+    expect(check(items({ things: noIcon })).join()).toMatch(/thing 1: icon/);
+    const badResultIcon = [{ ...thing(0), resultIcon: '' }, ...things];
+    expect(check(items({ things: badResultIcon })).join()).toMatch(/thing 1: resultIcon/);
+    expect(check(items({ things: [thing(1), ...things] })).join()).toMatch(
+      /duplicate thing "thing 1"/,
+    );
+  });
+
+  it('rejects unknown tools (generic is gone, D-018) and bad tool params', () => {
     expect(check({ tool: 'abacus', steps }).join()).toMatch(/unknown explore tool "abacus"/);
+    expect(check({ tool: 'generic', steps }).join()).toMatch(/unknown explore tool "generic"/);
     expect(check({ tool: 'counters', params: { op: 'mul', max: 20 }, steps }).join()).toMatch(
       /counters params/,
     );
@@ -137,22 +165,13 @@ describe('explore block (D-015)', () => {
     );
   });
 
-  it('needs 2–4 bilingual steps', () => {
-    expect(check({ tool: 'generic', steps: [t('a')] }).join()).toMatch(/2–4 steps/);
-    expect(check({ tool: 'generic', steps: [1, 2, 3, 4, 5].map(() => t('a')) }).join()).toMatch(
-      /2–4 steps/,
-    );
-    expect(check({ tool: 'generic', steps: [t('a'), { id: 'b', en: '' }] }).join()).toMatch(
-      /explore step 2/,
-    );
-  });
-
-  it('generic mode needs a ref with an instant-feedback format', () => {
-    const errors = check(
-      { tool: 'generic', steps },
-      { generators: [{ type: 'arith.add', params: { digits: 1 }, formats: ['input'] }] },
-    );
-    expect(errors.join()).toMatch(/generic explore needs a ref with format/);
+  it('needs 1–4 bilingual steps (instruction sentences, D-018 e)', () => {
+    const pattern = (s: unknown[]) =>
+      check({ tool: 'pattern', params: { maxPeriod: 2 }, steps: s });
+    expect(pattern([t('a')])).toEqual([]);
+    expect(pattern([]).join()).toMatch(/1–4 steps/);
+    expect(pattern([1, 2, 3, 4, 5].map(() => t('a'))).join()).toMatch(/1–4 steps/);
+    expect(pattern([t('a'), { id: 'b', en: '' }]).join()).toMatch(/explore step 2/);
   });
 });
 
