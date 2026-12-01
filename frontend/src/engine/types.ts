@@ -29,7 +29,39 @@ export interface Skill {
   title: LocalizedText;
   generators: GeneratorRef[]; // ≥ 1
   explain: LocalizedText; // shown after a wrong answer, default hint
+  explore?: ExploreBlock; // D-015; missing = generic mode with `explain` as the only step
 }
+
+// ---- Explore mode (CR-011, ADR D-015). Never writes progress, events, mastery, XP or skillHistory. ----
+
+/** Tool params, validated by content-check. Small numbers on purpose: the tool shows the idea. */
+export interface ExploreToolParams {
+  counters: { op: 'add' | 'sub'; max: 10 | 20 }; // objects + ten frames
+  array: { op: 'mul' | 'div'; max: number }; // rows × columns grid, 2–10 per side
+}
+export type ExploreToolId = keyof ExploreToolParams;
+
+/** 2–4 steps, shown one at a time by the Explore route. */
+export type ExploreBlock =
+  | {
+      [T in ExploreToolId]: { tool: T; params: ExploreToolParams[T]; steps: LocalizedText[] };
+    }[ExploreToolId]
+  | { tool: 'generic'; steps: LocalizedText[] }; // try the skill's own questions, instant feedback, no score
+
+/** Props of a tool component. No Dexie, no api: state lives in the component and dies with it. */
+export interface ExploreToolProps<P> {
+  params: P;
+  reduceMotion: boolean;
+  /** After every tap: the current number sentence ("3 + 4 = 7"); host shows it (aria-live), reads it, Kiko reacts. */
+  onchange: (sentence: LocalizedText) => void;
+}
+
+/** `explore/registry.ts` satisfies this; `load` is the only import of a tool → one lazy chunk each. */
+export type ExploreTools = {
+  [T in ExploreToolId]: () => Promise<{
+    default: Component<ExploreToolProps<ExploreToolParams[T]>>;
+  }>;
+};
 
 /** `u{n}.json`: only units the demo may open live in src/content (FR-10). */
 export interface Unit {

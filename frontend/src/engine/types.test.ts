@@ -1,7 +1,18 @@
 // Contract examples for ADR D-014: `satisfies` makes `npm run typecheck` fail when a type drifts from the ADR.
 import { describe, expect, it } from 'vitest';
 import type { QuestionFormat } from '../services/types';
-import type { AnswerByFormat, BankParams, GradeIndex, Question, Unit } from './types';
+import type { Component } from 'svelte';
+import type {
+  AnswerByFormat,
+  BankParams,
+  ExploreBlock,
+  ExploreToolProps,
+  ExploreTools,
+  GradeIndex,
+  Question,
+  Skill,
+  Unit,
+} from './types';
 
 const t = (id: string, en: string) => ({ id, en });
 
@@ -72,6 +83,44 @@ const questions = [
   { ...base, format: 'listen', speak: t('tujuh', 'seven'), choices: pick, answer: '7' },
   { ...base, format: 'draw', answer: 'done' },
 ] satisfies Question[];
+
+// ---- Explore contract examples (D-015) ----
+const steps = [
+  t('Ketuk kotak untuk menaruh apel.', 'Tap a box to put an apple.'),
+  t('Hitung semuanya.', 'Count them all.'),
+];
+const explores = [
+  { tool: 'counters', params: { op: 'add', max: 20 }, steps },
+  { tool: 'array', params: { op: 'mul', max: 10 }, steps },
+  { tool: 'generic', steps },
+] satisfies ExploreBlock[];
+
+const mathSkill = {
+  id: 'math.g1.u1.s1',
+  title: t('Menjumlah sampai 20', 'Adding to 20'),
+  generators: [{ type: 'arith.add', params: { max: 20 }, formats: ['mcq', 'input'] }],
+  explain: t('Gabungkan lalu hitung.', 'Join, then count.'),
+  explore: { tool: 'counters', params: { op: 'add', max: 20 }, steps },
+} satisfies Skill;
+
+// @ts-expect-error counters only takes add/sub
+const wrongOp = { tool: 'counters', params: { op: 'mul', max: 20 }, steps } satisfies ExploreBlock;
+
+// Each tool is one lazy chunk; the props it gets never include Dexie or the api.
+const fakeTool = {} as Component<ExploreToolProps<unknown>>;
+const tools = {
+  counters: () => Promise.resolve({ default: fakeTool }),
+  array: () => Promise.resolve({ default: fakeTool }),
+} satisfies ExploreTools;
+
+describe('explore contract examples (D-015)', () => {
+  it('has one tool block per tool id plus the generic mode', () => {
+    expect(explores.map((e) => e.tool)).toEqual(['counters', 'array', 'generic']);
+    expect(Object.keys(tools)).toEqual(['counters', 'array']);
+    expect(mathSkill.explore.steps).toHaveLength(2);
+    expect(wrongOp.tool).toBe('counters');
+  });
+});
 
 describe('engine contract examples (D-014)', () => {
   it('covers all 9 formats exactly once', () => {

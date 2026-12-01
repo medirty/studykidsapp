@@ -421,3 +421,72 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
   1. Bank soal minimal 20 item/skill (§6.5) membuat anti-repeat 5 sesi tidak bisa penuh (8–10 soal/sesi butuh ±50 item). Default: tetap 20, ulangan memilih soal yang paling lama tidak muncul. Naikkan minimal bank ke 40–50 item untuk GP/Art? (menambah kerja konten T3.19–T3.21)
   2. XP: benar 10, salah 2, gambar selesai 10 — oke, atau salah = 0?
   3. Streak dihitung per tanggal perangkat anak (bukan UTC) — oke?
+
+## D-015 — Mode Explore: route, blok konten `explore`, kontrak alat (CR-011, T3.23b, 1 Des 2026)
+
+- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi)
+- **Konteks:** CR-011 (diterima 30 Nov 2026), PRD v1.17 FR-4, FR-5 (Explore), §6.4, §8.1, §14 (Fase 3). Rencana task: [plans/phase-3-T3.23b.md](plans/phase-3-T3.23b.md). Melanjutkan D-011 a (route lazy) dan D-014 a/b/h/i (skema konten, generator, pola komponen lazy `GameInfo`). Kontrak tipe: [`frontend/src/engine/types.ts`](../frontend/src/engine/types.ts) (`ExploreBlock`, `ExploreToolParams`, `ExploreToolProps`, `ExploreTools`), diuji `engine/types.test.ts` lewat `satisfies` + `@ts-expect-error`.
+- **Keputusan:**
+
+  **(a) Route & alur.** Route lazy baru `#/explore/:skillId` (`routes/Explore.svelte`, `wrap({ asyncComponent })`, judul tab `explore.title`). Challenge = route yang sudah ada `#/session/:skillId` (tidak berubah).
+
+  | Dari | Aksi | Ke |
+  |---|---|---|
+  | Peta (titik skill terbuka) | ketuk | `#/explore/:skillId` (sebelumnya `#/session/…`) |
+  | Explore | "⭐ Tantang aku!" (selalu terlihat, di bawah layar) | `#/session/:skillId` |
+  | Explore | ← / ✕ | `#/map/:subject` |
+  | Sesi (soal & ringkasan) | "Coba lagi di Explore" | `#/explore/:skillId` (sesi yang ditinggal tetap tercatat, D-014 f) |
+  | Beranda "Lanjut belajar" | ketuk | tetap `#/session/:skillId` (pertanyaan no. 2) |
+
+  - Skill tak dikenal / terkunci → pesan ramah yang sama dengan Sesi (logika cek dipakai ulang, tidak disalin). Explore boleh dilewati; tidak ada status "sudah Explore".
+  - Skill **tanpa** blok `explore` → mode generik dengan `explain` sebagai satu-satunya langkah (konten Fase 5 tetap jalan tanpa blok).
+
+  **(b) Blok konten `explore`** (opsional per skill, §6.4) — union terdiskriminasi `tool`:
+  ```json
+  "explore": { "tool": "counters", "params": { "op": "add", "max": 20 },
+               "steps": [{ "id": "Ketuk kotak untuk menaruh apel.", "en": "Tap a box to put an apple." },
+                         { "id": "Hitung semuanya.", "en": "Count them all." }] }
+  "explore": { "tool": "array", "params": { "op": "mul", "max": 10 }, "steps": [ … ] }
+  "explore": { "tool": "generic", "steps": [ … ] }
+  ```
+
+  | `tool` | `params` | Isi |
+  |---|---|---|
+  | `counters` | `op: add \| sub`, `max: 10 \| 20` | benda (apel, CR-011 no. 1) + 1–2 kotak sepuluh |
+  | `array` | `op: mul \| div`, `max: 2–10` (baris & kolom) | kisi susun baris × kolom |
+  | `generic` | — | coba-coba soal skill itu sendiri (d) |
+
+  - `steps`: **2–4** langkah `LocalizedText`, tampil satu per satu (🔊 membacakan langkah aktif); langkah tidak mengunci alat atau tombol Tantang.
+  - Angka alat sengaja **kecil** (≤ 20, ≤ 10 × 10): alat menunjukkan idenya; skill bilangan besar (kelas 3–6) memakai alat yang sama dengan angka kecil + langkah "cara yang sama untuk angka besar" (pertanyaan no. 1).
+  - Pemetaan isi (T3.23h/i): skill Math dengan ref `arith.add`/`arith.sub` → `counters`; `arith.mul`/`arith.div` → `array`; skill bank (cerita Math, GP, Art) dan `art.pattern` → `generic`.
+
+  **(c) Kontrak komponen alat** (`ExploreToolProps<P>` = `{ params, reduceMotion, onchange }`):
+  - `explore/registry.ts` (pola `games/registry.ts`) berisi `{ counters: () => import('./counters/Tool.svelte'), array: () => import('./array/Tool.svelte') }` `satisfies ExploreTools` → typecheck gagal bila alat belum terdaftar atau props salah. Satu-satunya import → **1 chunk lazy per alat ≤ 10 KB gzip**.
+  - `params` = params blok (sudah divalidasi content-check). `reduceMotion` = pref profil ∨ `prefers-reduced-motion` (sama dengan `GameHost.reduceMotion`; tambahan kecil dari usulan `{ params, onchange }` agar alat tidak membaca store).
+  - `onchange(sentence: LocalizedText)` dipanggil setelah tiap ketukan dengan kalimat angka saat ini ("3 + 4 = 7"). **Host** (route Explore) menampilkannya di region `aria-live`, membacakannya bila 🔊 diketuk, dan membuat Kiko bereaksi. Alat menampilkan angkanya sendiri juga (angka berubah langsung).
+  - Alat **tidak boleh** mengimpor `services/*` (Dexie, `api.ts`), `stores/*`, atau `engine/session.ts`. State alat hanya di komponen, hilang saat keluar. Logika murni (isi kotak sepuluh, kalimat) di `explore/{id}/logic.ts` agar bisa di-unit-test. Aksesibilitas: ketuk (bukan seret), label per kotak, target ≥ 48 px.
+
+  **(d) Mode generik** (`tool: generic`, juga fallback a):
+  - Soal dari ref skill itu lewat `makeQuestion` + `checkAnswer` (D-014 b; satu sumber penilaian), **bukan** `startSession`. Seed `rngFor('explore', skillId, visit, index)` dengan `visit = Date.now()` saat layar dibuka (tidak disimpan) → tiap kunjungan berbeda; dalam satu kunjungan fingerprint yang sudah muncul dilewati (≤ 20 percobaan). Level naik pelan: soal 1–3 level 1, 4–6 level 2, lalu 3 (tanpa membaca mastery).
+  - Format hanya `EXPLORE_GENERIC_FORMATS` = `mcq, tf, listen, dragdrop, match, order` (jawaban lengkap = langsung dinilai, tanpa tombol Periksa). `input` (tiap ketikan berubah), `tap` (himpunan, kapan selesai tidak jelas) dan `draw` (tidak dinilai) dilewati.
+  - Umpan balik langsung: benar → Kiko senang; belum benar → `hint ?? explain`, boleh mencoba lagi. Tombol "Soal lain" kapan saja. Tanpa skor, tanpa hitungan benar.
+
+  **(e) Explore tidak menulis progres** (FR-5, AC). Route Explore, alat, dan mode generik **tidak** memanggil `recordProgress`, `saveSkillHistory`, `saveProfile`, atau `setSetting`; tidak ada `ProgressEvent`, mastery, bintang, XP, streak, `skillHistory`, maupun item `syncQueue`. Route Explore boleh **membaca** profil aktif dari store (kelas, locale, pref) saja. Ditegakkan oleh: (1) test unit statis (T3.23e) bahwa file `src/explore/**` tidak mengimpor `services/`/`stores/`; (2) E2E T3.23j: jumlah baris `progressEvents`, `skillMastery`, `skillHistory`, `syncQueue` dan `profiles.xp` sama sebelum & sesudah Explore.
+
+  **(f) Budget (§8.1).** JS awal **+0 KB**: route Explore lazy; tiap alat chunk lazy sendiri ≤ **10 KB gzip** — T3.23e menambah `exploreChunk: 10 KB` untuk `src/explore/` di `scripts/lib/bundle-size.mjs` (pola `chunkErrors` game) + test node. Mode generik memakai komponen soal yang sudah ada (chunk bersama dengan Sesi). Blok `explore` menambah ±0,3 KB/skill → aturan 15 KB gzip/unit tetap dicek `content.test.ts`.
+
+  **(g) `content-check`** (`checkExplore`, aktif sekarang; hanya test, D-014 a): bila blok ada → `steps` 2–4, tiap langkah id + en tidak kosong; `tool` ∈ `counters | array | generic`; params alat sesuai (b); `generic` butuh ≥ 1 ref dengan format di `EXPLORE_GENERIC_FORMATS`. Kelengkapan ("setiap skill demo punya `explore`") **belum** diwajibkan agar T3.23d–g bisa merge tanpa konten; T3.23i menambah aturan itu di `checkContentSet` setelah konten GP + Art masuk.
+
+- **Dampak ke task:**
+  - **T3.23c** mockup: layar Explore alat `counters`, `array`, `generic` + langkah + Tantang + kembali, 360/1280, axe → B14.
+  - **T3.23d** route `#/explore/:skillId`, tautan peta → Explore, Sesi → Explore, judul tab, i18n ID/EN, fallback generik (a); tabel D-011 a ditambah baris `/explore/:skillId`.
+  - **T3.23e** `explore/registry.ts` + `counters` + `logic.ts` + cek bundle 10 KB + test statis (e).
+  - **T3.23f** `array` (kali = baris × kolom; bagi = total dibagi rata ke baris).
+  - **T3.23g** mode generik (d), fungsi murni pemilih soal (pindahkan `EXPLORE_GENERIC_FORMATS` ke modul itu bila perlu) + test.
+  - **T3.23h/i** konten sesuai pemetaan (b); T3.23i menambah aturan kelengkapan (g).
+  - **T3.23j** E2E 360 px peta → Explore → Challenge → kembali, cek Dexie (e), axe, bundle.
+- **Alternatif:** (1) params alat diturunkan dari params generator skill — tanpa field `params`, tetapi alat harus memahami semua generator dan angka kelas 3–6 tidak muat di 360 px. (2) Explore sebagai state di dalam route Sesi — satu route lebih sedikit, tetapi Sesi menulis progres sejak dimulai (counter naik) sehingga "tidak menulis" sulit dibuktikan. (3) mode generik lewat `startSession` + flag "jangan simpan" — mudah lupa di satu jalur; `makeQuestion` langsung tidak menyentuh state progres. (4) seret benda — ditolak PRD (ketuk saja).
+- **Konsekuensi:** tidak ada tabel DB, API, migrasi, atau dependency baru. Server Fase 4 tidak tahu Explore ada. Privasi §8.4: Explore tidak menyimpan apa pun.
+- **Pertanyaan terbuka untuk Bimo** (default di atas dipakai bila tidak dijawab):
+  1. Alat Math memakai angka kecil (≤ 20 / ≤ 10 × 10) juga untuk kelas 3–6, dengan langkah "cara yang sama untuk angka besar". Default: ya. Alternatif: kelas 5–6 memakai mode generik saja.
+  2. Beranda "Lanjut belajar" tetap langsung ke Challenge (default), atau ke Explore dulu?
