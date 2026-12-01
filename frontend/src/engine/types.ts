@@ -38,8 +38,16 @@ export interface Skill {
 export interface ExploreToolParams {
   counters: { op: 'add' | 'sub'; max: 10 | 20 }; // objects + ten frames
   array: { op: 'mul' | 'div'; max: number }; // rows × columns grid, 2–10 per side
+  pattern: { maxPeriod: number }; // motifs per repeating unit, 2–4 like `art.pattern` (D-017 b)
 }
 export type ExploreToolId = keyof ExploreToolParams;
+
+/** `demonstrate` (D-017 a): the `Question.core` of one Challenge question, picked by `explore/demo.ts`. */
+export interface ExploreDemoCore {
+  counters: { a: number; b: number }; // a + b or a − b
+  array: { a: number; b: number }; // a × b (a rows of b), or a ÷ b (a shared into b rows)
+  pattern: { period: string; shown: number }; // as `art.pattern` core
+}
 
 /** 2–4 steps, shown one at a time by the Explore route. */
 export type ExploreBlock =
@@ -49,17 +57,19 @@ export type ExploreBlock =
   | { tool: 'generic'; steps: LocalizedText[] }; // try the skill's own questions, instant feedback, no score
 
 /** Props of a tool component. No Dexie, no api: state lives in the component and dies with it. */
-export interface ExploreToolProps<P> {
+export interface ExploreToolProps<P, D> {
   params: P;
   reduceMotion: boolean;
   /** After every tap: the current number sentence ("3 + 4 = 7"); host shows it (aria-live), reads it, Kiko reacts. */
   onchange: (sentence: LocalizedText) => void;
+  /** Act out this question's right answer step by step (final state at once if reduceMotion), then free play. */
+  demonstrate?: D;
 }
 
 /** `explore/registry.ts` satisfies this; `load` is the only import of a tool → one lazy chunk each. */
 export type ExploreTools = {
   [T in ExploreToolId]: () => Promise<{
-    default: Component<ExploreToolProps<ExploreToolParams[T]>>;
+    default: Component<ExploreToolProps<ExploreToolParams[T], ExploreDemoCore[T]>>;
   }>;
 };
 

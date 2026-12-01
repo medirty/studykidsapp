@@ -424,7 +424,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-015 — Mode Explore: route, blok konten `explore`, kontrak alat (CR-011, T3.23b, 1 Des 2026)
 
-- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi)
+- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi). Diperluas oleh **D-017** (T3.23k: `demonstrate`, alat `pattern` menggantikan `art.pattern → generic` di b).
 - **Konteks:** CR-011 (diterima 30 Nov 2026), PRD v1.17 FR-4, FR-5 (Explore), §6.4, §8.1, §14 (Fase 3). Rencana task: [plans/phase-3-T3.23b.md](plans/phase-3-T3.23b.md). Melanjutkan D-011 a (route lazy) dan D-014 a/b/h/i (skema konten, generator, pola komponen lazy `GameInfo`). Kontrak tipe: [`frontend/src/engine/types.ts`](../frontend/src/engine/types.ts) (`ExploreBlock`, `ExploreToolParams`, `ExploreToolProps`, `ExploreTools`), diuji `engine/types.test.ts` lewat `satisfies` + `@ts-expect-error`.
 - **Keputusan:**
 
@@ -503,3 +503,61 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
   - Explore tidak terpengaruh (D-015 d sudah boleh mencoba berulang dan tidak menulis progres).
 - **Alternatif:** (1) catat dua event dan beri bobot setengah pada jawaban kedua — mengubah rumus D-014 g, cermin `progress_events`, dan server Fase 4. (2) panggil `answer()` setelah jawaban terakhir — skor naik palsu dan adaptif tidak pernah turun. (3) tanpa coba lagi — ditolak Bimo.
 - **Konsekuensi:** tidak ada perubahan `engine/session.ts`, `engine/mastery.ts`, Dexie, tabel DB, atau API. Test wajib (T3.23o): satu soal salah lalu coba lagi benar → tepat 1 event `correct: false`, XP +2, jumlah `progressEvents`/`syncQueue` = jumlah soal; E2E T3.23w memeriksa hal yang sama di Dexie.
+
+## D-017 — Perluasan D-015: `demonstrate`, alat `pattern`, coba lagi di UI, sfx/confetti, baca otomatis (CR-012, T3.23k, 1 Des 2026)
+
+- **Status:** diusulkan (T3.23k; berlaku setelah PR di-review Bimo). Memperluas D-015 (butir a–g tetap berlaku kecuali yang disebut di sini) dan merinci UI D-016.
+- **Konteks:** CR-012 (keputusan Bimo no. 1–3, tinjauan architect no. 4–7), PRD v1.19 §6.4, FR-5, FR-8, §8.1. Rencana: [plans/phase-3-T3.23k.md](plans/phase-3-T3.23k.md). Kontrak tipe: `engine/types.ts` (`ExploreToolParams.pattern`, `ExploreDemoCore`, `ExploreToolProps<P, D>.demonstrate`), diuji `engine/types.test.ts`; pemetaan: `explore/demo.ts` + `explore/demo.test.ts`; `content-check.ts` menerima `pattern`.
+- **Keputusan:**
+
+  **(a) Kontrak `demonstrate`.** `ExploreToolProps<P, D>` = `{ params, reduceMotion, onchange, demonstrate?: D }`, dengan `D = ExploreDemoCore[tool]` = `Question.core` soal Challenge (bukan `answer`: alat menghitung jawaban sendiri dari `core`, prinsip yang sama dengan `Generator.validate`). Registry `satisfies ExploreTools` → **setiap alat wajib menerima `demonstrate`** (alat yang mengabaikannya gagal typecheck).
+  - Tanpa `demonstrate` (route Explore): main bebas seperti D-015 c.
+  - Dengan `demonstrate` (tombol "Tunjukkan" di ringkasan sesi): alat mulai kosong lalu memperagakan jawaban benar langkah demi langkah (± 600 ms/langkah), memanggil `onchange(kalimat)` di tiap langkah (host: `aria-live`, 🔊, Kiko). Ketukan dinonaktifkan selama peragaan, lalu alat bebas dimainkan (tanpa skor). **`reduceMotion`** → keadaan akhir langsung + satu `onchange`.
+  - Peragaan: `counters` tambah = taruh a, taruh b, hitung; kurang = taruh a, ambil b, hitung sisa. `array` kali = a baris × b kolom, baris demi baris; bagi = a benda dibagi rata ke b baris, satu putaran per langkah. `pattern` = tampilkan `shown` motif, sorot satu unit `period`, lalu taruh motif berikutnya.
+  - "Tunjukkan" memuat chunk alat **hanya saat diketuk**; alat tetap tanpa `services/`/`stores/` → tidak menulis progres (D-015 e berlaku). Route Explore tidak pernah mengirim `demonstrate`.
+
+  **(b) Alat `pattern`** (Art, `art.pattern`) — **menggantikan** pemetaan `art.pattern → generic` di D-015 b. Blok: `{ "tool": "pattern", "params": { "maxPeriod": 2–4 }, "steps": [...] }`. Anak mengetuk motif dari palet (`MOTIFS` milik `engine/generators/art/pattern.ts`, 6 motif, import langsung) untuk mengisi pita ≤ 12 kotak; ketuk kotak = kosongkan. `onchange` menyebut unit berulang bila ada ("Pola ● ◆ diulang"), selain itu daftar motif. Logika murni (`explore/pattern/logic.ts`): unit = periode terkecil p ≤ `maxPeriod` dengan panjang pita ≥ 2p dan `pita[i] = pita[i mod p]`. Skill Art berbasis bank tetap `generic`. `content-check`: `maxPeriod` bilangan bulat 2–4.
+
+  **(c) Pemetaan generator → alat + batas angka** (`explore/demo.ts`, `demoFor(q) → { tool, params, demonstrate } | null`, murni, satu sumber; tidak di JSON konten):
+
+  | Generator | Alat | Ada peragaan bila | `params` |
+  |---|---|---|---|
+  | `arith.add` | `counters` | a + b ≤ 20 | `op: add`, `max` 10 bila a + b ≤ 10, selain itu 20 |
+  | `arith.sub` | `counters` | a ≤ 20 | `op: sub`, `max` 10/20 menurut a |
+  | `arith.mul` | `array` | a ≤ 10 dan b ≤ 10 | `op: mul`, `max` = max(a, b, 2) |
+  | `arith.div` | `array` | b ≤ 10 dan a ÷ b bulat ≤ 10 | `op: div`, `max` = max(b, a ÷ b, 2) |
+  | `art.pattern` | `pattern` | selalu (period ≤ 4, shown ≤ 12) | `maxPeriod` = panjang period |
+  | `bank`, lainnya, core bukan bilangan cacah | — | tidak pernah | `null` → "Tunjukkan" disembunyikan, cukup penjelasan teks + 🔊 (CR-012 no. 6) |
+
+  Alat dipilih dari **soalnya**, bukan dari blok `explore` skill (skill dengan Explore `generic` tetap bisa punya "Tunjukkan" bila generatornya cocok). `demo.ts` hanya mengimpor tipe; tidak mengimpor komponen alat (dipakai ringkasan sesi, harus tetap kecil).
+
+  **(d) Coba lagi di UI (rincian D-016).** Fungsi murni `canRetry(q: Question): boolean` (T3.23o, `components/question/retry.ts` + unit test): `false` untuk `tf`, `draw`, `mcq`/`listen` dengan ≤ 2 pilihan; `true` untuk format lain. Mini game (`GameHost`) tidak memakainya (tanpa coba lagi). Saat coba lagi:
+  - Petunjuk = `q.hint ?? skill.explain`, tanpa jawaban benar; Kiko "semangat", nada lembut (e).
+  - `mcq`/`listen`/`tap`: pilihan yang sudah dipilih dan salah ditandai + `disabled`; pilihan benar yang sudah dipilih (`tap`) tetap terpilih. `input`: kolom dikosongkan dan difokus ulang. `order`/`match`/`dragdrop`: susunan dipertahankan untuk diperbaiki.
+  - Jawaban kedua: `checkAnswer(q, given, ref)` saja (tanpa `answer()`, event, XP, Dexie). Benar → pujian + chime, tanpa XP. Salah → jawaban benar + penjelasan + 🔊.
+  - Daftar ringkasan "yang perlu dilihat lagi" = soal yang **jawaban pertamanya** salah (apa pun hasil coba lagi), di memori route saja (§8.4); tiap baris: penjelasan + 🔊 + "Tunjukkan" bila `demoFor(q) !== null`.
+
+  **(e) Suara & confetti.**
+  - **sfx** = `lib/sfx.ts` (± 1 KB, di chunk Sesi, bukan JS awal): satu `AudioContext` dibuat malas pada panggilan pertama (selalu dari ketukan → aman di iOS); `chime()` = dua nada sinus naik ± 120 ms; `soft()` = satu nada segitiga turun ± 200 ms, lebih pelan. Gain rendah dengan envelope (tanpa bunyi klik). Tanpa Web Audio → diam (no-op). Sintesis kode sendiri → tidak ada aset; satu baris di `ASSET_LICENSES.md` ("sfx: sintesis Web Audio, kode sendiri"). Tanpa tombol bisu sendiri (pertanyaan no. 2): volume perangkat.
+  - **confetti** = `canvas-confetti` (sudah disetujui D-005: ^1.9, ISC, ± 5 KB), dipasang di T3.23m, hanya lewat `await import('canvas-confetti')` di **akhir sesi** (PRD FR-5; benar per soal = animasi Kiko + chime, bukan confetti). Bila `reduceMotion` (pref ∨ media query) → **tidak di-import sama sekali**. Warna dari token CSS (`getComputedStyle`), bukan hex di kode.
+
+  **(f) Baca otomatis kelas 1–2 + sorot kata (FR-8).**
+  - Default: `profile.create()` mengisi `prefs.autoRead = grade <= 2` (sebelumnya selalu `false`). Profil lama **tidak** diubah (nilai `false` bisa jadi pilihan orang tua; tanpa migrasi Dexie, pertanyaan no. 1). Ganti kelas kemudian tidak membalik pref. Server Fase 4 menyimpan pref apa adanya.
+  - Berlaku untuk prompt soal (`QuestionPrompt`, sudah membaca `autoRead`) dan langkah Explore yang aktif.
+  - Sorot kata: `speak(text, locale, onword?)` menambah callback opsional `onword(start, end)` dari `utterance.onboundary` (`name === 'word'`; `charLength` tidak ada di sebagian browser → panjang sampai spasi berikutnya); `onend`/`onerror`/`cancel` → `onword(-1, -1)` (hapus sorot). Tampilan = tiga node teks (sebelum, `<mark>kata</mark>`, sesudah), tanpa `{@html}`; warna `mark` dari token. Tanpa event `boundary` → tanpa sorot (progressive enhancement).
+  - iOS/Safari menolak suara tanpa ketukan: baca otomatis dicoba saat soal tampil; bila diblokir, tidak ada error dan 🔊 tetap tersedia. Tidak ada layar "ketuk untuk mulai" tambahan.
+
+  **(g) Budget (§8.1).** JS awal **+0 KB**: `demo.ts` + sfx di chunk Sesi; alat `pattern` = chunk lazy ≤ 10 KB gzip seperti alat lain (cek `exploreChunk` D-015 f, T3.23p); confetti = chunk lazy sendiri. `demo.ts` di luar aturan chunk alat karena bukan komponen.
+
+- **Dampak ke task:**
+  - **T3.23l** mockup v3: alat `pattern`, peragaan "Tunjukkan", coba lagi (pilihan salah dinonaktifkan), sorot kata.
+  - **T3.23m** `lib/sfx.ts` + test (no-op tanpa Web Audio); install `canvas-confetti` (D-005) + import dinamis + test tidak di-import saat `reduceMotion`.
+  - **T3.23o** `canRetry` + test; UI coba lagi (d); test D-016 (1 soal = 1 event).
+  - **T3.23p/q/r** alat `counters`/`array`/`pattern` dengan `demonstrate` (a) + test logika peragaan + reduced-motion; "Tunjukkan" di ringkasan memakai `demoFor`.
+  - **T3.23t** default `autoRead` (f) di `profile.create` + test; `speak(..., onword)` + test (mock `boundary`); sorot di prompt & langkah Explore.
+  - **T3.23v** konten Art `art.pattern` → blok `pattern`.
+- **Alternatif:** (1) komponen `Demo.svelte` terpisah per alat — kode ganda dan bisa berbeda dari alat yang dimainkan. (2) kirim `answer` ke alat — alat jadi mempercayai data; `core` cukup dan sama dengan input fingerprint. (3) penanda `demo: true` / pemetaan di JSON konten — duplikasi per skill dan rawan salah; satu tabel di kode dengan test lebih aman. (4) `canRetry` di `engine/session.ts` — D-016 mengunci engine. (5) file audio — lisensi + ukuran. (6) confetti buatan sendiri — D-005 sudah memilih `canvas-confetti`. (7) `autoRead` tak terdefinisi = turunan dari kelas — mengubah tipe `ProfilePrefs` dan sinkron Fase 4 demi kasus kecil.
+- **Konsekuensi:** tidak ada tabel DB, API, migrasi, atau dependency baru (confetti sudah tercatat di D-005). `ProfilePrefs` tidak berubah bentuk. Privasi §8.4: peragaan dan coba lagi tidak menyimpan apa pun.
+- **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
+  1. Profil kelas 1–2 yang **sudah ada** di perangkat: biarkan `autoRead` seperti sekarang (default), atau nyalakan sekali untuk semuanya?
+  2. Bunyi benar/salah: cukup volume perangkat (default), atau perlu tombol bisu di pengaturan?

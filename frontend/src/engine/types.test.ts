@@ -6,6 +6,8 @@ import type {
   AnswerByFormat,
   BankParams,
   ExploreBlock,
+  ExploreDemoCore,
+  ExploreToolParams,
   ExploreToolProps,
   ExploreTools,
   GradeIndex,
@@ -92,6 +94,7 @@ const steps = [
 const explores = [
   { tool: 'counters', params: { op: 'add', max: 20 }, steps },
   { tool: 'array', params: { op: 'mul', max: 10 }, steps },
+  { tool: 'pattern', params: { maxPeriod: 3 }, steps },
   { tool: 'generic', steps },
 ] satisfies ExploreBlock[];
 
@@ -107,16 +110,33 @@ const mathSkill = {
 const wrongOp = { tool: 'counters', params: { op: 'mul', max: 20 }, steps } satisfies ExploreBlock;
 
 // Each tool is one lazy chunk; the props it gets never include Dexie or the api.
-const fakeTool = {} as Component<ExploreToolProps<unknown>>;
+const fakeTool = {} as Component<ExploreToolProps<unknown, unknown>>;
 const tools = {
   counters: () => Promise.resolve({ default: fakeTool }),
   array: () => Promise.resolve({ default: fakeTool }),
+  pattern: () => Promise.resolve({ default: fakeTool }),
 } satisfies ExploreTools;
 
-describe('explore contract examples (D-015)', () => {
+// `demonstrate` = the core of one Challenge question; the tool acts out the right answer (D-017 a).
+const showMe = {
+  params: { op: 'add', max: 10 },
+  reduceMotion: true,
+  onchange: () => {},
+  demonstrate: { a: 3, b: 4 },
+} satisfies ExploreToolProps<ExploreToolParams['counters'], ExploreDemoCore['counters']>;
+
+const patternDemo = { period: '0,1,2', shown: 7 } satisfies ExploreDemoCore['pattern'];
+
+// @ts-expect-error a counters demo takes the a/b core, not a pattern core
+const wrongDemo = { period: '0,1', shown: 4 } satisfies ExploreDemoCore['counters'];
+
+describe('explore contract examples (D-015, D-017)', () => {
   it('has one tool block per tool id plus the generic mode', () => {
-    expect(explores.map((e) => e.tool)).toEqual(['counters', 'array', 'generic']);
-    expect(Object.keys(tools)).toEqual(['counters', 'array']);
+    expect(explores.map((e) => e.tool)).toEqual(['counters', 'array', 'pattern', 'generic']);
+    expect(Object.keys(tools)).toEqual(['counters', 'array', 'pattern']);
+    expect(showMe.demonstrate).toEqual({ a: 3, b: 4 });
+    expect(patternDemo.shown).toBe(7);
+    expect(wrongDemo.shown).toBe(4);
     expect(mathSkill.explore.steps).toHaveLength(2);
     expect(wrongOp.tool).toBe('counters');
   });

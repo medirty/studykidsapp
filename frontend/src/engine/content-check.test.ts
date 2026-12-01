@@ -112,6 +112,7 @@ describe('explore block (D-015)', () => {
   it('accepts tool and generic blocks, and skills without one', () => {
     expect(check({ tool: 'counters', params: { op: 'sub', max: 10 }, steps })).toEqual([]);
     expect(check({ tool: 'array', params: { op: 'div', max: 6 }, steps })).toEqual([]);
+    expect(check({ tool: 'pattern', params: { maxPeriod: 4 }, steps })).toEqual([]);
     expect(check({ tool: 'generic', steps })).toEqual([]);
     expect(check(undefined)).toEqual([]);
   });
@@ -128,6 +129,12 @@ describe('explore block (D-015)', () => {
       /array params/,
     );
     expect(check({ tool: 'array', steps }).join()).toMatch(/array params/);
+    expect(check({ tool: 'pattern', params: { maxPeriod: 5 }, steps }).join()).toMatch(
+      /pattern params/,
+    );
+    expect(check({ tool: 'pattern', params: { maxPeriod: 1 }, steps }).join()).toMatch(
+      /pattern params/,
+    );
   });
 
   it('needs 2–4 bilingual steps', () => {
