@@ -77,6 +77,7 @@ const int = (n: unknown, min: number, max: number) =>
 const TOOL_PARAMS: Record<string, (p: Record<string, unknown>) => boolean> = {
   counters: (p) => (p.op === 'add' || p.op === 'sub') && (p.max === 10 || p.max === 20),
   array: (p) => (p.op === 'mul' || p.op === 'div') && int(p.max, 2, 10),
+  pattern: (p) => int(p.maxPeriod, 2, 4),
 };
 
 function checkExplore(skill: Skill): Errors {
@@ -97,7 +98,7 @@ function checkExplore(skill: Skill): Errors {
   }
   const valid = TOOL_PARAMS[e.tool];
   if (!valid) return [...errors, `${id}: unknown explore tool "${e.tool}"`];
-  if (!valid(e.params ?? {})) errors.push(`${id}: bad ${e.tool} params (D-015 b)`);
+  if (!valid(e.params ?? {})) errors.push(`${id}: bad ${e.tool} params (D-015 b, D-017 b)`);
   return errors;
 }
 
