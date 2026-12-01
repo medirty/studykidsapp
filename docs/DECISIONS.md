@@ -490,3 +490,16 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 - **Pertanyaan terbuka untuk Bimo** (default di atas dipakai bila tidak dijawab):
   1. Alat Math memakai angka kecil (≤ 20 / ≤ 10 × 10) juga untuk kelas 3–6, dengan langkah "cara yang sama untuk angka besar". Default: ya. Alternatif: kelas 5–6 memakai mode generik saja.
   2. Beranda "Lanjut belajar" tetap langsung ke Challenge (default), atau ke Explore dulu?
+
+## D-016 — Coba lagi sekali di Challenge: hanya jawaban pertama yang dihitung (CR-012, 1 Des 2026)
+
+- **Status:** disetujui (keputusan Bimo atas CR-012 no. 2, 1 Des 2026). Rincian UI dan tipe dikerjakan di T3.23k.
+- **Konteks:** CR-012 meminta salah → petunjuk → boleh coba sekali lagi. Rumus mastery, bintang, XP, adaptif, dan anti-repeat (D-014 e/f/g) dihitung dari `ProgressEvent`; server Fase 4 menghitung ulang dari event yang sama (§12.2). Kesempatan kedua tidak boleh menaikkan skor dan tidak boleh membuat klien dan server berbeda.
+- **Keputusan:**
+  - **Engine tidak berubah.** `session.answer()` dipanggil **sekali** per soal, dengan jawaban pertama. Ia tetap menghasilkan satu `ProgressEvent` (`correct` = jawaban pertama, `durationMs` sampai jawaban pertama), mencatat fingerprint, dan menjalankan adaptif. Mastery, bintang, XP, streak, `skillHistory`, dan `syncQueue` otomatis hanya melihat jawaban pertama.
+  - **Coba lagi = state UI di route Sesi saja.** Setelah jawaban pertama salah, layar menampilkan petunjuk (`hint ?? explain`, tanpa jawaban benar), lalu anak boleh menjawab sekali lagi pada `SessionQuestion` yang sama. Jawaban kedua dinilai `checkAnswer(q, given, ref)` (satu sumber penilaian), **tanpa** `answer()`, event, XP, atau penyimpanan apa pun. Benar → pujian tanpa XP; masih salah → jawaban benar + penjelasan dengan nada lembut (FR-5 Feedback). Lalu soal berikutnya.
+  - **Tidak ada coba lagi** bila kesempatan kedua hampir pasti benar atau tidak bermakna: `tf`, `mcq`/`listen` dengan 2 pilihan, `draw` (tidak dinilai), dan mode game (D-014 h, waktu berjalan). Pilihan yang sudah salah ditandai dan dinonaktifkan saat coba lagi.
+  - **Ringkasan** (benar x/n, bintang, XP) memakai jawaban pertama. Daftar soal salah untuk penjelasan akhir sesi disimpan di memori route saja (hilang saat keluar, tidak ke Dexie, §8.4).
+  - Explore tidak terpengaruh (D-015 d sudah boleh mencoba berulang dan tidak menulis progres).
+- **Alternatif:** (1) catat dua event dan beri bobot setengah pada jawaban kedua — mengubah rumus D-014 g, cermin `progress_events`, dan server Fase 4. (2) panggil `answer()` setelah jawaban terakhir — skor naik palsu dan adaptif tidak pernah turun. (3) tanpa coba lagi — ditolak Bimo.
+- **Konsekuensi:** tidak ada perubahan `engine/session.ts`, `engine/mastery.ts`, Dexie, tabel DB, atau API. Test wajib (T3.23o): satu soal salah lalu coba lagi benar → tepat 1 event `correct: false`, XP +2, jumlah `progressEvents`/`syncQueue` = jumlah soal; E2E T3.23w memeriksa hal yang sama di Dexie.
