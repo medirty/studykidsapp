@@ -1,17 +1,5 @@
 /* Mockup v3 (CR-012 "mainan dulu, soal kemudian", T3.23l). Dimuat setelah mockup.css + soal.css. Hanya token.
    Font judul Fredoka (keputusan Bimo 1 Des 2026); wordmark logo tetap Baloo 2 (outline). Nunito tetap untuk isi. */
-@font-face {
-  font-family: 'Fredoka';
-  font-weight: 600;
-  font-display: swap;
-  src: url('fonts/fredoka-600.ttf') format('truetype');
-}
-@font-face {
-  font-family: 'Fredoka';
-  font-weight: 700;
-  font-display: swap;
-  src: url('fonts/fredoka-700.ttf') format('truetype');
-}
 :root { --font-heading: 'Fredoka', 'Baloo 2', system-ui, sans-serif; --weight-heading: 700; }
 
 /* Tombol 3D tertekan + kartu bulat */
