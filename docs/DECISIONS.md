@@ -424,7 +424,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-015 — Mode Explore: route, blok konten `explore`, kontrak alat (CR-011, T3.23b, 1 Des 2026)
 
-- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi). Diperluas oleh **D-017** (T3.23k: `demonstrate`, alat `pattern` menggantikan `art.pattern → generic` di b).
+- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi). Diperluas oleh **D-017** (T3.23k: `demonstrate`, alat `pattern` menggantikan `art.pattern → generic` di b) dan **D-018** (T3.23x: alat `items` menggantikan `generic` di a/b/d/g, toggle Explore/Challenge menggantikan "Tantang aku!", `steps` 1–4).
 - **Konteks:** CR-011 (diterima 30 Nov 2026), PRD v1.17 FR-4, FR-5 (Explore), §6.4, §8.1, §14 (Fase 3). Rencana task: [plans/phase-3-T3.23b.md](plans/phase-3-T3.23b.md). Melanjutkan D-011 a (route lazy) dan D-014 a/b/h/i (skema konten, generator, pola komponen lazy `GameInfo`). Kontrak tipe: [`frontend/src/engine/types.ts`](../frontend/src/engine/types.ts) (`ExploreBlock`, `ExploreToolParams`, `ExploreToolProps`, `ExploreTools`), diuji `engine/types.test.ts` lewat `satisfies` + `@ts-expect-error`.
 - **Keputusan:**
 
@@ -506,7 +506,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-017 — Perluasan D-015: `demonstrate`, alat `pattern`, coba lagi di UI, sfx/confetti, baca otomatis (CR-012, T3.23k, 1 Des 2026)
 
-- **Status:** diusulkan (T3.23k; berlaku setelah PR di-review Bimo). Memperluas D-015 (butir a–g tetap berlaku kecuali yang disebut di sini) dan merinci UI D-016.
+- **Status:** diusulkan (T3.23k; berlaku setelah PR di-review Bimo). Memperluas D-015 (butir a–g tetap berlaku kecuali yang disebut di sini) dan merinci UI D-016. Diperluas oleh **D-018** (T3.23x: prop `rng` + "Benda baru" juga untuk alat Math; "Skill Art berbasis bank tetap `generic`" di b → `items`).
 - **Konteks:** CR-012 (keputusan Bimo no. 1–3, tinjauan architect no. 4–7), PRD v1.19 §6.4, FR-5, FR-8, §8.1. Rencana: [plans/phase-3-T3.23k.md](plans/phase-3-T3.23k.md). Kontrak tipe: `engine/types.ts` (`ExploreToolParams.pattern`, `ExploreDemoCore`, `ExploreToolProps<P, D>.demonstrate`), diuji `engine/types.test.ts`; pemetaan: `explore/demo.ts` + `explore/demo.test.ts`; `content-check.ts` menerima `pattern`.
 - **Keputusan:**
 
@@ -561,3 +561,49 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 - **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
   1. Profil kelas 1–2 yang **sudah ada** di perangkat: biarkan `autoRead` seperti sekarang (default), atau nyalakan sekali untuk semuanya?
   2. Bunyi benar/salah: cukup volume perangkat (default), atau perlu tombol bisu di pengaturan?
+
+## D-018 — Perluasan D-015/D-017: alat `items` "coba benda", toggle Explore/Challenge, "Benda baru" (CR-013, T3.23x, 1 Des 2026)
+
+- **Status:** disetujui lewat CR-013 (Bimo, 1 Des 2026: "setuju semua rekomendasi"); rincian teknis di sini. Memperluas D-015 dan D-017 (butir lain tetap berlaku).
+- **Konteks:** CR-013, PRD v1.20 §6.4, §9.3, FR-5. Mockup v3 (B14): `mockups/explore-benda.html`, `explore-counters.html`, `sesi-coba-lagi.html`. Rencana: [plans/phase-3-T3.23x.md](plans/phase-3-T3.23x.md). Kontrak tipe: `engine/types.ts` (`ExploreToolParams.items`, `ExploreThing`, `ExploreItem`, `ExploreToolProps.rng`), diuji `engine/types.test.ts`; skema: `content-check.ts` (`checkItems`) + `content-check.test.ts`.
+- **Keputusan:**
+
+  **(a) Toggle Explore/Challenge** (menggantikan "⭐ Tantang aku!" di D-015 a). Header halaman skill: ←, judul + ikon, grup dua tautan `🧭 Explore` (`#/explore/:skillId`) / `⭐ Challenge` (`#/session/:skillId`), yang aktif `aria-current="page"`. Route tetap dua (D-015 a); pindah mode = pindah route (Challenge yang ditinggal tetap tercatat, D-014 f). Baris "Explore → Tantang aku!" dan "Sesi → Coba lagi di Explore" di tabel D-015 a diganti toggle ini. Skill **tanpa** blok `explore` → peta membuka Challenge dan toggle hanya menampilkan Challenge (pertanyaan no. 1).
+
+  **(b) Alat `items`** — **menggantikan `generic`** (D-015 b/d/g, dan "Skill Art berbasis bank tetap `generic`" di D-017 b). Satu komponen berbasis data untuk semua skill non-Math (GP, Art bank, mapel Full nanti):
+  ```json
+  "explore": { "tool": "items",
+    "params": { "target": { "icon": "♻️", "label": { "id": "tong daur ulang", "en": "recycling bin" } },
+                "things": [{ "icon": "🧴", "label": { "id": "botol plastik", "en": "plastic bottle" },
+                             "result": { "id": "Botol plastik: bisa didaur ulang!", "en": "Plastic bottle: can be recycled!" },
+                             "resultIcon": "✅" }, …] },
+    "steps": [{ "id": "Ketuk benda, lalu lihat apa yang terjadi!", "en": "Tap a thing and see what happens!" }] }
+  ```
+  - `target` = satu benda utama (`icon` emoji + `label`). `things` = **6–24** benda; tiap benda `icon` + `label` (unik menurut `label.id`) + `result` ID/EN; `resultIcon` opsional = ikon yang tampil di target sesudahnya (mis. 🟠 setelah mencampur cat; tanpa itu target tetap). Hasil = kalimat lengkap yang ditulis konten; tidak ada benar/salah, skor, atau warna sebagai satu-satunya penanda (benda yang sudah dicoba: ✓ + garis putus-putus, sesuai mockup).
+  - Ketuk benda (atau seret ke target) → target menampilkan `result`/`resultIcon`, alat memanggil `onchange(result)` → host: `aria-live`, 🔊, Kiko (D-015 c, tanpa kontrak baru). **Ketuk wajib** (tombol ≥ 48 px, keyboard); seret = opsional lewat pointer events tanpa dependency, memanggil handler yang sama (PRD §6.4 "ketuk/seret"; FR "berbasis ketuk" tetap terpenuhi).
+  - `demonstrate` tidak ada (`ExploreDemoCore.items = never`, tidak ada generator yang dipetakan ke `items`, D-017 c tidak berubah).
+  - Ikon emoji (seperti `GameInfo.icon` dan versi lama): tanpa aset, tanpa lisensi tambahan. Gambar ilustrasi = Fase 5 bila perlu (field baru lewat ADR).
+
+  **(c) "Benda baru 🔄" untuk semua alat** (jawaban Bimo no. 3). `ExploreToolProps` mendapat prop wajib **`rng: Rng`**. Host membuat `rngFor('explore', skillId, visit, round)` (`visit = Date.now()` saat layar dibuka, tidak disimpan; `round` mulai 0, +1 tiap ketukan "Benda baru") dan me-*remount* alat per putaran (`{#key round}`) → state alat mulai bersih; alat tetap tanpa `services/`/`stores/` (D-015 e). Registry `satisfies ExploreTools` → alat yang tidak menerima `rng` gagal typecheck.
+  - `items`: tampilkan **6** benda per putaran, dipilih `rng` dari `things` dengan mengutamakan benda yang belum tampil di kunjungan ini; setelah semua pernah tampil, pilih dari semua lagi (pertanyaan no. 2). Pool = 6 → hanya urutan yang diacak. Fungsi murni `explore/items/logic.ts` + test (T3.23s).
+  - `counters`/`array`/`pattern`: putaran baru = keadaan awal acak kecil dalam `params` (mis. `counters` a, b dengan a + b ≤ `max`; `array` baris × kolom ≤ `max`; `pattern` satu unit acak ≤ `maxPeriod` dari `MOTIFS`). Putaran 0 boleh kosong seperti sekarang. Saat `demonstrate`, `rng` diabaikan.
+
+  **(d) Challenge** (rincian UI di T3.23o, tanpa perubahan engine/D-016): nomor "Soal n dari 10" di tengah, satu tombol ✅ **Check** hijau besar dengan teks Ink (kontras ≥ 4,5:1, jawaban Bimo no. 2), petunjuk coba lagi di banner kuning lembut (token warna). Format yang langsung dinilai tanpa Check tetap mengikuti D-014 c.
+
+  **(e) `steps` = kalimat petunjuk 1–4** (sebelumnya 2–4, D-015 b). Baris petunjuk + 🔊 di bawah alat menampilkan satu langkah; setelah `onchange` pertama pindah ke langkah berikutnya (berhenti di langkah terakhir), tanpa tombol Lanjut. Panduan langkah Kiko tetap hanya di "Tunjukkan" (D-017 a). Baca otomatis kelas 1–2 berlaku untuk langkah aktif (D-017 f).
+
+  **(f) `content-check`** (`checkExplore`): `tool` ∈ `counters | array | pattern | items` (`generic` = alat tak dikenal); `steps` 1–4 ID/EN; `items` → target ber-`icon` + `label` ID/EN, 6–24 benda, tiap benda `icon` tidak kosong, `label` + `result` ID/EN, `resultIcon` bila ada tidak kosong, `label.id` unik. `EXPLORE_GENERIC_FORMATS` dihapus (hanya dipakai `generic`). Kelengkapan "setiap skill demo punya `explore`" tetap ditambah di T3.23v (ex-T3.23i, D-015 g).
+
+  **(g) Budget (§8.1).** JS awal **+0 KB**. Alat `items` = chunk lazy ≤ 10 KB gzip (`exploreChunk`, D-015 f). Konten ± 150 B/benda → 24 benda ≈ 3,6 KB mentah/skill; aturan 15 KB gzip/unit tetap dicek `content.test.ts` (penulis konten memakai 6–12 benda agar aman).
+
+- **Dampak ke task:**
+  - **T3.23n** route Explore + toggle (a), baris petunjuk (e), tombol "Benda baru 🔄" + `rng`/`{#key round}` (c), fallback tanpa blok → Challenge (a).
+  - **T3.23o** tombol Check + nomor soal + banner kuning (d), bersama coba lagi D-017 d.
+  - **T3.23p/q/r** alat `counters`/`array`/`pattern` menerima `rng` (keadaan awal acak, c).
+  - **T3.23s** alat `items` (b) + `explore/items/logic.ts` pemilih 6 benda (c) + test; menggantikan mode generik (D-015 d tidak dibangun).
+  - **T3.23u** konten Math tetap `counters`/`array` (langkah boleh 1). **T3.23v** konten GP + Art bank → blok `items`, Art `art.pattern` → `pattern`.
+- **Alternatif:** (1) tetap `generic` (coba-coba soal) — bukan "mainan", dan Bimo memilih UX versi lama. (2) komponen khusus per skill — tidak mungkin untuk ± 100 skill demo. (3) `result` biner (cocok/tidak) — tidak muat skill seperti mencampur warna; kalimat + ikon opsional mencakup keduanya. (4) "Benda baru" lewat `Math.random` di alat — tidak bisa di-test dengan seed; `rng` dari host konsisten dengan D-014 b. (5) prop `round` dan alat membuat Rng sendiri — alat perlu tahu `skillId`; host lebih sederhana. (6) gambar aset per benda — lisensi + ukuran; emoji cukup untuk demo.
+- **Konsekuensi:** tidak ada tabel DB, API, migrasi, Dexie, atau dependency baru. Engine, mastery, D-016 tidak berubah. Explore tetap tidak menulis progres (D-015 e). Privasi §8.4: tidak ada yang disimpan; `visit`/`round` hanya di memori.
+- **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
+  1. Skill yang belum punya blok `explore` (mapel Full Fase 5 sebelum kontennya lengkap): langsung ke Challenge, toggle hanya Challenge (default), atau Explore berisi `explain` saja?
+  2. "Benda baru" menampilkan 6 benda dan mengutamakan yang belum pernah tampil, baru mengulang setelah semua terlihat (default), atau acak penuh tiap putaran?

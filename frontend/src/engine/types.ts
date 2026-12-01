@@ -29,7 +29,7 @@ export interface Skill {
   title: LocalizedText;
   generators: GeneratorRef[]; // ≥ 1
   explain: LocalizedText; // shown after a wrong answer, default hint
-  explore?: ExploreBlock; // D-015; missing = generic mode with `explain` as the only step
+  explore?: ExploreBlock; // D-015, D-018; missing = no Explore, the map opens Challenge
 }
 
 // ---- Explore mode (CR-011, ADR D-015). Never writes progress, events, mastery, XP or skillHistory. ----
@@ -39,26 +39,38 @@ export interface ExploreToolParams {
   counters: { op: 'add' | 'sub'; max: 10 | 20 }; // objects + ten frames
   array: { op: 'mul' | 'div'; max: number }; // rows × columns grid, 2–10 per side
   pattern: { maxPeriod: number }; // motifs per repeating unit, 2–4 like `art.pattern` (D-017 b)
+  items: { target: ExploreThing; things: ExploreItem[] }; // data-driven "try things", 6–24 things (D-018 b)
 }
 export type ExploreToolId = keyof ExploreToolParams;
+
+/** `items` tool (CR-013, D-018 b). `icon` = emoji, like `GameInfo.icon`. */
+export interface ExploreThing {
+  icon: string;
+  label: LocalizedText; // unique within the skill (by `id`)
+}
+export interface ExploreItem extends ExploreThing {
+  result: LocalizedText; // what happens at the target; shown (aria-live) and read like `onchange`
+  resultIcon?: string; // target shows this instead of its own icon, e.g. 🟠 after mixing paint
+}
 
 /** `demonstrate` (D-017 a): the `Question.core` of one Challenge question, picked by `explore/demo.ts`. */
 export interface ExploreDemoCore {
   counters: { a: number; b: number }; // a + b or a − b
   array: { a: number; b: number }; // a × b (a rows of b), or a ÷ b (a shared into b rows)
   pattern: { period: string; shown: number }; // as `art.pattern` core
+  items: never; // no generator maps to `items`: no "Tunjukkan"
 }
 
-/** 2–4 steps, shown one at a time by the Explore route. */
-export type ExploreBlock =
-  | {
-      [T in ExploreToolId]: { tool: T; params: ExploreToolParams[T]; steps: LocalizedText[] };
-    }[ExploreToolId]
-  | { tool: 'generic'; steps: LocalizedText[] }; // try the skill's own questions, instant feedback, no score
+/** 1–4 short instruction sentences; the line shows one at a time (D-018 e). */
+export type ExploreBlock = {
+  [T in ExploreToolId]: { tool: T; params: ExploreToolParams[T]; steps: LocalizedText[] };
+}[ExploreToolId];
 
 /** Props of a tool component. No Dexie, no api: state lives in the component and dies with it. */
 export interface ExploreToolProps<P, D> {
   params: P;
+  /** Fresh seeded Rng per "Benda baru" round; the host remounts the tool each round (D-018 c). */
+  rng: Rng;
   reduceMotion: boolean;
   /** After every tap: the current number sentence ("3 + 4 = 7"); host shows it (aria-live), reads it, Kiko reacts. */
   onchange: (sentence: LocalizedText) => void;
