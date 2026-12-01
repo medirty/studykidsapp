@@ -80,4 +80,10 @@ describe('SpeakButton', () => {
     expect(spoken).toHaveLength(1);
     expect(screen.getByRole('status').textContent).toContain('Kiko');
   });
+  it('suara dihentikan saat tombol hilang dari layar', async () => {
+    mockSynth([voice('en-US')]);
+    const { unmount } = render(SpeakButton, { text: 'halo' });
+    unmount();
+    expect(window.speechSynthesis.cancel).toHaveBeenCalled();
+  });
 });

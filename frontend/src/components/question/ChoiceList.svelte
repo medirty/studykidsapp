@@ -68,10 +68,36 @@
     color: var(--color-ink);
     font: var(--weight-heading) var(--text-xl) var(--font-heading);
     cursor: pointer;
+    animation: choice-in var(--duration-slow) var(--ease-bounce) backwards;
+    transition: transform var(--duration-fast) var(--ease-out);
+  }
+  li:nth-child(2) .choice {
+    animation-delay: 60ms;
+  }
+  li:nth-child(3) .choice {
+    animation-delay: 120ms;
+  }
+  li:nth-child(n + 4) .choice {
+    animation-delay: 180ms;
+  }
+  @keyframes choice-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.95);
+    }
+  }
+  .choice:active:not(:disabled) {
+    transform: scale(0.96);
   }
   .choice[aria-pressed='true'] {
     border: 3px solid var(--color-ink);
     background: var(--color-sunny);
+    animation: choice-pop var(--duration-base) var(--ease-bounce);
+  }
+  @keyframes choice-pop {
+    50% {
+      transform: scale(1.06);
+    }
   }
   .choice:focus-visible {
     outline: var(--focus-ring);
