@@ -48,6 +48,10 @@ File: `landing-v2`, `beranda-v2` (kelas 1–2), `beranda-besar-v2` (kelas 5–6)
 
 File: `peta-belajar-v2` (unit = pulau, skill = simpul zig-zag, ≥ 72 px; selesai ✓ + bintang, tersedia ▶, terkunci 🔒 + garis putus-putus), `game-balon-v2` (dunia langit + awan, balon berkilau, Jeda selalu terlihat), `game-batik` + `game-batik-hasil` (lanjutkan pola; bentuk lingkaran/belah ketupat/segitiga + nama teks, alternatif ketuk). Gaya: `assets/peta-game-v2.css` (hanya token). Status tidak hanya warna; `prefers-reduced-motion` dicatat di tiap catatan desain.
 
+## Mockup v3 — CR-012 "mainan dulu, soal kemudian" (T3.23l, 1 Des 2026) — menunggu B14
+
+File (8): `explore-counters` (benda + kotak sepuluh, tambah/kurang), `explore-array` (kisi susun, kali/bagi), `explore-pola` (pita pola Art), `explore-generik` (coba-coba bank, tanpa skor), `sesi-coba-lagi` (petunjuk + coba sekali lagi, pilihan salah "✗ dicoba" + garis putus-putus), `ringkasan-v3` (penjelasan tiap soal salah + 🔊 + "Tunjukkan"), `tunjukkan` (peragaan jawaban benar), `gaya-v3` (font Fredoka, tombol 3D, kartu bulat, Kiko bereaksi). Gaya: `assets/mockup-v3.css` + `mockup-v3.js` (hanya token; font judul Fredoka lewat `--font-heading`, berkas ttf di `assets/fonts/` hanya untuk pratinjau mockup, versi aplikasi self-host woff2 di T3.23m). Header aplikasi & Landing tidak diubah (CR-012 no. 4). Status tidak hanya warna; `prefers-reduced-motion` dan sorot kata (kelas 1–2) dicatat di tiap catatan desain.
+
 ### Kontras (rumus WCAG, sama dengan `contrast.test.ts`)
 
 | Mapel | Ubin | Teks ubin | Teks/ubin | Ilustrasi utama/ubin | Aksen/ubin |

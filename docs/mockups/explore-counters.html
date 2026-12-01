@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah benda — Mockup StudyKids v3</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="q-top">
+  <a class="close" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">✕</a>
+  <div class="q-progress"><strong><span lang="id">Jelajah: Penjumlahan</span><span lang="en">Explore: Addition</span></strong><br><span class="label"><span lang="id">Coba sepuasnya, tanpa nilai</span><span lang="en">Try as much as you like, no score</span></span></div>
+  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+</header>
+<main class="container q-main stack" data-stepper>
+  <section class="toy" aria-label="Benda dan kotak sepuluh / Things and ten frame">
+    <p class="toy-eq" aria-live="polite">8 + 7 = ?</p>
+    <div class="tenframe" role="img" aria-label="Kotak sepuluh: 8 benda kuning dan 2 benda biru. 5 benda biru di luar kotak / Ten frame: 8 yellow and 2 blue things. 5 blue things outside"><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing b">●</span></span><span class="cell"><span class="thing b">●</span></span></div>
+    <ul class="things" aria-label="Sisa 5 benda / 5 left over"><li class="thing b">●</li><li class="thing b">●</li><li class="thing b">●</li><li class="thing off" aria-hidden="true">○</li><li class="thing off" aria-hidden="true">○</li></ul>
+    <div class="row" style="justify-content:center"><button class="btn btn-secondary" type="button">＋ <span lang="id">1 benda</span><span lang="en">1 thing</span></button><button class="btn btn-secondary" type="button">－ <span lang="id">1 benda</span><span lang="en">1 thing</span></button><button class="btn btn-secondary" type="button" aria-label="Kosongkan / Clear">↺</button></div>
+  </section>
+  <section class="guide" aria-live="polite">
+    <img src="../brand/kiko/kiko-senang.svg" alt="">
+    <div class="bubble">
+      <span data-step><span lang="id">Taruh <mark class="say">8</mark> benda di kotak. Ketuk benda untuk menaruhnya.</span><span lang="en">Put <mark class="say">8</mark> things in the frame. Tap to place one.</span></span>
+      <span data-step hidden><span lang="id">Kotak penuh di 10. Sisa <mark class="say">5</mark> benda ada di luar.</span><span lang="en">The frame is full at 10. <mark class="say">5</mark> are left outside.</span></span>
+      <span data-step hidden><span lang="id">Jadi 8 + 7 = <mark class="say">15</mark>. Coba angka lain!</span><span lang="en">So 8 + 7 = <mark class="say">15</mark>. Try other numbers!</span></span>
+    </div>
+    <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan langkah / Read step aloud">🔊</button>
+  </section>
+  <ol class="steps-dots" aria-label="Langkah / Steps"><li></li><li></li><li></li></ol>
+  <div class="row" style="justify-content:center"><button class="btn" type="button" data-next><span lang="id">Langkah berikutnya</span><span lang="en">Next step</span></button></div>
+  <p class="design-note"><strong>Catatan desain:</strong> mainan dulu, tanpa skor, XP, atau nyawa; tidak menulis progres (D-015). Kelas 1–2: langkah dibacakan otomatis dan kata yang sedang dibaca disorot (<code>mark</code>, token Sunny); kelas 3+ hanya lewat 🔊. Teks langkah selalu tampil. Ketuk benda = taruh/ambil (tanpa seret wajib). <code>prefers-reduced-motion</code>: benda muncul tanpa gerak. Bunyi lembut saat benda ditaruh (Web Audio, tanpa berkas).</p>
+</main>
+<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-secondary" href="explore-generik.html"><span lang="id">Coba lagi</span><span lang="en">Try again</span></a><a class="btn" href="sesi-coba-lagi.html">⭐ <span lang="id">Tantang aku!</span><span lang="en">Challenge me!</span></a></nav>
+</body>
+</html>

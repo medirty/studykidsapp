@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunjukkan — Mockup StudyKids v3</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="q-top">
+  <a class="close" href="ringkasan-v3.html" aria-label="Kembali ke ringkasan / Back to summary">✕</a>
+  <div class="q-progress"><strong><span lang="id">Kiko menunjukkan</span><span lang="en">Kiko shows you</span></strong><br><span class="label"><span lang="id">Hanya melihat, tidak dinilai</span><span lang="en">Just watching, not scored</span></span></div>
+  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+</header>
+<main class="container q-main stack" data-stepper>
+  <section class="toy" aria-label="Peragaan / Demonstration">
+    <p class="toy-eq" aria-live="polite">8 + 7 = 15</p>
+    <div class="tenframe" role="img" aria-label="Kotak sepuluh penuh dan 5 benda di luar / Full ten frame and 5 things outside"><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing">●</span></span><span class="cell"><span class="thing b">●</span></span><span class="cell"><span class="thing b">●</span></span></div>
+    <ul class="things" aria-label="Sisa 5 benda / 5 left over"><li class="thing b">●</li><li class="thing b">●</li><li class="thing b">●</li><li class="thing b">●</li><li class="thing b">●</li></ul>
+  </section>
+  <section class="guide" aria-live="polite">
+    <img src="../brand/kiko/kiko-senang.svg" alt="">
+    <div class="bubble">
+      <span data-step><span lang="id">Taruh <mark class="say">8</mark> benda.</span><span lang="en">Put down <mark class="say">8</mark> things.</span></span>
+      <span data-step hidden><span lang="id">Taruh <mark class="say">7</mark> benda lagi. Kotak penuh di 10.</span><span lang="en">Put down <mark class="say">7</mark> more. The frame is full at 10.</span></span>
+      <span data-step hidden><span lang="id">Hitung semuanya: <mark class="say">15</mark>!</span><span lang="en">Count them all: <mark class="say">15</mark>!</span></span>
+    </div>
+    <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan langkah / Read step aloud">🔊</button>
+  </section>
+  <ol class="steps-dots" aria-label="Langkah / Steps"><li></li><li></li><li></li></ol>
+  <div class="row" style="justify-content:center"><button class="btn" type="button" data-next><span lang="id">Langkah berikutnya</span><span lang="en">Next step</span></button></div>
+  <p class="design-note"><strong>Catatan desain:</strong> memakai alat yang sama dengan Jelajah, tetapi memperagakan jawaban benar langkah demi langkah; tombol ketuk dimatikan saat peragaan lalu boleh dimainkan bebas. Dengan <code>prefers-reduced-motion</code>: langsung keadaan akhir. Memuat alat hanya saat "Tunjukkan" diketuk (tidak menambah JS awal). Tidak menulis progres.</p>
+</main>
+<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-block" href="ringkasan-v3.html"><span lang="id">Mengerti!</span><span lang="en">Got it!</span></a></nav>
+</body>
+</html>
