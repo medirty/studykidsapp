@@ -12,17 +12,22 @@
 <script src="assets/mockup-v3.js" defer></script>
 </head>
 <body>
-<header class="q-top">
-  <a class="close" href="peta-belajar-v2.html" aria-label="Keluar dari sesi / Leave session">✕</a>
-  <div class="q-progress">
-    <span class="label"><span lang="id">Soal 5 dari 10</span><span lang="en">Question 5 of 10</span></span>
-    <div class="bar" role="progressbar" aria-label="Progres sesi" aria-valuemin="0" aria-valuemax="10" aria-valuenow="5"><span style="width:50%"></span></div>
-  </div>
-  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+<header class="app-header">
+  <a href="index.html"><img src="../brand/logo-horizontal.svg" alt="StudyKids"></a>
+  <div class="row"><a class="btn btn-secondary" href="beranda-v2.html">🏠 <span lang="id">Kelas</span><span lang="en">Grades</span></a><button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button></div>
 </header>
+<div class="container topline">
+  <a class="btn btn-secondary round" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">←</a>
+  <p class="topic"><span aria-hidden="true">🍎</span> <span lang="id">Penjumlahan</span><span lang="en">Addition</span></p>
+  <div class="mode-toggle" role="group" aria-label="Mode">
+    <a class="mode" href="explore-counters.html">🧭 Explore</a><a class="mode" href="sesi-coba-lagi.html" aria-current="page">⭐ Challenge</a>
+  </div>
+</div>
 <main class="container q-main stack">
-  <div class="q-prompt">
-    <h1><span lang="id">Ada <mark class="say">8</mark> apel. Ibu memberi <mark class="say">7</mark> lagi. Berapa semua apel?</span><span lang="en">There are 8 apples. Mom gives 7 more. How many apples in all?</span></h1>
+  <h1 class="sr"><span lang="id">Sesi penjumlahan</span><span lang="en">Addition session</span></h1>
+  <p class="qcount"><span lang="id">Soal 5 dari 10</span><span lang="en">Question 5 of 10</span></p>
+  <div class="q-prompt card">
+    <h2 style="margin:0;flex:1"><span lang="id">Ada <mark class="say">8</mark> apel. Ibu memberi <mark class="say">7</mark> lagi. Berapa semua apel?</span><span lang="en">There are 8 apples. Mom gives 7 more. How many apples in all?</span></h2>
     <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan soal / Read aloud">🔊</button>
   </div>
   <ul class="choices" data-choices>
@@ -31,14 +36,9 @@
     <li><button class="choice" type="button" aria-pressed="false">15</button></li>
     <li><button class="choice" type="button" aria-pressed="false">16</button></li>
   </ul>
-  <section class="fb fb-hint" aria-live="polite">
-    <img class="fb-kiko" src="../brand/kiko/kiko-semangat.svg" alt="Kiko menyemangati" width="120" height="120">
-    <h2 class="status status-retry" style="margin:0"><span lang="id">Hampir! Coba sekali lagi.</span><span lang="en">Almost! Try once more.</span></h2>
-    <p><span lang="id">Petunjuk: mulai dari 8, lalu hitung maju 7 kali.</span><span lang="en">Hint: start at 8, then count up 7 times.</span></p>
-    <button class="btn btn-secondary" type="button" aria-label="Dengarkan petunjuk / Listen to the hint">🔊 <span lang="id">Dengarkan</span><span lang="en">Listen</span></button>
-  </section>
-  <p class="design-note"><strong>Catatan desain (D-016):</strong> jawaban <em>pertama</em> yang dinilai dan dicatat (1 soal = 1 event, XP hanya dari jawaban pertama). Kesempatan kedua = pujian lembut tanpa XP; tetap salah → jawaban benar + penjelasan, nada lembut (bunyi lembut, bukan buzzer). Pilihan yang sudah salah ditandai <strong>✗ dicoba</strong> + garis putus-putus (bukan warna saja) dan dinonaktifkan. Format tanpa coba lagi: benar/salah, dua pilihan, gambar bebas, mini game. Kiko tetap menyemangati.</p>
+  <p class="banner" role="status">🤔 <strong><span lang="id">Hampir! Mulai dari 8, lalu hitung maju 7 kali.</span><span lang="en">Almost! Start at 8, then count up 7 times.</span></strong></p>
+  <p class="design-note"><strong>Catatan desain (D-016, CR-013):</strong> sama seperti versi lama: salah = banner kuning lembut berisi petunjuk (tanpa jawaban benar, tanpa merah/buzzer), tombol Check tetap ada untuk mencoba sekali lagi. Hanya jawaban <em>pertama</em> yang dihitung. Pilihan yang sudah salah ditandai <strong>✗ dicoba</strong> + garis putus-putus dan dinonaktifkan. Tanpa coba lagi: benar/salah, dua pilihan, gambar bebas, mini game. Teks Check memakai Ink agar kontras ≥ 4,5:1.</p>
 </main>
-<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-block" href="ringkasan-v3.html"><span lang="id">Periksa</span><span lang="en">Check</span></a></nav>
+<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-block btn-check" href="ringkasan-v3.html">✅ <span lang="id">Periksa</span><span lang="en">Check</span></a></nav>
 </body>
 </html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore coba benda — Mockup StudyKids v3</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="app-header">
+  <a href="index.html"><img src="../brand/logo-horizontal.svg" alt="StudyKids"></a>
+  <div class="row"><a class="btn btn-secondary" href="beranda-v2.html">🏠 <span lang="id">Kelas</span><span lang="en">Grades</span></a><button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button></div>
+</header>
+<div class="container topline">
+  <a class="btn btn-secondary round" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">←</a>
+  <p class="topic"><span aria-hidden="true">♻️</span> <span lang="id">Tes Daur Ulang</span><span lang="en">Recycling Test</span></p>
+  <div class="mode-toggle" role="group" aria-label="Mode">
+    <a class="mode" href="explore-counters.html" aria-current="page">🧭 Explore</a><a class="mode" href="sesi-coba-lagi.html">⭐ Challenge</a>
+  </div>
+</div>
+<main class="container q-main stack">
+  <h1 class="sr"><span lang="id">Explore: tes daur ulang</span><span lang="en">Explore: recycling test</span></h1>
+  <section class="toy target-panel" aria-label="Tong daur ulang / Recycling bin">
+    <p class="target" aria-hidden="true">♻️</p>
+    <p class="result status status-ok" style="justify-content:center" aria-live="polite"><span lang="id">Botol plastik: bisa didaur ulang!</span><span lang="en">Plastic bottle: can be recycled!</span></p>
+  </section>
+  <div class="instr"><p aria-live="polite"><span lang="id">Seret benda ke tong daur ulang, atau ketuk benda, lalu lihat apa yang terjadi!</span><span lang="en">Drag a thing to the recycling bin, or tap it, and see what happens!</span></p><button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></div>
+  <ul class="items" aria-label="Benda / Things">
+    <li><button class="item tried" type="button"><span aria-hidden="true">🧴</span><span><span lang="id">botol plastik</span><span lang="en">plastic bottle</span></span></button></li><li><button class="item" type="button"><span aria-hidden="true">🍌</span><span><span lang="id">kulit pisang</span><span lang="en">banana peel</span></span></button></li><li><button class="item" type="button"><span aria-hidden="true">📰</span><span><span lang="id">koran</span><span lang="en">newspaper</span></span></button></li><li><button class="item" type="button"><span aria-hidden="true">🥫</span><span><span lang="id">kaleng</span><span lang="en">tin can</span></span></button></li><li><button class="item" type="button"><span aria-hidden="true">🍬</span><span><span lang="id">bungkus permen</span><span lang="en">candy wrapper</span></span></button></li><li><button class="item" type="button"><span aria-hidden="true">🫙</span><span><span lang="id">toples kaca</span><span lang="en">glass jar</span></span></button></li>
+  </ul>
+  <div class="row" style="justify-content:center"><button class="btn btn-secondary" type="button"><span lang="id">Benda baru</span><span lang="en">New things</span> 🔄</button></div>
+  <p class="design-note"><strong>Catatan desain (CR-013):</strong> alat <em>coba benda</em> berbasis data (JSON per skill: target + benda + hasil ID/EN) untuk mapel non-Math; sama seperti Tes Magnet di versi lama. Benda yang sudah dicoba ditandai ✓ + garis putus-putus (bukan warna saja). Alternatif ketuk selalu ada (seret opsional). Tanpa skor; "Benda baru" mengacak benda.</p>
+</main>
+</body>
+</html>
