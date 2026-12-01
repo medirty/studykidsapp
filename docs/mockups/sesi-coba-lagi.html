@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sesi: petunjuk dan coba lagi — Mockup StudyKids v3</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="q-top">
+  <a class="close" href="peta-belajar-v2.html" aria-label="Keluar dari sesi / Leave session">✕</a>
+  <div class="q-progress">
+    <span class="label"><span lang="id">Soal 5 dari 10</span><span lang="en">Question 5 of 10</span></span>
+    <div class="bar" role="progressbar" aria-label="Progres sesi" aria-valuemin="0" aria-valuemax="10" aria-valuenow="5"><span style="width:50%"></span></div>
+  </div>
+  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+</header>
+<main class="container q-main stack">
+  <div class="q-prompt">
+    <h1><span lang="id">Ada <mark class="say">8</mark> apel. Ibu memberi <mark class="say">7</mark> lagi. Berapa semua apel?</span><span lang="en">There are 8 apples. Mom gives 7 more. How many apples in all?</span></h1>
+    <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan soal / Read aloud">🔊</button>
+  </div>
+  <ul class="choices" data-choices>
+    <li><button class="choice" type="button" aria-pressed="false">14</button></li>
+    <li><button class="choice" type="button" aria-disabled="true">12</button></li>
+    <li><button class="choice" type="button" aria-pressed="false">15</button></li>
+    <li><button class="choice" type="button" aria-pressed="false">16</button></li>
+  </ul>
+  <section class="fb fb-hint" aria-live="polite">
+    <img class="fb-kiko" src="../brand/kiko/kiko-semangat.svg" alt="Kiko menyemangati" width="120" height="120">
+    <h2 class="status status-retry" style="margin:0"><span lang="id">Hampir! Coba sekali lagi.</span><span lang="en">Almost! Try once more.</span></h2>
+    <p><span lang="id">Petunjuk: mulai dari 8, lalu hitung maju 7 kali.</span><span lang="en">Hint: start at 8, then count up 7 times.</span></p>
+    <button class="btn btn-secondary" type="button" aria-label="Dengarkan petunjuk / Listen to the hint">🔊 <span lang="id">Dengarkan</span><span lang="en">Listen</span></button>
+  </section>
+  <p class="design-note"><strong>Catatan desain (D-016):</strong> jawaban <em>pertama</em> yang dinilai dan dicatat (1 soal = 1 event, XP hanya dari jawaban pertama). Kesempatan kedua = pujian lembut tanpa XP; tetap salah → jawaban benar + penjelasan, nada lembut (bunyi lembut, bukan buzzer). Pilihan yang sudah salah ditandai <strong>✗ dicoba</strong> + garis putus-putus (bukan warna saja) dan dinonaktifkan. Format tanpa coba lagi: benar/salah, dua pilihan, gambar bebas, mini game. Kiko tetap menyemangati.</p>
+</main>
+<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-block" href="ringkasan-v3.html"><span lang="id">Periksa</span><span lang="en">Check</span></a></nav>
+</body>
+</html>

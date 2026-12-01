@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajah kisi — Mockup StudyKids v3</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="q-top">
+  <a class="close" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">✕</a>
+  <div class="q-progress"><strong><span lang="id">Jelajah: Perkalian</span><span lang="en">Explore: Multiplication</span></strong><br><span class="label"><span lang="id">Coba sepuasnya, tanpa nilai</span><span lang="en">Try as much as you like, no score</span></span></div>
+  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+</header>
+<main class="container q-main stack" data-stepper>
+  <section class="toy" aria-label="Kisi susun / Array">
+    <p class="toy-eq" aria-live="polite">3 × 4 = ?</p>
+    <div class="grid-array g34" role="img" aria-label="Kisi 3 baris 4 kolom, 12 kotak terisi / Grid of 3 rows and 4 columns, 12 filled"><span class="gc">1</span><span class="gc">2</span><span class="gc">3</span><span class="gc">4</span><span class="gc">5</span><span class="gc">6</span><span class="gc">7</span><span class="gc">8</span><span class="gc">9</span><span class="gc">10</span><span class="gc">11</span><span class="gc">12</span></div>
+    <div class="row" style="justify-content:center"><button class="btn btn-secondary" type="button" aria-label="Tambah baris / Add row">＋ <span lang="id">baris</span><span lang="en">row</span></button><button class="btn btn-secondary" type="button" aria-label="Tambah kolom / Add column">＋ <span lang="id">kolom</span><span lang="en">column</span></button><button class="btn btn-secondary" type="button" aria-label="Kosongkan / Clear">↺</button></div>
+  </section>
+  <section class="guide" aria-live="polite">
+    <img src="../brand/kiko/kiko-senang.svg" alt="">
+    <div class="bubble">
+      <span data-step><span lang="id">Ada <mark class="say">3</mark> baris. Setiap baris berisi 4 kotak.</span><span lang="en">There are <mark class="say">3</mark> rows. Each row has 4 boxes.</span></span>
+      <span data-step hidden><span lang="id">Hitung baris demi baris: 4, 8, <mark class="say">12</mark>.</span><span lang="en">Count row by row: 4, 8, <mark class="say">12</mark>.</span></span>
+      <span data-step hidden><span lang="id">Jadi 3 × 4 = <mark class="say">12</mark>. Putar: 4 × 3 juga 12!</span><span lang="en">So 3 × 4 = <mark class="say">12</mark>. Flip it: 4 × 3 is 12 too!</span></span>
+    </div>
+    <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan langkah / Read step aloud">🔊</button>
+  </section>
+  <ol class="steps-dots" aria-label="Langkah / Steps"><li></li><li></li><li></li></ol>
+  <div class="row" style="justify-content:center"><button class="btn" type="button" data-next><span lang="id">Langkah berikutnya</span><span lang="en">Next step</span></button></div>
+  <p class="design-note"><strong>Catatan desain:</strong> kisi susun untuk kali dan bagi (angka sampai 10 × 10 di mainan). Bagi = benda dibagi rata ke baris, satu putaran per langkah. Nomor di tiap kotak membantu menghitung dan tidak bergantung pada warna.</p>
+</main>
+<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-secondary" href="explore-generik.html"><span lang="id">Coba lagi</span><span lang="en">Try again</span></a><a class="btn" href="sesi-coba-lagi.html">⭐ <span lang="id">Tantang aku!</span><span lang="en">Challenge me!</span></a></nav>
+</body>
+</html>
