@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.17 · **Tanggal:** 30 Nov 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.18 · **Tanggal:** 1 Des 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -200,6 +200,8 @@ Konten disimpan sebagai **JSON** di `src/content/{subject}/g{grade}/u{unit}.json
 }
 ```
 
+**Kontrak alat Explore (CR-011, CR-012; ADR D-015, perluasan T3.23k):** `tool` ∈ `counters` (benda + kotak sepuluh), `array` (kisi susun), `pattern` (pola Art), `generic`. Setiap alat = komponen lazy tanpa akses data progres, menerima `params` dan, opsional, **`demonstrate`** = parameter inti satu soal Challenge (`core`) agar alat memperagakan jawaban benar langkah demi langkah (instan bila reduced-motion). Pemetaan generator → alat ditentukan kode (`arith.add/sub` → `counters`, `arith.mul/div` → `array`, `art.pattern` → `pattern`); soal di luar batas alat atau soal bank tidak punya peragaan.
+
 ### 6.5 Jumlah konten minimum untuk launch
 
 - Setiap mapel × kelas: **≥ 4 unit**, setiap unit **≥ 3 skill**, setiap skill **≥ 1 generator** yang mampu menghasilkan **≥ 50 soal unik**.
@@ -235,7 +237,7 @@ Format: setiap FR punya **Acceptance Criteria (AC)**. Fitur dianggap selesai han
 
 - Tampilan peta/jalur per mapel per kelas: unit sebagai "pulau", skill sebagai titik. Status: terkunci / tersedia / bintang 1–3.
 - Unit terkunci pada demo menampilkan gembok + CTA "Buka semua materi".
-- Mengetuk skill yang terbuka membuka **Explore** skill itu (CR-011, FR-5); Challenge dimulai dari tombol "⭐ Tantang aku!".
+- Mengetuk skill yang terbuka membuka **Explore** skill itu (CR-011, FR-5); Challenge dimulai dari tombol "⭐ Tantang aku!". Pola "mainan dulu, soal kemudian" (CR-012).
 - AC: peta tampil < 1 detik setelah navigasi (data lokal); bisa di-scroll lancar 60fps di HP target.
 
 ### FR-5 Sesi belajar & engine soal (inti produk)
@@ -243,7 +245,7 @@ Format: setiap FR punya **Acceptance Criteria (AC)**. Fitur dianggap selesai han
 **Alur sesi:** pilih skill → **Explore** (opsional) → **Challenge** = 8–10 soal → feedback tiap soal → ringkasan (bintang, XP, skill yang naik/turun).
 
 **Explore (CR-011):** mode coba-dulu sebelum Challenge. Anak bebas mencoba **tanpa benar/salah dan tanpa skor**, sambil konsep dijelaskan (teks pendek ID/EN + 🔊, Kiko bereaksi). Dua bentuk:
-- **Alat manipulatif (Math, generator `arith.*`):** benda + kotak sepuluh (tambah/kurang) dan kisi susun (kali/bagi). Berbasis ketuk (bukan seret), label per kotak, target ≥ 48 px, hormati `prefers-reduced-motion`. Benda boleh apel (larangan §9.4 hanya untuk logo & ikon mapel).
+- **Alat manipulatif (Math `arith.*`, Art `art.pattern`):** benda + kotak sepuluh (tambah/kurang), kisi susun (kali/bagi), dan pola (lanjutkan pola, CR-012). Logika & desain boleh dipindahkan dari "toys" versi lama milik Bimo (`medirty/StudyKids`). Alat lain versi lama (jam, pecahan, nilai tempat, bentuk, garis bilangan) = Fase 5. Berbasis ketuk (bukan seret), label per kotak, target ≥ 48 px, hormati `prefers-reduced-motion`. Benda boleh apel (larangan §9.4 hanya untuk logo & ikon mapel).
 - **Coba-coba generik (bank GP & Art, skill tanpa alat):** anak menjawab soal bank, langsung dapat umpan balik + `explain`, boleh ganti soal sesukanya, tanpa tombol Periksa/skor.
 - Explore **tidak** mengubah bintang, XP, mastery, streak, `skillHistory`, dan tidak diantrekan ke sinkron. Boleh dilewati (tombol "⭐ Tantang aku!" selalu terlihat). Dari Challenge anak bisa kembali ke Explore.
 - Konten: blok `explore` opsional per skill (§6.4). Fase 3 hanya skill demo (unit 1–2); sisanya Fase 5. Setiap alat = chunk lazy terpisah (JS awal tidak naik, §8.1).
@@ -274,14 +276,17 @@ Format: setiap FR punya **Acceptance Criteria (AC)**. Fitur dianggap selesai han
 
 **Feedback:**
 
-- Benar: animasi + suara singkat + XP.
-- Salah: tunjukkan jawaban benar + **penjelasan singkat** (dari `explain`) + tombol "dengarkan".
+- Benar: animasi + suara singkat (chime) + XP; confetti di akhir sesi.
+- Salah (nada lembut, CR-012): tanpa kata "Salah!" atau silang merah besar. Jawaban pertama salah → **petunjuk** (`hint ?? explain`) + boleh **coba sekali lagi**. **Hanya jawaban pertama yang dihitung** untuk mastery, bintang, XP, adaptif, dan anti-repeat (ADR D-016); jawaban kedua tidak disimpan. Tanpa coba lagi untuk `tf`, pilihan ganda 2 opsi, `draw`, dan mini game. Setelah coba lagi masih salah: tunjukkan jawaban benar + **penjelasan singkat** + tombol "dengarkan".
+- **Ringkasan sesi:** tiap soal yang salah di jawaban pertama dijelaskan *kenapa* dan *bagaimana* (bisa dibacakan); bila soal punya peragaan alat (§6.4), tombol **"Tunjukkan"** membuat alat memperagakan jawaban benar.
+- Suara efek & confetti: Web Audio sintesis / kode sendiri, tanpa aset berlisensi; mengikuti `prefers-reduced-motion` (confetti).
 - Tidak ada hukuman/nyawa habis yang membuat anak frustrasi.
 
 AC:
 - Unit test: setiap generator menghasilkan ≥ 50 soal unik dari 1.000 percobaan, semua jawaban terverifikasi benar oleh fungsi validator.
 - Seed sama → soal sama (deterministik).
 - Sesi tetap berjalan saat offline; hasil disinkronkan saat online.
+- Coba lagi tidak menambah event: 1 soal = tepat 1 `ProgressEvent` (unit test + E2E Dexie).
 
 ### FR-6 Mini games
 
@@ -305,7 +310,7 @@ AC:
 
 ### FR-8 Speech (suara perangkat)
 
-- **Text-to-Speech:** `window.speechSynthesis`. Tombol 🔊 pada setiap instruksi & soal (wajib untuk kelas 1–2, otomatis dibacakan jika setting aktif). Pilih suara `id-ID` atau `en-US/en-GB` sesuai bahasa.
+- **Text-to-Speech:** `window.speechSynthesis`. Tombol 🔊 pada setiap instruksi & soal (wajib untuk kelas 1–2, otomatis dibacakan jika setting aktif). **Default setting baca otomatis (CR-012): aktif untuk kelas 1–2** (soal & langkah Explore dibacakan sambil kata yang sedang dibaca disorot bila perangkat mengirim event `boundary`; bila tidak, tanpa sorot), **nonaktif untuk kelas 3+** (hanya saat 🔊 diketuk). Pilih suara `id-ID` atau `en-US/en-GB` sesuai bahasa.
 - **Speech Recognition (opsional, progressive enhancement):** untuk latihan pengucapan English jika browser mendukung `SpeechRecognition`. Jika tidak didukung, fitur disembunyikan—bukan error.
 - AC: jika suara bahasa tertentu tidak tersedia di perangkat, tampilkan pesan ramah & fallback ke suara default; tidak ada request jaringan untuk speech.
 
@@ -442,6 +447,7 @@ Font: maksimal 2 keluarga font, self-hosted, `font-display: swap`, subset Latin.
 4. Bahasa positif & menyemangati; tidak ada kata "salah besar/gagal".
 5. Maks. 3 level navigasi: Beranda → Mapel/Peta → Sesi.
 6. **Ceria penuh warna (CR-008).** Mapel dikenali dari ilustrasi/ikon besar dan warna penuh, bukan hanya teks atau garis tipis. Kiko hadir di Beranda dan bereaksi saat disentuh. Keceriaan diturunkan per band kelas lewat `data-grade-band` (kelas 5–6: ilustrasi lebih kecil, warna lebih kalem). Ikon mapel mengikuti larangan visual §9.4 (tanpa buku, pensil, huruf ABC, bola lampu, apel, dst.). Di kelas 1–2, mengetuk ubin mapel membacakan namanya (Web Speech, progressive enhancement). Animasi mengikuti `prefers-reduced-motion`. Landing: hanya hero dan ubin mapel yang ceria; harga/FAQ tetap tenang.
+7. **Mainan dulu, soal kemudian (CR-012).** Rasa mengikuti versi lama (`medirty/StudyKids`): setiap skill dibuka lewat alat yang bisa dipegang (Explore), lalu Challenge; kartu bulat, tombol 3D yang tertekan, tulisan seminimal mungkin dengan ikon besar + 🔊, Kiko bereaksi, umpan balik lembut. Header dan Landing yang sekarang tidak diubah. **Anti-sasaran:** terasa seperti lembar kerja/kuis pilihan ganda yang membosankan; anak kecil tidak bisa memakai sendiri karena terlalu banyak tulisan; umpan balik yang membuat kecil hati.
 
 ### 9.2 Design system (token)
 
@@ -458,7 +464,7 @@ Font: maksimal 2 keluarga font, self-hosted, `font-display: swap`, subset Latin.
 | Titik latar (`--color-bg-dot`) | `#E8DEC8` — dekoratif, bukan teks |
 | Warna per mapel | Math `#2459D6`, English `#7C3AED`, Science `#22A55B`, GP `#0EA5E9`, Wellbeing `#EC4899`, Art `#FF8A1F`, Music `#F43F5E`, Computing `#14B8A6` |
 | Radius | 12 / 20 / 999 px |
-| Font | **Baloo 2** (judul), **Nunito** (teks) — self-hosted |
+| Font | **Baloo 2** (judul), **Nunito** (teks) — self-hosted. CR-012: Fredoka sebagai pengganti judul dipilih/ditolak Bimo di mockup v3 (B14); satu font judul saja, wordmark logo tidak berubah |
 | Spacing | skala 4 px (4, 8, 12, 16, 24, 32, 48) |
 
 Token disimpan di `src/styles/tokens.css` sebagai CSS variables. **TIDAK BOLEH** ada warna/hex hardcode di komponen.
@@ -473,9 +479,9 @@ Token disimpan di `src/styles/tokens.css` sebagai CSS variables. **TIDAK BOLEH**
 2. Pilih kelas / pilih profil anak
 3. Beranda anak (mapel, streak, lanjutkan belajar)
 4. Peta belajar mapel
-5. Layar soal (tiap format soal) + **layar Explore** (CR-011: alat manipulatif Math & mode coba-coba generik)
-6. Feedback benar / salah
-7. Ringkasan sesi
+5. Layar soal (tiap format soal) + **layar Explore** (CR-011: alat manipulatif Math & mode coba-coba generik; CR-012: alat pola Art, mockup v3)
+6. Feedback benar / salah (CR-012: petunjuk + coba sekali lagi)
+7. Ringkasan sesi (CR-012: penjelasan tiap soal salah + "Tunjukkan")
 8. Mini game (1 contoh)
 9. Laporan anak & laporan ortu
 10. Parent Gate, paywall/unlock, form kritik & saran
@@ -697,7 +703,7 @@ Detail request/response tiap endpoint HARUS ditulis di `backend/API.md` sebelum 
 | **0** | Setup | Beli domain `studykids.id`; clone repo `medirty/studykidsapp` & pindahkan PRD/CLAUDE.md/`claude-setup` ke dalamnya; setup Git & GitHub (§17.5); struktur folder; setup dev lokal XAMPP (§17.1); tooling (lint, format, test); CI dasar; `CLAUDE.md`, `PROGRESS.md`; **konfigurasi routing model `.claude/` (§16.2)**; install skills/plugin/MCP (§16.4) | `npm run check` & `composer test` hijau di CI; `npm run dev` menjalankan frontend + API + koneksi DB lokal; hello-world tampil di GitHub Pages; `/next` berjalan dan mendelegasikan task bertanda `[opus]` ke subagent architect |
 | **1** | Mockup & Brand | Logo final, design tokens, mockup HTML statis semua layar §9.3 (mobile & desktop) di `docs/mockups/` | Bimo menyetujui mockup & logo secara tertulis |
 | **2** | Fondasi Frontend | Komponen UI, i18n, routing, Dexie, PWA, speech wrapper, mode lokal | Unit test komponen; Lighthouse ≥ 90; i18n test lolos; install PWA berfungsi |
-| **3** | Engine Soal + Demo | **Awal fase: penyegaran visual CR-008** (mockup baru disetujui Bimo, token teks/tint per mapel, `data-grade-band`, ubin mapel + ilustrasi, Kiko di Beranda). Seeded RNG, session engine, adaptif, anti-repeat, mastery, semua format soal, konten **3 mapel demo** kelas 1–6, 2 mini game (dengan "dunia"), peta belajar berupa jalur, **mode Explore (CR-011: alat Math + coba-coba generik untuk skill demo)**, laporan ringkas | Generator test (≥ 50 unik, 100% jawaban valid); E2E: anak menyelesaikan sesi offline (juga alur peta → Explore → Challenge); **demo dirilis ke GitHub Pages** untuk diuji Bimo & 3–5 anak |
+| **3** | Engine Soal + Demo | **Awal fase: penyegaran visual CR-008** (mockup baru disetujui Bimo, token teks/tint per mapel, `data-grade-band`, ubin mapel + ilustrasi, Kiko di Beranda). Seeded RNG, session engine, adaptif, anti-repeat, mastery, semua format soal, konten **3 mapel demo** kelas 1–6, 2 mini game (dengan "dunia"), peta belajar berupa jalur, **mode Explore (CR-011: alat Math + coba-coba generik untuk skill demo)**, **"mainan dulu, soal kemudian" (CR-012: mockup v3 disetujui Bimo dulu, alat pola Art, umpan balik lembut + coba sekali lagi, penjelasan di ringkasan + "Tunjukkan", baca otomatis kelas 1–2)**, laporan ringkas | Generator test (≥ 50 unik, 100% jawaban valid); E2E: anak menyelesaikan sesi offline (juga alur peta → Explore → Challenge; coba lagi tidak menambah event); **demo dirilis ke GitHub Pages** untuk diuji Bimo & 3–5 anak |
 | **4** | Backend & Akun | **Beli hosting (keputusan K8 final)**; DB + migrasi, auth ortu, profil anak, Parent Gate, sinkron, laporan ortu, kode aktivasi (+ durasi), **skema `subscriptions`/`entitlements.expires_at` & `EntitlementService` yang mengecek masa aktif**, kritik & saran | PHPUnit & E2E lolos; uji keamanan dasar (§15.3) lolos; deploy staging di hosting berhasil |
 | **5** | Konten Full + Admin + Marketing | 5 mapel sisanya, semua mini game, gamifikasi lengkap, admin panel, marketing tools, auto-posting IG/FB (+ TikTok; CR-009) | Konten minimum §6.5 terpenuhi (laporan otomatis); admin dashboard angka cocok dengan data uji; auto-posting: item `required` tidak terkirim tanpa persetujuan, tanpa dobel posting, token tidak bocor, `security-review` bersih |
 | **6** | Pembayaran | `PAYMENT_SETUP.md`, integrasi gateway (sandbox → production), **logika early bird 100 slot**, **langganan bulanan/tahunan (perpanjangan manual, harga terkunci, masa tenggang, batal)**, cron pengingat email, voucher, referral, email kuitansi | Semua skenario FR-11 lolos di sandbox; **test konkurensi: 20 order bersamaan saat sisa 3 slot → tepat 3 dapat harga early bird**; perpanjangan memakai harga terkunci & tidak memakai slot; langganan terputus > masa tenggang → harga normal; 1 transaksi nyata nominal kecil berhasil end-to-end |
@@ -1150,3 +1156,4 @@ Masih terbuka:
 | 1.15 | 27 Nov 2026 | CR-009: auto-posting media sosial (Instagram, Facebook, lalu TikTok) lewat adapter per platform. §5.2 (Out of Scope disempitkan), FR-14 poin 5 diubah + poin 6 baru (aturan persetujuan `auto`/`required`, kuota hanya di caption, pembatalan otomatis). Skema (`social_posts`, `social_accounts`), §11–§13, §8.3, §17.2 dirinci di task pertama Fase 5. |
 | 1.16 | 28 Nov 2026 | CR-010: latar titik-titik krem jadi latar global semua layar (termasuk soal/feedback). §9.2: Background `#FFF8F2` → `#FFFDF7`, token baru `--color-bg-dot` `#E8DEC8`, paragraf latar bertitik. Tidak ada FR/DB/API yang berubah. |
 | 1.17 | 30 Nov 2026 | CR-011: mode **Explore** (coba dulu sambil dijelaskan) sebelum Challenge. FR-4, FR-5 (alur + aturan Explore tidak memengaruhi progres), §6.4 (blok `explore`), §9.3, §14 (Fase 3). Alat manipulatif Math + coba-coba generik GP/Art; skill demo saja. Tidak ada tabel DB/API yang berubah. |
+| 1.18 | 1 Des 2026 | CR-012: "mainan dulu, soal kemudian" (rasa versi lama). §9.1 poin 7 (prinsip + anti-sasaran; header/Landing tidak diubah), §6.4 (kontrak alat + `demonstrate`, alat `pattern`), FR-4, FR-5 (alat pola Art; salah → petunjuk → coba sekali lagi, hanya jawaban pertama dihitung, ADR D-016; penjelasan di ringkasan + "Tunjukkan"; chime/confetti), FR-8 (baca otomatis default kelas 1–2 + sorot kata), §9.3, §14 (Fase 3). Font tetap Baloo 2 + Nunito sampai Bimo memilih di mockup v3. Tidak ada tabel DB/API/harga/auth yang berubah. |
