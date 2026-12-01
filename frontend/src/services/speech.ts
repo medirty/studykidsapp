@@ -26,6 +26,10 @@ export function pickVoice(
   );
 }
 
+export function stopSpeaking(): void {
+  if (speechSupported()) window.speechSynthesis.cancel();
+}
+
 export function speak(text: string, locale: Locale): SpeakResult {
   if (!speechSupported()) return 'unsupported';
   const synth = window.speechSynthesis;
