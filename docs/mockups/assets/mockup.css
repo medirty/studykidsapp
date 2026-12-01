@@ -8,7 +8,7 @@
   font-weight: 400 800;
   font-display: swap;
   src:
-    url('../../../frontend/public/fonts/baloo2-latin.woff2') format('woff2'),
+    url('fonts/baloo2-latin.woff2') format('woff2'),
     url('../../fonts/baloo2-latin.woff2') format('woff2');
 }
 @font-face {
