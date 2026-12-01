@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jelajah pola — Mockup StudyKids v3</title>
+<title>Explore pola — Mockup StudyKids v3</title>
 <link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/mockup.css">
 <link rel="stylesheet" href="assets/soal.css">
@@ -12,36 +12,32 @@
 <script src="assets/mockup-v3.js" defer></script>
 </head>
 <body>
-<header class="q-top">
-  <a class="close" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">✕</a>
-  <div class="q-progress"><strong><span lang="id">Jelajah: Pola batik</span><span lang="en">Explore: Batik patterns</span></strong><br><span class="label"><span lang="id">Coba sepuasnya, tanpa nilai</span><span lang="en">Try as much as you like, no score</span></span></div>
-  <button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button>
+<header class="app-header">
+  <a href="index.html"><img src="../brand/logo-horizontal.svg" alt="StudyKids"></a>
+  <div class="row"><a class="btn btn-secondary" href="beranda-v2.html">🏠 <span lang="id">Kelas</span><span lang="en">Grades</span></a><button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button></div>
 </header>
-<main class="container q-main stack" data-stepper>
+<div class="container topline">
+  <a class="btn btn-secondary round" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">←</a>
+  <p class="topic"><span aria-hidden="true">🎨</span> <span lang="id">Pola batik</span><span lang="en">Batik patterns</span></p>
+  <div class="mode-toggle" role="group" aria-label="Mode">
+    <a class="mode" href="explore-counters.html" aria-current="page">🧭 Explore</a><a class="mode" href="sesi-coba-lagi.html">⭐ Challenge</a>
+  </div>
+</div>
+<main class="container q-main stack">
+  <h1 class="sr"><span lang="id">Explore: pola batik</span><span lang="en">Explore: batik patterns</span></h1>
   <section class="toy art" aria-label="Pita pola / Pattern ribbon">
-    <p class="toy-eq"><span lang="id">Lanjutkan polanya</span><span lang="en">Continue the pattern</span></p>
     <ol class="ribbon" aria-label="Pita pola: lingkaran, belah ketupat, lingkaran, belah ketupat, lalu dua kotak kosong / Ribbon: circle, diamond, circle, diamond, then two empty boxes">
       <li class="unit" aria-label="lingkaran">●</li><li class="unit" aria-label="belah ketupat">◆</li><li aria-label="lingkaran">●</li><li aria-label="belah ketupat">◆</li><li class="empty-slot" aria-label="kosong">?</li><li class="empty-slot" aria-label="kosong">?</li>
     </ol>
-    <ul class="palette" aria-label="Pilih motif / Pick a motif">
-      <li><button class="choice" type="button">●<span class="motif-name"><span lang="id">lingkaran</span><span lang="en">circle</span></span></button></li>
-      <li><button class="choice" type="button">◆<span class="motif-name"><span lang="id">belah ketupat</span><span lang="en">diamond</span></span></button></li>
-      <li><button class="choice" type="button">▲<span class="motif-name"><span lang="id">segitiga</span><span lang="en">triangle</span></span></button></li>
-    </ul>
   </section>
-  <section class="guide" aria-live="polite">
-    <img src="../brand/kiko/kiko-senang.svg" alt="">
-    <div class="bubble">
-      <span data-step><span lang="id">Lihat polanya: <mark class="say">lingkaran, belah ketupat</mark> diulang.</span><span lang="en">Look: <mark class="say">circle, diamond</mark> repeats.</span></span>
-      <span data-step hidden><span lang="id">Bagian yang berulang ditandai kuning. Ketuk motif untuk mengisi kotak kosong.</span><span lang="en">The repeating part is yellow. Tap a motif to fill an empty box.</span></span>
-      <span data-step hidden><span lang="id">Berikutnya <mark class="say">lingkaran</mark>, lalu belah ketupat. Hebat!</span><span lang="en">Next comes <mark class="say">circle</mark>, then diamond. Great!</span></span>
-    </div>
-    <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan langkah / Read step aloud">🔊</button>
-  </section>
-  <ol class="steps-dots" aria-label="Langkah / Steps"><li></li><li></li><li></li></ol>
-  <div class="row" style="justify-content:center"><button class="btn" type="button" data-next><span lang="id">Langkah berikutnya</span><span lang="en">Next step</span></button></div>
-  <p class="design-note"><strong>Catatan desain:</strong> alat pola untuk Art &amp; Design (<code>art.pattern</code>), dibawa dari mainan versi lama. Motif dibedakan bentuk + nama teks (bukan warna). Ketuk kotak terisi = kosongkan. Unit berulang ditandai warna + disebut di teks langkah.</p>
+  <div class="instr"><p aria-live="polite"><span lang="id">Ketuk motif untuk melanjutkan pola. Bagian kuning berulang.</span><span lang="en">Tap a motif to continue the pattern. The yellow part repeats.</span></p><button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></div>
+  <ul class="palette" aria-label="Pilih motif / Pick a motif">
+    <li><button class="choice" type="button">●<span class="motif-name"><span lang="id">lingkaran</span><span lang="en">circle</span></span></button></li>
+    <li><button class="choice" type="button">◆<span class="motif-name"><span lang="id">belah ketupat</span><span lang="en">diamond</span></span></button></li>
+    <li><button class="choice" type="button">▲<span class="motif-name"><span lang="id">segitiga</span><span lang="en">triangle</span></span></button></li>
+  </ul>
+  <div class="row" style="justify-content:center"><button class="btn btn-secondary" type="button"><span lang="id">Pola baru</span><span lang="en">New pattern</span> 🔄</button></div>
+  <p class="design-note"><strong>Catatan desain:</strong> alat pola untuk Art (<code>art.pattern</code>). Motif dibedakan bentuk + nama teks, bukan warna.</p>
 </main>
-<nav class="bottom-bar" aria-label="Aksi"><a class="btn btn-secondary" href="explore-generik.html"><span lang="id">Coba lagi</span><span lang="en">Try again</span></a><a class="btn" href="sesi-coba-lagi.html">⭐ <span lang="id">Tantang aku!</span><span lang="en">Challenge me!</span></a></nav>
 </body>
 </html>

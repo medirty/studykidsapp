@@ -21,20 +21,22 @@
   <section class="card specimen" aria-labelledby="h-font">
     <h2 id="h-font"><span lang="id">Font judul: Fredoka (keputusan Bimo)</span><span lang="en">Heading font: Fredoka (Bimo decided)</span></h2>
     <p class="big">Fredoka 123</p>
-    <p class="big old-font" aria-label="Contoh lama Baloo 2">Baloo 2 123 <small class="muted" style="font-size:var(--text-sm)">(<span lang="id">lama, hanya perbandingan</span><span lang="en">old, comparison only</span>)</small></p>
-    <p class="muted"><span lang="id">Isi teks tetap Nunito. Wordmark logo di atas tetap Baloo 2 (sudah berupa outline, disetujui B10).</span><span lang="en">Body text stays Nunito. The logo wordmark above stays Baloo 2 (already outlined, approved B10).</span></p>
+    <p class="muted"><span lang="id">Isi teks tetap Nunito. Wordmark logo tetap Baloo 2 (sudah outline, B10).</span><span lang="en">Body text stays Nunito. The logo wordmark stays Baloo 2 (already outlined, B10).</span></p>
   </section>
   <section class="card stack" aria-labelledby="h-btn">
-    <h2 id="h-btn"><span lang="id">Tombol 3D tertekan</span><span lang="en">Pressable 3D buttons</span></h2>
-    <div class="swatch-row"><button class="btn" type="button"><span lang="id">Utama</span><span lang="en">Primary</span></button><button class="btn btn-secondary" type="button"><span lang="id">Kedua</span><span lang="en">Secondary</span></button><button class="btn" type="button" style="background:var(--color-sunny)">⭐ <span lang="id">Tantang aku!</span><span lang="en">Challenge me!</span></button></div>
-    <p class="hint"><span lang="id">Bayangan bawah 5 px; saat ditekan tombol turun 5 px dan bayangan hilang (&lt; 100 ms). Reduced-motion: tanpa transisi, perubahan tetap terlihat.</span><span lang="en">A 5 px bottom shadow; pressed, the button drops 5 px and the shadow vanishes (&lt; 100 ms). Reduced motion: no transition, the change is still visible.</span></p>
+    <h2 id="h-btn"><span lang="id">Tombol 3D, toggle mode, Check</span><span lang="en">3D buttons, mode toggle, Check</span></h2>
+    <div class="swatch-row"><button class="btn" type="button"><span lang="id">Utama</span><span lang="en">Primary</span></button><button class="btn btn-secondary" type="button"><span lang="id">Kedua</span><span lang="en">Secondary</span></button><button class="btn btn-secondary" type="button"><span lang="id">Benda baru</span><span lang="en">New things</span> 🔄</button></div>
+    <div class="mode-toggle" role="group" aria-label="Mode"><a class="mode" href="#" aria-current="page">🧭 Explore</a><a class="mode" href="#">⭐ Challenge</a></div>
+    <a class="btn btn-block btn-check" href="#">✅ <span lang="id">Periksa</span><span lang="en">Check</span></a>
+    <p class="hint"><span lang="id">Tombol turun 5 px saat ditekan. Toggle dan Check mengikuti versi lama; teks Check Ink (bukan putih) agar kontras aman.</span><span lang="en">Buttons drop 5 px when pressed. Toggle and Check follow the old version; Check text is Ink (not white) for safe contrast.</span></p>
   </section>
   <section class="card stack" aria-labelledby="h-card">
-    <h2 id="h-card"><span lang="id">Kartu bulat + Kiko bereaksi</span><span lang="en">Round cards + reacting Kiko</span></h2>
-    <div class="row"><div class="fb fb-ok" style="flex:1 1 200px"><img class="fb-kiko" src="../brand/kiko/kiko-senang.svg" alt="Kiko senang" width="96" height="96"><p class="status status-ok"><span lang="id">Benar! Hebat!</span><span lang="en">Right! Great!</span></p></div><div class="fb fb-hint" style="flex:1 1 200px"><img class="fb-kiko" src="../brand/kiko/kiko-semangat.svg" alt="Kiko menyemangati" width="96" height="96"><p class="status status-retry"><span lang="id">Hampir! Coba lagi.</span><span lang="en">Almost! Try again.</span></p></div></div>
-    <p class="hint"><span lang="id">Benar = loncat kecil + chime naik lembut. Salah = Kiko menyemangati + nada turun pelan (bukan buzzer). Confetti hanya di akhir sesi, dan tidak dimuat bila reduced-motion.</span><span lang="en">Right = small hop + soft rising chime. Wrong = Kiko cheers up + gentle falling tone (no buzzer). Confetti only at the end of a session, and not loaded with reduced motion.</span></p>
+    <h2 id="h-card"><span lang="id">Umpan balik lembut</span><span lang="en">Gentle feedback</span></h2>
+    <p class="banner" role="status">🤔 <strong><span lang="id">Hampir! Coba sekali lagi.</span><span lang="en">Almost! Try once more.</span></strong></p>
+    <p class="banner ok" role="status">🎉 <strong><span lang="id">Benar! Hebat!</span><span lang="en">Right! Great!</span></strong></p>
+    <p class="hint"><span lang="id">Benar = loncat kecil + chime lembut. Salah = banner kuning + nada turun pelan, bukan buzzer. Confetti hanya di akhir sesi.</span><span lang="en">Right = small hop + soft chime. Wrong = yellow banner + gentle tone, no buzzer. Confetti only at session end.</span></p>
   </section>
-  <p class="design-note"><strong>Catatan desain:</strong> header aplikasi dan Landing <strong>tidak diubah</strong> (keputusan Bimo, CR-012 no. 4). Semua warna dari token; hanya font judul dan gaya tombol yang berubah.</p>
+  <p class="design-note"><strong>Catatan desain:</strong> header Landing tidak diubah (CR-012 no. 4). Semua warna dari token.</p>
 </main>
 </body>
 </html>
