@@ -32,10 +32,14 @@
     border-radius: var(--radius-full);
     font: var(--weight-heading) var(--text-md) var(--font-heading);
     cursor: pointer;
-    transition: transform var(--duration-fast) var(--ease-out);
+    box-shadow: 0 5px 0 var(--color-ink); /* tombol 3D: tertekan = turun ke bayangan */
+    transition:
+      transform var(--duration-fast) var(--ease-out),
+      box-shadow var(--duration-fast) var(--ease-out);
   }
   .btn:active:not(:disabled) {
-    transform: scale(0.97);
+    transform: translateY(5px);
+    box-shadow: none;
   }
   .btn:focus-visible {
     outline: var(--focus-ring);
@@ -57,6 +61,12 @@
     background: var(--color-line);
     color: var(--color-ink-soft);
     border-style: dashed;
+    box-shadow: none;
     cursor: not-allowed;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .btn:active:not(:disabled) {
+      transform: none;
+    }
   }
 </style>

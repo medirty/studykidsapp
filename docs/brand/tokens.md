@@ -39,7 +39,7 @@ Aturan: teks biasa ≥ 4,5:1; teks besar (≥ 24 px, atau ≥ 18,66 px tebal) & 
 
 | Berkas | Isi | Ukuran |
 |---|---|---|
-| `frontend/public/fonts/baloo2-latin.woff2` | Baloo 2 variabel (400–800), subset latin | 33 KB |
+| `frontend/public/fonts/fredoka-{600,700}-latin.woff2` | Fredoka 600 & 700 (judul), subset latin | 15 KB + 14 KB |
 | `frontend/public/fonts/nunito-latin.woff2` | Nunito variabel (200–1000), subset latin | 39 KB |
 
 Total font ±72 KB, dimuat lewat `@font-face` (`font-display: swap`), **tidak** masuk hitungan JS/CSS awal.

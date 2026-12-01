@@ -53,7 +53,7 @@
   --space-6: 32px;
   --space-7: 48px;
 
-  --font-heading: 'Baloo 2', system-ui, sans-serif;
+  --font-heading: 'Fredoka', system-ui, sans-serif;
   --font-body: 'Nunito', system-ui, sans-serif;
 
   /* Tipografi: skala kecil (kelas 1-2 lebih besar), semua rem */
@@ -68,7 +68,7 @@
   --leading-body: 1.5;
   --weight-body: 400;
   --weight-strong: 700;
-  --weight-heading: 800;
+  --weight-heading: 700;
 
   --color-overlay: rgb(27 19 64 / 60%); /* latar modal */
 
