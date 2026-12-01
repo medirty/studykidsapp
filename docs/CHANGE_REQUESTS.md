@@ -294,5 +294,5 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
   - **Risiko:** (1) konten `items` per skill GP/Art demo ± 36 skill perlu ditulis (teks perlu dibaca guru/Bimo); (2) tombol Check hijau: teks putih di #22A55B hanya 3,2:1 → pakai teks Ink (5,4:1) agar lolos WCAG; (3) seret butuh alternatif ketuk (wajib, sudah begitu di versi lama).
 - **Pertanyaan untuk Bimo:** (1) Setuju toggle Explore/Challenge menggantikan "⭐ Tantang aku!"? (2) Teks tombol Check: Ink (kontras aman, rekomendasi) atau putih seperti versi lama? (3) "Benda baru 🔄" juga untuk Math (angka acak baru)?
 - **Rekomendasi:** **terima**, dikerjakan sebagai bagian mockup v3 (B14). Mockup diperbarui dulu; PRD dinaikkan versi setelah Bimo menjawab dan menyetujui.
-- **Keputusan Bimo:** *(menunggu; Bimo meminta CR + mockup diperbarui, 1 Des 2026)*
-- **Status:** diusulkan; mockup diperbarui di branch ini.
+- **Keputusan Bimo:** diterima, "mockup v3 oke, setuju semua rekomendasi CR-013" (1 Des 2026). Jawaban: (1) toggle Explore/Challenge menggantikan "Tantang aku!"; (2) teks Check Ink; (3) "Benda baru 🔄" juga untuk Math.
+- **Status:** diterapkan di dokumen: PRD v1.20 (§6.4, §9.3, riwayat) dan `PROGRESS.md` (B14 selesai; T3.23x ADR `[opus]`; T3.23n/o/s disesuaikan). Kode menyusul.
