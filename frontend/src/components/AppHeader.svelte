@@ -23,6 +23,7 @@
     align-items: center;
     justify-content: space-between;
     padding: var(--space-2) var(--space-4);
+    background: var(--color-surface);
     border-bottom: 3px solid var(--color-ink);
   }
   .logo {
