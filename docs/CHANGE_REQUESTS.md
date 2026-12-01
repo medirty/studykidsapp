@@ -237,3 +237,34 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Rekomendasi:** **terima, jadwalkan di Fase 3** setelah T3.23 dan sebelum T3.24, supaya uji anak E3 menilai pengalaman lengkap. Ditunda ke Fase 5 berarti demo diuji dengan rasa "ujian". Mockup dulu, kode menunggu persetujuan visual Bimo.
 - **Keputusan Bimo:** diterima, dijadwalkan di Fase 3 setelah T3.23 (30 Nov 2026, "setuju semua rekomendasi"). Jawaban: (1) benda apel; (2) tanpa XP; (3) Explore boleh dilewati; (4) hanya skill demo unit 1–2.
 - **Status:** diterapkan di dokumen: PRD v1.17 (FR-4, FR-5, §6.4, §9.3, §14, riwayat) dan `PROGRESS.md` (T3.23b–T3.23j). Kode menyusul di Fase 3 setelah T3.23. Mockup Explore wajib disetujui Bimo sebelum kode.
+
+## CR-012 — "Mainan dulu, soal kemudian": jiwa versi lama (rasa, alat, nada) di app StudyKids
+- **Tanggal / Pengaju:** 1 Des 2026 / Bimo
+- **Deskripsi:** App terasa terlalu serius dibanding versi lama (`medirty.github.io/StudyKids`, repo `medirty/StudyKids`) yang sangat disukai Bimo. Bimo menilai **UI dan UX** versi lama sama-sama bagus dan ingin app sekarang **dikembangkan dengan jiwa versi lama**, bukan diganti fondasinya (opsi 1 dari diskusi 1 Des 2026; opsi "pakai repo lama sebagai fondasi" dan "CR-011 saja" ditolak). Perubahan, memperluas CR-011:
+  1. **Pola "mainan":** setiap skill dibuka lewat alat yang bisa dipegang anak (Explore, tanpa benar/salah/skor), lalu "⭐ Tantang aku!" (Challenge). CR-011 menetapkan alurnya; CR ini menambah **katalog alat** dengan memindahkan "toys" versi lama ke Svelte sebagai chunk lazy (logika dan desain sudah ada di `src/toys/*` repo lama: hitung benda, garis bilangan, kotak sepuluh/array, jam, pecahan, nilai tempat, bentuk, dst.). Cakupan awal tetap skill demo unit 1–2 (Math, GP, Art & Design); sisanya Fase 5.
+  2. **Nada & umpan balik "lembut":** tidak ada "Wrong!"/silang merah; jawaban salah = petunjuk + boleh coba sekali lagi (jawaban pertama yang dicatat); setelah sesi, tiap soal salah dijelaskan *kenapa* dan *bagaimana* (dibacakan, dan alat memperagakan jawaban benar bila ada, tombol "Tunjukkan"). Bunyi benar = chime, salah = nada lembut, confetti saat benar/akhir sesi (Web Audio sintesis, tanpa aset berlisensi).
+  3. **Rasa visual:** mengikuti versi lama: kartu bulat, tombol 3D yang tertekan, font Fredoka + Nunito, warna per mapel, tulisan seminimal mungkin dengan ikon besar + 🔊 (anak kelas 1 belum lancar membaca), Kiko bereaksi. Latar titik krem sudah ada (CR-010). Header/landing sekarang (tepi tebal, banyak teks) disederhanakan.
+  4. **Anti-sasaran resmi** (diambil dari desain versi lama): terasa seperti lembar kerja/kuis pilihan ganda membosankan; anak kecil tidak bisa pakai sendiri karena terlalu banyak tulisan; umpan balik yang membuat kecil hati.
+- **Alasan:** Rasa produk memengaruhi uji anak (E3) dan keputusan beli orang tua. Versi lama terbukti disukai anak Bimo; fondasi app sekarang (engine seeded, mastery, akun, kuota, pembayaran, i18n ID/EN, kelas 1–6) tetap dibutuhkan dan tidak ada di versi lama.
+- **Prioritas:** penting
+- **Analisis dampak:** *(draf sesi Sonnet; belum ditinjau Opus, PRD §18 langkah 2; angka perkiraan)*
+  - **PRD:** §9.1 (prinsip: mainan dulu, umpan balik lembut), §9.3 (layar Explore/hasil sesi), FR-5 (aturan salah = petunjuk + coba sekali lagi; penjelasan di akhir; tombol Tunjukkan), §6.4 (kontrak alat: tambah `demonstrate`), CR-011 (cakupan alat diperluas), §14 (Fase 3 + E3), riwayat v1.18. FR-6/FR-7, harga, auth tidak berubah.
+  - **File/area:** `frontend/src/` komponen alat baru (lazy), `routes/Explore*`, `routes/Session.svelte` + komponen umpan balik/hasil, `styles/` (komponen tombol/kartu; token tetap), `i18n` ID/EN, `engine/content-check.ts` (kontrak alat), landing/header. **Tabel DB / API: tidak ada.**
+  - **Perkiraan task:** ± 12–14, hampir semua `[sonnet]`: (1) `[opus]` perluas ADR D-015 (kontrak `demonstrate`, aturan coba-lagi-sekali tanpa mengubah rumus mastery: skor memakai jawaban pertama); (2) mockup v3 "rasa lama" (Explore, sesi, hasil, home/landing, 360/1280, axe) → **persetujuan visual Bimo**; (3) komponen dasar gaya (tombol 3D, kartu, Kiko bereaksi, sfx/confetti); (4) umpan balik lembut + hasil sesi dengan penjelasan; (5–9) porting alat (benda+kotak sepuluh, kisi susun, garis bilangan, jam bila ada skill, pola/simetri Art); (10) mode coba-coba generik GP; (11) konten penjelasan ID/EN demo; (12) simplifikasi header/landing; (13) E2E 360 px + cek akhir. Menggantikan sebagian T3.23c–T3.23j (tidak dikerjakan dua kali; urutan dirapikan saat `/plan-phase`).
+  - **Risiko:**
+    1. **Lisensi/aset:** kode & desain toys lama milik Bimo (boleh dipakai ulang); suara & gambar harus sintesis/buatan sendiri, catat di `docs/ASSET_LICENSES.md`; tidak ada soal/teks Cambridge (§9.4).
+    2. **Bundle:** tiap alat lazy ≤ ~10 KB gzip; JS awal tetap ≤ 120 KB gzip (§8.1). Font tambahan: cek ukuran dan self-host.
+    3. **Mastery:** "coba lagi sekali" tidak boleh membuat skor naik palsu; hanya jawaban pertama masuk mastery (perlu ADR, `[opus]`).
+    4. **Kelas 5–6** bisa terasa terlalu kekanak-kanakan; gaya per `data-grade-band` (T3.9) boleh lebih tenang, tetap satu identitas (konsisten dengan CR-010 jawaban 2).
+    5. **Pekerjaan konten & mockup besar**; persetujuan visual Bimo wajib sebelum kode. Risiko jadwal: Fase 3 lebih panjang, uji anak E3 digeser setelah alat selesai.
+    6. Aksesibilitas: alat berbasis ketuk (bukan seret) sebagai default, target ≥ 48 px, label per kotak, `prefers-reduced-motion` untuk confetti/animasi.
+  - **Fase aktif (3):** mengganggu sedang (menambah ± 12–14 task, menggeser T3.24–T3.25). Tidak membuka kembali fase yang sudah disetujui.
+- **Pertanyaan untuk Bimo:**
+  1. **Cakupan alat awal:** hanya alat untuk skill demo unit 1–2 (rekomendasi) atau semua alat yang ada di versi lama (jam, pecahan, nilai tempat, bentuk, dll.) sekarang?
+  2. **Coba lagi sekali:** salah → petunjuk → boleh coba sekali lagi, hanya jawaban pertama dihitung (rekomendasi, seperti versi lama), atau tetap tanpa kesempatan kedua?
+  3. **Suara otomatis:** kelas 1–2 membacakan soal otomatis dan menyorot kata (rekomendasi, mengikuti "profil Adik" lama), kelas 3+ hanya saat tombol 🔊 ditekan?
+  4. **Header/landing:** sederhanakan sekarang di CR ini (rekomendasi) atau tunggu mockup v3 dulu?
+  5. **Urutan:** mockup v3 dulu sebelum alat apa pun (rekomendasi) atau alat kisi/benda (CR-011) jalan dulu selagi mockup dibuat?
+- **Rekomendasi:** **terima, jadwalkan di Fase 3**, tepat setelah T3.23b dan menggantikan T3.23c (mockup jadi mockup v3 gabungan CR-011 + CR-012). Ditunda ke Fase 5 berarti demo dan uji anak E3 menilai rasa "ujian". Mockup dulu, kode menunggu persetujuan visual Bimo.
+- **Keputusan Bimo:** *(menunggu)*
+- **Status:** diusulkan. PRD belum diubah (menunggu keputusan dan tinjauan architect `[opus]`).
