@@ -1,10 +1,13 @@
 // @vitest-environment jsdom
 import { fireEvent, render, screen, waitFor } from '@testing-library/svelte';
 import 'fake-indexeddb/auto';
-import { beforeAll, expect, test } from 'vitest';
+import { beforeAll, expect, test, vi } from 'vitest';
 import { openDb } from '../services/db';
 import { profile } from '../stores/profile.svelte';
 import Session from './Session.svelte';
+
+// jsdom tidak punya canvas; confetti hanya dekorasi akhir sesi (dites di lib/confetti.test.ts)
+vi.mock('../lib/confetti', () => ({ celebrate: vi.fn() }));
 
 beforeAll(async () => {
   await profile.create({ nickname: 'Dina', grade: 1, avatarId: 'pipo', locale: 'id' });

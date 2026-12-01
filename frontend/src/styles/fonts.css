@@ -1,10 +1,18 @@
-/* Variable font, subset latin (OFL 1.1). Lihat docs/ASSET_LICENSES.md. */
+/* Fredoka (judul, 600 & 700) + Nunito (isi): subset latin, OFL 1.1. Lihat docs/ASSET_LICENSES.md. */
 @font-face {
-  font-family: 'Baloo 2';
+  font-family: 'Fredoka';
   font-style: normal;
-  font-weight: 400 800;
+  font-weight: 600;
   font-display: swap;
-  src: url('/fonts/baloo2-latin.woff2') format('woff2');
+  src: url('/fonts/fredoka-600-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Fredoka';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/fredoka-700-latin.woff2') format('woff2');
 }
 
 @font-face {

@@ -3,12 +3,25 @@
 @import url('../../../frontend/src/styles/tokens.css');
 @import url('tokens.css');
 
+/* Fredoka = font judul app (tokens.css); ttf pratinjau, OFL (ASSET_LICENSES.md) */
+@font-face {
+  font-family: 'Fredoka';
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/fredoka-600.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Fredoka';
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/fredoka-700.ttf') format('truetype');
+}
 @font-face {
   font-family: 'Baloo 2';
   font-weight: 400 800;
   font-display: swap;
   src:
-    url('../../../frontend/public/fonts/baloo2-latin.woff2') format('woff2'),
+    url('fonts/baloo2-latin.woff2') format('woff2'),
     url('../../fonts/baloo2-latin.woff2') format('woff2');
 }
 @font-face {

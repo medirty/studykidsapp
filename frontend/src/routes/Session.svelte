@@ -21,6 +21,8 @@
   } from '../engine/session';
   import type { Answer, Skill } from '../engine/types';
   import { t } from '../i18n';
+  import { celebrate } from '../lib/confetti';
+  import { chime, soft } from '../lib/sfx';
   import { uuidV4 } from '../lib/uuid';
   import { api } from '../services/api';
   import type { Grade, ProgressEvent, SkillMastery, SubjectId } from '../services/types';
@@ -124,6 +126,7 @@
       xp: xpFor(r.event),
     };
     phase = 'feedback';
+    (r.correct ? chime : soft)();
     await save(() => api.recordProgress(r.event));
     await save(() => api.saveSkillHistory(historiesAfter(r.state)));
   }
@@ -144,6 +147,7 @@
       }),
     };
     phase = 'summary';
+    void celebrate(me.prefs.reduceMotion);
   }
 
   $effect(() => {
@@ -211,7 +215,9 @@
     </div>
   {:else if verdict}
     <section class="panel" class:ok={verdict.correct} aria-live="polite">
-      <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
+      <div class:hop={verdict.correct}>
+        <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
+      </div>
       <h1>{t(verdict.correct ? 'session.right' : 'session.almost')}</h1>
       {#if verdict.correct}
         <p><span class="badge">{t('session.xp', { n: String(verdict.xp) })}</span></p>
@@ -260,6 +266,19 @@
     border-radius: var(--radius-md);
     background: var(--color-surface);
     text-align: center;
+  }
+  .hop {
+    animation: kiko-hop var(--duration-slow) var(--ease-bounce);
+  }
+  @keyframes kiko-hop {
+    40% {
+      transform: translateY(-14px) scale(1.08);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hop {
+      animation: none;
+    }
   }
   .panel.ok {
     background: var(--color-sunny);

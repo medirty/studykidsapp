@@ -8,9 +8,9 @@
 <style>
   .card {
     background: var(--color-surface);
-    border: 2px solid var(--color-line);
+    border: 3px solid var(--color-ink);
     border-radius: var(--radius-md);
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 4px 0 var(--color-ink);
     padding: var(--space-4);
     color: var(--color-ink);
   }
