@@ -464,7 +464,7 @@ Font: maksimal 2 keluarga font, self-hosted, `font-display: swap`, subset Latin.
 | Titik latar (`--color-bg-dot`) | `#E8DEC8` — dekoratif, bukan teks |
 | Warna per mapel | Math `#2459D6`, English `#7C3AED`, Science `#22A55B`, GP `#0EA5E9`, Wellbeing `#EC4899`, Art `#FF8A1F`, Music `#F43F5E`, Computing `#14B8A6` |
 | Radius | 12 / 20 / 999 px |
-| Font | **Baloo 2** (judul), **Nunito** (teks) — self-hosted. CR-012: Fredoka sebagai pengganti judul dipilih/ditolak Bimo di mockup v3 (B14); satu font judul saja, wordmark logo tidak berubah |
+| Font | **Fredoka** (judul, keputusan Bimo 1 Des 2026, CR-012; OFL, self-hosted, ganti Baloo 2), **Nunito** (teks). Wordmark logo tetap outline Baloo 2 (B10, tidak berubah). Satu font judul saja di app |
 | Spacing | skala 4 px (4, 8, 12, 16, 24, 32, 48) |
 
 Token disimpan di `src/styles/tokens.css` sebagai CSS variables. **TIDAK BOLEH** ada warna/hex hardcode di komponen.
@@ -1157,3 +1157,4 @@ Masih terbuka:
 | 1.16 | 28 Nov 2026 | CR-010: latar titik-titik krem jadi latar global semua layar (termasuk soal/feedback). §9.2: Background `#FFF8F2` → `#FFFDF7`, token baru `--color-bg-dot` `#E8DEC8`, paragraf latar bertitik. Tidak ada FR/DB/API yang berubah. |
 | 1.17 | 30 Nov 2026 | CR-011: mode **Explore** (coba dulu sambil dijelaskan) sebelum Challenge. FR-4, FR-5 (alur + aturan Explore tidak memengaruhi progres), §6.4 (blok `explore`), §9.3, §14 (Fase 3). Alat manipulatif Math + coba-coba generik GP/Art; skill demo saja. Tidak ada tabel DB/API yang berubah. |
 | 1.18 | 1 Des 2026 | CR-012: "mainan dulu, soal kemudian" (rasa versi lama). §9.1 poin 7 (prinsip + anti-sasaran; header/Landing tidak diubah), §6.4 (kontrak alat + `demonstrate`, alat `pattern`), FR-4, FR-5 (alat pola Art; salah → petunjuk → coba sekali lagi, hanya jawaban pertama dihitung, ADR D-016; penjelasan di ringkasan + "Tunjukkan"; chime/confetti), FR-8 (baca otomatis default kelas 1–2 + sorot kata), §9.3, §14 (Fase 3). Font tetap Baloo 2 + Nunito sampai Bimo memilih di mockup v3. Tidak ada tabel DB/API/harga/auth yang berubah. |
+| 1.19 | 1 Des 2026 | CR-012 lanjutan: font judul **Fredoka** (bukan Baloo 2) atas keputusan Bimo; wordmark logo tetap Baloo 2; Nunito tetap. §9.2. Tidak ada perubahan lain. |
