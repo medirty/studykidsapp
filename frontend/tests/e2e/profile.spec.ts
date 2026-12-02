@@ -52,7 +52,7 @@ test('bahasa pilihan bertahan setelah reload (tanpa dan dengan profil)', async (
   await page.getByText('Grade 3', { exact: true }).click();
   await page.getByLabel('Nickname').fill('Dina');
   await page.getByRole('button', { name: 'Start learning' }).click();
-  await expect(page.getByRole('heading', { level: 2, name: 'Hi, Dina!' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Hi, Dina!' })).toBeVisible();
   await page.getByRole('button', { name: /Switch language/i }).click();
   await expect(page.getByRole('button', { name: /Ganti bahasa/ })).toBeVisible(); // UI dulu
   await expect.poll(() => storedProfileLocale(page)).toBe('id'); // tunggu simpan ke IndexedDB
