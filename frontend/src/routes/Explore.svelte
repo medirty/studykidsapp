@@ -4,6 +4,7 @@
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
+  import Spoken from '../components/ui/Spoken.svelte';
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import { loadUnit } from '../engine/content';
   import { rngFor } from '../engine/rng';
@@ -36,6 +37,8 @@
     (me?.prefs.reduceMotion ?? false) || matchMedia('(prefers-reduced-motion: reduce)').matches,
   );
   const stepText = $derived(block ? loc(block.steps[step]) : '');
+  let range = $state<[number, number]>([-1, -1]);
+  const onword = (a: number, b: number) => (range = [a, b]);
 
   async function start(id: string) {
     phase = 'loading';
@@ -68,7 +71,8 @@
   });
   // Baca otomatis hanya bila diaktifkan (FR-8); tanpa Web Speech = diam.
   $effect(() => {
-    if (phase === 'ready' && settings.prefs.autoRead && stepText) speak(stepText, getLocale());
+    if (phase === 'ready' && settings.prefs.autoRead && stepText)
+      speak(stepText, getLocale(), onword);
     return stopSpeaking;
   });
 </script>
@@ -93,8 +97,8 @@
     {/key}
   </div>
   <div class="hint">
-    <p>{stepText}</p>
-    <SpeakButton text={stepText} />
+    <p><Spoken text={stepText} {range} /></p>
+    <SpeakButton text={stepText} {onword} />
   </div>
   <div class="result" role="status" aria-label={t('explore.resultLabel')}>
     <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />

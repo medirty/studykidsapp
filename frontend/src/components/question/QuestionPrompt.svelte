@@ -4,21 +4,25 @@
   import { getLocale } from '../../i18n';
   import { speak, stopSpeaking } from '../../services/speech';
   import { settings } from '../../stores/settings.svelte';
+  import Spoken from '../ui/Spoken.svelte';
   import SpeakButton from '../ui/SpeakButton.svelte';
   import { loc } from './text';
 
   let { prompt, speakText }: { prompt: LocalizedText; speakText?: LocalizedText } = $props();
 
+  let range = $state<[number, number]>([-1, -1]);
+  const onword = (a: number, b: number) => (range = [a, b]);
+
   // Auto-baca hanya bila diaktifkan (FR-8); tanpa Web Speech = diam.
   onMount(() => {
-    if (settings.prefs.autoRead) speak(loc(speakText ?? prompt), getLocale());
+    if (settings.prefs.autoRead) speak(loc(speakText ?? prompt), getLocale(), onword);
     return stopSpeaking;
   });
 </script>
 
 <div class="prompt">
-  <h1>{loc(prompt)}</h1>
-  <SpeakButton text={loc(speakText ?? prompt)} />
+  <h1><Spoken text={loc(prompt)} range={speakText ? [-1, -1] : range} /></h1>
+  <SpeakButton text={loc(speakText ?? prompt)} {onword} />
 </div>
 
 <style>

@@ -1,10 +1,14 @@
 <script lang="ts">
   import { getLocale, t } from '../../i18n';
-  import { speak, speechSupported, stopSpeaking } from '../../services/speech';
+  import { speak, speechSupported, stopSpeaking, type OnWord } from '../../services/speech';
   import { onDestroy } from 'svelte';
   import Icon from './Icon.svelte';
 
-  let { text, large = false }: { text: string; large?: boolean } = $props();
+  let {
+    text,
+    large = false,
+    onword,
+  }: { text: string; large?: boolean; onword?: OnWord } = $props();
   let fallback = $state(false);
   let pulse = $state(false);
 
@@ -16,7 +20,7 @@
   function onclick() {
     pulse = false;
     requestAnimationFrame(() => (pulse = true));
-    fallback = speak(text, getLocale()) === 'fallback';
+    fallback = speak(text, getLocale(), onword) === 'fallback';
   }
 </script>
 
