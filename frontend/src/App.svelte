@@ -16,19 +16,20 @@
     '/start': 'start.title',
     '/home': 'home.title',
   };
+  const titlePrefixes: [string, MessageKey][] = [
+    ['/map/', 'map.title'],
+    ['/session/', 'session.title'],
+    ['/explore/', 'explore.title'],
+    ['/game/', 'game.title'],
+  ];
   const pathOf = () => window.location.hash.slice(1).split('?')[0] || '/';
   let path = $state(pathOf());
   // Judul tab per route, ikut bahasa (L-7).
   $effect(() => {
     const key =
       titleKeys[path] ??
-      (path.startsWith('/map/')
-        ? 'map.title'
-        : path.startsWith('/session/')
-          ? 'session.title'
-          : path.startsWith('/game/')
-            ? 'game.title'
-            : 'notfound.title');
+      titlePrefixes.find(([prefix]) => path.startsWith(prefix))?.[1] ??
+      'notfound.title';
     document.title = key === 'landing.metaTitle' ? t(key) : `${t(key)} — ${brand.name}`;
   });
   // Band kelas di root: token & komponen menyesuaikan lewat CSS (PRD 9.1 no. 2, 6).

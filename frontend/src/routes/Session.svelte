@@ -4,6 +4,7 @@
   import { loc } from '../components/question/text';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
+  import ModeToggle from '../components/ui/ModeToggle.svelte';
   import ProgressBar from '../components/ui/ProgressBar.svelte';
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import Stars from '../components/ui/Stars.svelte';
@@ -51,6 +52,7 @@
   let given = $state.raw<Answer | null>(null);
   let verdict = $state<Verdict | null>(null);
   let saveFailed = $state(false);
+  let hasExplore = $state(false); // skill punya blok `explore` → toggle Explore/Challenge tampil
   let summary = $state<{
     stars: number;
     xp: number;
@@ -85,6 +87,7 @@
     const skill = skills[skillId];
     const unlocked = skill && (await loadUnit(skillId.split('.').slice(0, 3).join('.')));
     if (!skill || !unlocked) return (phase = 'locked');
+    hasExplore = skill.explore !== undefined;
     before = Object.fromEntries(mastery.map((m) => [m.skillId, m.mastery]));
     run = startSession({
       ...{ profileId: me.id, grade: me.grade, skill, others, now: new Date() },
@@ -204,6 +207,7 @@
       <span>{t('session.progress', { n: String(position), max: String(total) })}</span>
       <ProgressBar value={position} max={total} label={t('session.progressLabel')} />
     </div>
+    {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
   </header>
   {#if phase === 'ask'}
     {#if sq.hint}<p class="hint" role="note">💡 {loc(sq.hint)}</p>{/if}
@@ -238,12 +242,13 @@
 <style>
   .top {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: var(--space-3);
     margin-bottom: var(--space-4);
   }
   .progress {
-    flex: 1;
+    flex: 1 1 8rem;
     display: grid;
     gap: var(--space-1);
     font-size: var(--text-sm);

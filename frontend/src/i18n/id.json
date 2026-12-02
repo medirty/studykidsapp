@@ -154,5 +154,14 @@
   "game.loading": "Menyiapkan game…",
   "game.locked": "Game ini belum bisa dibuka.",
   "game.done": "Seru sekali, {name}!",
-  "game.rightCount": "{n} jawaban benar"
+  "game.rightCount": "{n} jawaban benar",
+  "explore.title": "Coba-coba",
+  "explore.loading": "Menyiapkan alat…",
+  "explore.newThings": "Benda baru",
+  "explore.leave": "Keluar dari Explore",
+  "explore.stepLabel": "Petunjuk",
+  "explore.resultLabel": "Hasil",
+  "mode.label": "Cara belajar",
+  "mode.explore": "Explore",
+  "mode.challenge": "Challenge"
 }

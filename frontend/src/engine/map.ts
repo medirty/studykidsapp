@@ -9,6 +9,7 @@ export interface MapStop {
   title: LocalizedText;
   stars: number; // 0–3
   status: StopStatus;
+  explore: boolean; // skill has an `explore` block: the map opens Explore, else Challenge (D-018 a)
 }
 
 export interface MapIsland {
@@ -25,7 +26,7 @@ function stops(unit: Unit, stars: Map<string, number>): MapStop[] {
     const n = stars.get(s.id) ?? 0;
     const prev = i === 0 ? 1 : (stars.get(unit.skills[i - 1]!.id) ?? 0);
     const status: StopStatus = n >= 1 ? 'done' : prev >= 1 ? 'open' : 'locked';
-    return { id: s.id, title: s.title, stars: n, status };
+    return { id: s.id, title: s.title, stars: n, status, explore: s.explore !== undefined };
   });
 }
 

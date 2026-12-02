@@ -154,5 +154,14 @@
   "game.loading": "Getting the game ready…",
   "game.locked": "This game cannot be opened yet.",
   "game.done": "Great fun, {name}!",
-  "game.rightCount": "{n} correct"
+  "game.rightCount": "{n} correct",
+  "explore.title": "Try it out",
+  "explore.loading": "Getting the tool ready…",
+  "explore.newThings": "New things",
+  "explore.leave": "Leave Explore",
+  "explore.stepLabel": "Hint",
+  "explore.resultLabel": "Result",
+  "mode.label": "Way to learn",
+  "mode.explore": "Explore",
+  "mode.challenge": "Challenge"
 }
