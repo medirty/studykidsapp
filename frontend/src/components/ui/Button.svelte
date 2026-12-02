@@ -9,7 +9,7 @@
     onclick,
     children,
   }: {
-    variant?: 'primary' | 'secondary';
+    variant?: 'primary' | 'secondary' | 'success';
     large?: boolean; // kelas 1-2: 72 px
     disabled?: boolean;
     type?: 'button' | 'submit';
@@ -47,6 +47,10 @@
   }
   .primary {
     background: var(--color-primary);
+    color: var(--color-ink);
+  }
+  .success {
+    background: var(--color-success); /* Check: hijau, teks Ink (kontras ≥ 4,5:1) */
     color: var(--color-ink);
   }
   .secondary {

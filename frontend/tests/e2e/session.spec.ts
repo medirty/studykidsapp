@@ -4,15 +4,20 @@ import { expect, test, type Page } from '@playwright/test';
 // E2 (Fase 3): coba demo → sesi → ringkasan, offline; progres bertahan setelah reload.
 async function answerOne(page: Page) {
   const check = page.getByRole('button', { name: 'Periksa' });
-  await expect(check).toBeVisible();
-  // Pilihan / tombol keypad pertama: menerima mcq, input (angka), dan tf.
-  await page
-    .locator('main button:not([disabled]):not([aria-label="Dengarkan"])')
-    .filter({ hasNotText: 'Periksa' })
-    .first()
-    .click();
-  await check.click();
-  await page.getByRole('button', { name: 'Lanjut' }).click();
+  const next = page.getByRole('button', { name: 'Lanjut' });
+  // Jawaban salah memberi satu kesempatan lagi (D-016): jawab ulang sampai tombol Lanjut muncul.
+  for (let i = 0; i < 2 && !(await next.isVisible()); i++) {
+    await expect(check).toBeVisible();
+    // Pilihan / tombol keypad pertama yang aktif: menerima mcq, input (angka), dan tf.
+    await page
+      .locator('main button:not([disabled]):not([aria-label="Dengarkan"])')
+      .filter({ hasNotText: 'Periksa' })
+      .first()
+      .click();
+    await check.click();
+    await expect(next.or(check)).toBeVisible();
+  }
+  await next.click();
 }
 
 test('sesi offline: Beranda → Math → skill → 8 soal → ringkasan; progres bertahan', async ({

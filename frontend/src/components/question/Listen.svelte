@@ -9,10 +9,12 @@
   let {
     question,
     disabled = false,
+    blocked = [],
     onchange,
   }: {
     question: QuestionOf<'listen'>;
     disabled?: boolean;
+    blocked?: string[];
     onchange: (a: string | null) => void;
   } = $props();
   let picked = $state<string[]>([]);
@@ -27,7 +29,7 @@
   <QuestionPrompt prompt={question.prompt} />
   <p class="center"><SpeakButton text={loc(question.speak)} large /></p>
   <p class="hint">{t('q.listenHint')}</p>
-  <ChoiceList choices={question.choices} selected={picked} {disabled} onselect={select} />
+  <ChoiceList choices={question.choices} selected={picked} {disabled} {blocked} onselect={select} />
 </div>
 
 <style>

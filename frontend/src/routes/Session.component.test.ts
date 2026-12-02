@@ -9,6 +9,14 @@ import Session from './Session.svelte';
 // jsdom tidak punya canvas; confetti hanya dekorasi akhir sesi (dites di lib/confetti.test.ts)
 vi.mock('../lib/confetti', () => ({ celebrate: vi.fn() }));
 
+// Nilai jawaban dikendalikan test: antrian `verdicts` dulu, habis → benar. Semua soal boleh coba lagi.
+const verdicts: boolean[] = [];
+vi.mock('../engine/generators/registry', async (orig) => ({
+  ...(await orig<typeof import('../engine/generators/registry')>()),
+  checkAnswer: () => verdicts.shift() ?? true,
+}));
+vi.mock('../components/question/retry', () => ({ canRetry: () => true }));
+
 beforeAll(async () => {
   await profile.create({ nickname: 'Dina', grade: 1, avatarId: 'pipo', locale: 'id' });
 });
@@ -31,6 +39,31 @@ test('Session: 8 soal kelas 1 → ringkasan; progres + antrian sinkron tersimpan
   await waitFor(async () => expect(await db.progressEvents.count()).toBe(8));
   expect(await db.syncQueue.count()).toBe(8);
   expect((await db.skillHistory.toArray()).length).toBeGreaterThan(0);
+});
+
+test('Session D-016: salah → coba lagi benar = 1 event salah, tanpa XP tambahan; ringkasan memuat penjelasan', async () => {
+  const db = await openDb();
+  await db.progressEvents.clear();
+  await db.syncQueue.clear();
+  verdicts.splice(0, verdicts.length, false, true); // jawaban pertama salah, kedua benar
+  render(Session, { params: { skillId: 'math.g1.u1.s1' } });
+  const check = await screen.findByRole('button', { name: 'Periksa' });
+  await fireEvent.click(screen.getAllByRole('button').find((b) => b !== check)!);
+  await fireEvent.click(check);
+  expect(await screen.findByRole('note')).toBeTruthy(); // banner petunjuk kuning
+  expect(screen.queryByText(/Jawaban yang benar/)).toBeNull(); // jawaban belum dibuka
+  const again = await screen.findByRole('button', { name: 'Periksa' });
+  await fireEvent.click(screen.getAllByRole('button').find((b) => b !== again)!);
+  await fireEvent.click(again);
+  expect(await screen.findByText('Hebat, benar!')).toBeTruthy();
+  expect(screen.queryByText(/\+10 XP/)).toBeNull(); // benar di percobaan kedua: tanpa XP
+  await fireEvent.click(await screen.findByRole('button', { name: 'Lanjut' }));
+  for (let i = 1; i < 8; i++) await answerOne();
+  expect(await screen.findByText('Perlu dilihat lagi')).toBeTruthy();
+  const events = await db.progressEvents.toArray();
+  expect(events.length).toBe(8);
+  expect(events.filter((e) => !e.correct).length).toBe(1);
+  expect(await db.syncQueue.count()).toBe(8);
 });
 
 test('Session: skill yang tidak ada / terkunci = pesan ramah, bukan error', async () => {

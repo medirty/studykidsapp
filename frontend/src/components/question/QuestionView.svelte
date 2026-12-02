@@ -14,12 +14,18 @@
   let {
     question,
     disabled = false,
+    blocked = [],
     onchange,
-  }: { question: Question; disabled?: boolean; onchange: (a: Answer | null) => void } = $props();
+  }: {
+    question: Question;
+    disabled?: boolean;
+    blocked?: string[];
+    onchange: (a: Answer | null) => void;
+  } = $props();
 </script>
 
 {#if question.format === 'mcq'}
-  <Mcq {question} {disabled} {onchange} />
+  <Mcq {question} {disabled} {blocked} {onchange} />
 {:else if question.format === 'input'}
   <Input {question} {disabled} {onchange} />
 {:else if question.format === 'tf'}
@@ -27,7 +33,7 @@
 {:else if question.format === 'tap'}
   <Tap {question} {disabled} {onchange} />
 {:else if question.format === 'listen'}
-  <Listen {question} {disabled} {onchange} />
+  <Listen {question} {disabled} {blocked} {onchange} />
 {:else if question.format === 'dragdrop'}
   <DragDrop {question} {disabled} {onchange} />
 {:else if question.format === 'match'}

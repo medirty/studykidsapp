@@ -8,10 +8,12 @@
   let {
     question,
     disabled = false,
+    blocked = [],
     onchange,
   }: {
     question: QuestionOf<'mcq'>;
     disabled?: boolean;
+    blocked?: string[];
     onchange: (a: string | null) => void;
   } = $props();
   let picked = $state<string[]>([]);
@@ -24,7 +26,7 @@
 
 <div class="stack">
   <QuestionPrompt prompt={question.prompt} />
-  <ChoiceList choices={question.choices} selected={picked} {disabled} onselect={select} />
+  <ChoiceList choices={question.choices} selected={picked} {disabled} {blocked} onselect={select} />
 </div>
 
 <style>
