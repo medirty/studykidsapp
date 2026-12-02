@@ -23,6 +23,9 @@
     type SessionState,
   } from '../engine/session';
   import type { Answer, Skill } from '../engine/types';
+  import Demonstrate from '../explore/Demonstrate.svelte';
+  import { demoFor, type ExploreDemo } from '../explore/demo';
+  import { tools } from '../explore/registry';
   import { t } from '../i18n';
   import { celebrate } from '../lib/confetti';
   import { chime, soft } from '../lib/sfx';
@@ -41,6 +44,7 @@
   interface Missed {
     right: string | null;
     explain: string;
+    demo: ExploreDemo | null; // "Tunjukkan" hanya bila ada alat untuk soal ini (D-017 c)
   }
   interface Delta {
     title: string;
@@ -58,6 +62,7 @@
   let given = $state.raw<Answer | null>(null);
   let verdict = $state<Verdict | null>(null);
   let saveFailed = $state(false);
+  let showing = $state.raw<ExploreDemo | null>(null);
   let hasExplore = $state(false); // skill punya blok `explore` → toggle Explore/Challenge tampil
   let summary = $state<{
     stars: number;
@@ -151,7 +156,10 @@
     events.push(r.event);
     const explain = loc(sq.question.hint ?? skill.explain);
     const right = answerText(sq.question);
-    if (!r.correct) missed.push({ right, explain });
+    if (!r.correct) {
+      const demo = demoFor(sq.question);
+      missed.push({ right, explain, demo: demo && tools[demo.tool] ? demo : null });
+    }
     const again = !r.correct && canRetry(sq.question);
     if (again) {
       retry = { hint: explain, blocked: typeof first === 'string' ? [first] : [], n: 1 };
@@ -201,6 +209,13 @@
 {:else if phase === 'locked'}
   <p role="status">{t('session.locked')}</p>
   <a class="exit" href="#/home">← {t('map.back')}</a>
+{:else if showing}
+  <Demonstrate
+    demo={showing}
+    reduceMotion={me.prefs.reduceMotion ||
+      !!matchMedia?.('(prefers-reduced-motion: reduce)').matches}
+    onclose={() => (showing = null)}
+  />
 {:else if phase === 'summary' && summary}
   <section class="panel ok" aria-labelledby="h-sum">
     <Kiko mood="senang" size={140} />
@@ -239,6 +254,12 @@
               {m.explain}
             </span>
             <SpeakButton text={m.explain} />
+            {#if m.demo}
+              {@const demo = m.demo}
+              <Button variant="secondary" onclick={() => (showing = demo)}>
+                {t('show.button')}
+              </Button>
+            {/if}
           </li>
         {/each}
       </ul>
@@ -381,6 +402,7 @@
     border-bottom: 1px solid var(--color-line);
   }
   .missed li {
+    flex-wrap: wrap;
     align-items: center;
   }
   .actions {
