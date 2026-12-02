@@ -19,6 +19,8 @@ export default defineConfig(({ mode, command }) => {
         workbox: {
           globPatterns: ['**/*.{js,css,html,woff2,svg,png}'],
           navigateFallback: 'index.html',
+          // Mockup HTML statis (/mockups/*.html) tidak boleh diganti shell app oleh SW.
+          navigateFallbackDenylist: [/\/mockups\//],
         },
         manifest: {
           name: brand.name,
