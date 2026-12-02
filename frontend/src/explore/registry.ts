@@ -3,4 +3,6 @@ import type { ExploreTools } from '../engine/types';
 
 // shortcut: registri parsial, alat didaftarkan satu per satu oleh T3.23p–s; ganti ke `satisfies ExploreTools`
 // (semua alat wajib) begitu keempatnya ada, supaya alat yang belum terdaftar gagal typecheck.
-export const tools: Partial<ExploreTools> = {};
+export const tools: Partial<ExploreTools> = {
+  counters: () => import('./counters/Tool.svelte'),
+};
