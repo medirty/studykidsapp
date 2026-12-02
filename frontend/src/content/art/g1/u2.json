@@ -588,6 +588,96 @@
       "explain": {
         "id": "Garis bisa lurus, melengkung, zig-zag, atau putus-putus. Garis dipakai untuk menggambar.",
         "en": "Lines can be straight, curved, zig-zag or dotted. We use lines to draw."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "✏️",
+            "label": {
+              "id": "Pensil",
+              "en": "Pencil"
+            }
+          },
+          "things": [
+            {
+              "icon": "➖",
+              "label": {
+                "id": "Garis lurus",
+                "en": "Straight line"
+              },
+              "result": {
+                "id": "Garis lurus tidak bengkok.",
+                "en": "A straight line does not bend."
+              }
+            },
+            {
+              "icon": "〰️",
+              "label": {
+                "id": "Garis bergelombang",
+                "en": "Wavy line"
+              },
+              "result": {
+                "id": "Garis bergelombang naik turun seperti ombak.",
+                "en": "A wavy line goes up and down like waves."
+              }
+            },
+            {
+              "icon": "⚡",
+              "label": {
+                "id": "Garis zig-zag",
+                "en": "Zig-zag line"
+              },
+              "result": {
+                "id": "Garis zig-zag patah-patah ke kiri dan kanan.",
+                "en": "A zig-zag line turns sharply left and right."
+              }
+            },
+            {
+              "icon": "🌀",
+              "label": {
+                "id": "Garis spiral",
+                "en": "Spiral line"
+              },
+              "result": {
+                "id": "Garis spiral berputar melingkar.",
+                "en": "A spiral line winds round and round."
+              }
+            },
+            {
+              "icon": "➰",
+              "label": {
+                "id": "Garis lengkung",
+                "en": "Curved line"
+              },
+              "result": {
+                "id": "Garis lengkung membentuk busur.",
+                "en": "A curved line makes an arc."
+              }
+            },
+            {
+              "icon": "┄",
+              "label": {
+                "id": "Garis putus-putus",
+                "en": "Dotted line"
+              },
+              "result": {
+                "id": "Garis putus-putus terdiri dari titik-titik kecil.",
+                "en": "A dotted line is made of little dots."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Pola adalah susunan yang berulang. Kita bisa meneruskan pola dengan melihat urutannya.",
         "en": "A pattern is an arrangement that repeats. We continue a pattern by looking at its order."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🧵",
+            "label": {
+              "id": "Kain",
+              "en": "Cloth"
+            }
+          },
+          "things": [
+            {
+              "icon": "🔴🔵🔴🔵",
+              "label": {
+                "id": "Merah biru",
+                "en": "Red blue"
+              },
+              "result": {
+                "id": "Merah, biru, merah, biru: pola AB berulang.",
+                "en": "Red, blue, red, blue: an AB pattern repeating."
+              }
+            },
+            {
+              "icon": "🔴🔴🔵",
+              "label": {
+                "id": "Dua merah satu biru",
+                "en": "Two red one blue"
+              },
+              "result": {
+                "id": "Dua merah lalu satu biru: pola AAB.",
+                "en": "Two reds then a blue: an AAB pattern."
+              }
+            },
+            {
+              "icon": "🟡🟢🔵",
+              "label": {
+                "id": "Tiga warna",
+                "en": "Three colours"
+              },
+              "result": {
+                "id": "Kuning, hijau, biru berulang: pola ABC.",
+                "en": "Yellow, green, blue repeating: an ABC pattern."
+              }
+            },
+            {
+              "icon": "🔺🔵🔺🔵",
+              "label": {
+                "id": "Segitiga lingkaran",
+                "en": "Triangle circle"
+              },
+              "result": {
+                "id": "Segitiga dan lingkaran bergantian: pola AB.",
+                "en": "Triangle and circle taking turns: an AB pattern."
+              }
+            },
+            {
+              "icon": "⭐⭐🌙",
+              "label": {
+                "id": "Dua bintang satu bulan",
+                "en": "Two stars one moon"
+              },
+              "result": {
+                "id": "Dua bintang lalu satu bulan: pola AAB.",
+                "en": "Two stars then a moon: an AAB pattern."
+              }
+            },
+            {
+              "icon": "🍎🍌🍎🍌",
+              "label": {
+                "id": "Apel pisang",
+                "en": "Apple banana"
+              },
+              "result": {
+                "id": "Apel dan pisang bergantian: pola AB.",
+                "en": "Apple and banana taking turns: an AB pattern."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Batik adalah kain dengan gambar dari lilin dan pewarna. Wayang adalah boneka bayangan dari kulit yang dimainkan dalang.",
         "en": "Batik is cloth with drawings made from wax and dye. Wayang is a shadow puppet made of leather, played by a puppeteer."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🇮🇩",
+            "label": {
+              "id": "Seni Jawa",
+              "en": "Javanese art"
+            }
+          },
+          "things": [
+            {
+              "icon": "👘",
+              "label": {
+                "id": "Batik",
+                "en": "Batik"
+              },
+              "result": {
+                "id": "Batik adalah kain bergambar dengan lilin dan pewarna.",
+                "en": "Batik is cloth decorated with wax and dye."
+              }
+            },
+            {
+              "icon": "🕯️",
+              "label": {
+                "id": "Canting",
+                "en": "Canting"
+              },
+              "result": {
+                "id": "Canting adalah alat menggambar lilin pada kain batik.",
+                "en": "A canting is a tool that draws wax on batik cloth."
+              }
+            },
+            {
+              "icon": "🎭",
+              "label": {
+                "id": "Wayang kulit",
+                "en": "Shadow puppet"
+              },
+              "result": {
+                "id": "Wayang kulit dimainkan di balik layar.",
+                "en": "Shadow puppets are played behind a screen."
+              }
+            },
+            {
+              "icon": "🧑‍🎤",
+              "label": {
+                "id": "Dalang",
+                "en": "Puppeteer"
+              },
+              "result": {
+                "id": "Dalang memainkan wayang dan bercerita.",
+                "en": "The dalang moves the puppets and tells the story."
+              }
+            },
+            {
+              "icon": "🧵",
+              "label": {
+                "id": "Kain putih",
+                "en": "White cloth"
+              },
+              "result": {
+                "id": "Batik dimulai dari kain polos.",
+                "en": "Batik starts from plain cloth."
+              }
+            },
+            {
+              "icon": "🌸",
+              "label": {
+                "id": "Motif",
+                "en": "Motif"
+              },
+              "result": {
+                "id": "Motif batik bisa berupa bunga, daun, dan hewan.",
+                "en": "Batik motifs can be flowers, leaves and animals."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1778,6 +2048,26 @@
       "explain": {
         "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
         "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      },
+      "explore": {
+        "tool": "pattern",
+        "params": {
+          "maxPeriod": 2
+        },
+        "steps": [
+          {
+            "id": "Lihat deretan motif dari kiri ke kanan.",
+            "en": "Look at the row of motifs from left to right."
+          },
+          {
+            "id": "Cari bagian yang berulang.",
+            "en": "Find the part that repeats."
+          },
+          {
+            "id": "Ketuk motif yang melanjutkan pola.",
+            "en": "Tap the motif that continues the pattern."
+          }
+        ]
       }
     }
   ]

@@ -589,6 +589,96 @@
       "explain": {
         "id": "Seniman memakai simbol dan warna untuk menyampaikan pesan. Makna warna dapat berbeda antar budaya.",
         "en": "Artists use symbols and colour to carry a message. The meaning of colour can differ between cultures."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🎨",
+            "label": {
+              "id": "Makna warna",
+              "en": "Colour meaning"
+            }
+          },
+          "things": [
+            {
+              "icon": "🔴",
+              "label": {
+                "id": "Merah",
+                "en": "Red"
+              },
+              "result": {
+                "id": "Merah bisa berarti berani, atau bahaya di rambu.",
+                "en": "Red can mean brave, or danger on a sign."
+              }
+            },
+            {
+              "icon": "🟢",
+              "label": {
+                "id": "Hijau",
+                "en": "Green"
+              },
+              "result": {
+                "id": "Hijau sering berarti alam dan aman.",
+                "en": "Green often means nature and safe."
+              }
+            },
+            {
+              "icon": "🔵",
+              "label": {
+                "id": "Biru",
+                "en": "Blue"
+              },
+              "result": {
+                "id": "Biru sering berarti tenang dan tepercaya.",
+                "en": "Blue often means calm and trustworthy."
+              }
+            },
+            {
+              "icon": "⚪",
+              "label": {
+                "id": "Putih",
+                "en": "White"
+              },
+              "result": {
+                "id": "Putih sering berarti bersih dan suci.",
+                "en": "White often means clean and pure."
+              }
+            },
+            {
+              "icon": "⚫",
+              "label": {
+                "id": "Hitam",
+                "en": "Black"
+              },
+              "result": {
+                "id": "Hitam bisa berarti duka atau terlihat elegan.",
+                "en": "Black can mean mourning or look elegant."
+              }
+            },
+            {
+              "icon": "🟡",
+              "label": {
+                "id": "Kuning",
+                "en": "Yellow"
+              },
+              "result": {
+                "id": "Kuning sering berarti ceria dan hati-hati.",
+                "en": "Yellow often means cheerful and careful."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1175,6 +1265,96 @@
       "explain": {
         "id": "Seni merekam peristiwa dan nilai suatu masa. Mural, patung, dan lukisan sering dipakai untuk mengenang tokoh dan kejadian.",
         "en": "Art records events and values of a time. Murals, statues and paintings often remember people and events."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "📜",
+            "label": {
+              "id": "Sejarah",
+              "en": "History"
+            }
+          },
+          "things": [
+            {
+              "icon": "🖐️",
+              "label": {
+                "id": "Cap tangan",
+                "en": "Hand stencil"
+              },
+              "result": {
+                "id": "Cap tangan di gua Sulawesi dibuat sangat lama sekali.",
+                "en": "Hand stencils in Sulawesi caves were made very long ago."
+              }
+            },
+            {
+              "icon": "🛕",
+              "label": {
+                "id": "Candi",
+                "en": "Temple"
+              },
+              "result": {
+                "id": "Relief candi menceritakan kisah masa lalu.",
+                "en": "Temple reliefs tell stories from the past."
+              }
+            },
+            {
+              "icon": "📸",
+              "label": {
+                "id": "Foto",
+                "en": "Photograph"
+              },
+              "result": {
+                "id": "Foto lama merekam peristiwa sejarah.",
+                "en": "Old photos record historic events."
+              }
+            },
+            {
+              "icon": "🖨️",
+              "label": {
+                "id": "Mesin cetak",
+                "en": "Printing press"
+              },
+              "result": {
+                "id": "Mesin cetak membuat gambar dan buku bisa digandakan.",
+                "en": "The printing press made pictures and books easy to copy."
+              }
+            },
+            {
+              "icon": "📢",
+              "label": {
+                "id": "Poster perjuangan",
+                "en": "Struggle poster"
+              },
+              "result": {
+                "id": "Poster masa perjuangan mengajak rakyat bersatu.",
+                "en": "Posters from the struggle years called people to unite."
+              }
+            },
+            {
+              "icon": "🖼️",
+              "label": {
+                "id": "Raden Saleh",
+                "en": "Raden Saleh"
+              },
+              "result": {
+                "id": "Raden Saleh adalah pelukis Indonesia terkenal abad ke-19.",
+                "en": "Raden Saleh was a famous Indonesian painter of the 19th century."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1761,6 +1941,96 @@
       "explain": {
         "id": "Mengapresiasi karya dilakukan dengan mendeskripsikan apa yang terlihat, menganalisis cara pembuatannya, menafsirkan maknanya, lalu menilai dengan alasan. Kritik yang baik santun dan membangun.",
         "en": "To appreciate a work, describe what you see, analyse how it was made, interpret its meaning and then judge with reasons. Good feedback is polite and constructive."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🧐",
+            "label": {
+              "id": "Pengamat",
+              "en": "Viewer"
+            }
+          },
+          "things": [
+            {
+              "icon": "👀",
+              "label": {
+                "id": "Mengamati",
+                "en": "Observing"
+              },
+              "result": {
+                "id": "Lihat dulu warna, garis, dan bentuknya.",
+                "en": "First look at the colours, lines and shapes."
+              }
+            },
+            {
+              "icon": "🧠",
+              "label": {
+                "id": "Menafsirkan",
+                "en": "Interpreting"
+              },
+              "result": {
+                "id": "Menafsirkan: apa pesan dari karya ini?",
+                "en": "Interpreting: what message does this work give?"
+              }
+            },
+            {
+              "icon": "💬",
+              "label": {
+                "id": "Menilai",
+                "en": "Judging"
+              },
+              "result": {
+                "id": "Beri pendapat dan sebutkan alasannya.",
+                "en": "Give your opinion and say why."
+              }
+            },
+            {
+              "icon": "🤝",
+              "label": {
+                "id": "Menghargai",
+                "en": "Respecting"
+              },
+              "result": {
+                "id": "Hargai karya temanmu walau seleranya berbeda.",
+                "en": "Respect a friend’s work even if your tastes differ."
+              }
+            },
+            {
+              "icon": "🖌️",
+              "label": {
+                "id": "Teknik",
+                "en": "Technique"
+              },
+              "result": {
+                "id": "Perhatikan teknik dan bahan yang dipakai.",
+                "en": "Notice the technique and materials used."
+              }
+            },
+            {
+              "icon": "❤️",
+              "label": {
+                "id": "Perasaan",
+                "en": "Feelings"
+              },
+              "result": {
+                "id": "Apa yang kamu rasakan saat melihat karya ini?",
+                "en": "What do you feel when you look at this work?"
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1781,6 +2051,26 @@
       "explain": {
         "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
         "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      },
+      "explore": {
+        "tool": "pattern",
+        "params": {
+          "maxPeriod": 4
+        },
+        "steps": [
+          {
+            "id": "Lihat deretan motif dari kiri ke kanan.",
+            "en": "Look at the row of motifs from left to right."
+          },
+          {
+            "id": "Cari bagian yang berulang.",
+            "en": "Find the part that repeats."
+          },
+          {
+            "id": "Ketuk motif yang melanjutkan pola.",
+            "en": "Tap the motif that continues the pattern."
+          }
+        ]
       }
     }
   ]

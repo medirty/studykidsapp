@@ -588,6 +588,96 @@
       "explain": {
         "id": "Buang sampah di tempatnya, hemat air dan listrik, dan sayangi tanaman.",
         "en": "Put rubbish in the bin, save water and electricity, and care for plants."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🗑️",
+            "label": {
+              "id": "Tempat sampah",
+              "en": "Bin"
+            }
+          },
+          "things": [
+            {
+              "icon": "🍌",
+              "label": {
+                "id": "Kulit pisang",
+                "en": "Banana peel"
+              },
+              "result": {
+                "id": "Kulit pisang masuk tempat sampah, bukan ke jalan.",
+                "en": "A banana peel goes in the bin, not on the road."
+              }
+            },
+            {
+              "icon": "🥤",
+              "label": {
+                "id": "Gelas plastik",
+                "en": "Plastic cup"
+              },
+              "result": {
+                "id": "Gelas plastik dibuang ke tempat sampah.",
+                "en": "A plastic cup goes in the bin."
+              }
+            },
+            {
+              "icon": "📄",
+              "label": {
+                "id": "Kertas bekas",
+                "en": "Used paper"
+              },
+              "result": {
+                "id": "Kertas bekas dibuang ke tempat sampah atau dipakai lagi.",
+                "en": "Used paper goes in the bin or gets used again."
+              }
+            },
+            {
+              "icon": "🍬",
+              "label": {
+                "id": "Bungkus permen",
+                "en": "Candy wrapper"
+              },
+              "result": {
+                "id": "Bungkus permen jangan dibuang sembarangan!",
+                "en": "Never drop a candy wrapper on the ground!"
+              }
+            },
+            {
+              "icon": "🍎",
+              "label": {
+                "id": "Sisa apel",
+                "en": "Apple core"
+              },
+              "result": {
+                "id": "Sisa apel masuk tempat sampah.",
+                "en": "An apple core goes in the bin."
+              }
+            },
+            {
+              "icon": "🧃",
+              "label": {
+                "id": "Kotak jus",
+                "en": "Juice box"
+              },
+              "result": {
+                "id": "Kotak jus kosong dibuang ke tempat sampah.",
+                "en": "An empty juice box goes in the bin."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Hewan dan tumbuhan adalah makhluk hidup. Kita menyayangi dan merawatnya.",
         "en": "Animals and plants are living things. We love and care for them."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌳",
+            "label": {
+              "id": "Kebun",
+              "en": "Garden"
+            }
+          },
+          "things": [
+            {
+              "icon": "💧",
+              "label": {
+                "id": "Air",
+                "en": "Water"
+              },
+              "result": {
+                "id": "Air membuat tanaman segar dan tumbuh.",
+                "en": "Water keeps plants fresh and growing."
+              }
+            },
+            {
+              "icon": "☀️",
+              "label": {
+                "id": "Sinar matahari",
+                "en": "Sunshine"
+              },
+              "result": {
+                "id": "Tanaman butuh cahaya matahari untuk tumbuh.",
+                "en": "Plants need sunlight to grow."
+              }
+            },
+            {
+              "icon": "🐝",
+              "label": {
+                "id": "Lebah",
+                "en": "Bee"
+              },
+              "result": {
+                "id": "Lebah membantu bunga menjadi buah.",
+                "en": "Bees help flowers turn into fruit."
+              }
+            },
+            {
+              "icon": "🪱",
+              "label": {
+                "id": "Cacing",
+                "en": "Earthworm"
+              },
+              "result": {
+                "id": "Cacing membuat tanah menjadi gembur.",
+                "en": "Earthworms make the soil loose and rich."
+              }
+            },
+            {
+              "icon": "🐦",
+              "label": {
+                "id": "Burung",
+                "en": "Bird"
+              },
+              "result": {
+                "id": "Burung memakan ulat dan menyebarkan biji.",
+                "en": "Birds eat caterpillars and spread seeds."
+              }
+            },
+            {
+              "icon": "🍬",
+              "label": {
+                "id": "Permen",
+                "en": "Sweets"
+              },
+              "result": {
+                "id": "Permen bukan makanan tanaman!",
+                "en": "Sweets are not food for plants!"
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Matikan lampu dan keran saat tidak dipakai.",
         "en": "Turn off lights and taps when not in use."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🏠",
+            "label": {
+              "id": "Rumah",
+              "en": "House"
+            }
+          },
+          "things": [
+            {
+              "icon": "🚰",
+              "label": {
+                "id": "Keran terbuka",
+                "en": "Open tap"
+              },
+              "result": {
+                "id": "Tutup keran setelah dipakai supaya air tidak terbuang.",
+                "en": "Close the tap after use so water is not wasted."
+              }
+            },
+            {
+              "icon": "💡",
+              "label": {
+                "id": "Lampu menyala",
+                "en": "Light on"
+              },
+              "result": {
+                "id": "Matikan lampu kalau tidak dipakai.",
+                "en": "Turn off the light when you do not need it."
+              }
+            },
+            {
+              "icon": "🪥",
+              "label": {
+                "id": "Sikat gigi",
+                "en": "Toothbrush"
+              },
+              "result": {
+                "id": "Matikan keran saat menyikat gigi.",
+                "en": "Turn off the tap while you brush your teeth."
+              }
+            },
+            {
+              "icon": "📺",
+              "label": {
+                "id": "TV menyala",
+                "en": "TV on"
+              },
+              "result": {
+                "id": "Matikan TV kalau tidak ditonton.",
+                "en": "Turn off the TV when nobody is watching."
+              }
+            },
+            {
+              "icon": "🪣",
+              "label": {
+                "id": "Ember",
+                "en": "Bucket"
+              },
+              "result": {
+                "id": "Mandi dengan gayung lebih hemat air.",
+                "en": "Washing with a scoop saves water."
+              }
+            },
+            {
+              "icon": "🔌",
+              "label": {
+                "id": "Colokan",
+                "en": "Plug"
+              },
+              "result": {
+                "id": "Cabut colokan yang tidak dipakai.",
+                "en": "Unplug things you are not using."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

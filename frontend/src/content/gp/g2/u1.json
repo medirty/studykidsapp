@@ -588,6 +588,96 @@
       "explain": {
         "id": "Air bersih itu berharga. Pilah sampah dan kurangi pemakaian plastik.",
         "en": "Clean water is precious. Sort rubbish and use less plastic."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "💧",
+            "label": {
+              "id": "Sungai bersih",
+              "en": "Clean river"
+            }
+          },
+          "things": [
+            {
+              "icon": "🛍️",
+              "label": {
+                "id": "Kantong plastik",
+                "en": "Plastic bag"
+              },
+              "result": {
+                "id": "Plastik di sungai membuat air kotor dan hewan terluka.",
+                "en": "Plastic in the river makes water dirty and hurts animals."
+              }
+            },
+            {
+              "icon": "🥫",
+              "label": {
+                "id": "Kaleng",
+                "en": "Can"
+              },
+              "result": {
+                "id": "Kaleng dibuang ke tempat sampah, bukan ke sungai.",
+                "en": "Cans go in the bin, not in the river."
+              }
+            },
+            {
+              "icon": "🐟",
+              "label": {
+                "id": "Ikan",
+                "en": "Fish"
+              },
+              "result": {
+                "id": "Ikan hidup sehat di air yang bersih.",
+                "en": "Fish live well in clean water."
+              }
+            },
+            {
+              "icon": "🧤",
+              "label": {
+                "id": "Memungut sampah",
+                "en": "Picking up rubbish"
+              },
+              "result": {
+                "id": "Memungut sampah membuat sungai bersih lagi.",
+                "en": "Picking up rubbish makes the river clean again."
+              }
+            },
+            {
+              "icon": "🛢️",
+              "label": {
+                "id": "Minyak bekas",
+                "en": "Used oil"
+              },
+              "result": {
+                "id": "Minyak bekas jangan dibuang ke saluran air.",
+                "en": "Never pour used oil down the drain."
+              }
+            },
+            {
+              "icon": "🌱",
+              "label": {
+                "id": "Tanaman air",
+                "en": "Water plants"
+              },
+              "result": {
+                "id": "Tanaman air membantu menjernihkan air.",
+                "en": "Water plants help clean the water."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Air berasal dari hujan, sungai, dan tanah. Air bersih harus dihemat.",
         "en": "Water comes from rain, rivers and the ground. Clean water must be saved."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🚿",
+            "label": {
+              "id": "Keran",
+              "en": "Tap"
+            }
+          },
+          "things": [
+            {
+              "icon": "🌧️",
+              "label": {
+                "id": "Hujan",
+                "en": "Rain"
+              },
+              "result": {
+                "id": "Hujan mengisi sungai dan sumur.",
+                "en": "Rain fills rivers and wells."
+              }
+            },
+            {
+              "icon": "⛰️",
+              "label": {
+                "id": "Mata air",
+                "en": "Spring"
+              },
+              "result": {
+                "id": "Mata air adalah sumber air dari pegunungan.",
+                "en": "A spring is water coming out of the mountains."
+              }
+            },
+            {
+              "icon": "🚿",
+              "label": {
+                "id": "Mandi singkat",
+                "en": "Short shower"
+              },
+              "result": {
+                "id": "Mandi singkat menghemat air.",
+                "en": "A short shower saves water."
+              }
+            },
+            {
+              "icon": "💦",
+              "label": {
+                "id": "Keran bocor",
+                "en": "Leaking tap"
+              },
+              "result": {
+                "id": "Keran bocor memboroskan air. Minta orang dewasa memperbaikinya.",
+                "en": "A leaking tap wastes water. Ask a grown-up to fix it."
+              }
+            },
+            {
+              "icon": "🧺",
+              "label": {
+                "id": "Air cucian sayur",
+                "en": "Veggie rinse water"
+              },
+              "result": {
+                "id": "Air bekas cuci sayur bisa dipakai menyiram tanaman.",
+                "en": "Water from rinsing vegetables can water plants."
+              }
+            },
+            {
+              "icon": "🪥",
+              "label": {
+                "id": "Sikat gigi",
+                "en": "Toothbrush"
+              },
+              "result": {
+                "id": "Pakai segelas air saat menyikat gigi.",
+                "en": "Use a cup of water when you brush your teeth."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "3R: kurangi sampah, pakai ulang barang, daur ulang bahan.",
         "en": "The 3Rs: reduce waste, reuse things, recycle materials."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "♻️",
+            "label": {
+              "id": "Tong daur ulang",
+              "en": "Recycling bin"
+            }
+          },
+          "things": [
+            {
+              "icon": "🧴",
+              "label": {
+                "id": "Botol plastik",
+                "en": "Plastic bottle"
+              },
+              "result": {
+                "id": "Botol plastik bisa didaur ulang.",
+                "en": "A plastic bottle can be recycled."
+              }
+            },
+            {
+              "icon": "📰",
+              "label": {
+                "id": "Koran",
+                "en": "Newspaper"
+              },
+              "result": {
+                "id": "Koran bisa didaur ulang menjadi kertas baru.",
+                "en": "Newspaper can be recycled into new paper."
+              }
+            },
+            {
+              "icon": "🥫",
+              "label": {
+                "id": "Kaleng",
+                "en": "Can"
+              },
+              "result": {
+                "id": "Kaleng logam bisa dilebur dan dipakai lagi.",
+                "en": "A metal can can be melted and used again."
+              }
+            },
+            {
+              "icon": "🫙",
+              "label": {
+                "id": "Toples kaca",
+                "en": "Glass jar"
+              },
+              "result": {
+                "id": "Toples kaca bisa dipakai ulang untuk menyimpan makanan.",
+                "en": "A glass jar can be reused to store food."
+              }
+            },
+            {
+              "icon": "🛍️",
+              "label": {
+                "id": "Tas kain",
+                "en": "Cloth bag"
+              },
+              "result": {
+                "id": "Tas kain dipakai berkali-kali, jadi mengurangi sampah.",
+                "en": "A cloth bag is used again and again, so it makes less rubbish."
+              }
+            },
+            {
+              "icon": "🍌",
+              "label": {
+                "id": "Kulit pisang",
+                "en": "Banana peel"
+              },
+              "result": {
+                "id": "Kulit pisang bisa menjadi kompos.",
+                "en": "A banana peel can become compost."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

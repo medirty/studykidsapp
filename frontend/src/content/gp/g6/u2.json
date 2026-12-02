@@ -588,6 +588,96 @@
       "explain": {
         "id": "Dunia saling terhubung lewat perdagangan, teknologi, dan kerja sama. Kita bertanggung jawab bersama.",
         "en": "The world is connected by trade, technology and cooperation. We share responsibility."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌍",
+            "label": {
+              "id": "Warga dunia",
+              "en": "Global citizen"
+            }
+          },
+          "things": [
+            {
+              "icon": "🤝",
+              "label": {
+                "id": "Tolong-menolong",
+                "en": "Helping each other"
+              },
+              "result": {
+                "id": "Warga dunia peduli pada orang di negara lain.",
+                "en": "Global citizens care about people in other countries."
+              }
+            },
+            {
+              "icon": "🕊️",
+              "label": {
+                "id": "Damai",
+                "en": "Peace"
+              },
+              "result": {
+                "id": "Warga dunia memilih menyelesaikan masalah dengan damai.",
+                "en": "Global citizens solve problems peacefully."
+              }
+            },
+            {
+              "icon": "🎎",
+              "label": {
+                "id": "Budaya lain",
+                "en": "Other cultures"
+              },
+              "result": {
+                "id": "Warga dunia menghargai budaya yang berbeda.",
+                "en": "Global citizens respect different cultures."
+              }
+            },
+            {
+              "icon": "🌱",
+              "label": {
+                "id": "Menjaga bumi",
+                "en": "Caring for Earth"
+              },
+              "result": {
+                "id": "Bumi adalah rumah bersama, kita semua menjaganya.",
+                "en": "Earth is our shared home, so we all look after it."
+              }
+            },
+            {
+              "icon": "🚑",
+              "label": {
+                "id": "Bantuan bencana",
+                "en": "Disaster relief"
+              },
+              "result": {
+                "id": "Negara-negara saling membantu saat terjadi bencana.",
+                "en": "Countries help each other when disaster strikes."
+              }
+            },
+            {
+              "icon": "🧩",
+              "label": {
+                "id": "Kerja sama",
+                "en": "Cooperation"
+              },
+              "result": {
+                "id": "Masalah besar lebih mudah diatasi bersama-sama.",
+                "en": "Big problems are easier to solve together."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Negara saling berdagang. Ekspor dan impor membuat kita saling bergantung.",
         "en": "Countries trade with each other. Exports and imports make us depend on one another."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🚢",
+            "label": {
+              "id": "Perdagangan",
+              "en": "Trade"
+            }
+          },
+          "things": [
+            {
+              "icon": "☕",
+              "label": {
+                "id": "Kopi",
+                "en": "Coffee"
+              },
+              "result": {
+                "id": "Indonesia menjual kopi ke banyak negara.",
+                "en": "Indonesia sells coffee to many countries."
+              }
+            },
+            {
+              "icon": "📤",
+              "label": {
+                "id": "Ekspor",
+                "en": "Export"
+              },
+              "result": {
+                "id": "Barang yang dijual ke luar negeri disebut ekspor.",
+                "en": "Goods sold to other countries are called exports."
+              }
+            },
+            {
+              "icon": "📥",
+              "label": {
+                "id": "Impor",
+                "en": "Import"
+              },
+              "result": {
+                "id": "Barang yang dibeli dari luar negeri disebut impor.",
+                "en": "Goods bought from other countries are called imports."
+              }
+            },
+            {
+              "icon": "🧵",
+              "label": {
+                "id": "Produk lokal",
+                "en": "Local products"
+              },
+              "result": {
+                "id": "Membeli produk lokal membantu pengrajin di sekitar kita.",
+                "en": "Buying local products helps nearby craftspeople."
+              }
+            },
+            {
+              "icon": "💱",
+              "label": {
+                "id": "Mata uang",
+                "en": "Currency"
+              },
+              "result": {
+                "id": "Setiap negara punya mata uang sendiri.",
+                "en": "Every country has its own currency."
+              }
+            },
+            {
+              "icon": "📦",
+              "label": {
+                "id": "Kontainer",
+                "en": "Shipping container"
+              },
+              "result": {
+                "id": "Kapal membawa barang dalam kontainer ke berbagai negara.",
+                "en": "Ships carry goods in containers to many countries."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Teknologi membantu kita belajar dan terhubung. Pakailah dengan aman, jujur, dan bijak.",
         "en": "Technology helps us learn and connect. Use it safely, honestly and wisely."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "📱",
+            "label": {
+              "id": "Internet",
+              "en": "The internet"
+            }
+          },
+          "things": [
+            {
+              "icon": "📰",
+              "label": {
+                "id": "Berita bohong",
+                "en": "Fake news"
+              },
+              "result": {
+                "id": "Periksa sumber berita sebelum membagikannya.",
+                "en": "Check the source before you share news."
+              }
+            },
+            {
+              "icon": "🔒",
+              "label": {
+                "id": "Kata sandi",
+                "en": "Password"
+              },
+              "result": {
+                "id": "Jangan memberi tahu kata sandi ke siapa pun selain orang tua.",
+                "en": "Never share your password with anyone except your parents."
+              }
+            },
+            {
+              "icon": "📍",
+              "label": {
+                "id": "Lokasi",
+                "en": "Location"
+              },
+              "result": {
+                "id": "Jangan membagikan alamat atau lokasi rumahmu.",
+                "en": "Do not share your address or where you live."
+              }
+            },
+            {
+              "icon": "💬",
+              "label": {
+                "id": "Komentar baik",
+                "en": "Kind comment"
+              },
+              "result": {
+                "id": "Tulis komentar yang sopan dan baik.",
+                "en": "Write polite and kind comments."
+              }
+            },
+            {
+              "icon": "⏰",
+              "label": {
+                "id": "Waktu layar",
+                "en": "Screen time"
+              },
+              "result": {
+                "id": "Atur waktu layar supaya seimbang dengan bermain dan belajar.",
+                "en": "Balance screen time with playing and learning."
+              }
+            },
+            {
+              "icon": "🙋",
+              "label": {
+                "id": "Orang asing",
+                "en": "Strangers online"
+              },
+              "result": {
+                "id": "Cerita ke orang tua kalau ada orang asing yang membuatmu tidak nyaman.",
+                "en": "Tell your parents if a stranger makes you uncomfortable."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

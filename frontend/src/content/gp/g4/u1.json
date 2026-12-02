@@ -588,6 +588,96 @@
       "explain": {
         "id": "Cuaca berubah tiap hari, iklim adalah pola cuaca jangka panjang. Aktivitas manusia memengaruhi iklim.",
         "en": "Weather changes daily, climate is the long-term pattern. Human activity affects climate."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌍",
+            "label": {
+              "id": "Bumi",
+              "en": "Earth"
+            }
+          },
+          "things": [
+            {
+              "icon": "🌤️",
+              "label": {
+                "id": "Cuaca hari ini",
+                "en": "Today’s weather"
+              },
+              "result": {
+                "id": "Cuaca adalah keadaan udara pada hari ini.",
+                "en": "Weather is how the air is today."
+              }
+            },
+            {
+              "icon": "📅",
+              "label": {
+                "id": "Iklim",
+                "en": "Climate"
+              },
+              "result": {
+                "id": "Iklim adalah pola cuaca selama bertahun-tahun.",
+                "en": "Climate is the pattern of weather over many years."
+              }
+            },
+            {
+              "icon": "🌡️",
+              "label": {
+                "id": "Suhu naik",
+                "en": "Rising temperature"
+              },
+              "result": {
+                "id": "Suhu bumi yang naik pelan-pelan disebut pemanasan global.",
+                "en": "Earth slowly getting warmer is called global warming."
+              }
+            },
+            {
+              "icon": "🧊",
+              "label": {
+                "id": "Es kutub",
+                "en": "Polar ice"
+              },
+              "result": {
+                "id": "Es kutub mencair, permukaan air laut naik.",
+                "en": "Polar ice melts and sea levels rise."
+              }
+            },
+            {
+              "icon": "🌧️",
+              "label": {
+                "id": "Musim hujan",
+                "en": "Rainy season"
+              },
+              "result": {
+                "id": "Indonesia punya musim hujan dan musim kemarau.",
+                "en": "Indonesia has a rainy season and a dry season."
+              }
+            },
+            {
+              "icon": "🏭",
+              "label": {
+                "id": "Asap pabrik",
+                "en": "Factory smoke"
+              },
+              "result": {
+                "id": "Gas dari asap menahan panas di udara.",
+                "en": "Gases from smoke trap heat in the air."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Cuaca ekstrem dan bencana bisa terjadi. Mengenali tandanya dan tahu cara selamat membuat kita siap.",
         "en": "Extreme weather and disasters can happen. Knowing the signs and how to stay safe keeps us ready."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🆘",
+            "label": {
+              "id": "Siaga",
+              "en": "Be ready"
+            }
+          },
+          "things": [
+            {
+              "icon": "🌊",
+              "label": {
+                "id": "Banjir",
+                "en": "Flood"
+              },
+              "result": {
+                "id": "Saat banjir, pindah ke tempat yang lebih tinggi.",
+                "en": "In a flood, move to higher ground."
+              }
+            },
+            {
+              "icon": "🌋",
+              "label": {
+                "id": "Gunung meletus",
+                "en": "Volcano"
+              },
+              "result": {
+                "id": "Ikuti petunjuk petugas dan jauhi kawah.",
+                "en": "Follow the officers’ instructions and stay away from the crater."
+              }
+            },
+            {
+              "icon": "🏚️",
+              "label": {
+                "id": "Gempa",
+                "en": "Earthquake"
+              },
+              "result": {
+                "id": "Saat gempa, lindungi kepala di bawah meja yang kuat.",
+                "en": "In an earthquake, protect your head under a sturdy table."
+              }
+            },
+            {
+              "icon": "🌪️",
+              "label": {
+                "id": "Angin kencang",
+                "en": "Strong wind"
+              },
+              "result": {
+                "id": "Saat angin kencang, berlindung di dalam bangunan yang kokoh.",
+                "en": "In strong wind, shelter inside a sturdy building."
+              }
+            },
+            {
+              "icon": "🎒",
+              "label": {
+                "id": "Tas siaga",
+                "en": "Emergency bag"
+              },
+              "result": {
+                "id": "Tas siaga berisi air, senter, dan obat-obatan.",
+                "en": "An emergency bag holds water, a torch and medicine."
+              }
+            },
+            {
+              "icon": "📻",
+              "label": {
+                "id": "Peringatan dini",
+                "en": "Early warning"
+              },
+              "result": {
+                "id": "Dengarkan peringatan dini dari petugas.",
+                "en": "Listen to early warnings from officials."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Hemat energi, kurangi sampah, dan tanam pohon. Tindakan kecil kita membantu iklim.",
         "en": "Save energy, reduce waste and plant trees. Our small actions help the climate."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌱",
+            "label": {
+              "id": "Bumi hijau",
+              "en": "Green Earth"
+            }
+          },
+          "things": [
+            {
+              "icon": "🌳",
+              "label": {
+                "id": "Menanam pohon",
+                "en": "Planting a tree"
+              },
+              "result": {
+                "id": "Pohon menyerap karbon dioksida dan memberi udara bersih.",
+                "en": "Trees absorb carbon dioxide and give clean air."
+              }
+            },
+            {
+              "icon": "🚲",
+              "label": {
+                "id": "Bersepeda",
+                "en": "Cycling"
+              },
+              "result": {
+                "id": "Bersepeda mengurangi asap kendaraan.",
+                "en": "Cycling means less vehicle smoke."
+              }
+            },
+            {
+              "icon": "🛍️",
+              "label": {
+                "id": "Tas belanja sendiri",
+                "en": "Own shopping bag"
+              },
+              "result": {
+                "id": "Membawa tas sendiri mengurangi sampah plastik.",
+                "en": "Bringing your own bag means less plastic waste."
+              }
+            },
+            {
+              "icon": "💡",
+              "label": {
+                "id": "Lampu hemat energi",
+                "en": "Energy-saving bulb"
+              },
+              "result": {
+                "id": "Lampu hemat energi memakai listrik lebih sedikit.",
+                "en": "An energy-saving bulb uses less electricity."
+              }
+            },
+            {
+              "icon": "🍶",
+              "label": {
+                "id": "Botol minum",
+                "en": "Refillable bottle"
+              },
+              "result": {
+                "id": "Botol minum isi ulang mengurangi botol plastik sekali pakai.",
+                "en": "A refillable bottle means fewer single-use bottles."
+              }
+            },
+            {
+              "icon": "🗂️",
+              "label": {
+                "id": "Memilah sampah",
+                "en": "Sorting rubbish"
+              },
+              "result": {
+                "id": "Memilah sampah memudahkan daur ulang.",
+                "en": "Sorting rubbish makes recycling easier."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

@@ -588,6 +588,96 @@
       "explain": {
         "id": "Listrik berasal dari sumber energi. Menghemat energi membantu bumi dan dompet.",
         "en": "Electricity comes from energy sources. Saving energy helps Earth and our wallets."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "⚡",
+            "label": {
+              "id": "Energi",
+              "en": "Energy"
+            }
+          },
+          "things": [
+            {
+              "icon": "☀️",
+              "label": {
+                "id": "Matahari",
+                "en": "Sun"
+              },
+              "result": {
+                "id": "Matahari adalah energi terbarukan: tidak habis.",
+                "en": "The sun is renewable energy: it does not run out."
+              }
+            },
+            {
+              "icon": "💨",
+              "label": {
+                "id": "Angin",
+                "en": "Wind"
+              },
+              "result": {
+                "id": "Angin memutar kincir dan menghasilkan listrik.",
+                "en": "Wind turns turbines and makes electricity."
+              }
+            },
+            {
+              "icon": "🛢️",
+              "label": {
+                "id": "Minyak bumi",
+                "en": "Oil"
+              },
+              "result": {
+                "id": "Minyak bumi bisa habis dan menghasilkan asap.",
+                "en": "Oil can run out and makes smoke."
+              }
+            },
+            {
+              "icon": "🌊",
+              "label": {
+                "id": "Air terjun",
+                "en": "Waterfall"
+              },
+              "result": {
+                "id": "Air mengalir memutar turbin pembangkit listrik.",
+                "en": "Flowing water turns turbines that make electricity."
+              }
+            },
+            {
+              "icon": "🪵",
+              "label": {
+                "id": "Kayu bakar",
+                "en": "Firewood"
+              },
+              "result": {
+                "id": "Kayu bisa dibakar untuk panas, tetapi pohon harus ditanam lagi.",
+                "en": "Wood can be burned for heat, but trees must be planted again."
+              }
+            },
+            {
+              "icon": "🔋",
+              "label": {
+                "id": "Baterai",
+                "en": "Battery"
+              },
+              "result": {
+                "id": "Baterai menyimpan energi listrik.",
+                "en": "A battery stores electrical energy."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Listrik berguna tetapi berbahaya. Gunakan dengan hati-hati dan hemat.",
         "en": "Electricity is useful but dangerous. Use it carefully and save it."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🔌",
+            "label": {
+              "id": "Stopkontak",
+              "en": "Socket"
+            }
+          },
+          "things": [
+            {
+              "icon": "💧",
+              "label": {
+                "id": "Tangan basah",
+                "en": "Wet hands"
+              },
+              "result": {
+                "id": "Tangan basah dan listrik berbahaya. Keringkan tangan dulu!",
+                "en": "Wet hands and electricity are dangerous. Dry your hands first!"
+              }
+            },
+            {
+              "icon": "✏️",
+              "label": {
+                "id": "Benda kecil",
+                "en": "Small object"
+              },
+              "result": {
+                "id": "Jangan memasukkan benda ke stopkontak.",
+                "en": "Never push objects into a socket."
+              }
+            },
+            {
+              "icon": "⚡",
+              "label": {
+                "id": "Kabel terkelupas",
+                "en": "Frayed cable"
+              },
+              "result": {
+                "id": "Kabel terkelupas berbahaya. Jangan disentuh, beri tahu orang dewasa.",
+                "en": "A frayed cable is dangerous. Do not touch it, tell a grown-up."
+              }
+            },
+            {
+              "icon": "🌩️",
+              "label": {
+                "id": "Petir",
+                "en": "Lightning"
+              },
+              "result": {
+                "id": "Saat petir, jauhi alat listrik dan lapangan terbuka.",
+                "en": "In a thunderstorm, stay away from electric things and open fields."
+              }
+            },
+            {
+              "icon": "🔧",
+              "label": {
+                "id": "Memperbaiki listrik",
+                "en": "Fixing electricity"
+              },
+              "result": {
+                "id": "Perbaikan listrik dikerjakan oleh orang dewasa yang ahli.",
+                "en": "Only trained grown-ups fix electrical things."
+              }
+            },
+            {
+              "icon": "🔌",
+              "label": {
+                "id": "Mencabut colokan",
+                "en": "Unplugging"
+              },
+              "result": {
+                "id": "Cabut colokan dengan memegang kepalanya, bukan kabelnya.",
+                "en": "Pull a plug by its head, not by the cable."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Kendaraan memakai energi. Pilih transportasi yang hemat energi dan ramah lingkungan.",
         "en": "Vehicles use energy. Choose transport that saves energy and is eco-friendly."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌍",
+            "label": {
+              "id": "Udara bersih",
+              "en": "Clean air"
+            }
+          },
+          "things": [
+            {
+              "icon": "🚲",
+              "label": {
+                "id": "Sepeda",
+                "en": "Bicycle"
+              },
+              "result": {
+                "id": "Sepeda tidak memakai bensin dan tidak berasap.",
+                "en": "A bicycle uses no petrol and makes no smoke."
+              }
+            },
+            {
+              "icon": "🚌",
+              "label": {
+                "id": "Bus",
+                "en": "Bus"
+              },
+              "result": {
+                "id": "Naik bus bersama-sama mengurangi asap di jalan.",
+                "en": "Riding a bus together means less smoke on the road."
+              }
+            },
+            {
+              "icon": "🚗",
+              "label": {
+                "id": "Mobil sendirian",
+                "en": "Car alone"
+              },
+              "result": {
+                "id": "Mobil yang hanya berisi satu orang memakai banyak bensin.",
+                "en": "A car with one person uses a lot of petrol."
+              }
+            },
+            {
+              "icon": "🚶",
+              "label": {
+                "id": "Jalan kaki",
+                "en": "Walking"
+              },
+              "result": {
+                "id": "Jalan kaki sehat dan tidak berasap.",
+                "en": "Walking is healthy and makes no smoke."
+              }
+            },
+            {
+              "icon": "🛵",
+              "label": {
+                "id": "Motor listrik",
+                "en": "Electric scooter"
+              },
+              "result": {
+                "id": "Kendaraan listrik mengurangi asap di jalan.",
+                "en": "Electric vehicles make less smoke on the road."
+              }
+            },
+            {
+              "icon": "🚆",
+              "label": {
+                "id": "Kereta",
+                "en": "Train"
+              },
+              "result": {
+                "id": "Kereta mengangkut banyak orang sekaligus.",
+                "en": "A train carries many people at once."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

@@ -588,6 +588,96 @@
       "explain": {
         "id": "Setiap anak berhak belajar, sehat, dan aman. Kesehatan dijaga bersama.",
         "en": "Every child has the right to learn, be healthy and be safe. Health is protected together."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🧒",
+            "label": {
+              "id": "Anak",
+              "en": "Child"
+            }
+          },
+          "things": [
+            {
+              "icon": "📚",
+              "label": {
+                "id": "Pendidikan",
+                "en": "Education"
+              },
+              "result": {
+                "id": "Setiap anak berhak bersekolah.",
+                "en": "Every child has the right to go to school."
+              }
+            },
+            {
+              "icon": "🏥",
+              "label": {
+                "id": "Kesehatan",
+                "en": "Health"
+              },
+              "result": {
+                "id": "Setiap anak berhak mendapat perawatan kesehatan.",
+                "en": "Every child has the right to health care."
+              }
+            },
+            {
+              "icon": "🛡️",
+              "label": {
+                "id": "Perlindungan",
+                "en": "Protection"
+              },
+              "result": {
+                "id": "Setiap anak berhak aman dari kekerasan.",
+                "en": "Every child has the right to be safe from violence."
+              }
+            },
+            {
+              "icon": "🗣️",
+              "label": {
+                "id": "Pendapat",
+                "en": "Opinion"
+              },
+              "result": {
+                "id": "Anak berhak menyampaikan pendapatnya.",
+                "en": "Children have the right to share their opinion."
+              }
+            },
+            {
+              "icon": "🎮",
+              "label": {
+                "id": "Bermain",
+                "en": "Play"
+              },
+              "result": {
+                "id": "Anak berhak bermain dan beristirahat.",
+                "en": "Children have the right to play and rest."
+              }
+            },
+            {
+              "icon": "🍲",
+              "label": {
+                "id": "Makanan bergizi",
+                "en": "Nutritious food"
+              },
+              "result": {
+                "id": "Anak berhak mendapat makanan bergizi.",
+                "en": "Children have the right to nutritious food."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Makan bergizi, bergerak, tidur cukup, dan menjaga kebersihan membuat kita sehat.",
         "en": "Eating well, moving, sleeping enough and staying clean keep us healthy."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🧑‍⚕️",
+            "label": {
+              "id": "Tubuh sehat",
+              "en": "Healthy body"
+            }
+          },
+          "things": [
+            {
+              "icon": "💉",
+              "label": {
+                "id": "Imunisasi",
+                "en": "Vaccination"
+              },
+              "result": {
+                "id": "Imunisasi melindungi tubuh dari penyakit.",
+                "en": "Vaccination protects the body from disease."
+              }
+            },
+            {
+              "icon": "🧼",
+              "label": {
+                "id": "Cuci tangan",
+                "en": "Handwashing"
+              },
+              "result": {
+                "id": "Cuci tangan dengan sabun mengurangi penyebaran kuman.",
+                "en": "Washing hands with soap reduces the spread of germs."
+              }
+            },
+            {
+              "icon": "🦟",
+              "label": {
+                "id": "Genangan air",
+                "en": "Standing water"
+              },
+              "result": {
+                "id": "Genangan air menjadi sarang nyamuk. Kuras dan tutup tempat air.",
+                "en": "Standing water is a mosquito nest. Empty and cover water containers."
+              }
+            },
+            {
+              "icon": "🥗",
+              "label": {
+                "id": "Gizi seimbang",
+                "en": "Balanced meal"
+              },
+              "result": {
+                "id": "Gizi seimbang menjaga tubuh tetap kuat.",
+                "en": "A balanced meal keeps the body strong."
+              }
+            },
+            {
+              "icon": "😷",
+              "label": {
+                "id": "Masker saat sakit",
+                "en": "Mask when ill"
+              },
+              "result": {
+                "id": "Pakai masker saat batuk dan pilek agar tidak menular.",
+                "en": "Wear a mask when you cough or have a cold so it does not spread."
+              }
+            },
+            {
+              "icon": "🛌",
+              "label": {
+                "id": "Istirahat cukup",
+                "en": "Enough rest"
+              },
+              "result": {
+                "id": "Istirahat cukup membantu tubuh pulih.",
+                "en": "Enough rest helps the body recover."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Anak di seluruh dunia punya hak yang sama, tetapi keadaan hidup mereka berbeda-beda.",
         "en": "Children everywhere have the same rights, but their living conditions differ."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌐",
+            "label": {
+              "id": "Dunia",
+              "en": "World"
+            }
+          },
+          "things": [
+            {
+              "icon": "🗣️",
+              "label": {
+                "id": "Bahasa berbeda",
+                "en": "Different languages"
+              },
+              "result": {
+                "id": "Anak di dunia berbicara dalam bahasa yang berbeda-beda.",
+                "en": "Children around the world speak different languages."
+              }
+            },
+            {
+              "icon": "🍜",
+              "label": {
+                "id": "Makanan berbeda",
+                "en": "Different foods"
+              },
+              "result": {
+                "id": "Makanan favorit berbeda-beda di tiap negara.",
+                "en": "Favourite foods differ from country to country."
+              }
+            },
+            {
+              "icon": "🎲",
+              "label": {
+                "id": "Bermain",
+                "en": "Playing"
+              },
+              "result": {
+                "id": "Anak di mana pun suka bermain.",
+                "en": "Children everywhere love to play."
+              }
+            },
+            {
+              "icon": "🏘️",
+              "label": {
+                "id": "Rumah berbeda",
+                "en": "Different homes"
+              },
+              "result": {
+                "id": "Rumah berbeda-beda, tetapi semua anak butuh tempat yang aman.",
+                "en": "Homes look different, but every child needs a safe place."
+              }
+            },
+            {
+              "icon": "🤝",
+              "label": {
+                "id": "Berteman",
+                "en": "Friendship"
+              },
+              "result": {
+                "id": "Anak bisa berteman walau tinggal di negara berbeda.",
+                "en": "Children can be friends even in different countries."
+              }
+            },
+            {
+              "icon": "🧥",
+              "label": {
+                "id": "Cuaca berbeda",
+                "en": "Different weather"
+              },
+              "result": {
+                "id": "Anak di negara bersalju memakai baju tebal, di negara tropis lebih tipis.",
+                "en": "Children in snowy countries wear thick clothes, in tropical ones thinner."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]
