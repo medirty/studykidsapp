@@ -4,6 +4,7 @@
   import { api } from '../services/api';
   import type { PublicSettings, SubjectId } from '../services/types';
   import Card from '../components/ui/Card.svelte';
+  import SubjectCard from '../components/ui/SubjectCard.svelte';
   import KikoButton from '../components/ui/KikoButton.svelte';
 
   const subjects: SubjectId[] = [
@@ -18,18 +19,17 @@
   ];
   const whys = [1, 2, 3] as const;
   const faqs = [1, 2, 3] as const;
-  const choices = [8, 9, 10];
 
   const showHealth = import.meta.env.DEV && import.meta.env.VITE_API_MODE !== 'local';
   const health = showHealth ? fetchHealth() : null;
 
   let pub = $state<PublicSettings | null>(null);
-  let picked = $state<number | null>(null);
   api
     .getPublicSettings()
     .then((s) => (pub = s))
     .catch(() => (pub = null));
 
+  const free = (s: SubjectId) => (pub?.demo.subjects ?? ['math', 'gp', 'art']).includes(s);
   const rp = (n: number) => n.toLocaleString(getLocale() === 'id' ? 'id-ID' : 'en-US');
   const money = (n: number) => `Rp${rp(n)}`;
 
@@ -43,10 +43,29 @@
 
 <div class="landing">
   <section class="hero" aria-labelledby="h-hero">
-    <KikoButton size={160} />
-    <h1 id="h-hero">{t('landing.title')}</h1>
-    <p>{t('landing.lead')}</p>
-    <a class="cta" href="#/start">{t('landing.cta')}</a>
+    <div class="copy">
+      <h1 id="h-hero">{t('landing.title')}</h1>
+      <p>{t('landing.lead')}</p>
+      <a class="cta" href="#/start">{t('landing.cta')}</a>
+    </div>
+    <KikoButton size={180} />
+  </section>
+
+  <section aria-labelledby="h-subj">
+    <h2 id="h-subj">{t('landing.subjectsTitle')}</h2>
+    <ul class="subjects">
+      {#each subjects as s (s)}
+        <li>
+          <SubjectCard
+            subject={s}
+            title={t(`subject.${s}` as MessageKey)}
+            showTag={free(s)}
+            plain
+          />
+        </li>
+      {/each}
+    </ul>
+    <p class="note">{t('landing.freeNote', { units: String(pub?.demo.unitLimit ?? 2) })}</p>
   </section>
 
   <section aria-labelledby="h-why">
@@ -61,38 +80,6 @@
         </li>
       {/each}
     </ul>
-  </section>
-
-  <section aria-labelledby="h-subj">
-    <h2 id="h-subj">{t('landing.subjectsTitle')}</h2>
-    <ul class="subjects">
-      {#each subjects as s (s)}
-        <li style:--c="var(--subject-{s})">
-          <span class="name">{t(`subject.${s}` as MessageKey)}</span>
-          {#if (pub?.demo.subjects ?? ['math', 'gp', 'art']).includes(s)}
-            <small>{t('landing.free')}</small>
-          {/if}
-        </li>
-      {/each}
-    </ul>
-    <p class="note">{t('landing.freeNote', { units: String(pub?.demo.unitLimit ?? 2) })}</p>
-  </section>
-
-  <section aria-labelledby="h-try">
-    <Card>
-      <h2 id="h-try">{t('landing.tryTitle')}</h2>
-      <p>{t('landing.tryQuestion')}</p>
-      <div class="choices">
-        {#each choices as c (c)}
-          <button type="button" aria-pressed={picked === c} onclick={() => (picked = c)}>
-            {c}
-          </button>
-        {/each}
-      </div>
-      <p class="result" role="status">
-        {#if picked !== null}{t(picked === 9 ? 'landing.tryOk' : 'landing.tryRetry')}{/if}
-      </p>
-    </Card>
   </section>
 
   {#if pub}
@@ -145,12 +132,18 @@
   .hero {
     display: grid;
     gap: var(--space-4);
+    align-items: center;
     justify-items: center;
     text-align: center;
     padding: var(--space-4);
     border-radius: var(--radius-md);
     background: var(--color-sunny);
     color: var(--color-ink);
+  }
+  .copy {
+    display: grid;
+    gap: var(--space-4);
+    justify-items: stretch;
   }
   h1 {
     color: var(--color-ink);
@@ -174,7 +167,6 @@
     text-decoration: none;
   }
   .cta:focus-visible,
-  button:focus-visible,
   summary:focus-visible {
     outline: var(--focus-ring);
     outline-offset: var(--focus-offset);
@@ -190,45 +182,12 @@
   .subjects {
     grid-template-columns: repeat(2, 1fr);
   }
-  .subjects li {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-1);
-    min-width: 0;
-    padding: var(--space-3);
-    background: var(--color-surface);
-    border: 2px solid var(--color-line);
-    border-left: 8px solid var(--c);
-    border-radius: var(--radius-md);
-    color: var(--color-ink);
-  }
-  .name {
-    font: var(--weight-heading) var(--text-sm) var(--font-heading);
-    overflow-wrap: anywhere;
+  .list strong {
+    font: var(--weight-heading) var(--text-md) var(--font-heading);
   }
   small {
     color: var(--color-ink-soft);
     font-size: var(--text-xs);
-  }
-  .choices {
-    display: grid;
-    gap: var(--space-3);
-  }
-  .choices button {
-    min-height: 56px;
-    border: 3px solid var(--color-ink);
-    border-radius: var(--radius-md);
-    background: var(--color-surface);
-    color: var(--color-ink);
-    font: var(--weight-heading) var(--text-lg) var(--font-heading);
-    cursor: pointer;
-  }
-  .choices button[aria-pressed='true'] {
-    background: var(--color-sunny);
-  }
-  .result {
-    min-height: 1.5em;
-    font-weight: var(--weight-strong);
   }
   .price {
     font: var(--weight-heading) var(--text-3xl) var(--font-heading);
@@ -251,5 +210,23 @@
   .note {
     color: var(--color-ink-soft);
     font-size: var(--text-xs);
+  }
+  @media (min-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr 1fr;
+      text-align: left;
+      padding: var(--space-6);
+    }
+    .cta {
+      justify-self: start;
+    }
+    .list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  @media (min-width: 1024px) {
+    .subjects {
+      grid-template-columns: repeat(4, 1fr);
+    }
   }
 </style>

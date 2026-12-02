@@ -10,30 +10,39 @@
     title,
     locked = false,
     note,
+    showTag = true,
+    plain = false,
     onclick,
   }: {
     subject: SubjectId;
     title: string;
     locked?: boolean;
     note?: string;
+    showTag?: boolean;
+    plain?: boolean;
     onclick?: () => void;
   } = $props();
 </script>
 
-<button
+<!-- plain = ubin statis (Landing), bukan tombol; onclick hanya dipasang pada <button>. -->
+<!-- svelte-ignore a11y_no_static_element_interactions -->
+<svelte:element
+  this={plain ? 'div' : 'button'}
   class="subject"
   class:locked
   style:--c="var(--subject-{subject})"
   style:--tt="var(--subject-{subject}-text)"
   {onclick}
 >
-  <span class="tag">
-    <Icon name={locked ? 'lock' : 'check'} size={16} />{locked ? t('ui.locked') : t('ui.free')}
-  </span>
+  {#if showTag}
+    <span class="tag">
+      <Icon name={locked ? 'lock' : 'check'} size={16} />{locked ? t('ui.locked') : t('ui.free')}
+    </span>
+  {/if}
   <img src={subjectUrl(subject)} alt="" width="72" height="72" loading="lazy" />
   <span class="title">{title}</span>
   {#if note}<small>{note}</small>{/if}
-</button>
+</svelte:element>
 
 <style>
   .subject {

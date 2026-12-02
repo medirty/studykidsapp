@@ -1,21 +1,18 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen } from '@testing-library/svelte';
+import { render, screen } from '@testing-library/svelte';
 import { expect, test } from 'vitest';
 import { setLocale } from '../i18n';
 import Landing from './Landing.svelte';
 
-test('Landing: CTA ke pilih kelas, harga dari config lokal, soal contoh', async () => {
+test('Landing: CTA ke pilih kelas, harga dari config lokal, ubin mapel', async () => {
   setLocale('id');
   render(Landing);
   expect(screen.getByRole('link', { name: 'Coba Gratis' }).getAttribute('href')).toBe('#/start');
   expect(await screen.findByText(/Harga early bird Rp50\.000\/bulan/)).toBeTruthy();
   expect(screen.queryByText(/Sisa .* slot/)).toBeNull(); // mode lokal: penghitung tersembunyi
   expect(screen.getAllByRole('listitem').length).toBeGreaterThanOrEqual(8);
-
-  await fireEvent.click(screen.getByRole('button', { name: '8' }));
-  expect(screen.getByRole('status').textContent).toContain('Coba lagi');
-  await fireEvent.click(screen.getByRole('button', { name: '9' }));
-  expect(screen.getByRole('status').textContent).toContain('Benar');
+  expect(screen.queryByText('Coba satu soal!')).toBeNull(); // tidak ada di mockup landing-v2
+  expect(screen.getAllByText('Gratis').length).toBe(3); // Math, GP, Art
 });
 
 test('Landing: teks mengikuti bahasa', () => {

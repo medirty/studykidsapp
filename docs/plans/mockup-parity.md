@@ -5,8 +5,8 @@ Tidak ada kode diubah. "Disengaja?" = ada CR/ADR; selain itu perlu perbaikan (at
 
 | Layar | Mockup | Selisih (live) | Disengaja? | Task |
 |---|---|---|---|---|
-| Header semua layar | `studykids` (kids oranye), tombol "ID / EN" | Teks "StudyKids" satu warna; tombol bundar "EN" | Tidak | T3.27 |
-| Landing | `landing-v2` | Urutan hero, Kiko, ubin mapel, seksi "Coba satu soal!" (lihat T3.27) | Sebagian: "Coba satu soal!" tak ada di mockup → tanya Bimo | T3.27 |
+| Header semua layar | `studykids` (kids oranye), tombol "ID / EN" | (sudah) logo horizontal + "ID / EN" | — | ✅ T3.27 |
+| Landing | `landing-v2` | Urutan hero, Kiko, ubin mapel, seksi "Coba satu soal!" (lihat T3.27) | (sudah) seksi dihapus atas keputusan Bimo | — | ✅ T3.27 |
 | Beranda kelas 1–2 | `beranda-v2` | Tanpa kartu kuning "Hai, {nama}!" + Kiko + gelembung; tanpa kartu toska "Perjalananmu"; "Laporanku" tautan/tombol di dalam kartu, bukan bar "Ganti profil / Laporan"; ubin mapel sudah penuh warna + lencana (sesuai) | Tidak | T3.28 |
 | Beranda besar / tablet | `beranda-besar-v2` | Sama dengan di atas; layout tablet belum dibandingkan | Tidak | T3.28 |
 | Peta belajar | `peta-belajar-v2` | Pada 2,5 dtk live masih "Memuat peta…" (dev server, chunk lazy); isi peta belum terpotret. Mockup punya legenda bintang/siap/terkunci, kartu pulau, bar bawah "Beranda / Laporan" | Belum diketahui | T3.29 (ulang potret, tunggu elemen) |
