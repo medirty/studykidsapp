@@ -24,6 +24,28 @@
       "explain": {
         "id": "Kurangkan satuan dari satuan, lalu puluhan dari puluhan.",
         "en": "Subtract the ones from the ones, then the tens from the tens."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 20 },
+        "steps": [
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -45,6 +67,28 @@
       "explain": {
         "id": "Jika satuan terlalu kecil, pinjam 1 puluhan menjadi 10 satuan.",
         "en": "If the ones are too small, borrow 1 ten and turn it into 10 ones."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 20 },
+        "steps": [
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -690,6 +734,28 @@
       "explain": {
         "id": "Cari bilangan yang awal dan bilangan yang diambil, lalu kurangkan.",
         "en": "Find the starting number and the number taken away, then subtract."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 20 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          }
+        ]
       }
     }
   ]

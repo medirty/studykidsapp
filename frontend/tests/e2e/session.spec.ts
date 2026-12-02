@@ -31,6 +31,8 @@ test('sesi offline: Beranda → Math → skill → 8 soal → ringkasan; progres
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   await page.getByRole('button', { name: /Math/ }).click();
   await page.getByRole('link', { name: /Menjumlah dua bilangan satu angka/ }).click();
+  // Skill ber-blok `explore` membuka Explore dulu (CR-013); toggle membawa ke Challenge.
+  await page.getByRole('link', { name: 'Challenge' }).click();
   await expect(page.getByText('Soal 1 dari 8')).toBeVisible();
   // Seperti pengguna nyata: service worker sudah memegang halaman (precache lengkap) sebelum offline.
   await page.evaluate(() => navigator.serviceWorker.ready);

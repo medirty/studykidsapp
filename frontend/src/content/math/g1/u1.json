@@ -11,6 +11,24 @@
       "explain": {
         "id": "Mulai dari bilangan pertama, lalu hitung maju sebanyak bilangan kedua.",
         "en": "Start at the first number, then count on by the second number."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          }
+        ]
       }
     },
     {
@@ -26,6 +44,24 @@
       "explain": {
         "id": "Hasilnya tidak lebih dari 9. Gunakan jari untuk menghitung maju.",
         "en": "The answer is 9 or less. Use your fingers to count on."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 10 },
+        "steps": [
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          }
+        ]
       }
     },
     {
@@ -311,6 +347,28 @@
       "explain": {
         "id": "Cari dua bilangan di cerita, lalu jumlahkan.",
         "en": "Find the two numbers in the story, then add them."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          }
+        ]
       }
     }
   ]

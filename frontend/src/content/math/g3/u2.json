@@ -15,6 +15,21 @@
       "explain": {
         "id": "Kali = tambah berulang. Hafalkan tabelnya.",
         "en": "Multiplying is repeated adding. Learn the tables."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 6 },
+        "steps": [
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          }
+        ]
       }
     },
     {
@@ -30,6 +45,21 @@
       "explain": {
         "id": "Kali = tambah berulang. Hafalkan tabelnya.",
         "en": "Multiplying is repeated adding. Learn the tables."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 10 },
+        "steps": [
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          }
+        ]
       }
     },
     {
@@ -320,6 +350,25 @@
       "explain": {
         "id": "Banyak kelompok × isi tiap kelompok.",
         "en": "Number of groups × size of each group."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 6 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          }
+        ]
       }
     }
   ]
