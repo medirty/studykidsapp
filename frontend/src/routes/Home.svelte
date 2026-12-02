@@ -111,6 +111,12 @@
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-3);
   }
+  /* Tablet landscape: 8 mapel muat dua baris. */
+  @media (min-width: 1024px) {
+    .subjects {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
   :global([data-grade-band='lower']) .subjects :global(.subject) {
     min-height: 168px;
   }

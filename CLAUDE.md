@@ -63,6 +63,8 @@ Dev lokal (Windows): **MariaDB 11.8** (service `MariaDB`, sama dengan Hostinger 
 
 - Prioritas: PRD/CLAUDE.md → skill proses superpowers → ponytail / impeccable / security-review.
 - Menulis kode: TDD + **ponytail** (solusi paling sederhana yang memenuhi AC). ponytail **tidak boleh** memangkas test, i18n, token, aksesibilitas, validasi, anti-IDOR, atau apa pun yang diwajibkan DoD.
+- **UI/frontend (komponen, halaman, CSS, mockup): `impeccable` WAJIB dipakai otomatis**, tanpa menunggu diminta. Panggil lewat Skill sebelum mengedit UI (task baru → playbook new-work; perbaikan layout/ukuran → `adapt`/`layout`; sebelum selesai → `polish`). Tidak boleh mengerjakan UI tanpa skill ini.
+- **Responsif WAJIB (bagian dari DoD):** semua UI harus benar di ponsel (360×740), tablet portrait (820×1180), dan tablet landscape (1180×820), plus desktop. Konten mengisi lebar layar secara wajar (bukan kolom ponsel di tengah), ukuran teks/tombol menyesuaikan (rem, bukan px), target sentuh ≥ 48 px. Verifikasi dengan `impeccable shot <url> --viewport 360x740,820x1180,1180x820` dan lihat hasilnya.
 - Area auth/sesi/Parent Gate/entitlement/pembayaran/webhook/harga: **wajib `security-review`**.
 - Review task besar & `/gate`: `/ponytail-review` + review superpowers.
 - graphify belum dipakai (evaluasi awal Fase 4). ECC paket penuh **dilarang**; hanya skill `security-review`.
@@ -70,7 +72,7 @@ Dev lokal (Windows): **MariaDB 11.8** (service `MariaDB`, sama dengan Hostinger 
 ## Testing & Definition of Done
 
 - TDD untuk engine, generator, mastery, dan backend services (skill `superpowers:test-driven-development`).
-- Task selesai hanya jika: AC PRD terpenuhi, semua test lolos, lint/typecheck/format bersih, dicek di viewport 360 px, tanpa `console.log`/`var_dump`, `PROGRESS.md` di-update.
+- Task selesai hanya jika: AC PRD terpenuhi, semua test lolos, lint/typecheck/format bersih, dicek di viewport 360 px, 820×1180 dan 1180×820 (tablet), tanpa `console.log`/`var_dump`, `PROGRESS.md` di-update.
 - Sebelum bilang "selesai/fixed": **jalankan perintahnya dan tunjukkan hasilnya** (skill `verification-before-completion`).
 - Bug: reproduksi dengan test gagal → cari akar masalah (skill `systematic-debugging`) → perbaiki → catat di `CHANGELOG.md`.
 

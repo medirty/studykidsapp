@@ -64,7 +64,7 @@
     display: grid;
     gap: var(--space-4);
     width: 100%;
-    max-width: 420px;
+    max-width: 26rem;
     max-height: 100%;
     overflow: auto;
     padding: var(--space-5);

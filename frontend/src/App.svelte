@@ -56,4 +56,10 @@
     margin: 0 auto;
     padding: var(--space-6) var(--space-4);
   }
+  /* Tablet: pakai lebar layar (portrait & landscape), bukan kolom ponsel di tengah. */
+  @media (min-width: 768px) {
+    main {
+      max-width: min(52rem, 100% - 2 * var(--space-6));
+    }
+  }
 </style>

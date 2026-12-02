@@ -8,6 +8,18 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Tablet: semua ukuran memakai rem, jadi menaikkan root membesarkan seluruh UI (teks, tombol, jarak). */
+@media (min-width: 768px) {
+  html {
+    font-size: 112.5%;
+  }
+}
+@media (min-width: 1024px) {
+  html {
+    font-size: 125%;
+  }
+}
+
 body {
   margin: 0;
   min-height: 100vh;
