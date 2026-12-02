@@ -25,6 +25,28 @@
       "explain": {
         "id": "Jumlahkan satuan dengan satuan, lalu puluhan dengan puluhan.",
         "en": "Add the ones to the ones, then the tens to the tens."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -47,6 +69,28 @@
       "explain": {
         "id": "Jika satuan lebih dari 9, simpan 1 puluhan ke kolom puluhan.",
         "en": "If the ones add up to more than 9, carry 1 ten to the tens column."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -692,6 +736,28 @@
       "explain": {
         "id": "Cari dua bilangan di cerita, lalu jumlahkan.",
         "en": "Find the two numbers in the story, then add them."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          }
+        ]
       }
     }
   ]

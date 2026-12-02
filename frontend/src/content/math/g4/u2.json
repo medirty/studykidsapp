@@ -15,6 +15,24 @@
       "explain": {
         "id": "Bagi = kebalikan kali. Pikirkan tabel kalinya.",
         "en": "Division is the reverse of multiplication. Think of the table."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "div", "max": 10 },
+        "steps": [
+          {
+            "id": "Kisi sudah punya baris sebanyak pembagi.",
+            "en": "The grid already has as many rows as the divisor."
+          },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
+            "en": "Add columns with ＋ column until all squares are shared equally."
+          },
+          {
+            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
+            "en": "See how many squares are in each row: that is the answer."
+          }
+        ]
       }
     },
     {
@@ -30,6 +48,28 @@
       "explain": {
         "id": "Bagi puluhan dulu, lalu satuan.",
         "en": "Divide the tens first, then the ones."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "div", "max": 10 },
+        "steps": [
+          {
+            "id": "Kisi sudah punya baris sebanyak pembagi.",
+            "en": "The grid already has as many rows as the divisor."
+          },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
+            "en": "Add columns with ＋ column until all squares are shared equally."
+          },
+          {
+            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
+            "en": "See how many squares are in each row: that is the answer."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -320,6 +360,28 @@
       "explain": {
         "id": "Bagi rata: total ÷ banyak kelompok.",
         "en": "Sharing equally: total ÷ number of groups."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "div", "max": 10 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Kisi sudah punya baris sebanyak pembagi.",
+            "en": "The grid already has as many rows as the divisor."
+          },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
+            "en": "Add columns with ＋ column until all squares are shared equally."
+          },
+          {
+            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
+            "en": "See how many squares are in each row: that is the answer."
+          }
+        ]
       }
     }
   ]

@@ -15,6 +15,25 @@
       "explain": {
         "id": "Kalikan satuan, lalu puluhan. Jangan lupa angka simpanan.",
         "en": "Multiply the ones, then the tens. Add what you carried."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 10 },
+        "steps": [
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -30,6 +49,25 @@
       "explain": {
         "id": "Kalikan dari satuan, puluhan, ke ratusan.",
         "en": "Multiply from ones to tens to hundreds."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 10 },
+        "steps": [
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -320,6 +358,25 @@
       "explain": {
         "id": "Banyak per hari × jumlah hari.",
         "en": "Amount per day × number of days."
+      },
+      "explore": {
+        "tool": "array",
+        "params": { "op": "mul", "max": 10 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
+          {
+            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
+            "en": "Add columns with ＋ column until the grid fits."
+          },
+          {
+            "id": "Hitung semua kotak: baris × kolom.",
+            "en": "Count all the squares: rows × columns."
+          }
+        ]
       }
     }
   ]

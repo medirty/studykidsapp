@@ -23,6 +23,24 @@
       "explain": {
         "id": "Mulai dari bilangan besar, lalu hitung mundur sebanyak bilangan kedua.",
         "en": "Start at the big number, then count back by the second number."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 10 },
+        "steps": [
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          }
+        ]
       }
     },
     {
@@ -44,6 +62,24 @@
       "explain": {
         "id": "Kurangi dulu sampai 10, lalu kurangi sisanya.",
         "en": "Subtract down to 10 first, then take away the rest."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 20 },
+        "steps": [
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          }
+        ]
       }
     },
     {
@@ -689,6 +725,28 @@
       "explain": {
         "id": "Cari bilangan yang awal dan bilangan yang diambil, lalu kurangkan.",
         "en": "Find the starting number and the number taken away, then subtract."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 10 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          }
+        ]
       }
     }
   ]

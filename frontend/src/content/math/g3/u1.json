@@ -18,6 +18,28 @@
       "explain": {
         "id": "Jumlahkan satuan, puluhan, lalu ratusan. Simpan bila lebih dari 9.",
         "en": "Add ones, tens, then hundreds. Carry when a column is over 9."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -29,6 +51,28 @@
       "explain": {
         "id": "Kurangkan satuan, puluhan, lalu ratusan. Pinjam bila perlu.",
         "en": "Subtract ones, tens, then hundreds. Borrow when needed."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "sub", "max": 20 },
+        "steps": [
+          {
+            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
+            "en": "All the things are in the box. Tap the yellow ones to take them away."
+          },
+          {
+            "id": "Ambil sebanyak yang dikurangi.",
+            "en": "Take away as many as the number to subtract."
+          },
+          {
+            "id": "Baca sisanya di kalimat angka.",
+            "en": "Read what is left in the number sentence."
+          },
+          {
+            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
+            "en": "For big numbers the way is the same: break them into small parts."
+          }
+        ]
       }
     },
     {
@@ -319,6 +363,28 @@
       "explain": {
         "id": "Tentukan: digabung (tambah) atau diambil (kurang).",
         "en": "Decide: joined (add) or taken away (subtract)."
+      },
+      "explore": {
+        "tool": "counters",
+        "params": { "op": "add", "max": 20 },
+        "steps": [
+          {
+            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
+            "en": "Picture the story, then act it out with things."
+          },
+          {
+            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
+            "en": "Tap the blue things to put them in the box."
+          },
+          {
+            "id": "Terus ketuk sampai semua benda ada di kotak.",
+            "en": "Keep tapping until all the things are in the box."
+          },
+          {
+            "id": "Baca jumlah semuanya di kalimat angka.",
+            "en": "Read the total in the number sentence."
+          }
+        ]
       }
     }
   ]

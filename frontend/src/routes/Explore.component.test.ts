@@ -12,14 +12,15 @@ vi.mock('../lib/confetti', () => ({ celebrate: vi.fn() }));
 vi.mock('../explore/registry', () => ({
   tools: { counters: async () => ({ default: FakeTool }) },
 }));
-// Konten asli belum punya blok explore (T3.23u/v): u1.s1 diberi blok, u1.s2 tidak.
+// Konten Math asli sudah punya blok explore (T3.23u): tes memakai langkah sendiri di u1.s1
+// dan menghapus blok u1.s2 (jalur "skill tanpa blok").
 vi.mock('../engine/content', async (original) => {
   const real = await original<typeof import('../engine/content')>();
   return {
     ...real,
     loadUnit: async (id: string) => {
       const unit = await real.loadUnit(id);
-      if (id === 'math.g1.u1' && unit && !unit.skills[0]!.explore) {
+      if (id === 'math.g1.u1' && unit) {
         unit.skills[0]!.explore = {
           tool: 'counters',
           params: { op: 'add', max: 10 },
@@ -28,6 +29,7 @@ vi.mock('../engine/content', async (original) => {
             { id: 'Lihat hasilnya.', en: 'See the result.' },
           ],
         };
+        delete unit.skills[1]!.explore;
       }
       return unit;
     },

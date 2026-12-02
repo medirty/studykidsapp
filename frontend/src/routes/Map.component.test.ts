@@ -9,10 +9,10 @@ beforeAll(async () => {
   await profile.create({ nickname: 'Dina', grade: 1, avatarId: 'pipo', locale: 'id' });
 });
 
-test('Map math: skill pertama menuju sesi, berikutnya terkunci (ikon + teks), status bukan warna saja', async () => {
+test('Map math: skill pertama menuju Explore (punya blok), berikutnya terkunci (ikon + teks), status bukan warna saja', async () => {
   render(Map, { params: { subject: 'math' } });
   const first = await screen.findByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
-  expect(first.getAttribute('href')).toBe('#/session/math.g1.u1.s1');
+  expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
   expect(screen.getAllByText('Selesaikan skill sebelumnya').length).toBeGreaterThan(0);
 });
 
