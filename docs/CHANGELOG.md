@@ -13,6 +13,7 @@ Format mengikuti [Keep a Changelog](https://keepachangelog.com/). Versi memakai 
 - CI GitHub Actions (frontend, Lighthouse, backend PHP 8.2/8.4 + MySQL 8) dan Dependabot mingguan (T0.10).
 
 ### Diperbaiki
+- CI frontend merah dengan `Unhandled Rejection: dispatchEvent is not defined` dari `home.component.test.ts` (semua test lolos tapi vitest exit 1): Home memanggil `api.listMastery` yang meng-import Dexie secara dinamis, selesai setelah jsdom dibongkar. Test kini men-stub `listMastery`. Tidak bisa direproduksi lokal (Windows); akar masalah disimpulkan dari log CI.
 - Migrasi `settings`: kolom `key` NOT NULL agar jalan di MySQL 8 (sebelumnya hanya lolos di MariaDB) (T0.10).
 - Bahasa pilihan tidak lagi kembali ke Indonesia bila halaman di-reload sebelum penyimpanan Dexie selesai: `SettingsStore.load()` kini memakai pilihan di localStorage (ditulis sinkron) dan hanya jatuh ke Dexie bila localStorage kosong. Regresi T3.1 (L-8, UI dulu); membuat E2E `profile.spec.ts` bahasa gagal acak di CI (main merah sejak #81).
 
