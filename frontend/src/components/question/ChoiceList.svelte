@@ -9,6 +9,7 @@
     choices,
     selected,
     disabled = false,
+    blocked = [],
     lang,
     label = choiceLabel,
     icon,
@@ -17,6 +18,7 @@
     choices: Choice[];
     selected: string[];
     disabled?: boolean;
+    blocked?: string[]; // wrong first tries (D-016): marked and not pickable again
     lang?: string;
     label?: (c: Choice) => string;
     icon?: (c: Choice) => IconName | undefined;
@@ -33,7 +35,7 @@
         class="choice"
         type="button"
         aria-pressed={on}
-        {disabled}
+        disabled={disabled || blocked.includes(c.id)}
         {lang}
         onclick={() => onselect(c.id)}
       >
@@ -105,5 +107,8 @@
   }
   .choice:disabled {
     cursor: not-allowed;
+    border-style: dashed;
+    background: var(--color-line);
+    color: var(--color-ink-soft);
   }
 </style>

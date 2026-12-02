@@ -1,5 +1,6 @@
 <script lang="ts">
   import { answerText } from '../components/question/answerText';
+  import { canRetry } from '../components/question/retry';
   import QuestionView from '../components/question/QuestionView.svelte';
   import { loc } from '../components/question/text';
   import Button from '../components/ui/Button.svelte';
@@ -9,6 +10,7 @@
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import Stars from '../components/ui/Stars.svelte';
   import { loadGradeIndex, loadUnit } from '../engine/content';
+  import { checkAnswer } from '../engine/generators/registry';
   import { sessionXp, xpFor } from '../engine/mastery';
   import {
     answer as grade,
@@ -36,6 +38,10 @@
     explain: string;
     xp: number;
   }
+  interface Missed {
+    right: string | null;
+    explain: string;
+  }
   interface Delta {
     title: string;
     diff: number;
@@ -59,7 +65,10 @@
     right: number;
     total: number;
     deltas: Delta[];
+    missed: Missed[];
   } | null>(null);
+  let retry = $state<{ hint: string; blocked: string[]; n: number } | null>(null); // D-016: UI only
+  let missed: Missed[] = []; // first try wrong; memory only (§8.4)
   let events: ProgressEvent[] = [];
   let skills: Record<string, Skill> = {};
   let before: Record<string, number> = {};
@@ -80,6 +89,7 @@
     if (!me) return;
     phase = 'loading';
     events = [];
+    missed = [];
     saveFailed = false;
     skills = {};
     const mastery = await api.listMastery(me.id);
@@ -112,24 +122,46 @@
     if (isDone(run)) return void finish();
     sq = currentQuestion(run);
     given = null;
+    retry = null;
     shownAt = Date.now();
     phase = 'ask';
   }
 
+  // Second try (D-016): graded by checkAnswer only, no event/XP/save; first answer already counted.
+  function checkRetry() {
+    if (!sq || given === null || !retry) return;
+    const correct = checkAnswer(sq.question, given, sq.ref);
+    verdict = {
+      correct,
+      right: correct ? null : answerText(sq.question),
+      explain: retry.hint,
+      xp: 0,
+    };
+    phase = 'feedback';
+    (correct ? chime : soft)();
+  }
+
   async function check() {
     if (!run || !sq || given === null) return;
+    if (retry) return checkRetry();
     const skill = run.slots[run.index]!.skill;
+    const first = given;
     const r = grade(run, sq, given, Date.now() - shownAt, new Date(), uuidV4());
     run = r.state;
     events.push(r.event);
-    verdict = {
-      correct: r.correct,
-      right: answerText(sq.question),
-      explain: loc(sq.question.hint ?? skill.explain),
-      xp: xpFor(r.event),
-    };
-    phase = 'feedback';
-    (r.correct ? chime : soft)();
+    const explain = loc(sq.question.hint ?? skill.explain);
+    const right = answerText(sq.question);
+    if (!r.correct) missed.push({ right, explain });
+    const again = !r.correct && canRetry(sq.question);
+    if (again) {
+      retry = { hint: explain, blocked: typeof first === 'string' ? [first] : [], n: 1 };
+      given = null;
+      soft();
+    } else {
+      verdict = { correct: r.correct, right, explain, xp: xpFor(r.event) };
+      phase = 'feedback';
+      (r.correct ? chime : soft)();
+    }
     await save(() => api.recordProgress(r.event));
     await save(() => api.saveSkillHistory(historiesAfter(r.state)));
   }
@@ -143,6 +175,7 @@
       xp: sessionXp(events),
       right: events.filter((e) => e.correct).length,
       total: events.length,
+      missed,
       deltas: ids.flatMap((id) => {
         const now = after.find((m) => m.skillId === id)?.mastery;
         const diff = now === undefined ? 0 : Math.round(now - (before[id] ?? 0));
@@ -195,6 +228,22 @@
       </ul>
     </section>
   {/if}
+  {#if summary.missed.length > 0}
+    <section aria-labelledby="h-missed">
+      <h2 id="h-missed">{t('session.review')}</h2>
+      <ul class="skills missed">
+        {#each summary.missed as m, i (i)}
+          <li>
+            <span>
+              {#if m.right}<strong>{t('session.correctAnswer', { a: m.right })}</strong><br />{/if}
+              {m.explain}
+            </span>
+            <SpeakButton text={m.explain} />
+          </li>
+        {/each}
+      </ul>
+    </section>
+  {/if}
   {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
   <div class="actions">
     <a class="exit" href={`#/map/${subject}`}>{t('session.backToMap')}</a>
@@ -210,12 +259,24 @@
     {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
   </header>
   {#if phase === 'ask'}
-    {#if sq.hint}<p class="hint" role="note">💡 {loc(sq.hint)}</p>{/if}
-    {#key run.index}
-      <QuestionView question={sq.question} onchange={(a) => (given = a)} />
+    {#if retry}
+      <p class="hint" role="note">💡 {t('session.tryAgain')} {retry.hint}</p>
+      <SpeakButton text={retry.hint} />
+    {:else if sq.hint}
+      <p class="hint" role="note">💡 {loc(sq.hint)}</p>
+    {/if}
+    {#key `${run.index}:${retry ? 1 : 0}`}
+      <QuestionView
+        question={sq.question}
+        blocked={retry?.blocked ?? []}
+        onchange={(a) => (given = a)}
+      />
     {/key}
     <div class="actions">
-      <Button disabled={given === null} onclick={check}>{t('session.check')}</Button>
+      <Button variant="success" disabled={given === null} onclick={check}>
+        <span aria-hidden="true">✅</span>
+        {t('session.check')}
+      </Button>
     </div>
   {:else if verdict}
     <section class="panel" class:ok={verdict.correct} aria-live="polite">
@@ -318,6 +379,9 @@
     gap: var(--space-3);
     padding: var(--space-2) 0;
     border-bottom: 1px solid var(--color-line);
+  }
+  .missed li {
+    align-items: center;
   }
   .actions {
     display: flex;

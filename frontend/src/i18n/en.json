@@ -120,6 +120,8 @@
   "session.right": "Great, that's right!",
   "session.almost": "Almost! Let's look together.",
   "session.correctAnswer": "The right answer: {a}",
+  "session.tryAgain": "Try once more!",
+  "session.review": "Worth another look",
   "session.explain": "Explanation",
   "session.saveFailed": "Your progress could not be saved on this device. You can keep learning.",
   "session.done": "Great work, {name}!",

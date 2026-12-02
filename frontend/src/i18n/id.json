@@ -120,6 +120,8 @@
   "session.right": "Hebat, benar!",
   "session.almost": "Hampir! Ayo kita lihat bareng.",
   "session.correctAnswer": "Jawaban yang benar: {a}",
+  "session.tryAgain": "Coba sekali lagi ya!",
+  "session.review": "Perlu dilihat lagi",
   "session.explain": "Penjelasan",
   "session.saveFailed": "Kemajuanmu belum bisa disimpan di perangkat ini. Kamu tetap boleh lanjut belajar.",
   "session.done": "Kerja bagus, {name}!",
