@@ -65,11 +65,16 @@
 
   <Card>
     <p role="status">{t('home.streak')}</p>
+    <p>
+      <strong>{t('report.xp', { n: String(me.xp ?? 0) })}</strong>
+      {#if me.streak?.count}· {t('report.streakDays', { n: String(me.streak.count) })}{/if}
+    </p>
     {#if resumeId}
       <a class="resume" href={`#/session/${resumeId}`}>{t('home.resume')}</a>
     {:else}
       <p>{t('home.continue')}</p>
     {/if}
+    <a class="resume" href="#/report">{t('report.link')}</a>
   </Card>
 
   <section aria-labelledby="h-sub">

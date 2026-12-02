@@ -199,5 +199,17 @@
   "show.loading": "Getting the demo ready…",
   "mode.label": "Way to learn",
   "mode.explore": "Explore",
-  "mode.challenge": "Challenge"
+  "mode.challenge": "Challenge",
+  "report.title": "Great job, {name}! Here is your progress.",
+  "report.strong": "You're great at…",
+  "report.practice": "Let's practise…",
+  "report.practiceNow": "Practise now",
+  "report.notEnough": "Not enough data yet",
+  "report.notEnoughHint": "Do {n} more questions and Kiko can show what you're great at!",
+  "report.count": "{n} / {max} questions",
+  "report.start": "Start practice",
+  "report.link": "My report",
+  "report.xp": "{n} XP",
+  "report.streakDays": "{n}-day streak",
+  "report.tab": "My report"
 }
