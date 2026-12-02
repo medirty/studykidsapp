@@ -116,7 +116,7 @@
     margin: 0;
     padding: var(--space-4) var(--space-3);
     list-style: none;
-    min-height: 320px;
+    min-height: clamp(320px, 50vh, 600px); /* tablet: arena mengikuti tinggi layar */
     align-content: space-around;
     justify-items: center;
     border: 3px solid var(--color-ink);
@@ -157,8 +157,8 @@
     position: relative;
     display: grid;
     place-items: center;
-    min-width: 72px;
-    height: 84px;
+    min-width: 4.5rem; /* rem: ikut membesar di tablet */
+    height: 5.25rem;
     padding: 0 var(--space-2);
     border: 3px solid var(--color-ink);
     border-radius: 50% 50% 48% 48%;

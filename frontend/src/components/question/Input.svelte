@@ -86,6 +86,9 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-2);
+    /* Tablet: keypad tidak melebar selebar layar. */
+    width: min(100%, 24rem);
+    justify-self: center;
   }
   .key {
     display: flex;
