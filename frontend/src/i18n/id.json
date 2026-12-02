@@ -189,6 +189,8 @@
   "explore.pattern.row": "Pola yang harus dilanjutkan",
   "explore.pattern.unit": "Lihat, {n} gambar ini berulang terus.",
   "explore.pattern.tryAgain": "Coba lihat polanya lagi.",
+  "explore.items.label": "Coba benda",
+  "explore.items.tried": "Sudah dicoba",
   "show.title": "Kiko menunjukkan",
   "show.subtitle": "Hanya melihat, tidak dinilai",
   "show.button": "Tunjukkan",
