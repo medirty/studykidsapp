@@ -243,6 +243,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
   | `*` | 404 ramah | awal | T2.5 |
   | `/subject/:subjectId` | Peta belajar | lazy | Fase 3 |
   | `/session/:skillId` | Sesi: soal → feedback → ringkasan (state di dalam route, bukan route terpisah) | lazy | Fase 3 |
+  | `/explore/:skillId` | Explore: alat coba-coba + petunjuk + toggle Explore/Challenge (D-015, D-018; tidak menulis progres) | lazy | Fase 3 (T3.23n) |
   | `/game/:gameId` | Mini game (1 chunk per game, D-007) | lazy | Fase 3 |
   | `/report` | Laporan anak | lazy | Fase 3 |
   | `/unlock` | Paywall / kode aktivasi | lazy | Fase 4 |

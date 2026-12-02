@@ -1,0 +1,158 @@
+<script lang="ts">
+  import type { Component } from 'svelte';
+  import { loc } from '../components/question/text';
+  import Button from '../components/ui/Button.svelte';
+  import Kiko from '../components/ui/Kiko.svelte';
+  import ModeToggle from '../components/ui/ModeToggle.svelte';
+  import SpeakButton from '../components/ui/SpeakButton.svelte';
+  import { loadUnit } from '../engine/content';
+  import { rngFor } from '../engine/rng';
+  import type { ExploreBlock, ExploreToolProps, LocalizedText, Skill } from '../engine/types';
+  import { tools } from '../explore/registry';
+  import { getLocale, t } from '../i18n';
+  import { speak, stopSpeaking } from '../services/speech';
+  import { profile } from '../stores/profile.svelte';
+  import { settings } from '../stores/settings.svelte';
+
+  // Explore tidak menulis progres apa pun (D-015 e): hanya membaca profil dan pref, tanpa api/Dexie.
+  type Phase = 'loading' | 'locked' | 'ready';
+  type AnyTool = Component<ExploreToolProps<never, never>>;
+
+  let { params = {} }: { params?: { skillId?: string } } = $props();
+  const me = $derived(profile.active);
+  const skillId = $derived(params.skillId ?? '');
+  const visit = Date.now(); // seed kunjungan; tidak disimpan
+
+  let phase = $state<Phase>('loading');
+  let skill = $state.raw<Skill | null>(null);
+  let Tool = $state.raw<AnyTool | null>(null);
+  let round = $state(0);
+  let step = $state(0);
+  let sentence = $state.raw<LocalizedText | null>(null);
+
+  const block = $derived<ExploreBlock | undefined>(skill?.explore);
+  const rng = $derived(rngFor('explore', skillId, visit, round));
+  const reduceMotion = $derived(
+    (me?.prefs.reduceMotion ?? false) || matchMedia('(prefers-reduced-motion: reduce)').matches,
+  );
+  const stepText = $derived(block ? loc(block.steps[step]) : '');
+
+  async function start(id: string) {
+    phase = 'loading';
+    round = 0;
+    step = 0;
+    sentence = null;
+    const unit = await loadUnit(id.split('.').slice(0, 3).join('.'));
+    skill = unit?.skills.find((s) => s.id === id) ?? null;
+    if (!skill) return (phase = 'locked');
+    const load = skill.explore && tools[skill.explore.tool];
+    // Tanpa blok atau alatnya belum ada: langsung Challenge (D-018 a), tanpa entri riwayat.
+    if (!load) return location.replace(`#/session/${id}`);
+    Tool = (await load()).default as unknown as AnyTool;
+    phase = 'ready';
+  }
+
+  function onchange(next: LocalizedText) {
+    sentence = next;
+    step = Math.min(step + 1, (block?.steps.length ?? 1) - 1);
+  }
+
+  function newThings() {
+    round += 1;
+    step = 0;
+    sentence = null;
+  }
+
+  $effect(() => {
+    if (me && skillId) void start(skillId);
+  });
+  // Baca otomatis hanya bila diaktifkan (FR-8); tanpa Web Speech = diam.
+  $effect(() => {
+    if (phase === 'ready' && settings.prefs.autoRead && stepText) speak(stepText, getLocale());
+    return stopSpeaking;
+  });
+</script>
+
+{#if !me}
+  <p>{t('home.noProfile')}</p>
+  <a class="exit" href="#/start">{t('home.switch')}</a>
+{:else if phase === 'loading'}
+  <p role="status">{t('explore.loading')}</p>
+{:else if phase === 'locked'}
+  <p role="status">{t('session.locked')}</p>
+  <a class="exit" href="#/home">← {t('map.back')}</a>
+{:else if skill && block && Tool}
+  <header class="top">
+    <a class="exit" href={`#/map/${skillId.split('.')[0]}`} aria-label={t('explore.leave')}>✕</a>
+    <h1>{loc(skill.title)}</h1>
+    <ModeToggle {skillId} active="explore" />
+  </header>
+  <div class="stage">
+    {#key round}
+      <Tool params={block.params as never} {rng} {reduceMotion} {onchange} />
+    {/key}
+  </div>
+  <div class="hint">
+    <p>{stepText}</p>
+    <SpeakButton text={stepText} />
+  </div>
+  <div class="result" role="status" aria-label={t('explore.resultLabel')}>
+    <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />
+    {#if sentence}
+      <p>{loc(sentence)}</p>
+      <SpeakButton text={loc(sentence)} />
+    {/if}
+  </div>
+  <Button variant="secondary" onclick={newThings}>🔄 {t('explore.newThings')}</Button>
+{/if}
+
+<style>
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+  .top h1 {
+    flex: 1 1 8rem;
+    margin: 0;
+    font-size: var(--text-lg);
+  }
+  .exit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--tap-min);
+    min-height: var(--tap-min);
+    color: var(--color-ink);
+    font-weight: var(--weight-strong);
+  }
+  .stage {
+    margin-bottom: var(--space-4);
+  }
+  .hint,
+  .result {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+    padding: var(--space-3);
+    border-radius: var(--radius-md);
+  }
+  .hint {
+    background: var(--color-sunny);
+    color: var(--color-ink);
+  }
+  .result {
+    min-height: calc(var(--tap-min) + var(--space-3));
+    border: 3px solid var(--color-ink);
+    background: var(--color-surface);
+  }
+  .hint p,
+  .result p {
+    flex: 1;
+    margin: 0;
+    font-size: var(--text-md);
+  }
+</style>

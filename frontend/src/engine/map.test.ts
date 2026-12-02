@@ -30,6 +30,17 @@ const star = (skillId: string, stars: number): SkillMastery => ({
 const demo = { unitLimit: 2, full: false };
 
 describe('buildMap', () => {
+  it('titik skill menandai ada tidaknya blok explore (peta membuka Explore atau Challenge)', () => {
+    const withExplore = unit(1, 2);
+    withExplore.skills[0]!.explore = {
+      tool: 'counters',
+      params: { op: 'add', max: 10 },
+      steps: [title('Ketuk')],
+    };
+    const [u1] = buildMap(index, { ...units, 'math.g1.u1': withExplore }, [], demo);
+    expect(u1!.skills.map((s) => s.explore)).toEqual([true, false]);
+  });
+
   it('skill pertama terbuka, sisanya terkunci sampai yang sebelumnya berbintang', () => {
     const [u1] = buildMap(index, units, [], demo);
     expect(u1!.skills.map((s) => s.status)).toEqual(['open', 'locked', 'locked']);

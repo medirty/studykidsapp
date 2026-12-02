@@ -118,7 +118,11 @@
                     </span>
                   </div>
                 {:else}
-                  <a class="stop" class:open={s.status === 'open'} href={`#/session/${s.id}`}>
+                  <a
+                    class="stop"
+                    class:open={s.status === 'open'}
+                    href={`#/${s.explore ? 'explore' : 'session'}/${s.id}`}
+                  >
                     <span class="dot" aria-hidden="true">{s.status === 'done' ? '✓' : '▶'}</span>
                     <span>
                       <span class="name">{loc(s.title)}</span>
