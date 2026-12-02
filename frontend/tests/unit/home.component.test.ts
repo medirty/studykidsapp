@@ -11,6 +11,7 @@ vi.mock('../../src/services/speech', () => ({
 }));
 
 import Home from '../../src/routes/Home.svelte';
+import { api } from '../../src/services/api';
 import { profile } from '../../src/stores/profile.svelte';
 
 const setGrade = (grade: number) => {
@@ -20,9 +21,12 @@ const setGrade = (grade: number) => {
 
 beforeEach(() => {
   speak.mockReset();
+  // Tanpa ini Home memicu import Dexie yang selesai setelah jsdom dibongkar (CI: dispatchEvent is not defined).
+  vi.spyOn(api, 'listMastery').mockResolvedValue([]);
   vi.stubGlobal('fetch', () => Promise.reject(new Error('offline')));
 });
 afterEach(() => {
+  vi.restoreAllMocks();
   profile.list = [];
   profile.activeId = null;
 });
