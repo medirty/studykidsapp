@@ -128,8 +128,8 @@
   .motif {
     display: grid;
     place-items: center;
-    width: 48px;
-    height: 48px;
+    width: 3rem;
+    height: 3rem;
     border-radius: var(--radius-sm);
     background: var(--color-surface);
     border: 2px solid var(--color-ink);
@@ -144,8 +144,8 @@
     display: grid;
     justify-items: center;
     gap: var(--space-1);
-    min-width: 88px;
-    min-height: 88px;
+    min-width: 5.5rem;
+    min-height: 5.5rem;
     padding: var(--space-2);
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-md);

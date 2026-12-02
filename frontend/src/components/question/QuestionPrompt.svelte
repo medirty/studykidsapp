@@ -41,4 +41,10 @@
     margin: 0;
     font-size: var(--text-lg);
   }
+  /* Tablet: soal jadi fokus utama, bukan setara teks biasa. */
+  @media (min-width: 768px) {
+    h1 {
+      font-size: var(--text-xl);
+    }
+  }
 </style>

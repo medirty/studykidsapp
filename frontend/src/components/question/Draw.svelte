@@ -71,7 +71,9 @@
     gap: var(--space-4);
   }
   canvas {
-    width: 100%;
+    /* Landscape tablet: tinggi kanvas maks 60vh, rasio tetap supaya koordinat gambar tidak bergeser. */
+    width: min(100%, calc(60vh * 4 / 3));
+    justify-self: center;
     aspect-ratio: 4 / 3;
     border: 2px solid var(--color-line);
     border-radius: var(--radius-md);
