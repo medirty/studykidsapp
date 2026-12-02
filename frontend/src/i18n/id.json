@@ -199,5 +199,17 @@
   "show.loading": "Menyiapkan peragaan…",
   "mode.label": "Cara belajar",
   "mode.explore": "Explore",
-  "mode.challenge": "Challenge"
+  "mode.challenge": "Challenge",
+  "report.title": "Hebat, {name}! Ini kemajuanmu.",
+  "report.strong": "Kamu jago di…",
+  "report.practice": "Ayo latih…",
+  "report.practiceNow": "Latih sekarang",
+  "report.notEnough": "Data belum cukup",
+  "report.notEnoughHint": "Kerjakan {n} soal lagi, lalu Kiko bisa menunjukkan kamu jago di mana!",
+  "report.count": "{n} / {max} soal",
+  "report.start": "Mulai latihan",
+  "report.link": "Laporanku",
+  "report.xp": "{n} XP",
+  "report.streakDays": "{n} hari beruntun",
+  "report.tab": "Laporanku"
 }

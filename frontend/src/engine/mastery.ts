@@ -7,7 +7,7 @@ const WINDOW = 20; // newest graded events that count
 const WEIGHT = 0.8; // weight of the k-th newest event = 0.8^k
 const GRACE_DAYS = 3;
 const HALF_LIFE_DAYS = 30;
-const MIN_ATTEMPTS = 10; // FR-9 "not enough data yet" below this
+export const MIN_ATTEMPTS = 10; // FR-9 "not enough data yet" below this
 const DAY_MS = 86_400_000;
 
 const byTime = (a: ProgressEvent, b: ProgressEvent) =>

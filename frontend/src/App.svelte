@@ -15,6 +15,7 @@
     '/': 'landing.metaTitle',
     '/start': 'start.title',
     '/home': 'home.title',
+    '/report': 'report.tab',
   };
   const titlePrefixes: [string, MessageKey][] = [
     ['/map/', 'map.title'],
