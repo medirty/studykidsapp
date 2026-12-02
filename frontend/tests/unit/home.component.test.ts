@@ -4,7 +4,11 @@ import { fireEvent, render, screen } from '@testing-library/svelte';
 import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 
 const speak = vi.hoisted(() => vi.fn());
-vi.mock('../../src/services/speech', () => ({ speak }));
+vi.mock('../../src/services/speech', () => ({
+  speak,
+  speechSupported: () => true,
+  stopSpeaking: () => {},
+}));
 
 import Home from '../../src/routes/Home.svelte';
 import { profile } from '../../src/stores/profile.svelte';

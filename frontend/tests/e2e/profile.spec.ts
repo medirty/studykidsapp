@@ -7,10 +7,10 @@ test('buat profil → beranda dalam 3 tap; profil bertahan setelah reload', asyn
   await page.getByText('Kelas 3', { exact: true }).click(); // tap 2
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click(); // tap 3
-  await expect(page.getByRole('heading', { level: 2, name: 'Halo, Dina!' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
 
   await page.reload();
-  await expect(page.getByRole('heading', { level: 2, name: 'Halo, Dina!' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
 
   await page.goto('/#/start');
   await expect(page.getByRole('button', { name: /Dina/ })).toBeVisible();
@@ -29,7 +29,7 @@ test('Pilih kelas & Beranda: tanpa scroll horizontal + axe bersih', async ({ pag
       await page.getByText('Kelas 1', { exact: true }).click();
       await page.getByLabel('Nama panggilan').fill('Dina');
       await page.getByRole('button', { name: 'Mulai belajar' }).click();
-      await expect(page.getByRole('heading', { level: 2, name: 'Halo, Dina!' })).toBeVisible();
+      await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
     }
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > document.documentElement.clientWidth,
@@ -57,7 +57,7 @@ test('bahasa pilihan bertahan setelah reload (tanpa dan dengan profil)', async (
   await expect(page.getByRole('button', { name: /Ganti bahasa/ })).toBeVisible(); // UI dulu
   await expect.poll(() => storedProfileLocale(page)).toBe('id'); // tunggu simpan ke IndexedDB
   await page.reload();
-  await expect(page.getByRole('heading', { level: 2, name: 'Halo, Dina!' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
 });
 
 function storedProfileLocale(page: Page): Promise<string | undefined> {
