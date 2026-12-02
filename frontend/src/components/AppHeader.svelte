@@ -2,15 +2,14 @@
   import { brand } from '../brand.config';
   import { getLocale, t } from '../i18n';
   import { settings } from '../stores/settings.svelte';
-  import Kiko from './ui/Kiko.svelte';
+  import logo from '../assets/brand/logo-horizontal.svg?url';
 
   const toggle = () => settings.setLocale(getLocale() === 'id' ? 'en' : 'id');
 </script>
 
 <header>
   <a class="logo" href="#/" aria-label={t('header.home', { brand: brand.name })}>
-    <Kiko size={40} />
-    <span>{brand.name}</span>
+    <img src={logo} alt={brand.name} height="40" />
   </a>
   <button type="button" class="lang" aria-label={t('header.switchLang')} onclick={toggle}>
     {t('header.langCode')}
@@ -35,7 +34,13 @@
     font: var(--weight-heading) var(--text-md) var(--font-heading);
     text-decoration: none;
   }
+  img {
+    display: block;
+    height: 40px;
+    width: auto;
+  }
   .lang {
+    padding: 0 var(--space-3);
     min-width: var(--tap-min);
     min-height: var(--tap-min);
     border: 3px solid var(--color-ink);
