@@ -30,7 +30,20 @@ export function stopSpeaking(): void {
   if (speechSupported()) window.speechSynthesis.cancel();
 }
 
-export function speak(text: string, locale: Locale): SpeakResult {
+/** Kata yang sedang dibaca: [mulai, akhir) dalam teks; (-1, -1) = tidak ada. */
+export type OnWord = (start: number, end: number) => void;
+
+// Hanya untuk sorot kata: tanpa event boundary di perangkat, onword tak pernah dipanggil.
+function trackWords(u: SpeechSynthesisUtterance, text: string, onword: OnWord): void {
+  u.onboundary = (e) => {
+    if (e.name !== 'word') return;
+    const next = text.indexOf(' ', e.charIndex);
+    onword(e.charIndex, e.charLength ? e.charIndex + e.charLength : next < 0 ? text.length : next);
+  };
+  u.onend = u.onerror = () => onword(-1, -1);
+}
+
+export function speak(text: string, locale: Locale, onword?: OnWord): SpeakResult {
   if (!speechSupported()) return 'unsupported';
   const synth = window.speechSynthesis;
   const voices = synth.getVoices();
@@ -38,6 +51,7 @@ export function speak(text: string, locale: Locale): SpeakResult {
   const utterance = new SpeechSynthesisUtterance(text);
   utterance.lang = voice?.lang ?? (locale === 'id' ? 'id-ID' : 'en-US');
   if (voice) utterance.voice = voice;
+  if (onword) trackWords(utterance, text, onword);
   synth.cancel();
   synth.speak(utterance);
   // Daftar suara kosong = belum dimuat (umum di Chrome), bukan bukti suara tak ada.

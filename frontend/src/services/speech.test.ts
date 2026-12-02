@@ -13,6 +13,9 @@ function mockSynth(voices: SpeechSynthesisVoice[]) {
     class {
       lang = '';
       voice: unknown = null;
+      onboundary: ((e: unknown) => void) | null = null;
+      onend: (() => void) | null = null;
+      onerror: (() => void) | null = null;
       constructor(public text: string) {}
     },
   );
@@ -65,6 +68,38 @@ describe('speak', () => {
   it('API tidak ada → unsupported tanpa error', () => {
     expect(speak('halo', 'id')).toBe('unsupported');
     expect(recognitionSupported()).toBe(false);
+  });
+});
+
+describe('speak onword (sorot kata)', () => {
+  const run = (text: string, ev: object) => {
+    spoken.length = 0;
+    const calls: [number, number][] = [];
+    mockSynth([voice('id-ID')]);
+    speak(text, 'id', (a, b) => calls.push([a, b]));
+    const u = spoken[0] as unknown as { onboundary: (e: object) => void; onend: () => void };
+    u.onboundary(ev);
+    return { calls, u };
+  };
+  it('boundary word → rentang; charLength dipakai bila ada', () => {
+    expect(run('ada tiga apel', { name: 'word', charIndex: 4, charLength: 4 }).calls).toEqual([
+      [4, 8],
+    ]);
+  });
+  it('tanpa charLength → sampai spasi berikutnya (atau akhir teks)', () => {
+    expect(run('ada tiga apel', { name: 'word', charIndex: 4 }).calls).toEqual([[4, 8]]);
+    expect(run('ada tiga apel', { name: 'word', charIndex: 9 }).calls).toEqual([[9, 13]]);
+  });
+  it('boundary selain word diabaikan; onend menghapus sorot', () => {
+    const { calls, u } = run('ada', { name: 'sentence', charIndex: 0 });
+    expect(calls).toEqual([]);
+    u.onend();
+    expect(calls).toEqual([[-1, -1]]);
+  });
+  it('tanpa onword tidak memasang handler', () => {
+    mockSynth([]);
+    speak('halo', 'id');
+    expect((spoken[0] as unknown as { onboundary: unknown }).onboundary).toBeNull();
   });
 });
 

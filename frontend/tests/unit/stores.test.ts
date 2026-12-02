@@ -55,6 +55,14 @@ describe('profile + settings stores', () => {
     expect(getLocale()).toBe('en');
   });
 
+  it('autoRead aktif untuk profil baru kelas 1–2, mati untuk kelas 3+ (D-017 f)', async () => {
+    const { profiles } = fresh();
+    const low = await profiles.create({ ...kid('Dina', 'id'), grade: 2 });
+    const mid = await profiles.create(kid('Alex', 'en'));
+    expect(low.prefs.autoRead).toBe(true);
+    expect(mid.prefs.autoRead).toBe(false);
+  });
+
   it('keeps the device locale while no profile is active', async () => {
     const { settings } = fresh();
     await settings.setLocale('en');

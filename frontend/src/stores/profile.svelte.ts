@@ -45,7 +45,7 @@ export class ProfileStore {
       ...input,
       id: uuidV4(),
       serverId: null,
-      prefs: { autoRead: false, reduceMotion: false },
+      prefs: { autoRead: input.grade <= 2, reduceMotion: false }, // D-017 f
       createdAt: now,
       updatedAt: now,
     };
