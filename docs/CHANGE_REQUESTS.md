@@ -30,6 +30,7 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 | CR-008 | Arah visual "ceria penuh warna" untuk anak SD | Diterima, semua pertanyaan terjawab (26 Nov 2026); kode di awal Fase 3 | v1.14 |
 | CR-009 | Auto-posting media sosial (FB/IG/TikTok) | Diterima, dijadwalkan Fase 5 (27 Nov 2026) | v1.15 |
 | CR-010 | Latar titik-titik krem jadi latar global (termasuk layar soal) | Diterima, dijadwalkan Fase 3 bersama T3.8 (28 Nov 2026) | v1.16 |
+| CR-014 | Suara on-device: Kokoro (EN) + kandidat arboTTS (ID), Web Speech fallback | Diterima, dijadwalkan Fase 5; spike arboTTS lebih awal (2 Des 2026) | v1.21 |
 
 ## CR-001 — Aturan subagent & auto-merge PR
 - **Tanggal / Pengaju:** 21 Nov 2026 / Bimo
@@ -296,3 +297,25 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Rekomendasi:** **terima**, dikerjakan sebagai bagian mockup v3 (B14). Mockup diperbarui dulu; PRD dinaikkan versi setelah Bimo menjawab dan menyetujui.
 - **Keputusan Bimo:** diterima, "mockup v3 oke, setuju semua rekomendasi CR-013" (1 Des 2026). Jawaban: (1) toggle Explore/Challenge menggantikan "Tantang aku!"; (2) teks Check Ink; (3) "Benda baru 🔄" juga untuk Math.
 - **Status:** diterapkan di dokumen: PRD v1.20 (§6.4, §9.3, riwayat) dan `PROGRESS.md` (B14 selesai; T3.23x ADR `[opus]`; T3.23n/o/s disesuaikan). Kode menyusul.
+
+## CR-014 — Suara on-device: Kokoro (Inggris) + kandidat arboTTS (Indonesia), Web Speech tetap fallback
+- **Tanggal / Pengaju:** 2 Des 2026 / Bimo
+- **Deskripsi:** Suara 🔊 saat ini Web Speech API (PRD K5, FR-8, CLAUDE.md "Speech hanya Web Speech API"). Kualitasnya tidak seragam antar-HP (risiko PRD §Risiko). Usulan:
+  1. **Inggris:** Kokoro-82M (Apache-2.0) via `kokoro-js` (ONNX, WASM/WebGPU) di browser, **lazy-load** dan di-cache PWA. Keputusan Bimo: dipakai.
+  2. **Indonesia:** kandidat `ARBO-TEAM/arboTTS` (kode MIT, ONNX CPU, ID+EN). **Syarat lolos (gate):** (a) lisensi **bobot** model tertulis dan boleh komersial, (b) kualitas suara Indonesia lolos dengar oleh Bimo, (c) latensi/ukuran wajar di HP kelas bawah. Gagal salah satu → Indonesia tetap Web Speech. Rekomendasi ini diikuti Bimo.
+  3. **Web Speech tetap fallback** (model belum terunduh, gagal, offline pertama kali, atau perangkat lemah). Progressive enhancement dipertahankan.
+  4. **Ditolak:** VoxCPM (berat, GPU, ID tidak terverifikasi), LEMAS-TTS (PyTorch, tanpa ONNX/browser, lisensi bobot tidak jelas), MMS-TTS (CC-BY-NC, tidak boleh komersial), sherpa-onnx (hanya runtime; tidak perlu jika arboTTS/kokoro-js dipakai langsung).
+- **Alasan:** Suara anak kelas 1–2 adalah inti UX (CR-012: tulisan seminimal mungkin + 🔊). Suara seragam dan lebih natural di semua HP, tanpa API berbayar, tanpa server (Hostinger shared tidak bisa jalankan TTS).
+- **Prioritas:** bagus-jika-ada (Web Speech sudah memenuhi AC FR-8). Bukan penghalang Fase 3.
+- **Analisis dampak:**
+  - **PRD:** K5 (§Keputusan), FR-8 (TTS: tambah mesin on-device + fallback; event `boundary` untuk sorot kata belum tentu tersedia → sorot kata hanya bila mesin mengirim timing), §8.1 (budget: model BUKAN JS awal, diunduh lazy; tetapkan batas unduhan + izin pengguna/Wi-Fi), §11 (`services/speech.ts` jadi pemilih mesin), §Risiko (baris Web Speech), §17/§19 (lisensi). Tidak ada FR lain, tabel DB, API, auth, harga yang berubah.
+  - **CLAUDE.md:** baris "Speech hanya Web Speech API…" diubah jadi "Web Speech API = baseline/fallback; mesin on-device (Kokoro EN, arboTTS ID bila lolos gate) = peningkatan lazy". Butuh izin Bimo (kategori wajib tanya).
+  - **Dokumen:** `DECISIONS.md` (ADR dependency `kokoro-js`/onnxruntime-web: lisensi, ukuran, alasan), `ASSET_LICENSES.md` (bobot Kokoro, arboTTS), PWA cache (runtime caching model, kuota storage), i18n/setting ("Suara natural" + status unduh).
+  - **Kode:** `speech.ts`, worker TTS (Web Worker, agar UI tidak macet), pengaturan, komponen 🔊. Engine/mastery/Dexie tidak berubah.
+  - **Task (perkiraan 5–6):** (1) spike `[opus]` evaluasi arboTTS: lisensi bobot + dengar kualitas + ukur latensi → laporan; (2) ADR `[opus]`; (3) `speech.ts` pemilih mesin + fallback `[sonnet]`; (4) Kokoro EN di Web Worker + cache PWA `[sonnet]`; (5) arboTTS ID (hanya jika gate lolos) `[sonnet]`; (6) setting + UI unduh + e2e/budget check `[sonnet]`.
+  - **Risiko:** (1) lisensi bobot arboTTS tidak jelas (repo baru: 7 bintang) → blok; (2) unduhan 80–90 MB di data seluler → wajib persetujuan, ukuran tier kecil dipilih; (3) HP kelas bawah lambat/RAM kecil → fallback Web Speech otomatis; (4) kualitas Indonesia belum teruji; (5) `kokoro-js` dependency baru (cek ukuran & lisensi di ADR); (6) bobot/ lisensi phonemizer (mis. espeak-ng GPL) harus diperiksa.
+  - **Mengganggu fase aktif?** Tidak jika dijadwalkan setelah Fase 3 (aktif: T3.29–T3.32, gate). Mesin suara tidak mengubah mockup.
+- **Rekomendasi:** **terima, jadwalkan di Fase 5** (konten penuh, saat suara mulai banyak dipakai), diawali **spike evaluasi arboTTS** (task 1) yang boleh dikerjakan kapan saja karena tidak menyentuh kode app. Jangan masuk Fase 3 agar gate tidak mundur.
+- **Pertanyaan untuk Bimo:** (1) Setuju dijadwalkan Fase 5, spike arboTTS lebih awal? (2) Unduh model hanya lewat Wi-Fi atau izinkan data seluler dengan konfirmasi? (3) Bila arboTTS gagal gate, Indonesia tetap Web Speech (tanpa mesin Indonesia lain)?
+- **Keputusan Bimo:** dijadwalkan di Fase 5 (2 Des 2026). Jawaban: (1) setuju, spike arboTTS lebih awal; (2) unduh via data seluler boleh dengan konfirmasi; (3) arboTTS gagal gate → Indonesia tetap Web Speech.
+- **Status:** diterapkan di dokumen: PRD v1.21 (K5, FR-8, §11, §19, riwayat), `CLAUDE.md` (aturan Speech), `PROGRESS.md` (backlog Fase 5). Kode menyusul.
