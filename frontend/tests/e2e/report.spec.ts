@@ -16,7 +16,7 @@ for (const vp of viewports) {
     await page.getByText('Kelas 1', { exact: true }).click();
     await page.getByLabel('Nama panggilan').fill('Dina');
     await page.getByRole('button', { name: 'Mulai belajar' }).click();
-    await page.getByRole('link', { name: 'Laporanku' }).click();
+    await page.getByRole('link', { name: 'Laporan', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'Data belum cukup' })).toBeVisible();
     await expect(page).toHaveTitle(/Laporanku/);
     const overflow = await page.evaluate(
