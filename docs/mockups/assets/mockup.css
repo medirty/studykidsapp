@@ -169,3 +169,10 @@ html[data-lang='en'] :is(span, g)[lang='id'] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .kiko-btn.is-happy img { animation: none; } }
 .app-header, .bottom-bar { background-color: var(--color-surface); }
+
+/* v4 (CR "satu feel"): halaman non-sesi memakai band berwarna seperti Beranda v2; kartu/empty/fb tanpa bingkai ganda */
+.fb.band, .empty.band, .card.band, .hello.band { border: 0; box-shadow: none; }
+.fb.band-sunny, .empty.band-sunny, .card.band-sunny, .hello.band-sunny { background: var(--color-sunny); }
+.fb.band-teal, .empty.band-teal, .card.band-teal, .hello.band-teal { background: var(--color-teal); }
+.fb.band-bubblegum, .empty.band-bubblegum, .card.band-bubblegum, .hello.band-bubblegum { background: var(--color-bubblegum); }
+.hello.band { gap: var(--space-3); }
