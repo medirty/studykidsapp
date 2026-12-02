@@ -31,13 +31,16 @@
   let resumeId = $state<string | null>(null);
   $effect(() => {
     if (!me) return;
+    let stale = false;
     void api.listMastery(me.id).then((rows) => {
+      if (stale) return;
       const last = rows.reduce<(typeof rows)[number] | null>(
         (a, m) => (!a || m.lastPracticedAt > a.lastPracticedAt ? m : a),
         null,
       );
       resumeId = last?.skillId ?? null;
     });
+    return () => (stale = true);
   });
   // Level sederhana: 100 XP per level (PRD menyebut "level profil" tanpa rumus).
   const XP_PER_LEVEL = 100;
