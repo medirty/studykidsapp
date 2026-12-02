@@ -588,6 +588,96 @@
       "explain": {
         "id": "Perubahan iklim punya penyebab dan dampak. Kita bisa beraksi dari hal kecil sampai bersama-sama.",
         "en": "Climate change has causes and impacts. We can act from small steps to together."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌡️",
+            "label": {
+              "id": "Suhu bumi",
+              "en": "Earth’s temperature"
+            }
+          },
+          "things": [
+            {
+              "icon": "🏭",
+              "label": {
+                "id": "Asap pabrik",
+                "en": "Factory smoke"
+              },
+              "result": {
+                "id": "Asap pabrik menambah gas rumah kaca, suhu bumi naik.",
+                "en": "Factory smoke adds greenhouse gases, so Earth gets warmer."
+              }
+            },
+            {
+              "icon": "🚗",
+              "label": {
+                "id": "Kendaraan",
+                "en": "Vehicles"
+              },
+              "result": {
+                "id": "Knalpot kendaraan menambah gas rumah kaca.",
+                "en": "Vehicle exhaust adds greenhouse gases."
+              }
+            },
+            {
+              "icon": "🪓",
+              "label": {
+                "id": "Menebang hutan",
+                "en": "Cutting forests"
+              },
+              "result": {
+                "id": "Hutan yang hilang berarti lebih sedikit karbon dioksida terserap.",
+                "en": "Lost forests mean less carbon dioxide is absorbed."
+              }
+            },
+            {
+              "icon": "🌳",
+              "label": {
+                "id": "Menanam pohon",
+                "en": "Planting trees"
+              },
+              "result": {
+                "id": "Pohon menyerap karbon dioksida dan membantu menahan pemanasan.",
+                "en": "Trees absorb carbon dioxide and help slow warming."
+              }
+            },
+            {
+              "icon": "🧊",
+              "label": {
+                "id": "Es mencair",
+                "en": "Melting ice"
+              },
+              "result": {
+                "id": "Es mencair, permukaan air laut naik.",
+                "en": "Ice melts and sea levels rise."
+              }
+            },
+            {
+              "icon": "💡",
+              "label": {
+                "id": "Hemat listrik",
+                "en": "Saving electricity"
+              },
+              "result": {
+                "id": "Hemat listrik mengurangi gas rumah kaca.",
+                "en": "Saving electricity cuts greenhouse gases."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Energi terbarukan seperti surya, angin, dan air membantu mengurangi emisi karbon.",
         "en": "Renewable energy such as solar, wind and water helps cut carbon emissions."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "💡",
+            "label": {
+              "id": "Listrik",
+              "en": "Electricity"
+            }
+          },
+          "things": [
+            {
+              "icon": "☀️",
+              "label": {
+                "id": "Panel surya",
+                "en": "Solar panel"
+              },
+              "result": {
+                "id": "Panel surya mengubah sinar matahari menjadi listrik.",
+                "en": "Solar panels turn sunlight into electricity."
+              }
+            },
+            {
+              "icon": "💨",
+              "label": {
+                "id": "Turbin angin",
+                "en": "Wind turbine"
+              },
+              "result": {
+                "id": "Turbin angin mengubah gerak angin menjadi listrik.",
+                "en": "Wind turbines turn moving wind into electricity."
+              }
+            },
+            {
+              "icon": "💧",
+              "label": {
+                "id": "PLTA",
+                "en": "Hydropower"
+              },
+              "result": {
+                "id": "Pembangkit listrik tenaga air memakai aliran air.",
+                "en": "Hydropower uses flowing water."
+              }
+            },
+            {
+              "icon": "🌋",
+              "label": {
+                "id": "Panas bumi",
+                "en": "Geothermal"
+              },
+              "result": {
+                "id": "Indonesia kaya panas bumi dari gunung api.",
+                "en": "Indonesia is rich in geothermal heat from volcanoes."
+              }
+            },
+            {
+              "icon": "🪨",
+              "label": {
+                "id": "Batu bara",
+                "en": "Coal"
+              },
+              "result": {
+                "id": "Batu bara menghasilkan banyak emisi karbon.",
+                "en": "Coal releases a lot of carbon emissions."
+              }
+            },
+            {
+              "icon": "🐄",
+              "label": {
+                "id": "Biogas",
+                "en": "Biogas"
+              },
+              "result": {
+                "id": "Biogas dibuat dari kotoran ternak dan sisa organik.",
+                "en": "Biogas is made from animal manure and organic waste."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Perubahan iklim memengaruhi makanan, air, dan tempat tinggal. Kita bisa beradaptasi dan membantu orang lain.",
         "en": "Climate change affects food, water and homes. We can adapt and help others."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🏘️",
+            "label": {
+              "id": "Manusia",
+              "en": "People"
+            }
+          },
+          "things": [
+            {
+              "icon": "🌊",
+              "label": {
+                "id": "Banjir rob",
+                "en": "Tidal flood"
+              },
+              "result": {
+                "id": "Air laut naik bisa membuat rumah di pantai kebanjiran.",
+                "en": "Rising seas can flood homes near the coast."
+              }
+            },
+            {
+              "icon": "🌾",
+              "label": {
+                "id": "Gagal panen",
+                "en": "Failed harvest"
+              },
+              "result": {
+                "id": "Cuaca ekstrem bisa membuat petani gagal panen.",
+                "en": "Extreme weather can make farmers lose their harvest."
+              }
+            },
+            {
+              "icon": "🔥",
+              "label": {
+                "id": "Gelombang panas",
+                "en": "Heatwave"
+              },
+              "result": {
+                "id": "Gelombang panas berbahaya bagi kesehatan.",
+                "en": "Heatwaves are dangerous for health."
+              }
+            },
+            {
+              "icon": "🦟",
+              "label": {
+                "id": "Penyakit",
+                "en": "Disease"
+              },
+              "result": {
+                "id": "Cuaca yang berubah bisa menambah penyakit seperti demam berdarah.",
+                "en": "Changing weather can increase diseases such as dengue."
+              }
+            },
+            {
+              "icon": "🏝️",
+              "label": {
+                "id": "Pulau kecil",
+                "en": "Small island"
+              },
+              "result": {
+                "id": "Kenaikan air laut mengancam pulau-pulau kecil.",
+                "en": "Rising seas threaten small islands."
+              }
+            },
+            {
+              "icon": "🤝",
+              "label": {
+                "id": "Gotong royong",
+                "en": "Teamwork"
+              },
+              "result": {
+                "id": "Bersama-sama kita bisa menyesuaikan diri dan mengurangi dampaknya.",
+                "en": "Together we can adapt and reduce the effects."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

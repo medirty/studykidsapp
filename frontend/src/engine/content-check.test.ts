@@ -8,6 +8,7 @@ const skill = (id: string, extra: Partial<Skill> = {}): Skill => ({
   title: t('skill'),
   explain: t('explain'),
   generators: [{ type: 'arith.add', params: { digits: 1 }, formats: ['mcq'] }],
+  explore: { tool: 'counters', params: { op: 'add', max: 10 }, steps: [t('step')] },
   ...extra,
 });
 const unit = (id = 'math.g1.u1', skills = [1, 2, 3].map((n) => skill(`${id}.s${n}`))): Unit => ({
@@ -209,6 +210,16 @@ describe('checkContentSet', () => {
     expect(errors.join('\n')).toMatch(/u3.*unitLimit/);
     expect(errors.join('\n')).toMatch(/art.*demo/);
     expect(errors.join('\n')).toMatch(/index/);
+  });
+
+  it('every skill of a shipped unit has an explore block (CR-013)', () => {
+    const bare = unit(
+      'math.g1.u1',
+      [1, 2, 3].map((n) => ({ ...skill(`math.g1.u1.s${n}`), explore: undefined })),
+    );
+    const errors = checkContentSet({ [P]: bare }, { [IP]: index }, demo);
+    expect(errors).toHaveLength(3);
+    expect(errors.join('\n')).toMatch(/math\.g1\.u1\.s2.*explore/);
   });
 
   it('skill ids are unique across all content', () => {

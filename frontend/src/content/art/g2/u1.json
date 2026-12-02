@@ -588,6 +588,96 @@
       "explain": {
         "id": "Warna primer: merah, kuning, biru. Warna sekunder (hijau, oranye, ungu) dibuat dari campuran dua warna primer.",
         "en": "Primary colours: red, yellow, blue. Secondary colours (green, orange, purple) are made by mixing two primaries."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🎨",
+            "label": {
+              "id": "Palet",
+              "en": "Palette"
+            }
+          },
+          "things": [
+            {
+              "icon": "🔴",
+              "label": {
+                "id": "Merah",
+                "en": "Red"
+              },
+              "result": {
+                "id": "Merah adalah warna primer: tidak bisa dibuat dari campuran.",
+                "en": "Red is a primary colour: it cannot be made by mixing."
+              }
+            },
+            {
+              "icon": "🟡",
+              "label": {
+                "id": "Kuning",
+                "en": "Yellow"
+              },
+              "result": {
+                "id": "Kuning adalah warna primer.",
+                "en": "Yellow is a primary colour."
+              }
+            },
+            {
+              "icon": "🔵",
+              "label": {
+                "id": "Biru",
+                "en": "Blue"
+              },
+              "result": {
+                "id": "Biru adalah warna primer.",
+                "en": "Blue is a primary colour."
+              }
+            },
+            {
+              "icon": "🟠",
+              "label": {
+                "id": "Oranye",
+                "en": "Orange"
+              },
+              "result": {
+                "id": "Oranye adalah warna sekunder: merah + kuning.",
+                "en": "Orange is a secondary colour: red + yellow."
+              }
+            },
+            {
+              "icon": "🟢",
+              "label": {
+                "id": "Hijau",
+                "en": "Green"
+              },
+              "result": {
+                "id": "Hijau adalah warna sekunder: biru + kuning.",
+                "en": "Green is a secondary colour: blue + yellow."
+              }
+            },
+            {
+              "icon": "🟣",
+              "label": {
+                "id": "Ungu",
+                "en": "Purple"
+              },
+              "result": {
+                "id": "Ungu adalah warna sekunder: merah + biru.",
+                "en": "Purple is a secondary colour: red + blue."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Merah, oranye, dan kuning terasa hangat seperti api dan matahari. Biru, hijau, dan ungu terasa sejuk seperti air dan daun.",
         "en": "Red, orange and yellow feel warm like fire and the sun. Blue, green and purple feel cool like water and leaves."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🌈",
+            "label": {
+              "id": "Roda warna",
+              "en": "Colour wheel"
+            }
+          },
+          "things": [
+            {
+              "icon": "🔥",
+              "label": {
+                "id": "Api",
+                "en": "Fire"
+              },
+              "result": {
+                "id": "Merah dan oranye adalah warna hangat seperti api.",
+                "en": "Red and orange are warm colours, like fire."
+              }
+            },
+            {
+              "icon": "☀️",
+              "label": {
+                "id": "Matahari",
+                "en": "Sun"
+              },
+              "result": {
+                "id": "Kuning terasa hangat dan cerah.",
+                "en": "Yellow feels warm and bright."
+              }
+            },
+            {
+              "icon": "🌊",
+              "label": {
+                "id": "Laut",
+                "en": "Sea"
+              },
+              "result": {
+                "id": "Biru adalah warna dingin seperti laut.",
+                "en": "Blue is a cool colour, like the sea."
+              }
+            },
+            {
+              "icon": "🧊",
+              "label": {
+                "id": "Es",
+                "en": "Ice"
+              },
+              "result": {
+                "id": "Biru muda terasa sejuk, warna dingin.",
+                "en": "Light blue feels fresh, a cool colour."
+              }
+            },
+            {
+              "icon": "🌿",
+              "label": {
+                "id": "Daun",
+                "en": "Leaf"
+              },
+              "result": {
+                "id": "Hijau cenderung dingin dan menenangkan.",
+                "en": "Green tends to be cool and calming."
+              }
+            },
+            {
+              "icon": "🍊",
+              "label": {
+                "id": "Jeruk",
+                "en": "Orange fruit"
+              },
+              "result": {
+                "id": "Oranye terasa hangat dan ceria.",
+                "en": "Orange feels warm and cheerful."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Menambah putih membuat warna lebih terang. Menambah hitam membuat warna lebih gelap.",
         "en": "Adding white makes a colour lighter. Adding black makes it darker."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "⚪⚫",
+            "label": {
+              "id": "Terang dan gelap",
+              "en": "Light and dark"
+            }
+          },
+          "things": [
+            {
+              "icon": "⚪",
+              "label": {
+                "id": "Tambah putih",
+                "en": "Add white"
+              },
+              "result": {
+                "id": "Menambah putih membuat warna lebih terang.",
+                "en": "Adding white makes a colour lighter."
+              }
+            },
+            {
+              "icon": "⚫",
+              "label": {
+                "id": "Tambah hitam",
+                "en": "Add black"
+              },
+              "result": {
+                "id": "Menambah hitam membuat warna lebih gelap.",
+                "en": "Adding black makes a colour darker."
+              }
+            },
+            {
+              "icon": "🌞",
+              "label": {
+                "id": "Siang",
+                "en": "Daytime"
+              },
+              "result": {
+                "id": "Siang hari terang, warnanya cerah.",
+                "en": "Daytime is bright, with bright colours."
+              }
+            },
+            {
+              "icon": "🌙",
+              "label": {
+                "id": "Malam",
+                "en": "Night"
+              },
+              "result": {
+                "id": "Malam hari gelap, warnanya gelap.",
+                "en": "Night is dark, with dark colours."
+              }
+            },
+            {
+              "icon": "🩵",
+              "label": {
+                "id": "Biru muda",
+                "en": "Light blue"
+              },
+              "result": {
+                "id": "Biru muda adalah biru yang dicampur putih.",
+                "en": "Light blue is blue mixed with white."
+              }
+            },
+            {
+              "icon": "🟦",
+              "label": {
+                "id": "Biru tua",
+                "en": "Dark blue"
+              },
+              "result": {
+                "id": "Biru tua adalah biru yang lebih gelap.",
+                "en": "Dark blue is a darker blue."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     }
   ]

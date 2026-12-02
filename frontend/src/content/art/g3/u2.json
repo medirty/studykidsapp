@@ -588,6 +588,96 @@
       "explain": {
         "id": "Batik dibuat dengan malam dan pewarna di atas kain. Batik tulis memakai canting; batik cap memakai stempel. UNESCO mengakui batik pada 2009.",
         "en": "Batik is made with wax and dye on cloth. Batik tulis uses a canting; batik cap uses a stamp. UNESCO recognised batik in 2009."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "👘",
+            "label": {
+              "id": "Batik",
+              "en": "Batik"
+            }
+          },
+          "things": [
+            {
+              "icon": "✋",
+              "label": {
+                "id": "Batik tulis",
+                "en": "Hand-drawn batik"
+              },
+              "result": {
+                "id": "Batik tulis digambar dengan tangan memakai canting.",
+                "en": "Hand-drawn batik is drawn with a canting."
+              }
+            },
+            {
+              "icon": "🔖",
+              "label": {
+                "id": "Batik cap",
+                "en": "Stamped batik"
+              },
+              "result": {
+                "id": "Batik cap memakai cap tembaga, jadi lebih cepat.",
+                "en": "Stamped batik uses a copper stamp, so it is faster."
+              }
+            },
+            {
+              "icon": "🌊",
+              "label": {
+                "id": "Mega mendung",
+                "en": "Mega mendung"
+              },
+              "result": {
+                "id": "Mega mendung adalah motif awan dari Cirebon.",
+                "en": "Mega mendung is a cloud motif from Cirebon."
+              }
+            },
+            {
+              "icon": "🔶",
+              "label": {
+                "id": "Kawung",
+                "en": "Kawung"
+              },
+              "result": {
+                "id": "Kawung adalah motif bulatan yang berulang rapi.",
+                "en": "Kawung is a motif of neatly repeating circles."
+              }
+            },
+            {
+              "icon": "🌿",
+              "label": {
+                "id": "Parang",
+                "en": "Parang"
+              },
+              "result": {
+                "id": "Parang adalah motif miring bergelombang dari Jawa.",
+                "en": "Parang is a slanted, wavy motif from Java."
+              }
+            },
+            {
+              "icon": "🕯️",
+              "label": {
+                "id": "Canting",
+                "en": "Canting"
+              },
+              "result": {
+                "id": "Canting adalah alat menggambar lilin pada kain.",
+                "en": "A canting is a tool for drawing wax on cloth."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Wayang kulit adalah boneka kulit yang dimainkan dalang di balik layar (kelir) dengan iringan gamelan. UNESCO mengakui wayang pada 2003.",
         "en": "Wayang kulit is a leather puppet played by a dalang behind a screen (kelir) with gamelan. UNESCO recognised wayang in 2003."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🎭",
+            "label": {
+              "id": "Layar",
+              "en": "Screen"
+            }
+          },
+          "things": [
+            {
+              "icon": "🧑‍🎤",
+              "label": {
+                "id": "Dalang",
+                "en": "Puppeteer"
+              },
+              "result": {
+                "id": "Dalang memainkan wayang dan bercerita.",
+                "en": "The dalang moves the puppets and tells the story."
+              }
+            },
+            {
+              "icon": "🐃",
+              "label": {
+                "id": "Kulit",
+                "en": "Leather"
+              },
+              "result": {
+                "id": "Wayang kulit dibuat dari kulit yang diukir.",
+                "en": "Wayang kulit puppets are carved from leather."
+              }
+            },
+            {
+              "icon": "🔦",
+              "label": {
+                "id": "Lampu blencong",
+                "en": "Blencong lamp"
+              },
+              "result": {
+                "id": "Lampu menyinari layar sehingga bayangan terlihat.",
+                "en": "The lamp lights the screen so shadows appear."
+              }
+            },
+            {
+              "icon": "🥁",
+              "label": {
+                "id": "Gamelan",
+                "en": "Gamelan"
+              },
+              "result": {
+                "id": "Gamelan mengiringi pertunjukan wayang.",
+                "en": "Gamelan music accompanies the performance."
+              }
+            },
+            {
+              "icon": "🤡",
+              "label": {
+                "id": "Punakawan",
+                "en": "Punakawan"
+              },
+              "result": {
+                "id": "Punakawan adalah tokoh lucu seperti Semar dan Petruk.",
+                "en": "The punakawan are funny characters such as Semar and Petruk."
+              }
+            },
+            {
+              "icon": "🏹",
+              "label": {
+                "id": "Arjuna",
+                "en": "Arjuna"
+              },
+              "result": {
+                "id": "Arjuna adalah ksatria dari kisah Pandawa.",
+                "en": "Arjuna is a warrior from the Pandawa stories."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Setiap daerah punya kerajinan: ukiran kayu Jepara, tenun ikat Nusa Tenggara, topeng, dan songket. Semua dibuat dengan tangan dan keterampilan.",
         "en": "Every region has crafts: Jepara wood carving, Nusa Tenggara ikat weaving, masks and songket. All need hands and skill."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🇮🇩",
+            "label": {
+              "id": "Daerah",
+              "en": "Regions"
+            }
+          },
+          "things": [
+            {
+              "icon": "🧺",
+              "label": {
+                "id": "Anyaman",
+                "en": "Woven basket"
+              },
+              "result": {
+                "id": "Anyaman dibuat dari bambu atau pandan.",
+                "en": "Woven baskets are made from bamboo or pandan."
+              }
+            },
+            {
+              "icon": "🪵",
+              "label": {
+                "id": "Ukiran Jepara",
+                "en": "Jepara carving"
+              },
+              "result": {
+                "id": "Jepara terkenal dengan ukiran kayunya.",
+                "en": "Jepara is famous for its wood carving."
+              }
+            },
+            {
+              "icon": "🏺",
+              "label": {
+                "id": "Gerabah",
+                "en": "Pottery"
+              },
+              "result": {
+                "id": "Gerabah dibuat dari tanah liat yang dibakar.",
+                "en": "Pottery is made from clay that is fired."
+              }
+            },
+            {
+              "icon": "🗿",
+              "label": {
+                "id": "Pahatan Asmat",
+                "en": "Asmat carving"
+              },
+              "result": {
+                "id": "Suku Asmat di Papua terkenal dengan pahatan kayu.",
+                "en": "The Asmat people of Papua are known for wood carving."
+              }
+            },
+            {
+              "icon": "🧵",
+              "label": {
+                "id": "Tenun",
+                "en": "Woven cloth"
+              },
+              "result": {
+                "id": "Tenun dibuat dari benang yang ditenun tangan.",
+                "en": "Woven cloth is made from thread woven by hand."
+              }
+            },
+            {
+              "icon": "🥁",
+              "label": {
+                "id": "Alat musik",
+                "en": "Instrument"
+              },
+              "result": {
+                "id": "Banyak daerah membuat alat musik dari kayu dan bambu.",
+                "en": "Many regions make instruments from wood and bamboo."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1778,6 +2048,26 @@
       "explain": {
         "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
         "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      },
+      "explore": {
+        "tool": "pattern",
+        "params": {
+          "maxPeriod": 3
+        },
+        "steps": [
+          {
+            "id": "Lihat deretan motif dari kiri ke kanan.",
+            "en": "Look at the row of motifs from left to right."
+          },
+          {
+            "id": "Cari bagian yang berulang.",
+            "en": "Find the part that repeats."
+          },
+          {
+            "id": "Ketuk motif yang melanjutkan pola.",
+            "en": "Tap the motif that continues the pattern."
+          }
+        ]
       }
     }
   ]

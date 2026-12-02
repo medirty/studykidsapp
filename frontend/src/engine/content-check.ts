@@ -159,6 +159,7 @@ export function checkContentSet(
     if (!index?.units.some((u) => u.id === unit.id))
       errors.push(`${unit.id}: not listed in index.json`);
     for (const s of unit.skills) {
+      if (!s.explore) errors.push(`${s.id}: shipped skills need an explore block (CR-013)`);
       if (skills.has(s.id)) errors.push(`duplicate skill id "${s.id}"`);
       skills.add(s.id);
     }

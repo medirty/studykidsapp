@@ -588,6 +588,96 @@
       "explain": {
         "id": "Pola ABAB: A, B, A, B. Pola AABB: A, A, B, B. Lihat bagian yang berulang untuk meneruskannya.",
         "en": "ABAB pattern: A, B, A, B. AABB pattern: A, A, B, B. Look at the part that repeats to continue it."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🧵",
+            "label": {
+              "id": "Kain",
+              "en": "Cloth"
+            }
+          },
+          "things": [
+            {
+              "icon": "🔴🔵🔴🔵",
+              "label": {
+                "id": "Merah biru",
+                "en": "Red blue"
+              },
+              "result": {
+                "id": "Merah, biru, merah, biru: pola ABAB.",
+                "en": "Red, blue, red, blue: an ABAB pattern."
+              }
+            },
+            {
+              "icon": "🔴🔴🔵🔵",
+              "label": {
+                "id": "Dua merah dua biru",
+                "en": "Two red two blue"
+              },
+              "result": {
+                "id": "Dua merah lalu dua biru: pola AABB.",
+                "en": "Two reds then two blues: an AABB pattern."
+              }
+            },
+            {
+              "icon": "⭐🌙⭐🌙",
+              "label": {
+                "id": "Bintang bulan",
+                "en": "Star moon"
+              },
+              "result": {
+                "id": "Bintang dan bulan bergantian: pola ABAB.",
+                "en": "Star and moon taking turns: an ABAB pattern."
+              }
+            },
+            {
+              "icon": "🍎🍎🍌🍌",
+              "label": {
+                "id": "Dua apel dua pisang",
+                "en": "Two apples two bananas"
+              },
+              "result": {
+                "id": "Dua apel lalu dua pisang: pola AABB.",
+                "en": "Two apples then two bananas: an AABB pattern."
+              }
+            },
+            {
+              "icon": "🔺🔵🔺🔵",
+              "label": {
+                "id": "Segitiga lingkaran",
+                "en": "Triangle circle"
+              },
+              "result": {
+                "id": "Segitiga dan lingkaran bergantian: pola ABAB.",
+                "en": "Triangle and circle taking turns: an ABAB pattern."
+              }
+            },
+            {
+              "icon": "🟡🟡🟢🟢",
+              "label": {
+                "id": "Dua kuning dua hijau",
+                "en": "Two yellow two green"
+              },
+              "result": {
+                "id": "Dua kuning lalu dua hijau: pola AABB.",
+                "en": "Two yellows then two greens: an AABB pattern."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1173,6 +1263,96 @@
       "explain": {
         "id": "Batik dibuat dengan malam dan pewarna. Pola batik punya nama, misalnya parang, kawung, dan mega mendung.",
         "en": "Batik is made with wax and dye. Batik patterns have names, such as parang, kawung and mega mendung."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "👘",
+            "label": {
+              "id": "Kain batik",
+              "en": "Batik cloth"
+            }
+          },
+          "things": [
+            {
+              "icon": "🕯️",
+              "label": {
+                "id": "Canting",
+                "en": "Canting"
+              },
+              "result": {
+                "id": "Canting menggambar garis dari lilin panas.",
+                "en": "A canting draws lines with hot wax."
+              }
+            },
+            {
+              "icon": "🕯️",
+              "label": {
+                "id": "Lilin malam",
+                "en": "Wax"
+              },
+              "result": {
+                "id": "Lilin menahan warna agar tidak meresap ke kain.",
+                "en": "Wax stops the dye from soaking into the cloth."
+              }
+            },
+            {
+              "icon": "🎨",
+              "label": {
+                "id": "Pewarna",
+                "en": "Dye"
+              },
+              "result": {
+                "id": "Kain dicelup ke pewarna untuk memberi warna.",
+                "en": "The cloth is dipped in dye to add colour."
+              }
+            },
+            {
+              "icon": "☀️",
+              "label": {
+                "id": "Menjemur",
+                "en": "Drying"
+              },
+              "result": {
+                "id": "Kain dijemur sampai kering.",
+                "en": "The cloth is dried in the sun."
+              }
+            },
+            {
+              "icon": "🌸",
+              "label": {
+                "id": "Motif",
+                "en": "Motif"
+              },
+              "result": {
+                "id": "Motif batik berulang membentuk pola.",
+                "en": "Repeating batik motifs make a pattern."
+              }
+            },
+            {
+              "icon": "🌏",
+              "label": {
+                "id": "Warisan",
+                "en": "Heritage"
+              },
+              "result": {
+                "id": "Batik diakui UNESCO sebagai warisan budaya dunia.",
+                "en": "UNESCO recognises batik as world cultural heritage."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1758,6 +1938,96 @@
       "explain": {
         "id": "Kerajinan dapat dibuat dari bahan bekas (kardus, botol) atau bahan alam (daun, bambu). Kita juga menjaga bumi saat memakainya kembali.",
         "en": "Crafts can be made from used materials (cardboard, bottles) or natural ones (leaves, bamboo). Reusing also looks after the Earth."
+      },
+      "explore": {
+        "tool": "items",
+        "params": {
+          "target": {
+            "icon": "🛠️",
+            "label": {
+              "id": "Kerajinan",
+              "en": "Craft"
+            }
+          },
+          "things": [
+            {
+              "icon": "🥫",
+              "label": {
+                "id": "Kaleng bekas",
+                "en": "Old can"
+              },
+              "result": {
+                "id": "Kaleng bekas bisa menjadi tempat pensil.",
+                "en": "An old can can become a pencil holder."
+              }
+            },
+            {
+              "icon": "🧴",
+              "label": {
+                "id": "Botol plastik",
+                "en": "Plastic bottle"
+              },
+              "result": {
+                "id": "Botol plastik bisa menjadi pot bunga.",
+                "en": "A plastic bottle can become a flower pot."
+              }
+            },
+            {
+              "icon": "📦",
+              "label": {
+                "id": "Kardus",
+                "en": "Cardboard box"
+              },
+              "result": {
+                "id": "Kardus bisa menjadi rumah-rumahan.",
+                "en": "A cardboard box can become a little house."
+              }
+            },
+            {
+              "icon": "📰",
+              "label": {
+                "id": "Koran bekas",
+                "en": "Old newspaper"
+              },
+              "result": {
+                "id": "Koran bekas bisa menjadi hiasan.",
+                "en": "Old newspaper can become decorations."
+              }
+            },
+            {
+              "icon": "🐚",
+              "label": {
+                "id": "Kulit kerang",
+                "en": "Seashell"
+              },
+              "result": {
+                "id": "Kulit kerang bisa menjadi gantungan hiasan.",
+                "en": "Seashells can become hanging decorations."
+              }
+            },
+            {
+              "icon": "🍂",
+              "label": {
+                "id": "Daun kering",
+                "en": "Dry leaves"
+              },
+              "result": {
+                "id": "Daun kering bisa menjadi gambar tempel.",
+                "en": "Dry leaves can become a collage."
+              }
+            }
+          ]
+        },
+        "steps": [
+          {
+            "id": "Ketuk satu benda di bawah.",
+            "en": "Tap one thing below."
+          },
+          {
+            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
+            "en": "See what happens, then try another one."
+          }
+        ]
       }
     },
     {
@@ -1778,6 +2048,26 @@
       "explain": {
         "id": "Pola adalah bentuk yang berulang. Cari bagian yang berulang, lalu lanjutkan urutannya.",
         "en": "A pattern is a shape that repeats. Find the part that repeats, then keep the order going."
+      },
+      "explore": {
+        "tool": "pattern",
+        "params": {
+          "maxPeriod": 2
+        },
+        "steps": [
+          {
+            "id": "Lihat deretan motif dari kiri ke kanan.",
+            "en": "Look at the row of motifs from left to right."
+          },
+          {
+            "id": "Cari bagian yang berulang.",
+            "en": "Find the part that repeats."
+          },
+          {
+            "id": "Ketuk motif yang melanjutkan pola.",
+            "en": "Tap the motif that continues the pattern."
+          }
+        ]
       }
     }
   ]
