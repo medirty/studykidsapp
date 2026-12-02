@@ -57,7 +57,7 @@ Dev lokal (Windows): **MariaDB 11.8** (service `MariaDB`, sama dengan Hostinger 
 - Soal dibuat generator dengan seeded RNG; patuhi aturan variasi & anti-repeat (PRD FR-5).
 - Backend: prepared statements, validasi input server, CSRF, rate limit, cek kepemilikan data (anti-IDOR) di setiap endpoint.
 - Patuhi performance budget PRD §8.1 (JS awal ≤ 120 KB gzip). Mini game & admin = chunk lazy terpisah.
-- Speech hanya Web Speech API bawaan perangkat, sebagai progressive enhancement.
+- Speech: Web Speech API bawaan perangkat = baseline & fallback. Mesin on-device (Kokoro EN; arboTTS ID hanya jika lolos gate) = peningkatan lazy di Fase 5 (CR-014, PRD §FR-8). Teks soal tidak dikirim ke jaringan; unduh model via data seluler wajib konfirmasi.
 
 ## Skill wajib (PRD §16.4.1)
 

@@ -221,6 +221,13 @@
 - [ ] **Saat `/plan-phase` Fase 4:** tambah task `[opus]` skema (`subscriptions`, `entitlements.expires_at`, `orders.type/period`, `activation_codes.duration_days`, `settings` baru) + `EntitlementService` cek masa aktif + token konten berbatas waktu
 - [ ] **Saat `/plan-phase` Fase 6:** task `[opus]` `SubscriptionService` (harga terkunci, slot early bird tidak terpakai perpanjangan, masa tenggang), webhook `renewal`, cron pengingat email, batal langganan, test konkurensi & skenario FR-11; `security-review` wajib; konsultasi hukum perpanjangan/aplikasi anak
 - [ ] **Saat `/plan-phase` Fase 5:** admin pelanggan aktif, MRR, churn; template marketing "per bulan"
+### Suara on-device (CR-014, PRD v1.21, 2 Des 2026) — backlog Fase 5; spike boleh lebih awal
+- [ ] T-S1 `[opus]` Spike arboTTS (tanpa kode app): lisensi **bobot** tertulis (GitHub Releases + repo `arbotts-demo`), Bimo mendengar sampel Indonesia, ukur latensi/RAM di HP kelas bawah → lapor lolos/gagal gate di `DECISIONS.md`
+- [ ] T-S2 `[opus]` ADR dependency `kokoro-js`/onnxruntime-web (lisensi, ukuran, espeak-ng/GPL phonemizer) + `ASSET_LICENSES.md`
+- [ ] T-S3 `[sonnet]` `speech.ts` pemilih mesin + fallback Web Speech (TDD)
+- [ ] T-S4 `[sonnet]` Kokoro EN di Web Worker + runtime cache PWA; JS awal tetap ≤ 120 KB
+- [ ] T-S5 `[sonnet]` arboTTS ID — **hanya jika T-S1 lolos**; jika gagal, tandai dibatalkan
+- [ ] T-S6 `[sonnet]` Setting "Suara natural" + UI unduh (Wi-Fi otomatis, seluler konfirmasi + ukuran), i18n id/en, e2e 360/820/1180
 ### Auto-posting media sosial (CR-009, PRD v1.15, 27 Nov 2026) — backlog Fase 5
 Desain: `docs/superpowers/specs/2026-11-27-auto-posting-design.md` (bagian 11 = koreksi architect). Saat `/plan-phase` Fase 5 masukkan task berikut (urut dependensi):
 - [x] `[sonnet]` Dokumen: CR-009, PRD v1.15, desain

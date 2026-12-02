@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.20 · **Tanggal:** 1 Des 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.21 · **Tanggal:** 2 Des 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -84,7 +84,7 @@ Istilah wajib: **HARUS** = wajib, **TIDAK BOLEH** = dilarang, **SEBAIKNYA** = re
 | K2 | **Demo bisa dicoba tanpa login** (progress disimpan di perangkat). Daftar akun diminta saat ingin menyimpan progress lintas perangkat atau membeli. | Mengurangi hambatan awal. |
 | K3 | Frontend **SPA statis** (Svelte + Vite) + backend **PHP 8.4** (kode tetap kompatibel 8.2+) + **MySQL/MariaDB** bawaan hosting. | Jalan di semua shared hosting Indonesia, tanpa biaya database tambahan. |
 | K4 | **Soal dibuat oleh generator** (template + angka/kata acak ber-seed), bukan bank soal statis saja. | Soal tidak monoton dan hampir tak terbatas. |
-| K5 | **Speech pakai Web Speech API** bawaan perangkat. Tanpa API berbayar. | Gratis, offline-capable di banyak perangkat. |
+| K5 | **Speech: Web Speech API bawaan perangkat = baseline & fallback** (CR-014). Peningkatan opsional on-device: **Kokoro-82M** (Inggris) dan, bila lolos gate, **arboTTS** (Indonesia), diunduh lazy sekali lalu di-cache. Tanpa API berbayar, teks tidak dikirim ke server mana pun. | Gratis, privat, suara lebih seragam; fallback menjaga HP lemah tetap jalan. |
 | K6 | **Pembayaran dikerjakan paling akhir** (Fase 6). Sebelum itu, unlock memakai **kode aktivasi manual** dari admin. | Owner belum pernah daftar payment gateway; bisnis bisa jalan dulu. |
 | K7 | Tidak ada iklan, tidak ada chat antar pengguna. | Keamanan anak. |
 | K8 | **Hosting: Hostinger** (paket Business Web Hosting; minimal Premium), data center Indonesia. Keputusan harus final **sebelum Fase 4**; Fase 0–3 tidak butuh hosting (pakai lokal + GitHub Pages). | SSH, Git deploy, cron, PHP 8.2+, MySQL, SSL gratis; opsi Node.js di masa depan. Detail §17.2. |
@@ -312,7 +312,8 @@ AC:
 
 - **Text-to-Speech:** `window.speechSynthesis`. Tombol 🔊 pada setiap instruksi & soal (wajib untuk kelas 1–2, otomatis dibacakan jika setting aktif). **Default setting baca otomatis (CR-012): aktif untuk kelas 1–2** (soal & langkah Explore dibacakan sambil kata yang sedang dibaca disorot bila perangkat mengirim event `boundary`; bila tidak, tanpa sorot), **nonaktif untuk kelas 3+** (hanya saat 🔊 diketuk). Pilih suara `id-ID` atau `en-US/en-GB` sesuai bahasa.
 - **Speech Recognition (opsional, progressive enhancement):** untuk latihan pengucapan English jika browser mendukung `SpeechRecognition`. Jika tidak didukung, fitur disembunyikan—bukan error.
-- AC: jika suara bahasa tertentu tidak tersedia di perangkat, tampilkan pesan ramah & fallback ke suara default; tidak ada request jaringan untuk speech.
+- **Mesin on-device (CR-014, Fase 5):** `speech.ts` memilih mesin: Kokoro-82M untuk English; arboTTS untuk Indonesia **hanya jika lolos gate** (lisensi bobot tertulis & boleh komersial, kualitas didengar Bimo, latensi wajar di HP kelas bawah) — gagal → Indonesia tetap Web Speech. Model berjalan di Web Worker, **bukan bagian JS awal** (§8.1), diunduh lazy dan di-cache PWA. **Unduhan lewat Wi-Fi otomatis; di data seluler wajib konfirmasi orang tua/pengguna** (tampilkan ukuran). Selama model belum siap, gagal, atau perangkat lemah → Web Speech. Sorot kata hanya bila mesin memberi timing.
+- AC: jika suara bahasa tertentu tidak tersedia di perangkat, tampilkan pesan ramah & fallback ke suara default; **teks soal tidak pernah dikirim ke jaringan**; satu-satunya request jaringan terkait suara adalah unduhan berkas model (sekali, lalu cache).
 
 ### FR-9 Laporan keunggulan & area perbaikan
 
@@ -602,7 +603,7 @@ studykidsapp/                   # root repo github.com/medirty/studykidsapp
 │  │  │  ├─ api.ts              # client API (+ adapter mode lokal)
 │  │  │  ├─ db.ts               # Dexie
 │  │  │  ├─ sync.ts             # antrian event & sinkron
-│  │  │  └─ speech.ts           # wrapper Web Speech API
+│  │  │  └─ speech.ts           # pemilih mesin suara: Web Speech (baseline) + Kokoro/arboTTS lazy (CR-014)
 │  │  ├─ styles/                # tokens.css, base.css
 │  │  └─ lib/                   # util murni (tanpa side effect)
 │  ├─ admin/                    # entry terpisah untuk /admin
@@ -1093,7 +1094,8 @@ Jika ada perubahan PRD atau fitur baru saat development sudah berjalan:
 | Limit Claude Pro | Pengerjaan lambat | Aturan §16.3; upgrade sementara jika perlu |
 | Klaim "Cambridge" bermasalah | Hukum/reputasi | Aturan §6.1 |
 | Pendaftaran payment gateway lama | Tidak bisa jualan | Kode aktivasi manual + transfer/QRIS manual dulu (K6) |
-| Web Speech tidak seragam di semua HP | Fitur suara tidak jalan | Progressive enhancement + fallback teks |
+| Web Speech tidak seragam di semua HP | Fitur suara tidak jalan | Progressive enhancement + fallback teks; mesin on-device opsional (CR-014) |
+| Lisensi bobot arboTTS tidak jelas / kualitas ID kurang; unduhan model besar di data seluler | Blok mesin Indonesia; kuota pengguna terbuang | Gate sebelum dipakai (spike CR-014); fallback Web Speech; konfirmasi sebelum unduh via seluler |
 | Shared hosting lambat saat ramai | UX buruk | Logika di klien, agregat harian, cache statis, bisa pindah ke paket cloud tanpa ubah kode |
 | Repo public: secret bocor atau kode disalin | Keamanan / hak cipta | Push protection + secret scanning, `LICENSE` all rights reserved, semua pengecekan di server (§17.5) |
 | Konten Full bisa "dibajak" dari bundle atau repo public | Kehilangan penjualan | Konten Full di chunk terpisah dengan token; terima bahwa proteksi 100% tidak mungkin, harga murah mengurangi motivasi membajak |
@@ -1159,3 +1161,4 @@ Masih terbuka:
 | 1.18 | 1 Des 2026 | CR-012: "mainan dulu, soal kemudian" (rasa versi lama). §9.1 poin 7 (prinsip + anti-sasaran; header/Landing tidak diubah), §6.4 (kontrak alat + `demonstrate`, alat `pattern`), FR-4, FR-5 (alat pola Art; salah → petunjuk → coba sekali lagi, hanya jawaban pertama dihitung, ADR D-016; penjelasan di ringkasan + "Tunjukkan"; chime/confetti), FR-8 (baca otomatis default kelas 1–2 + sorot kata), §9.3, §14 (Fase 3). Font tetap Baloo 2 + Nunito sampai Bimo memilih di mockup v3. Tidak ada tabel DB/API/harga/auth yang berubah. |
 | 1.20 | 1 Des 2026 | CR-013: kerangka UX versi lama untuk semua skill. §6.4 (alat `items` berbasis data menggantikan `generic`), §9.3 (toggle Explore/Challenge, "Benda baru 🔄", Check hijau teks Ink, banner petunjuk kuning). Keputusan Bimo: setuju semua rekomendasi. Mockup v3 disetujui (B14). Header versi dirapikan (sebelumnya tertinggal di 1.18). |
 | 1.19 | 1 Des 2026 | CR-012 lanjutan: font judul **Fredoka** (bukan Baloo 2) atas keputusan Bimo; wordmark logo tetap Baloo 2; Nunito tetap. §9.2. Tidak ada perubahan lain. |
+| 1.21 | 2 Des 2026 | CR-014: suara on-device. K5, FR-8 (mesin Kokoro EN + arboTTS ID bila lolos gate; Web Speech tetap fallback; unduh model Wi-Fi otomatis, data seluler dengan konfirmasi; teks tidak dikirim ke jaringan), §11 (`speech.ts`), §19 (risiko). Dijadwalkan Fase 5, spike arboTTS lebih awal. Keputusan Bimo: setuju semua rekomendasi. |
