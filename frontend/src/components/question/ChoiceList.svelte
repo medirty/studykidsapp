@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Choice } from '../../engine/types';
+  import { t } from '../../i18n';
   import Icon from '../ui/Icon.svelte';
   import type { IconName } from '../ui/icons';
   import { choiceLabel } from './text';
@@ -42,6 +43,7 @@
         {#if lead}<Icon name={lead} size={24} />{/if}
         {label(c)}
         {#if on}<Icon name="check" size={24} />{/if}
+        {#if blocked.includes(c.id)}<small class="tried">✗ {t('session.tried')}</small>{/if}
       </button>
     </li>
   {/each}
@@ -104,6 +106,9 @@
   .choice:focus-visible {
     outline: var(--focus-ring);
     outline-offset: var(--focus-offset);
+  }
+  .tried {
+    font: var(--weight-strong) var(--text-xs) var(--font-body);
   }
   .choice:disabled {
     cursor: not-allowed;

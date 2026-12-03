@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { answerText } from '../components/question/answerText';
+  import { answerText, givenText } from '../components/question/answerText';
   import { canRetry } from '../components/question/retry';
   import QuestionView from '../components/question/QuestionView.svelte';
   import { loc } from '../components/question/text';
@@ -38,10 +38,12 @@
   interface Verdict {
     correct: boolean;
     right: string | null;
+    yours: string | null;
     explain: string;
     xp: number;
   }
   interface Missed {
+    q: string;
     right: string | null;
     explain: string;
     demo: ExploreDemo | null; // "Tunjukkan" hanya bila ada alat untuk soal ini (D-017 c)
@@ -63,6 +65,7 @@
   let verdict = $state<Verdict | null>(null);
   let saveFailed = $state(false);
   let showing = $state.raw<ExploreDemo | null>(null);
+  let topic = $state('');
   let hasExplore = $state(false); // skill punya blok `explore` → toggle Explore/Challenge tampil
   let summary = $state<{
     stars: number;
@@ -103,6 +106,7 @@
     const unlocked = skill && (await loadUnit(skillId.split('.').slice(0, 3).join('.')));
     if (!skill || !unlocked) return (phase = 'locked');
     hasExplore = skill.explore !== undefined;
+    topic = loc(skill.title);
     before = Object.fromEntries(mastery.map((m) => [m.skillId, m.mastery]));
     run = startSession({
       ...{ profileId: me.id, grade: me.grade, skill, others, now: new Date() },
@@ -139,6 +143,7 @@
     verdict = {
       correct,
       right: correct ? null : answerText(sq.question),
+      yours: correct ? null : givenText(sq.question, given),
       explain: retry.hint,
       xp: 0,
     };
@@ -158,7 +163,12 @@
     const right = answerText(sq.question);
     if (!r.correct) {
       const demo = demoFor(sq.question);
-      missed.push({ right, explain, demo: demo && tools[demo.tool] ? demo : null });
+      missed.push({
+        q: loc(sq.question.prompt),
+        right,
+        explain,
+        demo: demo && tools[demo.tool] ? demo : null,
+      });
     }
     const again = !r.correct && canRetry(sq.question);
     if (again) {
@@ -166,7 +176,8 @@
       given = null;
       soft();
     } else {
-      verdict = { correct: r.correct, right, explain, xp: xpFor(r.event) };
+      const yours = r.correct ? null : givenText(sq.question, first);
+      verdict = { correct: r.correct, right, yours, explain, xp: xpFor(r.event) };
       phase = 'feedback';
       (r.correct ? chime : soft)();
     }
@@ -201,6 +212,18 @@
   const position = $derived(run ? (phase === 'ask' ? run.index + 1 : run.index) : 0);
 </script>
 
+{#snippet topline()}
+  <nav class="topline" aria-label={t('session.leave')}>
+    <a class="pill round" href={`#/map/${subject}`} aria-label={t('session.leave')}>←</a>
+    <p class="topic">{topic}</p>
+    {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
+  </nav>
+  <p class="qcount">{t('session.progress', { n: String(position), max: String(total) })}</p>
+  <div class="progress" style:--bar-fill={`var(--subject-${subject}, var(--subject-math))`}>
+    <ProgressBar value={position} max={total} label={t('session.progressLabel')} />
+  </div>
+{/snippet}
+
 {#if !me}
   <p>{t('home.noProfile')}</p>
   <a class="exit" href="#/start">{t('home.switch')}</a>
@@ -217,134 +240,183 @@
     onclose={() => (showing = null)}
   />
 {:else if phase === 'summary' && summary}
-  <section class="panel ok" aria-labelledby="h-sum">
-    <Kiko mood="senang" size={140} />
-    <h1 id="h-sum">{t('session.done', { name: me.nickname })}</h1>
-    <Stars value={summary.stars} />
-    <p>
-      <span class="badge">{t('session.xp', { n: String(summary.xp) })}</span>
-      <span class="badge">
-        {t('session.correctCount', { n: String(summary.right), max: String(summary.total) })}
-      </span>
-    </p>
-  </section>
-  {#if summary.deltas.length > 0}
-    <section aria-labelledby="h-skills">
-      <h2 id="h-skills">{t('session.skills')}</h2>
-      <ul class="skills">
-        {#each summary.deltas as d (d.title)}
-          <li>
-            <span>{d.title}</span>
-            <span class="delta">
-              {d.diff > 0 ? `▲ ${t('session.up')} +${d.diff}` : `▼ ${t('session.more')} ${d.diff}`}
-            </span>
-          </li>
-        {/each}
-      </ul>
+  <div class="stack">
+    <section class="panel band" aria-labelledby="h-sum">
+      <Kiko mood="senang" size={140} />
+      <h1 id="h-sum">{t('session.done', { name: me.nickname })}</h1>
+      <p class="stars">
+        <Stars value={summary.stars} />
+        {t('ui.stars', { n: String(summary.stars), max: '3' })}
+      </p>
+      <p>
+        <span class="badge">{t('session.xp', { n: String(summary.xp) })}</span>
+        <span class="badge">
+          {t('session.correctCount', { n: String(summary.right), max: String(summary.total) })}
+        </span>
+      </p>
     </section>
-  {/if}
-  {#if summary.missed.length > 0}
-    <section aria-labelledby="h-missed">
-      <h2 id="h-missed">{t('session.review')}</h2>
-      <ul class="skills missed">
-        {#each summary.missed as m, i (i)}
-          <li>
-            <span>
-              {#if m.right}<strong>{t('session.correctAnswer', { a: m.right })}</strong><br />{/if}
-              {m.explain}
-            </span>
-            <SpeakButton text={m.explain} />
-            {#if m.demo}
-              {@const demo = m.demo}
-              <Button variant="secondary" onclick={() => (showing = demo)}>
-                {t('show.button')}
-              </Button>
-            {/if}
-          </li>
-        {/each}
-      </ul>
-    </section>
-  {/if}
-  {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
-  <div class="actions">
-    <a class="exit" href={`#/map/${subject}`}>{t('session.backToMap')}</a>
+    {#if summary.deltas.length > 0}
+      <section class="card" aria-labelledby="h-skills">
+        <h2 id="h-skills">{t('session.skills')}</h2>
+        <ul class="skills">
+          {#each summary.deltas as d (d.title)}
+            <li>
+              <span>{d.title}</span>
+              <span class="delta">
+                {d.diff > 0
+                  ? `▲ ${t('session.up')} +${d.diff}`
+                  : `▼ ${t('session.more')} ${d.diff}`}
+              </span>
+            </li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
+    {#if summary.missed.length > 0}
+      <section class="card" aria-labelledby="h-missed">
+        <h2 id="h-missed">{t('session.review')}</h2>
+        <ul class="review">
+          {#each summary.missed as m, i (i)}
+            <li>
+              <p class="q">{m.q}</p>
+              <p>
+                {#if m.right}<strong>{t('session.correctAnswer', { a: m.right })}</strong><br
+                  />{/if}
+                {m.explain}
+              </p>
+              <div class="acts">
+                <SpeakButton text={m.explain} />
+                {#if m.demo}
+                  {@const demo = m.demo}
+                  <Button onclick={() => (showing = demo)}>
+                    <span aria-hidden="true">👀</span>
+                    {t('show.button')}
+                  </Button>
+                {/if}
+              </div>
+            </li>
+          {/each}
+        </ul>
+      </section>
+    {/if}
+    {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
+  </div>
+  <div class="bottom-bar">
+    <a class="pill" href={`#/map/${subject}`}>{t('session.backToMap')}</a>
     <Button onclick={start}>{t('session.again')}</Button>
   </div>
 {:else if run && sq}
-  <header class="top">
-    <a class="exit" href={`#/map/${subject}`} aria-label={t('session.leave')}>✕</a>
-    <div class="progress">
-      <span>{t('session.progress', { n: String(position), max: String(total) })}</span>
-      <ProgressBar value={position} max={total} label={t('session.progressLabel')} />
-    </div>
-    {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
-  </header>
-  {#if phase === 'ask'}
-    {#if retry}
-      <p class="hint" role="note">💡 {t('session.tryAgain')} {retry.hint}</p>
-      <SpeakButton text={retry.hint} />
-    {:else if sq.hint}
-      <p class="hint" role="note">💡 {loc(sq.hint)}</p>
+  <div class="stack">
+    {@render topline()}
+    {#if phase === 'ask'}
+      {#key `${run.index}:${retry ? 1 : 0}`}
+        <QuestionView
+          question={sq.question}
+          blocked={retry?.blocked ?? []}
+          onchange={(a) => (given = a)}
+        />
+      {/key}
+      {#if retry}
+        <p class="banner" role="note">
+          <span aria-hidden="true">🤔</span>
+          <strong>{t('session.tryAgain')} {retry.hint}</strong>
+        </p>
+        <SpeakButton text={retry.hint} />
+      {:else if sq.hint}
+        <p class="banner" role="note"><span aria-hidden="true">💡</span> {loc(sq.hint)}</p>
+      {/if}
+    {:else if verdict}
+      <section class="panel" class:ok={verdict.correct} aria-live="polite">
+        <div class:hop={verdict.correct}>
+          <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
+        </div>
+        <h1>{t(verdict.correct ? 'session.right' : 'session.almost')}</h1>
+        {#if verdict.correct}
+          <p><span class="badge">{t('session.xp', { n: String(verdict.xp) })}</span></p>
+        {:else}
+          {#if verdict.yours}<p>{t('session.yourAnswer', { a: verdict.yours })}</p>{/if}
+          {#if verdict.right}
+            <p class="right">
+              <strong>✓ {t('session.correctAnswer', { a: verdict.right })}</strong>
+            </p>
+          {/if}
+        {/if}
+      </section>
+      {#if !verdict.correct}
+        <section class="card" aria-labelledby="h-explain">
+          <h2 id="h-explain">{t('session.explain')}</h2>
+          <p>{verdict.explain}</p>
+          <SpeakButton text={verdict.explain} />
+        </section>
+      {/if}
+      {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
     {/if}
-    {#key `${run.index}:${retry ? 1 : 0}`}
-      <QuestionView
-        question={sq.question}
-        blocked={retry?.blocked ?? []}
-        onchange={(a) => (given = a)}
-      />
-    {/key}
-    <div class="actions">
+  </div>
+  <div class="bottom-bar">
+    {#if phase === 'ask'}
       <Button variant="success" disabled={given === null} onclick={check}>
         <span aria-hidden="true">✅</span>
         {t('session.check')}
       </Button>
-    </div>
-  {:else if verdict}
-    <section class="panel" class:ok={verdict.correct} aria-live="polite">
-      <div class:hop={verdict.correct}>
-        <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
-      </div>
-      <h1>{t(verdict.correct ? 'session.right' : 'session.almost')}</h1>
-      {#if verdict.correct}
-        <p><span class="badge">{t('session.xp', { n: String(verdict.xp) })}</span></p>
-      {:else}
-        {#if verdict.right}<p>{t('session.correctAnswer', { a: verdict.right })}</p>{/if}
-        <h2>{t('session.explain')}</h2>
-        <p>{verdict.explain}</p>
-        <SpeakButton text={verdict.explain} />
-      {/if}
-    </section>
-    {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
-    <div class="actions">
+    {:else}
       <Button onclick={next}>{t('session.next')}</Button>
-    </div>
-  {/if}
+    {/if}
+  </div>
 {/if}
 
 <style>
-  .top {
+  .stack {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .topline {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: var(--space-3);
-    margin-bottom: var(--space-4);
   }
-  .progress {
+  .topic {
     flex: 1 1 8rem;
-    display: grid;
-    gap: var(--space-1);
-    font-size: var(--text-sm);
+    margin: 0;
+    font: var(--weight-heading) var(--text-lg) var(--font-heading);
+  }
+  .qcount {
+    margin: 0;
+    text-align: center;
+    color: var(--color-ink-soft);
+    font-weight: var(--weight-strong);
   }
   .exit {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    min-width: var(--tap-min);
     min-height: var(--tap-min);
     color: var(--color-ink);
     font-weight: var(--weight-strong);
   }
-  .panel {
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--tap-min);
+    padding: 0 var(--space-4);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: var(--weight-heading) var(--text-md) var(--font-heading);
+    text-decoration: none;
+    box-shadow: 0 5px 0 var(--color-ink);
+  }
+  .pill:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
+  }
+  .round {
+    min-width: var(--tap-min);
+    padding: 0 var(--space-3);
+  }
+  .panel,
+  .card {
     display: grid;
     justify-items: center;
     gap: var(--space-2);
@@ -353,6 +425,21 @@
     border-radius: var(--radius-md);
     background: var(--color-surface);
     text-align: center;
+  }
+  .panel {
+    box-shadow: 0 4px 0 var(--color-sunny); /* petunjuk lembut, bukan merah (CR-013) */
+  }
+  .panel.ok {
+    box-shadow: 0 4px 0 var(--color-success);
+  }
+  .panel.band {
+    border: 0;
+    box-shadow: none;
+    background: var(--color-sunny);
+  }
+  .card {
+    justify-items: stretch;
+    text-align: left;
   }
   .hop {
     animation: kiko-hop var(--duration-slow) var(--ease-bounce);
@@ -367,12 +454,20 @@
       animation: none;
     }
   }
-  .panel.ok {
-    background: var(--color-sunny);
-  }
   .panel h1,
-  .panel h2 {
+  .card h2,
+  .panel p,
+  .card p {
     margin: 0;
+  }
+  .right {
+    color: var(--color-ink);
+  }
+  .stars {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-weight: var(--weight-heading);
   }
   .badge {
     display: inline-block;
@@ -382,14 +477,15 @@
     background: var(--color-surface);
     font-weight: var(--weight-strong);
   }
-  .hint {
-    margin: 0 0 var(--space-3);
+  .banner {
+    margin: 0;
     padding: var(--space-3);
     border-radius: var(--radius-md);
     background: var(--color-sunny);
     color: var(--color-ink);
   }
-  .skills {
+  .skills,
+  .review {
     margin: 0;
     padding: 0;
     list-style: none;
@@ -401,16 +497,48 @@
     padding: var(--space-2) 0;
     border-bottom: 1px solid var(--color-line);
   }
-  .missed li {
-    flex-wrap: wrap;
-    align-items: center;
+  .review {
+    display: grid;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
   }
-  .actions {
+  .review li {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+  }
+  .review .q {
+    font-weight: var(--weight-strong);
+  }
+  .acts {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    gap: var(--space-2);
+  }
+  /* Aksi utama di jangkauan jempol: bar menempel di bawah, tombol penuh lebar (PRD 9.1). */
+  .bottom-bar {
+    position: sticky;
+    bottom: 0;
+    display: flex;
     gap: var(--space-3);
-    margin-top: var(--space-4);
+    margin: var(--space-4) calc(-1 * var(--space-4)) calc(-1 * var(--space-6));
+    padding: var(--space-3) var(--space-4);
+    border-top: 1px solid var(--color-line);
+    background: var(--color-surface);
+  }
+  .bottom-bar > :global(*) {
+    flex: 1;
+  }
+  @media (min-width: 768px) {
+    .bottom-bar {
+      justify-content: center;
+    }
+    .bottom-bar > :global(*) {
+      flex: 0 1 22.5rem;
+    }
   }
 </style>

@@ -24,7 +24,7 @@
   }
   .fill {
     height: 100%;
-    background: var(--color-teal);
+    background: var(--bar-fill, var(--color-teal)); /* pemakai boleh menimpa lewat --bar-fill */
     transition: width var(--duration-base) var(--ease-out);
   }
 </style>

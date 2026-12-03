@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { expect, test } from 'vitest';
 import type { Question } from '../../engine/types';
-import { answerText } from './answerText';
+import { answerText, givenText } from './answerText';
 
 const base = {
   skillId: 's',
@@ -31,4 +31,13 @@ test('answerText: tiap format memberi teks jawaban benar; draw tidak', () => {
     answerText(q({ format: 'dragdrop', answer: { a: 'b' }, items: [c('a')], targets: [c('b')] })),
   ).toBe('Ta → Tb');
   expect(answerText(q({ format: 'draw', answer: 'done' }))).toBeNull();
+});
+
+test('givenText: jawaban anak sebagai teks untuk mcq/listen/tf/input; format lain null', () => {
+  const q = (o: object) => ({ ...base, ...o }) as unknown as Question;
+  const mcq = q({ format: 'mcq', answer: 'b', choices: [c('a'), c('b')] });
+  expect(givenText(mcq, 'a')).toBe('Ta');
+  expect(givenText(q({ format: 'tf', answer: true }), false)).toBe('Salah');
+  expect(givenText(q({ format: 'input', answer: '15' }), '12')).toBe('12');
+  expect(givenText(q({ format: 'tap', answer: ['a'], choices: [c('a')] }), ['a'])).toBeNull();
 });

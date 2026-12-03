@@ -4,6 +4,7 @@
   import { avatarIds, type AvatarId } from '../components/ui/avatars';
   import Avatar from '../components/ui/Avatar.svelte';
   import Button from '../components/ui/Button.svelte';
+  import Kiko from '../components/ui/Kiko.svelte';
   import { profile } from '../stores/profile.svelte';
   import { settings } from '../stores/settings.svelte';
   import type { Grade } from '../services/types';
@@ -32,7 +33,10 @@
   }
 </script>
 
-<h1>{t('start.title')}</h1>
+<div class="hello">
+  <Kiko mood="semangat" size={96} />
+  <h1>{t('start.hello')}</h1>
+</div>
 
 {#if profile.list.length}
   <section aria-labelledby="h-prof">
@@ -41,8 +45,12 @@
       {#each profile.list as p (p.id)}
         <li>
           <button type="button" class="prof" onclick={() => pick(p.id)}>
-            <Avatar id={p.avatarId as AvatarId} size={56} decorative />
-            <span>{p.nickname}<small>{t('start.gradeN', { n: String(p.grade) })}</small></span>
+            <Avatar id={p.avatarId as AvatarId} size={64} decorative />
+            <span>
+              <strong>{p.nickname}</strong><small>
+                {t('start.gradeN', { n: String(p.grade) })}
+              </small>
+            </span>
           </button>
         </li>
       {/each}
@@ -87,7 +95,23 @@
   <Button type="submit" large>{t('start.go')}</Button>
 </form>
 
+<nav class="bottom-bar" aria-label={t('start.back')}>
+  <a class="back" href="#/">{t('start.back')}</a>
+</nav>
+
 <style>
+  .hello {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    background: var(--color-sunny);
+    color: var(--color-ink);
+  }
+  .hello h1 {
+    margin: 0;
+  }
   form,
   section {
     display: grid;
@@ -139,6 +163,73 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-2);
+  }
+  .profiles {
+    gap: var(--space-3);
+  }
+  .prof {
+    border-color: var(--color-ink);
+    gap: var(--space-4);
+  }
+  .prof strong {
+    display: block;
+    font: var(--weight-heading) var(--text-lg) var(--font-heading);
+  }
+  /* Kelas: tombol 3D seperti mockup; terpilih = sunny + ✓ (bukan warna saja). */
+  .grades label {
+    min-height: 88px;
+    border: 3px solid var(--color-ink);
+    background: var(--color-primary);
+    box-shadow: 0 5px 0 var(--color-ink);
+    font: var(--weight-heading) var(--text-lg) var(--font-heading);
+  }
+  .grades label.on {
+    background: var(--color-sunny);
+  }
+  .grades label.on::after {
+    content: '✓';
+    margin-left: var(--space-2);
+  }
+  .bottom-bar {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    margin: var(--space-4) calc(-1 * var(--space-4)) calc(-1 * var(--space-6));
+    padding: var(--space-3) var(--space-4);
+    border-top: 1px solid var(--color-line);
+    background: var(--color-surface);
+  }
+  .back {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--tap-min);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: var(--weight-heading) var(--text-md) var(--font-heading);
+    text-decoration: none;
+    box-shadow: 0 5px 0 var(--color-ink);
+  }
+  .back:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
+  }
+  @media (min-width: 768px) {
+    .grades {
+      grid-template-columns: repeat(6, 1fr);
+    }
+    .profiles {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .bottom-bar {
+      justify-content: center;
+    }
+    .back {
+      flex: 0 1 22.5rem;
+    }
   }
   .grades label,
   .avatars label {
