@@ -1,5 +1,6 @@
 <script lang="ts">
   import { loc } from '../components/question/text';
+  import BackButton from '../components/ui/BackButton.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import ProgressBar from '../components/ui/ProgressBar.svelte';
   import { loadUnit } from '../engine/content';
@@ -33,9 +34,9 @@
 
 {#if !me}
   <p>{t('home.noProfile')}</p>
-  <a class="back" href="#/start">{t('home.switch')}</a>
+  <BackButton href="#/start" label={t('home.switch')} arrow={false} />
 {:else}
-  <a class="back" href="#/home">← {t('map.back')}</a>
+  <BackButton href="#/home" label={t('map.back')} />
   {#if !report}
     <p role="status">{t('map.loading')}</p>
   {:else if !report.enough}
@@ -144,12 +145,5 @@
     color: var(--color-ink);
     font: var(--weight-heading) var(--text-md) var(--font-heading);
     text-decoration: none;
-  }
-  .back {
-    display: inline-block;
-    min-height: var(--tap-min);
-    line-height: var(--tap-min);
-    color: var(--color-ink);
-    font-weight: var(--weight-strong);
   }
 </style>

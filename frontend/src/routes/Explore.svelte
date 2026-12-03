@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Component } from 'svelte';
   import { loc } from '../components/question/text';
+  import BackButton from '../components/ui/BackButton.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
@@ -79,15 +80,15 @@
 
 {#if !me}
   <p>{t('home.noProfile')}</p>
-  <a class="exit" href="#/start">{t('home.switch')}</a>
+  <BackButton href="#/start" label={t('home.switch')} arrow={false} />
 {:else if phase === 'loading'}
   <p role="status">{t('explore.loading')}</p>
 {:else if phase === 'locked'}
   <p role="status">{t('session.locked')}</p>
-  <a class="exit" href="#/home">← {t('map.back')}</a>
+  <BackButton href="#/home" label={t('map.back')} />
 {:else if skill && block && Tool}
   <header class="top">
-    <a class="exit" href={`#/map/${skillId.split('.')[0]}`} aria-label={t('explore.leave')}>✕</a>
+    <BackButton href={`#/map/${skillId.split('.')[0]}`} label={t('explore.leave')} iconOnly />
     <h1>{loc(skill.title)}</h1>
     <ModeToggle {skillId} active="explore" />
   </header>
@@ -122,15 +123,6 @@
     flex: 1 1 8rem;
     margin: 0;
     font-size: var(--text-lg);
-  }
-  .exit {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: var(--tap-min);
-    min-height: var(--tap-min);
-    color: var(--color-ink);
-    font-weight: var(--weight-strong);
   }
   .stage {
     margin-bottom: var(--space-4);

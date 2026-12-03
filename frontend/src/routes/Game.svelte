@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { Component } from 'svelte';
+  import BackButton from '../components/ui/BackButton.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import { loadGradeIndex, loadUnit } from '../engine/content';
@@ -129,12 +130,12 @@
   <NotFound />
 {:else if !me}
   <p>{t('home.noProfile')}</p>
-  <a class="exit" href="#/start">{t('home.switch')}</a>
+  <BackButton href="#/start" label={t('home.switch')} arrow={false} />
 {:else if phase === 'loading'}
   <p role="status">{t('game.loading')}</p>
 {:else if phase === 'locked'}
   <p role="status">{t('game.locked')}</p>
-  <a class="exit" href={`#/map/${subject}`}>← {t('map.back')}</a>
+  <BackButton href={`#/map/${subject}`} label={t('map.back')} />
 {:else if phase === 'summary'}
   <section class="panel" aria-labelledby="h-done">
     <Kiko mood="senang" size={140} />
@@ -147,12 +148,12 @@
   </section>
   {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
   <div class="actions">
-    <a class="exit" href={`#/map/${subject}`}>{t('session.backToMap')}</a>
+    <BackButton href={`#/map/${subject}`} label={t('session.backToMap')} />
     <Button onclick={start}>{t('session.again')}</Button>
   </div>
 {:else if Game && host}
   <header class="top">
-    <a class="exit" href={`#/map/${subject}`} aria-label={t('game.leave')}>✕</a>
+    <BackButton href={`#/map/${subject}`} label={t('game.leave')} iconOnly />
     <h2>{t(`game.${info.id}` as MessageKey)}</h2>
     <Button variant="secondary" onclick={() => (paused = true)}>⏸ {t('game.pause')}</Button>
   </header>
@@ -170,7 +171,7 @@
       <p>{t('game.pausedBody')}</p>
       <Button onclick={() => (paused = false)}>{t('game.resume')}</Button>
       <Button variant="secondary" onclick={() => (phase = 'summary')}>{t('game.finish')}</Button>
-      <a class="exit" href={`#/map/${subject}`}>{t('game.leave')}</a>
+      <BackButton href={`#/map/${subject}`} label={t('game.leave')} />
     </div>
   {/if}
   {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
@@ -187,15 +188,6 @@
   .top h2 {
     margin: 0;
     font-size: var(--text-lg);
-  }
-  .exit {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: var(--tap-min);
-    min-height: var(--tap-min);
-    color: var(--color-ink);
-    font-weight: var(--weight-strong);
   }
   .panel {
     display: grid;

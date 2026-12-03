@@ -13,7 +13,17 @@ test('Map math: skill pertama menuju Explore (punya blok), berikutnya terkunci (
   render(Map, { params: { subject: 'math' } });
   const first = await screen.findByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
   expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
-  expect(screen.getAllByText('Selesaikan skill sebelumnya').length).toBeGreaterThan(0);
+  // Status ada di tiap materi (teks, bukan warna saja); legenda terpisah sudah tidak ada.
+  expect(first.textContent).toContain('Siap dimainkan');
+  expect(screen.getAllByText('Terkunci').length).toBeGreaterThan(0);
+  expect(screen.queryByLabelText('Arti tanda')).toBeNull();
+});
+
+test('BackButton: Map memakai tombol kembali ke Beranda (tautan berperan tombol)', async () => {
+  render(Map, { params: { subject: 'math' } });
+  const back = (await screen.findAllByRole('link', { name: 'Beranda' }))[0]!;
+  expect(back.getAttribute('href')).toBe('#/home');
+  expect(back.className).toContain('back');
 });
 
 test('Map: tombol "Buka semua materi" membuka modal info', async () => {
