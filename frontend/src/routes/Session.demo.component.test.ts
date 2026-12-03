@@ -42,7 +42,7 @@ test('ringkasan: Tunjukkan memperagakan jawaban, tidak menulis progres, Mengerti
   expect(await screen.findByRole('heading', { name: 'Kiko menunjukkan' })).toBeTruthy();
   expect((await screen.findAllByText('Taruh 3 benda.')).length).toBeGreaterThan(0);
   await fireEvent.click(screen.getByRole('button', { name: 'Mengerti!' }));
-  expect(await screen.findByText('Perlu dilihat lagi')).toBeTruthy();
+  expect(await screen.findByText('Yuk lihat lagi yang tadi')).toBeTruthy();
   expect(await db.progressEvents.count()).toBe(8);
   expect(await db.syncQueue.count()).toBe(queue);
 });

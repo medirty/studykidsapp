@@ -28,7 +28,7 @@
   .mode {
     display: inline-flex;
     padding: var(--space-1);
-    border: 3px solid var(--color-ink);
+    border: 3px solid var(--color-sunny);
     border-radius: var(--radius-full);
     background: var(--color-surface);
   }
@@ -45,6 +45,7 @@
   }
   a.on {
     background: var(--color-sunny);
+    box-shadow: 0 3px 0 var(--color-ink);
   }
   a:focus-visible {
     outline: var(--focus-ring);

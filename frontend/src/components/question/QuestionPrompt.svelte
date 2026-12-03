@@ -28,9 +28,12 @@
 <style>
   .prompt {
     display: flex;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    align-items: center;
     gap: var(--space-3);
+    padding: var(--space-3);
+    border: 3px solid var(--color-line);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
     animation: prompt-in var(--duration-slow) var(--ease-out);
   }
   @keyframes prompt-in {
@@ -43,12 +46,12 @@
     flex: 1 1 0;
     min-width: 0;
     margin: 0;
-    font-size: var(--text-lg);
+    font-size: var(--text-xl);
   }
   /* Tablet: soal jadi fokus utama, bukan setara teks biasa. */
   @media (min-width: 768px) {
     h1 {
-      font-size: var(--text-xl);
+      font-size: var(--text-2xl);
     }
   }
 </style>

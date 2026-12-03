@@ -6,11 +6,11 @@ test('navigasi antar-route, back, 404 ramah, toggle bahasa', async ({ page }) =>
   await expect(h1).toBeVisible();
 
   await page.evaluate(() => (location.hash = '#/start'));
-  await expect(h1).toHaveText(/Pilih kelas/);
+  await expect(h1).toHaveText(/Hai! Kamu kelas berapa/);
   await page.evaluate(() => (location.hash = '#/home'));
   await expect(h1).toHaveText(/Beranda/);
   await page.goBack();
-  await expect(h1).toHaveText(/Pilih kelas/);
+  await expect(h1).toHaveText(/Hai! Kamu kelas berapa/);
 
   await page.evaluate(() => (location.hash = '#/tidak-ada'));
   await expect(h1).toHaveText(/tidak ketemu/);

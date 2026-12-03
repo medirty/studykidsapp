@@ -59,11 +59,28 @@ test('Session D-016: salah → coba lagi benar = 1 event salah, tanpa XP tambaha
   expect(screen.queryByText(/\+10 XP/)).toBeNull(); // benar di percobaan kedua: tanpa XP
   await fireEvent.click(await screen.findByRole('button', { name: 'Lanjut' }));
   for (let i = 1; i < 8; i++) await answerOne();
-  expect(await screen.findByText('Perlu dilihat lagi')).toBeTruthy();
+  expect(await screen.findByText('Yuk lihat lagi yang tadi')).toBeTruthy();
   const events = await db.progressEvents.toArray();
   expect(events.length).toBe(8);
   expect(events.filter((e) => !e.correct).length).toBe(1);
   expect(await db.syncQueue.count()).toBe(8);
+});
+
+test('Session T3.30: salah dua kali → Jawabanmu, jawaban benar, kartu Penjelasan; topik + tautan ke peta', async () => {
+  verdicts.splice(0, verdicts.length, false, false);
+  render(Session, { params: { skillId: 'math.g1.u1.s1' } });
+  expect(await screen.findByText('Menjumlah dua bilangan satu angka')).toBeTruthy(); // topik
+  expect(screen.getByRole('link', { name: 'Keluar dari sesi' }).getAttribute('href')).toBe(
+    '#/map/math',
+  );
+  for (let i = 0; i < 2; i++) {
+    const check = await screen.findByRole('button', { name: 'Periksa' });
+    await fireEvent.click(screen.getAllByRole('button').find((b) => b !== check)!);
+    await fireEvent.click(check);
+  }
+  expect(await screen.findByText(/^Jawabanmu: /)).toBeTruthy();
+  expect(screen.getByText(/Jawaban yang benar: /)).toBeTruthy();
+  expect(screen.getByRole('heading', { name: 'Penjelasan' })).toBeTruthy();
 });
 
 test('Session: skill yang tidak ada / terkunci = pesan ramah, bukan error', async () => {
