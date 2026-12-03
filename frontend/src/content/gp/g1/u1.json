@@ -11,6 +11,7 @@
         "id": "Menjaga lingkungan sekitar",
         "en": "Caring for our surroundings"
       },
+      "icon": "🌿",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Hewan dan tumbuhan di sekitar kita",
         "en": "Animals and plants around us"
       },
+      "icon": "🐾",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Hemat air dan listrik",
         "en": "Saving water and electricity"
       },
+      "icon": "💧",
       "generators": [
         {
           "type": "bank",

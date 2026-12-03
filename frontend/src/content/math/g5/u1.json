@@ -11,6 +11,7 @@
         "id": "Dua digit × satu digit",
         "en": "Two-digit × one-digit"
       },
+      "icon": "✖️",
       "generators": [
         {
           "type": "arith.mul",
@@ -53,6 +54,7 @@
         "id": "Dua digit × dua digit",
         "en": "Two-digit × two-digit"
       },
+      "icon": "✖️",
       "generators": [
         {
           "type": "arith.mul",
@@ -95,6 +97,7 @@
         "id": "Cerita perkalian",
         "en": "Multiplication stories"
       },
+      "icon": "📖",
       "generators": [
         {
           "type": "bank",

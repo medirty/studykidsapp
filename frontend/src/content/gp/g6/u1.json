@@ -11,6 +11,7 @@
         "id": "Penyebab, dampak, dan aksi iklim",
         "en": "Causes, impacts and climate action"
       },
+      "icon": "🌦️",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Energi bersih",
         "en": "Clean energy"
       },
+      "icon": "☀️",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Dampak iklim pada manusia",
         "en": "How climate affects people"
       },
+      "icon": "🌦️",
       "generators": [
         {
           "type": "bank",

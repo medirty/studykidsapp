@@ -10,6 +10,8 @@ export const routes = {
   '/start': Start,
   '/home': Home,
   '/map/:subject': wrap({ asyncComponent: () => import('./routes/Map.svelte') }),
+  '/map/:subject/games': wrap({ asyncComponent: () => import('./routes/MapGames.svelte') }),
+  '/map/:subject/island/:unit': wrap({ asyncComponent: () => import('./routes/MapIsland.svelte') }),
   '/explore/:skillId': wrap({ asyncComponent: () => import('./routes/Explore.svelte') }),
   '/session/:skillId': wrap({ asyncComponent: () => import('./routes/Session.svelte') }),
   '/report': wrap({ asyncComponent: () => import('./routes/Report.svelte') }),

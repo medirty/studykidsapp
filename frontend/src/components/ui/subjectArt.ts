@@ -1,11 +1,15 @@
 import type { SubjectId } from '../../services/types';
 
-// ?url = file terpisah (di-cache browser), tidak masuk JS awal.
-const files = import.meta.glob('../../assets/subject/subject-*.svg', {
-  eager: true,
-  query: '?url',
-  import: 'default',
-}) as Record<string, string>;
+// Ikon mapel = emoji (digambar font perangkat), sama seperti referensi StudyKids. Tanpa aset gambar.
+const emoji: Record<SubjectId, string> = {
+  math: '🔢',
+  english: '🔤',
+  science: '🔬',
+  gp: '🌏',
+  wellbeing: '💛',
+  art: '🎨',
+  music: '🎵',
+  computing: '🤖',
+};
 
-export const subjectUrl = (id: SubjectId): string =>
-  files[`../../assets/subject/subject-${id}.svg`] ?? '';
+export const subjectEmoji = (id: SubjectId): string => emoji[id];

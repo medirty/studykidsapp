@@ -11,6 +11,7 @@
         "id": "Jenis garis",
         "en": "Kinds of lines"
       },
+      "icon": "✏️",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Pola berulang",
         "en": "Repeating patterns"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Mengenal batik dan wayang",
         "en": "Meeting batik and wayang"
       },
+      "icon": "🌸",
       "generators": [
         {
           "type": "bank",
@@ -2036,6 +2039,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "art.pattern",

@@ -608,3 +608,10 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 - **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
   1. Skill yang belum punya blok `explore` (mapel Full Fase 5 sebelum kontennya lengkap): langsung ke Challenge, toggle hanya Challenge (default), atau Explore berisi `explain` saja?
   2. "Benda baru" menampilkan 6 benda dan mengutamakan yang belum pernah tampil, baru mengulang setelah semua terlihat (default), atau acak penuh tiap putaran?
+
+## D-019 — Semua ikon = emoji; ikon topik per skill = field `icon` di JSON konten (3 Des 2026)
+
+- **Konteks:** kotak skill memakai ▶ yang sama untuk semua; Bimo minta ikon sesuai topik seperti referensi StudyKids (https://medirty.github.io/StudyKids/#/k/1), yang memakai emoji polos. Bimo memilih cakupan: topik + ikon UI + ilustrasi mapel; avatar, Kiko, dan logo tetap gambar. Bimo menerima tampilan mengikuti font perangkat.
+- **Keputusan:** `Skill.icon?: string` (satu emoji) diisi di JSON konten; kosong = ▶. `components/ui/icons.ts` kini memetakan nama ikon UI ke emoji (API `<Icon name>` tidak berubah). `subjectArt.ts` memetakan mapel ke emoji; 8 SVG ilustrasi mapel di `src/assets/subject/` dihapus. Tes `content/content-icons.test.ts` memastikan setiap skill punya tepat satu emoji.
+- **Alternatif:** (1) SVG ikon sendiri (~30 ikon): sudah dicoba, gayanya tidak seperti referensi Bimo. (2) paket emoji (Twemoji/Noto) agar seragam: menambah ukuran dan lisensi; ditolak untuk saat ini.
+- **Konsekuensi:** tanpa aset/lisensi gambar baru (emoji = karakter Unicode); tampilan sedikit berbeda antar perangkat (3D di Windows 11/iOS, lebih datar di sebagian Android). Hindari emoji bendera (tidak tampil di Windows). Konten Fase 5 wajib mengisi `icon`.

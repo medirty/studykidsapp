@@ -11,6 +11,7 @@
         "id": "Mengurang sampai 10",
         "en": "Subtracting within 10"
       },
+      "icon": "➖",
       "generators": [
         {
           "type": "arith.sub",
@@ -49,6 +50,7 @@
         "id": "Mengurang melewati 10",
         "en": "Subtracting across 10"
       },
+      "icon": "➖",
       "generators": [
         {
           "type": "arith.sub",
@@ -88,6 +90,7 @@
         "id": "Cerita pengurangan",
         "en": "Subtraction stories"
       },
+      "icon": "📖",
       "generators": [
         {
           "type": "bank",

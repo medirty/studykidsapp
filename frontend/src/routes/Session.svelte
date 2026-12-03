@@ -3,6 +3,7 @@
   import { canRetry } from '../components/question/retry';
   import QuestionView from '../components/question/QuestionView.svelte';
   import { loc } from '../components/question/text';
+  import BackButton from '../components/ui/BackButton.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
@@ -12,6 +13,7 @@
   import { loadGradeIndex, loadUnit } from '../engine/content';
   import { checkAnswer } from '../engine/generators/registry';
   import { sessionXp, xpFor } from '../engine/mastery';
+  import { unitOf } from '../engine/map';
   import {
     answer as grade,
     currentQuestion,
@@ -214,7 +216,11 @@
 
 {#snippet topline()}
   <nav class="topline" aria-label={t('session.leave')}>
-    <a class="pill round" href={`#/map/${subject}`} aria-label={t('session.leave')}>←</a>
+    <BackButton
+      href={`#/map/${subject}/island/${unitOf(skillId)}`}
+      label={t('session.leave')}
+      iconOnly
+    />
     <p class="topic">{topic}</p>
     {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
   </nav>
@@ -226,12 +232,12 @@
 
 {#if !me}
   <p>{t('home.noProfile')}</p>
-  <a class="exit" href="#/start">{t('home.switch')}</a>
+  <BackButton href="#/start" label={t('home.switch')} arrow={false} />
 {:else if phase === 'loading'}
   <p role="status">{t('session.loading')}</p>
 {:else if phase === 'locked'}
   <p role="status">{t('session.locked')}</p>
-  <a class="exit" href="#/home">← {t('map.back')}</a>
+  <BackButton href="#/home" label={t('map.back')} />
 {:else if showing}
   <Demonstrate
     demo={showing}
@@ -302,7 +308,10 @@
     {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
   </div>
   <div class="bottom-bar">
-    <a class="pill" href={`#/map/${subject}`}>{t('session.backToMap')}</a>
+    <BackButton
+      href={`#/map/${subject}/island/${unitOf(skillId)}`}
+      label={t('session.backToMap')}
+    />
     <Button onclick={start}>{t('session.again')}</Button>
   </div>
 {:else if run && sq}
@@ -385,35 +394,6 @@
     text-align: center;
     color: var(--color-ink-soft);
     font-weight: var(--weight-strong);
-  }
-  .exit {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--tap-min);
-    color: var(--color-ink);
-    font-weight: var(--weight-strong);
-  }
-  .pill {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: var(--tap-min);
-    padding: 0 var(--space-4);
-    border: 3px solid var(--color-ink);
-    border-radius: var(--radius-full);
-    background: var(--color-surface);
-    color: var(--color-ink);
-    font: var(--weight-heading) var(--text-md) var(--font-heading);
-    text-decoration: none;
-    box-shadow: 0 5px 0 var(--color-ink);
-  }
-  .pill:focus-visible {
-    outline: var(--focus-ring);
-    outline-offset: var(--focus-offset);
-  }
-  .round {
-    min-width: var(--tap-min);
-    padding: 0 var(--space-3);
   }
   .panel,
   .card {
