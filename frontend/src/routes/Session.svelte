@@ -13,6 +13,7 @@
   import { loadGradeIndex, loadUnit } from '../engine/content';
   import { checkAnswer } from '../engine/generators/registry';
   import { sessionXp, xpFor } from '../engine/mastery';
+  import { unitOf } from '../engine/map';
   import {
     answer as grade,
     currentQuestion,
@@ -215,7 +216,11 @@
 
 {#snippet topline()}
   <nav class="topline" aria-label={t('session.leave')}>
-    <BackButton href={`#/map/${subject}`} label={t('session.leave')} iconOnly />
+    <BackButton
+      href={`#/map/${subject}/island/${unitOf(skillId)}`}
+      label={t('session.leave')}
+      iconOnly
+    />
     <p class="topic">{topic}</p>
     {#if hasExplore}<ModeToggle {skillId} active="challenge" />{/if}
   </nav>
@@ -303,7 +308,10 @@
     {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
   </div>
   <div class="bottom-bar">
-    <BackButton href={`#/map/${subject}`} label={t('session.backToMap')} />
+    <BackButton
+      href={`#/map/${subject}/island/${unitOf(skillId)}`}
+      label={t('session.backToMap')}
+    />
     <Button onclick={start}>{t('session.again')}</Button>
   </div>
 {:else if run && sq}

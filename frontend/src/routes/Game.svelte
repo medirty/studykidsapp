@@ -135,7 +135,7 @@
   <p role="status">{t('game.loading')}</p>
 {:else if phase === 'locked'}
   <p role="status">{t('game.locked')}</p>
-  <BackButton href={`#/map/${subject}`} label={t('map.back')} />
+  <BackButton href={`#/map/${subject}/games`} label={t('map.games')} />
 {:else if phase === 'summary'}
   <section class="panel" aria-labelledby="h-done">
     <Kiko mood="senang" size={140} />
@@ -148,12 +148,12 @@
   </section>
   {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}
   <div class="actions">
-    <BackButton href={`#/map/${subject}`} label={t('session.backToMap')} />
+    <BackButton href={`#/map/${subject}/games`} label={t('session.backToMap')} />
     <Button onclick={start}>{t('session.again')}</Button>
   </div>
 {:else if Game && host}
   <header class="top">
-    <BackButton href={`#/map/${subject}`} label={t('game.leave')} iconOnly />
+    <BackButton href={`#/map/${subject}/games`} label={t('game.leave')} iconOnly />
     <h2>{t(`game.${info.id}` as MessageKey)}</h2>
     <Button variant="secondary" onclick={() => (paused = true)}>⏸ {t('game.pause')}</Button>
   </header>
@@ -171,7 +171,7 @@
       <p>{t('game.pausedBody')}</p>
       <Button onclick={() => (paused = false)}>{t('game.resume')}</Button>
       <Button variant="secondary" onclick={() => (phase = 'summary')}>{t('game.finish')}</Button>
-      <BackButton href={`#/map/${subject}`} label={t('game.leave')} />
+      <BackButton href={`#/map/${subject}/games`} label={t('game.leave')} />
     </div>
   {/if}
   {#if saveFailed}<p role="alert">{t('session.saveFailed')}</p>{/if}

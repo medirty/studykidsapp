@@ -57,3 +57,6 @@ export function buildMap(
 /** The subject's mini game opens once the first island is complete (permintaan Bimo, 3 Des 2026). */
 export const gameUnlocked = (islands: MapIsland[]): boolean =>
   !!islands[0] && !islands[0].locked && islands[0].complete;
+
+/** "math.g1.u1.s2" → "math.g1.u1": the island (unit) a skill belongs to. */
+export const unitOf = (skillId: string): string => skillId.split('.').slice(0, -1).join('.');

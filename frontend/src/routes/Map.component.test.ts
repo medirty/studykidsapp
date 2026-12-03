@@ -5,39 +5,51 @@ import { beforeAll, expect, test } from 'vitest';
 import { api } from '../services/api';
 import { profile } from '../stores/profile.svelte';
 import Map from './Map.svelte';
+import MapGames from './MapGames.svelte';
+import MapIsland from './MapIsland.svelte';
 
 beforeAll(async () => {
   await profile.create({ nickname: 'Dina', grade: 1, avatarId: 'pipo', locale: 'id' });
 });
 
-test('Map math: pulau tertutup dulu; diketuk menampilkan kotak skill (status ada di tiap kotak, bukan warna saja)', async () => {
+test('Map math: daftar pulau = kartu tautan ke halaman pulau (progres terlihat), tanpa legenda', async () => {
   render(Map, { params: { subject: 'math' } });
-  const island = await screen.findByRole('button', { name: /Pulau 1/ });
-  expect(island.getAttribute('aria-expanded')).toBe('false');
-  expect(screen.queryByRole('link', { name: /Menjumlah dua bilangan satu angka/ })).toBeNull();
+  const island = await screen.findByRole('link', { name: /^Pulau 1 ·/ });
+  expect(island.getAttribute('href')).toBe('#/map/math/island/math.g1.u1');
   expect(island.textContent).toContain('0/3 skill');
-  await fireEvent.click(island);
-  expect(island.getAttribute('aria-expanded')).toBe('true');
-  const first = screen.getByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
-  expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
-  expect(first.textContent).toContain('Siap dimainkan');
-  expect(screen.getAllByText('Terkunci').length).toBeGreaterThan(0);
+  expect(screen.queryByRole('link', { name: /Menjumlah dua bilangan satu angka/ })).toBeNull();
   expect(screen.queryByLabelText('Arti tanda')).toBeNull();
 });
 
-test('Map math: kotak mini game terpisah dan terkunci sampai Pulau 1 tuntas', async () => {
+test('Map math: kartu Mini game menuju halaman mini game dan terkunci sampai Pulau 1 tuntas', async () => {
   render(Map, { params: { subject: 'math' } });
-  expect(await screen.findByRole('heading', { name: 'Mini game' })).toBeTruthy();
-  expect(screen.getByText('Tuntaskan Pulau 1 untuk membuka')).toBeTruthy();
-  expect(screen.queryByRole('link', { name: /Balon Angka/ })).toBeNull();
+  const games = await screen.findByRole('link', { name: /Mini game/ });
+  expect(games.getAttribute('href')).toBe('#/map/math/games');
+  expect(games.textContent).toContain('Tuntaskan Pulau 1 untuk membuka');
   expect(screen.queryByText('Baru!')).toBeNull();
 });
 
-test('BackButton: Map memakai tombol kembali ke Beranda (tautan berperan tombol)', async () => {
-  render(Map, { params: { subject: 'math' } });
-  const back = (await screen.findAllByRole('link', { name: 'Beranda' }))[0]!;
-  expect(back.getAttribute('href')).toBe('#/home');
+test('Halaman pulau: kotak skill terbuka & terkunci, status berupa teks, tombol kembali ke peta', async () => {
+  render(MapIsland, { params: { subject: 'math', unit: 'math.g1.u1' } });
+  const first = await screen.findByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
+  expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
+  expect(first.textContent).toContain('Siap dimainkan');
+  expect(screen.getAllByText('Terkunci').length).toBe(2);
+  const back = screen.getByRole('link', { name: 'Peta belajar' });
+  expect(back.getAttribute('href')).toBe('#/map/math');
   expect(back.className).toContain('back');
+});
+
+test('Halaman pulau: unit yang tak ada tidak menampilkan kotak skill', async () => {
+  render(MapIsland, { params: { subject: 'math', unit: 'math.g1.u99' } });
+  await screen.findByRole('status');
+  expect(screen.queryByRole('link', { name: /Menjumlah/ })).toBeNull();
+});
+
+test('Halaman mini game: kotak terkunci dengan petunjuk cara membukanya', async () => {
+  render(MapGames, { params: { subject: 'math' } });
+  expect(await screen.findByText('Tuntaskan Pulau 1 untuk membuka')).toBeTruthy();
+  expect(screen.queryByRole('link', { name: /Balon Angka/ })).toBeNull();
 });
 
 test('Map: tombol "Buka semua materi" membuka modal info', async () => {
@@ -54,7 +66,7 @@ test('Map: mapel di luar demo terkunci; mapel tak dikenal = 404 ramah', async ()
   expect(screen.getByRole('heading', { name: /halaman tidak ketemu/ })).toBeTruthy();
 });
 
-test('Map math: Pulau 1 tuntas membuka kotak mini game dengan penanda "Baru!" sampai dibuka', async () => {
+test('Pulau 1 tuntas: kartu Mini game ber-"Baru!", halaman mini game membuka game, penanda hilang setelah dibuka', async () => {
   const profileId = profile.active!.id;
   for (const s of ['s1', 's2', 's3']) {
     for (let n = 0; n < 12; n++) {
@@ -70,7 +82,14 @@ test('Map math: Pulau 1 tuntas membuka kotak mini game dengan penanda "Baru!" sa
       });
     }
   }
-  render(Map, { params: { subject: 'math' } });
+  const list = render(Map, { params: { subject: 'math' } });
+  expect((await screen.findByRole('link', { name: /^Pulau 1 ·/ })).textContent).toContain(
+    '3/3 skill',
+  );
+  expect(screen.getByText('Baru!')).toBeTruthy();
+  list.unmount();
+
+  render(MapGames, { params: { subject: 'math' } });
   const game = await screen.findByRole('link', { name: /Balon Angka/ });
   expect(game.getAttribute('href')).toBe('#/game/balloon');
   expect(screen.getByText('Baru!')).toBeTruthy();

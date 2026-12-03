@@ -8,6 +8,7 @@
   import Spoken from '../components/ui/Spoken.svelte';
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import { loadUnit } from '../engine/content';
+  import { unitOf } from '../engine/map';
   import { rngFor } from '../engine/rng';
   import type { ExploreBlock, ExploreToolProps, LocalizedText, Skill } from '../engine/types';
   import { tools } from '../explore/registry';
@@ -88,7 +89,11 @@
   <BackButton href="#/home" label={t('map.back')} />
 {:else if skill && block && Tool}
   <header class="top">
-    <BackButton href={`#/map/${skillId.split('.')[0]}`} label={t('explore.leave')} iconOnly />
+    <BackButton
+      href={`#/map/${skillId.split('.')[0]}/island/${unitOf(skillId)}`}
+      label={t('explore.leave')}
+      iconOnly
+    />
     <h1>{loc(skill.title)}</h1>
     <ModeToggle {skillId} active="explore" />
   </header>

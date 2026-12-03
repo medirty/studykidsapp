@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { SkillMastery } from '../services/types';
-import { buildMap, gameUnlocked } from './map';
+import { buildMap, gameUnlocked, unitOf } from './map';
 import type { GradeIndex, Unit } from './types';
 
 const title = (s: string) => ({ id: s, en: s });
@@ -91,5 +91,12 @@ describe('gameUnlocked', () => {
 
   it('pulau pertama terkunci/tak ada = mini game terkunci', () => {
     expect(gameUnlocked([])).toBe(false);
+  });
+});
+
+describe('unitOf', () => {
+  it('skill id → unit id (pulau tempat skill berada)', () => {
+    expect(unitOf('math.g1.u1.s2')).toBe('math.g1.u1');
+    expect(unitOf('gp.g3.u2.s10')).toBe('gp.g3.u2');
   });
 });

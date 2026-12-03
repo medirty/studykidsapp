@@ -104,6 +104,7 @@
   "map.games": "Mini game",
   "map.gameLocked": "Finish Island {n} to unlock",
   "map.new": "New!",
+  "map.gamesIntro": "Finish islands to unlock new mini games.",
   "map.progress": "{done}/{total} skills",
   "map.nav": "Menu",
   "home.journey": "Your journey",
