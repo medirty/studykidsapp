@@ -43,7 +43,7 @@ describe('Mcq', () => {
     await fireEvent.click(seven);
     expect(onchange).toHaveBeenLastCalledWith('7');
     expect(seven.getAttribute('aria-pressed')).toBe('true');
-    expect(seven.querySelector('svg')).toBeTruthy();
+    expect(seven.querySelector('.icon')).toBeTruthy();
     await fireEvent.click(screen.getByRole('button', { name: '8' }));
     expect(onchange).toHaveBeenLastCalledWith('8');
     expect(seven.getAttribute('aria-pressed')).toBe('false');

@@ -36,13 +36,13 @@ describe('Card, Chip', () => {
 
   it('Chip terpilih: ada ikon ✓ (bukan warna saja)', () => {
     const { container } = render(Chip, { selected: true, children: text('Dipilih') });
-    expect(container.querySelector('svg')).toBeTruthy();
+    expect(container.querySelector('.icon')).toBeTruthy();
     expect(container.querySelector('.selected')).toBeTruthy();
   });
 
   it('Chip status: ikon + teks', () => {
     const { container } = render(Chip, { icon: 'lock', children: text('Terkunci') });
-    expect(container.querySelector('svg')).toBeTruthy();
+    expect(container.querySelector('.icon')).toBeTruthy();
     expect(screen.getByText('Terkunci')).toBeTruthy();
   });
 });
@@ -59,7 +59,7 @@ describe('ProgressBar & Stars', () => {
     const { container } = render(Stars, { value: 2 });
     expect(screen.getByRole('img', { name: '2 dari 3 bintang' })).toBeTruthy();
     expect(container.querySelectorAll('.on')).toHaveLength(2);
-    expect(container.querySelectorAll('svg')).toHaveLength(3);
+    expect(container.querySelectorAll('.icon')).toHaveLength(3);
   });
 });
 
@@ -75,7 +75,7 @@ describe('SubjectCard', () => {
       '--subject-math',
     );
     expect(screen.getByText('Terkunci')).toBeTruthy();
-    expect(container.querySelector('svg')).toBeTruthy();
+    expect(container.querySelector('.icon')).toBeTruthy();
   });
 
   it('tidak terkunci: badge Gratis + catatan; tanpa handler tidak error', async () => {

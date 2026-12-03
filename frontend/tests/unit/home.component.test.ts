@@ -31,15 +31,15 @@ afterEach(() => {
   profile.activeId = null;
 });
 
-test('ubin: nama mapel, status Gratis/Terkunci (ikon + teks), ilustrasi dekoratif', async () => {
+test('ubin: nama mapel, status Gratis/Terkunci (ikon + teks), emoji dekoratif', async () => {
   setGrade(3);
   const { container } = render(Home);
   expect(await screen.findByRole('button', { name: /Math/ })).toBeTruthy();
   expect(screen.getAllByText('Gratis')).toHaveLength(3); // math, gp, art
   expect(screen.getAllByText('Terkunci')).toHaveLength(5);
-  const imgs = container.querySelectorAll('.subject img');
-  expect(imgs).toHaveLength(8);
-  imgs.forEach((i) => expect(i.getAttribute('alt')).toBe(''));
+  const arts = container.querySelectorAll('.subject .art');
+  expect(arts).toHaveLength(8);
+  arts.forEach((a) => expect(a.getAttribute('aria-hidden')).toBe('true'));
 });
 
 test('kelas 1–2: mengetuk ubin membacakan nama mapel', async () => {

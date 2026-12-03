@@ -11,6 +11,7 @@
         "id": "Seni rupa Nusantara",
         "en": "Art of the Indonesian archipelago"
       },
+      "icon": "🌸",
       "generators": [
         {
           "type": "bank",
@@ -687,6 +688,7 @@
         "id": "Seni dunia dan masa lalu",
         "en": "World art and the past"
       },
+      "icon": "🌏",
       "generators": [
         {
           "type": "bank",
@@ -1363,6 +1365,7 @@
         "id": "Aliran dan gaya",
         "en": "Styles and movements"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",
@@ -2039,6 +2042,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "art.pattern",

@@ -5,7 +5,7 @@
   import Icon from '../components/ui/Icon.svelte';
   import Modal from '../components/ui/Modal.svelte';
   import PageBand from '../components/ui/PageBand.svelte';
-  import { subjectUrl } from '../components/ui/subjectArt';
+  import { subjectEmoji } from '../components/ui/subjectArt';
   import { gameUnlocked } from '../engine/map';
   import { t, type MessageKey } from '../i18n';
   import { gameFor } from '../games/registry';
@@ -65,7 +65,7 @@
             {@const done = island.skills.filter((s) => s.status === 'done').length}
             <li>
               <a class="card island" href={`#/map/${subject}/island/${island.id}`}>
-                <img src={subjectUrl(subject)} alt="" width="56" height="56" />
+                <span class="art" aria-hidden="true">{subjectEmoji(subject)}</span>
                 <span class="info">
                   <span class="title">
                     {t('map.island', { n: String(i + 1), title: loc(island.title) })}
@@ -186,7 +186,7 @@
     transform: translateY(4px);
     box-shadow: none;
   }
-  .island img,
+  .island .art,
   .node {
     flex: none;
     box-sizing: border-box;
@@ -195,11 +195,12 @@
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-full);
   }
-  .island img {
-    width: 56px;
-    height: 56px;
-    padding: 6px;
+  .island .art {
+    display: grid;
+    place-items: center;
     background: var(--sc);
+    font-size: 1.9rem;
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
   }
   .node {
     display: grid;

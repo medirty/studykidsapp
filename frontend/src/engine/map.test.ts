@@ -77,6 +77,15 @@ describe('buildMap', () => {
   });
 });
 
+describe('ikon topik', () => {
+  it('titik peta membawa icon skill; tanpa icon = undefined (UI memakai ▶)', () => {
+    const u = unit(1, 2);
+    u.skills[0]!.icon = 'plus';
+    const [island] = buildMap(index, { ...units, 'math.g1.u1': u }, [], demo);
+    expect(island!.skills.map((x) => x.icon)).toEqual(['plus', undefined]);
+  });
+});
+
 describe('gameUnlocked', () => {
   const all3 = ['s1', 's2', 's3'].map((s) => star(`math.g1.u1.${s}`, 1));
 

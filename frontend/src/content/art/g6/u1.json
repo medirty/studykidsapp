@@ -11,6 +11,7 @@
         "id": "Fungsi dan kenyamanan",
         "en": "Function and comfort"
       },
+      "icon": "🖼️",
       "generators": [
         {
           "type": "bank",
@@ -687,6 +688,7 @@
         "id": "Infografis dan poster",
         "en": "Infographics and posters"
       },
+      "icon": "🖼️",
       "generators": [
         {
           "type": "bank",
@@ -1363,6 +1365,7 @@
         "id": "Daur ulang dan desain berkelanjutan",
         "en": "Recycling and sustainable design"
       },
+      "icon": "♻️",
       "generators": [
         {
           "type": "bank",

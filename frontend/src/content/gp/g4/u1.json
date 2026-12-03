@@ -11,6 +11,7 @@
         "id": "Cuaca, iklim, dan perubahan bumi",
         "en": "Weather, climate and a changing Earth"
       },
+      "icon": "🌦️",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Bencana alam dan cuaca ekstrem",
         "en": "Natural disasters and extreme weather"
       },
+      "icon": "⚠️",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Aksi ramah lingkungan",
         "en": "Eco-friendly actions"
       },
+      "icon": "🌿",
       "generators": [
         {
           "type": "bank",

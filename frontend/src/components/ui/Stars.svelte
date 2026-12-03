@@ -17,15 +17,12 @@
     gap: var(--space-1);
   }
   .star {
-    color: var(--color-ink-soft);
-    opacity: 0.45;
+    display: inline-flex;
+    filter: grayscale(1);
+    opacity: 0.35; /* bintang belum didapat: abu-abu pucat */
   }
   .on {
-    color: var(--color-sunny);
+    filter: none;
     opacity: 1;
-  }
-  .on :global(path) {
-    fill: currentcolor;
-    stroke: var(--color-ink);
   }
 </style>

@@ -11,6 +11,7 @@
         "id": "Batik",
         "en": "Batik"
       },
+      "icon": "🌸",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Wayang kulit",
         "en": "Wayang kulit"
       },
+      "icon": "🎭",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Kerajinan daerah",
         "en": "Regional crafts"
       },
+      "icon": "✏️",
       "generators": [
         {
           "type": "bank",
@@ -2036,6 +2039,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "art.pattern",

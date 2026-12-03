@@ -53,7 +53,7 @@
           <StopTile
             status={unlocked ? 'open' : 'locked'}
             title={t(`game.${game.id}` as MessageKey)}
-            glyph={unlocked ? game.icon : undefined}
+            icon={game.icon}
             tag={unlocked ? undefined : t('map.gameLocked', { n: '1' })}
             badge={isNew ? t('map.new') : undefined}
             href={`#/game/${game.id}`}

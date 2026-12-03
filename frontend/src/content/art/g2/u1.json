@@ -11,6 +11,7 @@
         "id": "Warna primer dan sekunder",
         "en": "Primary and secondary colours"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Warna hangat dan dingin",
         "en": "Warm and cool colours"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Warna terang dan gelap",
         "en": "Light and dark colours"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",

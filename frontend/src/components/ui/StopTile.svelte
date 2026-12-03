@@ -4,13 +4,13 @@
   import Stars from './Stars.svelte';
 
   // Satu kotak materi di halaman peta. Status = ikon + teks (bukan warna saja).
-  // Warna mapel datang dari --sc / --sct milik halaman. glyph = simbol khusus (mini game).
+  // Warna mapel datang dari --sc / --sct milik halaman. icon = emoji topik (konten) atau ikon game.
   let {
     status,
     title,
     href,
     stars = 0,
-    glyph,
+    icon,
     tag,
     badge,
     onclick,
@@ -19,7 +19,7 @@
     title: string;
     href?: string;
     stars?: number;
-    glyph?: string;
+    icon?: string;
     tag?: string;
     badge?: string;
     onclick?: () => void;
@@ -29,12 +29,11 @@
 {#snippet inner()}
   {#if badge}<span class="badge"><Icon name="star" size={16} />{badge}</span>{/if}
   <span class="node">
-    {#if status === 'locked'}
-      <Icon name="lock" size={26} />
-    {:else if glyph}
-      <span aria-hidden="true">{glyph}</span>
-    {:else}
-      <Icon name={status === 'done' ? 'check' : 'play'} size={28} />
+    <span class="emoji" aria-hidden="true">{icon ?? '▶️'}</span>
+    {#if status !== 'open'}
+      <span class="mark" class:ok={status === 'done'}>
+        <Icon name={status === 'done' ? 'check' : 'lock'} size={14} />
+      </span>
     {/if}
   </span>
   <span class="name">{title}</span>
@@ -90,6 +89,7 @@
     color: var(--color-ink-soft);
   }
   .node {
+    position: relative;
     flex: none;
     display: grid;
     place-items: center;
@@ -104,15 +104,37 @@
     background: var(--sc);
     color: var(--sct);
   }
-  .open .node :global(path) {
-    fill: currentcolor;
-  }
   .done .node {
     background: var(--color-success);
   }
   .lock .node {
     border-style: dashed;
     background: transparent;
+  }
+  .emoji {
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+    line-height: 1;
+  }
+  .lock .emoji {
+    filter: grayscale(1);
+    opacity: 0.55; /* terkunci: emoji redup */
+  }
+  /* Lencana status di pojok node: ✓ selesai, kunci terkunci (teks status tetap ada di bawah). */
+  .mark {
+    position: absolute;
+    right: -0.5rem;
+    bottom: -0.5rem;
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    color: var(--color-ink);
+  }
+  .mark.ok {
+    background: var(--color-success);
   }
   .name {
     font: var(--weight-heading) var(--text-sm) var(--font-heading);

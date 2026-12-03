@@ -27,6 +27,7 @@ export interface GeneratorRef {
 export interface Skill {
   id: string; // `${unitId}.s${n}`
   title: LocalizedText;
+  icon?: string; // emoji topik di peta (satu karakter); kosong = ▶
   generators: GeneratorRef[]; // ≥ 1
   explain: LocalizedText; // shown after a wrong answer, default hint
   explore?: ExploreBlock; // D-015, D-018; missing = no Explore, the map opens Challenge

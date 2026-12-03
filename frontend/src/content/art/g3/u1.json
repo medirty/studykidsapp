@@ -11,6 +11,7 @@
         "id": "Garis dan bentuk",
         "en": "Lines and shapes"
       },
+      "icon": "🔷",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Tekstur dan ruang",
         "en": "Texture and space"
       },
+      "icon": "✏️",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Warna dalam lukisan",
         "en": "Colour in paintings"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",

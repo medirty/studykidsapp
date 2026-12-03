@@ -34,6 +34,11 @@ test('Halaman pulau: kotak skill terbuka & terkunci, status berupa teks, tombol 
   const first = await screen.findByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
   expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
   expect(first.textContent).toContain('Siap dimainkan');
+  // Ikon sesuai topik skill (math.g1.u1.s1 = penjumlahan → ➕), bukan ▶ yang sama untuk semua.
+  expect(first.querySelector('.emoji')?.textContent).toBe('➕');
+  const second = screen.getByText('Menjumlah tanpa melewati 10').closest('.tile')!;
+  expect(second.querySelector('.emoji')?.textContent).toBe('➕');
+  expect(second.querySelector('.mark')).not.toBeNull(); // lencana kunci
   expect(screen.getAllByText('Terkunci').length).toBe(2);
   const back = screen.getByRole('link', { name: 'Peta belajar' });
   expect(back.getAttribute('href')).toBe('#/map/math');

@@ -11,6 +11,7 @@
         "id": "Pola ABAB dan AABB",
         "en": "ABAB and AABB patterns"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Batik",
         "en": "Batik"
       },
+      "icon": "🌸",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Kerajinan dari bahan bekas dan alam",
         "en": "Crafts from used and natural materials"
       },
+      "icon": "♻️",
       "generators": [
         {
           "type": "bank",
@@ -2036,6 +2039,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "art.pattern",

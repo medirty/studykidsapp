@@ -11,6 +11,7 @@
         "id": "Tradisi dan perayaan di Indonesia",
         "en": "Traditions and celebrations in Indonesia"
       },
+      "icon": "🎭",
       "generators": [
         {
           "type": "bank",
@@ -686,6 +687,7 @@
         "id": "Pakaian, makanan, dan rumah adat",
         "en": "Traditional clothes, foods and houses"
       },
+      "icon": "🏠",
       "generators": [
         {
           "type": "bank",
@@ -1361,6 +1363,7 @@
         "id": "Pahlawan dan semangat kebangsaan",
         "en": "Heroes and national spirit"
       },
+      "icon": "🎖️",
       "generators": [
         {
           "type": "bank",
