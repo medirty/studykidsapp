@@ -53,3 +53,7 @@ export function buildMap(
     };
   });
 }
+
+/** The subject's mini game opens once the first island is complete (permintaan Bimo, 3 Des 2026). */
+export const gameUnlocked = (islands: MapIsland[]): boolean =>
+  !!islands[0] && !islands[0].locked && islands[0].complete;

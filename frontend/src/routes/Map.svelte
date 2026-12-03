@@ -7,7 +7,7 @@
   import Stars from '../components/ui/Stars.svelte';
   import { subjectUrl } from '../components/ui/subjectArt';
   import { loadGradeIndex, loadUnit } from '../engine/content';
-  import { buildMap, type MapIsland } from '../engine/map';
+  import { buildMap, gameUnlocked, type MapIsland } from '../engine/map';
   import type { Unit } from '../engine/types';
   import { t, type MessageKey } from '../i18n';
   import { gameFor } from '../games/registry';
@@ -37,6 +37,8 @@
   let view = $state<View>('loading');
   let islands = $state<MapIsland[]>([]);
   let showUnlock = $state(false);
+  let openId = $state<string | null>(null); // satu pulau terbuka sekali waktu
+  let seenGames = $state<string[]>([]);
 
   async function load(s: SubjectId, grade: 1 | 2 | 3 | 4 | 5 | 6, profileId: string) {
     view = 'loading';
@@ -51,6 +53,7 @@
       index.units.slice(0, limit).map(async (u) => (units[u.id] = await loadUnit(u.id))),
     );
     const mastery = await api.listMastery(profileId);
+    seenGames = (await api.getSetting('seenGames')) ?? [];
     islands = buildMap(index, units, mastery, { unitLimit: entitlement.unitLimit, full });
     view = 'ready';
   }
@@ -59,21 +62,16 @@
     if (me && subjectIds.includes(subject)) void load(subject, me.grade, me.id);
   });
   const firstLocked = $derived(islands.findIndex((i) => i.locked));
-  const lastOpen = $derived(islands.findLastIndex((i) => !i.locked));
+  const unlocked = $derived(gameUnlocked(islands));
+  const gameKey = $derived(me && game ? `${me.id}:${game.id}` : '');
+  const isNew = $derived(unlocked && !seenGames.includes(gameKey));
 
-  // Jalur berkelok: pemberhentian bergeser kiri/kanan bergantian; kurvanya digambar SVG di belakang.
-  const SWING = [-1, 1];
-  const ROW = 100; // tinggi satu baris (unit viewBox); pusat node di y = 38.2 (3,25rem dari 8,5rem)
-  const swing = (i: number) => SWING[i % SWING.length]!;
-  const nodeX = (i: number) => 50 + 24 * swing(i);
-  function trailPath(n: number): string {
-    const pt = (i: number) => `${nodeX(i)} ${i * ROW + 38.2}`;
-    let d = `M${pt(0)}`;
-    for (let i = 1; i < n; i++) {
-      const mid = (i - 0.5) * ROW + 38.2;
-      d += ` C${nodeX(i - 1)} ${mid} ${nodeX(i)} ${mid} ${pt(i)}`;
-    }
-    return d;
+  /** Penanda "Baru!" hilang begitu anak membuka mini game (navigasi tetap jalan). */
+  async function markSeen() {
+    if (!isNew) return;
+    const next = [...seenGames, gameKey]; // array biasa: proxy $state tidak bisa dikloning IndexedDB
+    seenGames = next;
+    await api.setSetting('seenGames', next);
   }
 </script>
 
@@ -105,82 +103,109 @@
       style:--sct="var(--subject-{subject}-text)"
       style:--tint="var(--subject-{subject}-tint)"
     >
-      {#each islands as island, i (island.id)}
-        {#if !island.locked}
-          {@const withGame = game && i === lastOpen}
-          {@const rows = island.skills.length + (withGame ? 1 : 0)}
-          <section class="island" aria-labelledby={`h-${island.id}`}>
-            <h2 id={`h-${island.id}`}>
-              <img src={subjectUrl(subject)} alt="" width="44" height="44" />
-              {t('map.island', { n: String(i + 1), title: loc(island.title) })}
-            </h2>
-            <ol class="trail">
-              <svg
-                class="path"
-                viewBox={`0 0 100 ${rows * ROW}`}
-                preserveAspectRatio="none"
-                aria-hidden="true"
-              >
-                <path d={trailPath(rows)} />
-              </svg>
-              {#each island.skills as s, k (s.id)}
-                <li style:--x={swing(k)} class:right={swing(k) > 0}>
-                  {#if s.status === 'locked'}
-                    <div class="stop lock">
-                      <span class="node"><Icon name="lock" size={32} /></span>
-                      <span class="label">
-                        <span class="name">{loc(s.title)}</span>
-                        <span class="tag">{t('ui.locked')}</span>
-                      </span>
-                    </div>
-                  {:else}
-                    <a
-                      class="stop"
-                      class:open={s.status === 'open'}
-                      class:done={s.status === 'done'}
-                      href={`#/${s.explore ? 'explore' : 'session'}/${s.id}`}
-                    >
-                      <span class="node">
-                        <Icon name={s.status === 'done' ? 'check' : 'play'} size={36} />
-                      </span>
-                      <span class="label">
-                        <span class="name">{loc(s.title)}</span>
-                        {#if s.status === 'done'}
-                          <Stars value={s.stars} size={22} />
-                        {:else}
-                          <span class="tag go">{t('map.open')}</span>
-                        {/if}
-                      </span>
-                    </a>
-                  {/if}
-                </li>
-              {/each}
-              {#if withGame && game}
-                <li
-                  style:--x={swing(island.skills.length)}
-                  class:right={swing(island.skills.length) > 0}
+      <ul class="islands">
+        {#each islands as island, i (island.id)}
+          {#if !island.locked}
+            {@const isOpen = openId === island.id}
+            {@const done = island.skills.filter((s) => s.status === 'done').length}
+            <li class="island" class:expanded={isOpen}>
+              <h2>
+                <button
+                  type="button"
+                  class="head"
+                  aria-expanded={isOpen}
+                  aria-controls={`p-${island.id}`}
+                  onclick={() => (openId = isOpen ? null : island.id)}
                 >
-                  <a class="stop game open" href={`#/game/${game.id}`}>
-                    <span class="node"><span aria-hidden="true">{game.icon}</span></span>
-                    <span class="label">
-                      <span class="name">{gameName}</span>
-                      <span class="tag go">{t('map.gameReady')}</span>
+                  <img src={subjectUrl(subject)} alt="" width="56" height="56" />
+                  <span class="info">
+                    <span class="title">
+                      {t('map.island', { n: String(i + 1), title: loc(island.title) })}
                     </span>
-                  </a>
-                </li>
+                    <small>
+                      {#if island.complete}<Icon name="check" size={16} />{/if}
+                      {t('map.progress', {
+                        done: String(done),
+                        total: String(island.skills.length),
+                      })}
+                    </small>
+                  </span>
+                  <span class="chev"><Icon name="chevron-down" size={28} /></span>
+                </button>
+              </h2>
+              <div id={`p-${island.id}`}>
+                {#if isOpen}
+                  <ol class="tiles">
+                    {#each island.skills as s (s.id)}
+                      <li>
+                        {#if s.status === 'locked'}
+                          <div class="tile lock">
+                            <span class="node"><Icon name="lock" size={26} /></span>
+                            <span class="name">{loc(s.title)}</span>
+                            <span class="tag">{t('ui.locked')}</span>
+                          </div>
+                        {:else}
+                          <a
+                            class="tile"
+                            class:open={s.status === 'open'}
+                            class:done={s.status === 'done'}
+                            href={`#/${s.explore ? 'explore' : 'session'}/${s.id}`}
+                          >
+                            <span class="node">
+                              <Icon name={s.status === 'done' ? 'check' : 'play'} size={28} />
+                            </span>
+                            <span class="name">{loc(s.title)}</span>
+                            {#if s.status === 'done'}
+                              <Stars value={s.stars} size={20} />
+                            {:else}
+                              <span class="tag go">{t('map.open')}</span>
+                            {/if}
+                          </a>
+                        {/if}
+                      </li>
+                    {/each}
+                  </ol>
+                  {#if island.complete}
+                    <p class="chest">
+                      <Icon name="star" size={20} />
+                      {t('map.chest', { n: String(i + 1) })}
+                    </p>
+                  {/if}
+                {/if}
+              </div>
+            </li>
+          {/if}
+        {/each}
+      </ul>
+
+      {#if game}
+        <section class="games" aria-labelledby="h-games">
+          <h2 id="h-games">{t('map.games')}</h2>
+          {#if unlocked}
+            <a class="gamecard" href={`#/game/${game.id}`} onclick={markSeen}>
+              <span class="node"><span aria-hidden="true">{game.icon}</span></span>
+              <span class="info">
+                <span class="title">{gameName}</span>
+                <small>{t('map.open')}</small>
+              </span>
+              {#if isNew}
+                <span class="badge"><Icon name="star" size={16} />{t('map.new')}</span>
               {/if}
-            </ol>
-            {#if island.complete}
-              <p class="chest">
-                <Icon name="star" size={20} />
-                {t('map.chest', { n: String(i + 1) })}
-              </p>
-            {/if}
-          </section>
-        {/if}
-      {/each}
+            </a>
+          {:else}
+            <div class="gamecard lock">
+              <span class="node"><Icon name="lock" size={26} /></span>
+              <span class="info">
+                <span class="title">{gameName}</span>
+                <small>{t('map.gameLocked', { n: '1' })}</small>
+              </span>
+            </div>
+          {/if}
+        </section>
+      {/if}
+
       {#if firstLocked >= 0}
-        <section class="island more" aria-labelledby="h-more">
+        <section class="more" aria-labelledby="h-more">
           <h2 id="h-more">
             <Icon name="lock" size={28} />
             {t('map.more', { n: String(firstLocked + 1) })}
@@ -250,86 +275,134 @@
     gap: var(--space-4);
     margin-top: var(--space-4);
   }
+  .islands,
+  .tiles {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .islands {
+    display: grid;
+    gap: var(--space-3);
+    align-items: start;
+  }
   .island {
-    padding: var(--space-4) var(--space-3) var(--space-5);
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-md);
     background: var(--tint);
     color: var(--color-ink);
+    box-shadow: 0 4px 0 var(--color-ink);
   }
-  .island h2 {
+  h2 {
+    margin: 0;
+  }
+  .head {
     display: flex;
     align-items: center;
     gap: var(--space-3);
-    margin: 0 0 var(--space-4);
-    font-size: var(--text-lg);
-    line-height: var(--leading-tight);
+    width: 100%;
+    min-height: 5.5rem;
+    padding: var(--space-3);
+    border: 0;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
   }
-  .island h2 img {
+  .head:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: calc(-1 * var(--focus-offset));
+  }
+  .head img {
     flex: none;
-    padding: 5px;
+    padding: 6px;
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-full);
     background: var(--sc);
   }
-  .more {
-    border-style: dashed;
-    background: var(--color-bg);
+  .info {
+    display: grid;
+    gap: var(--space-1);
+    min-width: 0;
   }
-  .more h2 {
-    margin-bottom: var(--space-2);
+  .title {
+    font: var(--weight-heading) var(--text-md) var(--font-heading);
+    line-height: var(--leading-tight);
   }
-  .more p {
-    margin: 0 0 var(--space-4);
-  }
-  .trail {
-    position: relative;
-    max-width: 30rem;
-    margin: 0 auto;
-    padding: 0;
-    list-style: none;
-  }
-  .path {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-  }
-  .path path {
-    fill: none;
-    stroke: var(--color-ink-soft);
-    stroke-width: 5;
-    stroke-linecap: round;
-    stroke-dasharray: 1 14;
-    vector-effect: non-scaling-stroke;
-  }
-  .trail > li {
-    position: relative;
+  .info small {
     display: flex;
-    justify-content: center;
-    height: 8.5rem;
-    padding-top: var(--space-2);
+    align-items: center;
+    gap: var(--space-1);
+    font: var(--weight-strong) var(--text-xs) var(--font-body);
   }
-  .stop {
-    position: relative;
-    left: calc(var(--x) * 24%); /* % = lebar li; sejajar dengan titik kurva SVG */
-    width: 5.5rem;
+  .chev {
+    display: grid;
+    margin-left: auto;
+    transition: transform var(--duration-base) var(--ease-out);
+  }
+  [aria-expanded='true'] .chev {
+    transform: rotate(180deg);
+  }
+
+  .island > div {
+    padding: 0 var(--space-3);
+  }
+  .island > div:has(.tiles) {
+    padding-bottom: var(--space-4);
+  }
+  .tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+    gap: var(--space-3);
+  }
+  .tiles > li {
+    display: grid; /* kotak selebar baris: tinggi sama walau nama beda panjang */
+  }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1);
+    box-sizing: border-box;
+    min-height: 9.5rem;
+    padding: var(--space-3) var(--space-2);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
     color: var(--color-ink);
+    text-align: center;
     text-decoration: none;
   }
+  a.tile.open {
+    box-shadow: 0 4px 0 var(--color-ink);
+  }
+  a.tile:active {
+    transform: translateY(4px);
+    box-shadow: none;
+  }
+  a.tile:focus-visible,
+  .gamecard:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
+  }
+  .lock {
+    border-style: dashed;
+    background: var(--color-bg);
+    color: var(--color-ink-soft);
+  }
   .node {
+    flex: none;
     display: grid;
     place-items: center;
-    width: 5.5rem;
-    height: 5.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-full);
     background: var(--color-surface);
-    box-shadow: 0 5px 0 var(--color-ink);
-    transition:
-      transform var(--duration-fast) var(--ease-out),
-      box-shadow var(--duration-fast) var(--ease-out);
+    font-size: 1.75rem;
   }
   .open .node {
     background: var(--sc);
@@ -341,44 +414,9 @@
   .done .node {
     background: var(--color-success);
   }
-  a.stop:active .node {
-    transform: translateY(5px);
-    box-shadow: none;
-  }
-  a.stop:focus-visible {
-    outline: var(--focus-ring);
-    outline-offset: var(--focus-offset);
-    border-radius: var(--radius-md);
-  }
-  .lock {
-    color: var(--color-ink-soft);
-  }
   .lock .node {
     border-style: dashed;
-    background: var(--color-bg);
-    box-shadow: none;
-  }
-  .game .node {
-    font-size: 2.25rem;
-  }
-  /* Label di samping node, di sisi yang lapang (node kiri → label kanan, dan sebaliknya). */
-  .label {
-    position: absolute;
-    top: 2.75rem;
-    left: calc(100% + var(--space-3));
-    transform: translateY(-50%);
-    display: grid;
-    justify-items: start;
-    gap: var(--space-1);
-    width: max-content;
-    max-width: min(10.5rem, 40vw);
-    text-align: left;
-  }
-  .right .label {
-    left: auto;
-    right: calc(100% + var(--space-3));
-    justify-items: end;
-    text-align: right;
+    background: transparent;
   }
   .name {
     font: var(--weight-heading) var(--text-sm) var(--font-heading);
@@ -404,19 +442,78 @@
     font-weight: var(--weight-strong);
     text-align: center;
   }
-  /* Satu momen bergerak: node yang siap dimainkan naik-turun pelan. */
+  .games h2 {
+    margin-bottom: var(--space-2);
+    font-size: var(--text-lg);
+  }
+  .gamecard {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: 5.5rem;
+    padding: var(--space-3);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-sunny);
+    color: var(--color-ink);
+    text-decoration: none;
+    box-shadow: 0 4px 0 var(--color-ink);
+  }
+  .gamecard.lock {
+    border-style: dashed;
+    background: var(--color-bg);
+    color: var(--color-ink-soft);
+    box-shadow: none;
+  }
+  .badge {
+    position: absolute;
+    top: calc(-1 * var(--space-3));
+    right: var(--space-3);
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    padding: 2px var(--space-3);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-bubblegum);
+    color: var(--color-ink);
+    font: var(--weight-heading) var(--text-xs) var(--font-heading);
+  }
+  .more {
+    padding: var(--space-4);
+    border: 3px dashed var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-bg);
+  }
+  .more h2 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-2);
+    font-size: var(--text-lg);
+  }
+  .more p {
+    margin: 0 0 var(--space-4);
+  }
+  /* Satu momen bergerak: lencana "Baru!" berdenyut pelan. */
   @media (prefers-reduced-motion: no-preference) {
-    .trail .open .node {
-      animation: beckon 2.4s var(--ease-out) infinite;
+    .badge {
+      animation: beckon 1.8s var(--ease-out) infinite;
     }
   }
   @keyframes beckon {
     0%,
     100% {
-      transform: translateY(0);
+      transform: scale(1);
     }
     50% {
-      transform: translateY(-6px);
+      transform: scale(1.1);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    a.tile:active {
+      transform: none;
     }
   }
   @media (min-width: 768px) {
@@ -426,11 +523,10 @@
     .pill {
       flex: 0 1 22.5rem;
     }
-    .world {
-      grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
-      align-items: start;
+    .islands {
+      grid-template-columns: repeat(2, 1fr);
     }
-    .more {
+    .island.expanded {
       grid-column: 1 / -1;
     }
   }

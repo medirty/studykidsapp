@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { SkillMastery } from '../services/types';
-import { buildMap } from './map';
+import { buildMap, gameUnlocked } from './map';
 import type { GradeIndex, Unit } from './types';
 
 const title = (s: string) => ({ id: s, en: s });
@@ -74,5 +74,22 @@ describe('buildMap', () => {
       false,
     );
     expect(buildMap(index, units, [], full)[2]!.locked).toBe(true);
+  });
+});
+
+describe('gameUnlocked', () => {
+  const all3 = ['s1', 's2', 's3'].map((s) => star(`math.g1.u1.${s}`, 1));
+
+  it('mini game terkunci sampai pulau pertama tuntas', () => {
+    expect(gameUnlocked(buildMap(index, units, [], demo))).toBe(false);
+    expect(gameUnlocked(buildMap(index, units, all3.slice(0, 2), demo))).toBe(false);
+  });
+
+  it('terbuka saat semua skill pulau pertama berbintang, tanpa menunggu pulau lain', () => {
+    expect(gameUnlocked(buildMap(index, units, all3, demo))).toBe(true);
+  });
+
+  it('pulau pertama terkunci/tak ada = mini game terkunci', () => {
+    expect(gameUnlocked([])).toBe(false);
   });
 });

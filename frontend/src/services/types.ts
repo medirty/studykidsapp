@@ -38,6 +38,7 @@ export interface Profile {
 export interface DeviceSettings {
   activeProfileId: string | null;
   locale: Locale; // used while no profile is active (landing, profile picker)
+  seenGames: string[]; // "<profileId>:<gameId>" yang sudah dibuka anak (penanda "Baru!" di peta)
 }
 export type SettingKey = keyof DeviceSettings;
 export interface SettingRow<K extends SettingKey = SettingKey> {
