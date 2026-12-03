@@ -13,7 +13,7 @@ test('buat profil → beranda dalam 3 tap; profil bertahan setelah reload', asyn
   await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
 
   await page.goto('/#/start');
-  await expect(page.getByRole('button', { name: /Dina/ })).toBeVisible();
+  await expect(page.getByRole('button', { name: /^Dina/ })).toBeVisible();
 });
 
 test('profil tanpa nama ditolak dengan pesan ramah', async ({ page }) => {
