@@ -5,19 +5,27 @@
   import Avatar from '../components/ui/Avatar.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
+  import Modal from '../components/ui/Modal.svelte';
   import { profile } from '../stores/profile.svelte';
   import { settings } from '../stores/settings.svelte';
-  import type { Grade } from '../services/types';
+  import type { Grade, Profile } from '../services/types';
 
   const grades: Grade[] = [1, 2, 3, 4, 5, 6];
   let grade = $state<Grade | null>(null);
   let nickname = $state('');
   let avatarId = $state<AvatarId>('pipo');
   let error = $state(false);
+  let removing = $state<Profile | null>(null);
 
   async function pick(id: string) {
     await profile.select(id);
     await push('/home');
+  }
+
+  async function confirmRemove() {
+    if (!removing) return;
+    await profile.remove(removing.id);
+    removing = null;
   }
 
   async function submit(e: SubmitEvent) {
@@ -43,7 +51,7 @@
     <h2 id="h-prof">{t('start.profiles')}</h2>
     <ul class="profiles">
       {#each profile.list as p (p.id)}
-        <li>
+        <li class="row">
           <button type="button" class="prof" onclick={() => pick(p.id)}>
             <Avatar id={p.avatarId as AvatarId} size={64} decorative />
             <span>
@@ -51,6 +59,14 @@
                 {t('start.gradeN', { n: String(p.grade) })}
               </small>
             </span>
+          </button>
+          <button
+            type="button"
+            class="del"
+            aria-label={t('start.removeLabel', { name: p.nickname })}
+            onclick={() => (removing = p)}
+          >
+            {t('start.remove')}
           </button>
         </li>
       {/each}
@@ -94,6 +110,13 @@
   {#if error}<p role="alert">{t('start.error')}</p>{/if}
   <Button type="submit" large>{t('start.go')}</Button>
 </form>
+
+{#if removing}
+  <Modal title={t('start.removeTitle')} onclose={() => (removing = null)}>
+    <p>{t('start.removeBody', { name: removing.nickname })}</p>
+    <Button onclick={confirmRemove}>{t('start.removeYes')}</Button>
+  </Modal>
+{/if}
 
 <nav class="bottom-bar" aria-label={t('start.back')}>
   <a class="back" href="#/">{t('start.back')}</a>
@@ -150,8 +173,29 @@
     font: var(--weight-strong) var(--text-base) var(--font-body);
   }
   .prof {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
     text-align: left;
+  }
+  .row {
+    display: flex;
+    gap: var(--space-2);
+    align-items: stretch;
+  }
+  .del {
+    flex: none;
+    min-width: var(--tap-min);
+    padding: 0 var(--space-3);
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: var(--weight-strong) var(--text-sm) var(--font-body);
+    cursor: pointer;
+  }
+  .del:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
   }
   small {
     display: block;
@@ -189,6 +233,25 @@
   .grades label.on::after {
     content: '✓';
     margin-left: var(--space-2);
+  }
+  /* Avatar terpilih: latar sunny + ✓ di pojok (bukan warna saja). */
+  .avatars label.on {
+    background: var(--color-sunny);
+    box-shadow: 0 4px 0 var(--color-ink);
+  }
+  .avatars label.on::after {
+    content: '✓';
+    position: absolute;
+    top: -0.5rem;
+    right: -0.5rem;
+    display: grid;
+    place-items: center;
+    width: 1.6rem;
+    height: 1.6rem;
+    border: 3px solid var(--color-ink);
+    border-radius: var(--radius-full);
+    background: var(--color-success);
+    font: var(--weight-heading) var(--text-sm) var(--font-heading);
   }
   .bottom-bar {
     position: sticky;
