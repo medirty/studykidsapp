@@ -5,14 +5,14 @@ import Avatar from './Avatar.svelte';
 import Icon from './Icon.svelte';
 import Kiko from './Kiko.svelte';
 import { avatarIds } from './avatars';
-import { iconPaths } from './icons';
+import { iconEmoji } from './icons';
 
 describe('Icon', () => {
   it('dekoratif: aria-hidden, tanpa role', () => {
     const { container } = render(Icon, { name: 'star' });
-    const svg = container.querySelector('svg')!;
-    expect(svg.getAttribute('aria-hidden')).toBe('true');
-    expect(svg.getAttribute('role')).toBeNull();
+    const el = container.querySelector('.icon')!;
+    expect(el.getAttribute('aria-hidden')).toBe('true');
+    expect(el.getAttribute('role')).toBeNull();
   });
 
   it('bermakna: role img + label', () => {
@@ -20,8 +20,8 @@ describe('Icon', () => {
     expect(screen.getByRole('img', { name: 'Terkunci' })).toBeTruthy();
   });
 
-  it('semua ikon punya path', () => {
-    for (const d of Object.values(iconPaths)) expect(d.length).toBeGreaterThan(5);
+  it('semua ikon berupa emoji', () => {
+    for (const e of Object.values(iconEmoji)) expect(e).toMatch(/\p{Extended_Pictographic}/u);
   });
 });
 

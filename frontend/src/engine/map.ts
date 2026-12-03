@@ -7,6 +7,7 @@ export type StopStatus = 'done' | 'open' | 'locked';
 export interface MapStop {
   id: string;
   title: LocalizedText;
+  icon?: string; // emoji topik dari konten skill
   stars: number; // 0–3
   status: StopStatus;
   explore: boolean; // skill has an `explore` block: the map opens Explore, else Challenge (D-018 a)
@@ -26,7 +27,14 @@ function stops(unit: Unit, stars: Map<string, number>): MapStop[] {
     const n = stars.get(s.id) ?? 0;
     const prev = i === 0 ? 1 : (stars.get(unit.skills[i - 1]!.id) ?? 0);
     const status: StopStatus = n >= 1 ? 'done' : prev >= 1 ? 'open' : 'locked';
-    return { id: s.id, title: s.title, stars: n, status, explore: s.explore !== undefined };
+    return {
+      id: s.id,
+      title: s.title,
+      icon: s.icon,
+      stars: n,
+      status,
+      explore: s.explore !== undefined,
+    };
   });
 }
 
@@ -53,3 +61,10 @@ export function buildMap(
     };
   });
 }
+
+/** The subject's mini game opens once the first island is complete (permintaan Bimo, 3 Des 2026). */
+export const gameUnlocked = (islands: MapIsland[]): boolean =>
+  !!islands[0] && !islands[0].locked && islands[0].complete;
+
+/** "math.g1.u1.s2" → "math.g1.u1": the island (unit) a skill belongs to. */
+export const unitOf = (skillId: string): string => skillId.split('.').slice(0, -1).join('.');

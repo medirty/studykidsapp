@@ -11,6 +11,7 @@
         "id": "Mengurang tanpa meminjam",
         "en": "Subtracting without borrowing"
       },
+      "icon": "➖",
       "generators": [
         {
           "type": "arith.sub",
@@ -54,6 +55,7 @@
         "id": "Mengurang dengan meminjam",
         "en": "Subtracting with borrowing"
       },
+      "icon": "➖",
       "generators": [
         {
           "type": "arith.sub",
@@ -97,6 +99,7 @@
         "id": "Cerita pengurangan sampai 100",
         "en": "Subtraction stories to 100"
       },
+      "icon": "📖",
       "generators": [
         {
           "type": "bank",

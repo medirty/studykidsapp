@@ -5,6 +5,7 @@
     {
       "id": "math.g4.u1.s1",
       "title": { "id": "Dua angka × satu angka", "en": "Two digits × one digit" },
+      "icon": "✖️",
       "generators": [
         {
           "type": "arith.mul",
@@ -39,6 +40,7 @@
     {
       "id": "math.g4.u1.s2",
       "title": { "id": "Tiga angka × satu angka", "en": "Three digits × one digit" },
+      "icon": "✖️",
       "generators": [
         {
           "type": "arith.mul",
@@ -73,6 +75,7 @@
     {
       "id": "math.g4.u1.s3",
       "title": { "id": "Cerita perkalian bersusun", "en": "Long multiplication stories" },
+      "icon": "📖",
       "generators": [
         {
           "type": "bank",

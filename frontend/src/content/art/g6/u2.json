@@ -11,6 +11,7 @@
         "id": "Simbol dan makna warna",
         "en": "Symbols and the meaning of colour"
       },
+      "icon": "🎨",
       "generators": [
         {
           "type": "bank",
@@ -687,6 +688,7 @@
         "id": "Seni dan sejarah",
         "en": "Art and history"
       },
+      "icon": "📜",
       "generators": [
         {
           "type": "bank",
@@ -1363,6 +1365,7 @@
         "id": "Mengapresiasi karya",
         "en": "Appreciating artwork"
       },
+      "icon": "💛",
       "generators": [
         {
           "type": "bank",
@@ -2039,6 +2042,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
+      "icon": "🧩",
       "generators": [
         {
           "type": "art.pattern",

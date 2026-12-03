@@ -71,7 +71,7 @@ test('Session T3.30: salah dua kali → Jawabanmu, jawaban benar, kartu Penjelas
   render(Session, { params: { skillId: 'math.g1.u1.s1' } });
   expect(await screen.findByText('Menjumlah dua bilangan satu angka')).toBeTruthy(); // topik
   expect(screen.getByRole('link', { name: 'Keluar dari sesi' }).getAttribute('href')).toBe(
-    '#/map/math',
+    '#/map/math/island/math.g1.u1',
   );
   for (let i = 0; i < 2; i++) {
     const check = await screen.findByRole('button', { name: 'Periksa' });

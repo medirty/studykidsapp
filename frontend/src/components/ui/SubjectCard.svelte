@@ -2,7 +2,7 @@
   import { t } from '../../i18n';
   import type { SubjectId } from '../../services/types';
   import Icon from './Icon.svelte';
-  import { subjectUrl } from './subjectArt';
+  import { subjectEmoji } from './subjectArt';
 
   // title = nama mapel (sudah lewat t()). Warna & teks dari token mapel; status = ikon + teks.
   let {
@@ -39,7 +39,7 @@
       <Icon name={locked ? 'lock' : 'check'} size={16} />{locked ? t('ui.locked') : t('ui.free')}
     </span>
   {/if}
-  <img src={subjectUrl(subject)} alt="" width="72" height="72" loading="lazy" />
+  <span class="art" aria-hidden="true">{subjectEmoji(subject)}</span>
   <span class="title">{title}</span>
   {#if note}<small>{note}</small>{/if}
 </svelte:element>
@@ -71,9 +71,10 @@
     outline: var(--focus-ring);
     outline-offset: var(--focus-offset);
   }
-  img {
-    width: 72px;
-    height: 72px;
+  .art {
+    font-size: 4.5rem;
+    line-height: 1;
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
   }
   .title {
     font: var(--weight-heading) var(--text-md) var(--font-heading);

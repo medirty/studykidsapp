@@ -103,6 +103,7 @@ test('Peta belajar 360 px: Beranda → Math = 1 ketuk, < 1 dtk, tanpa scroll hor
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   const started = Date.now();
   await page.getByRole('button', { name: /Math/ }).click();
+  await page.getByRole('link', { name: /^Pulau 1 ·/ }).click();
   await expect(page.getByRole('link', { name: /Menjumlah dua bilangan satu angka/ })).toBeVisible();
   expect(Date.now() - started).toBeLessThan(1000);
   const overflow = await page.evaluate(
