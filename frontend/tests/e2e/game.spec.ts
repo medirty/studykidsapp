@@ -10,7 +10,7 @@ test('Balon Angka: peta → main → jeda → selesai → hasil', async ({ page 
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   await page.getByRole('button', { name: /Math/ }).click();
-  await page.getByRole('link', { name: /Main Balon Angka/ }).click();
+  await page.getByRole('link', { name: /Balon Angka/ }).click();
 
   const timer = page.getByRole('timer');
   await expect(timer).toBeVisible();
@@ -46,7 +46,7 @@ test('Pola Batik: peta → main → jeda → selesai → hasil', async ({ page }
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   await page.getByRole('button', { name: /Art/ }).click();
-  await page.getByRole('link', { name: /Main Pola Batik/ }).click();
+  await page.getByRole('link', { name: /Pola Batik/ }).click();
 
   await expect(page.getByRole('heading', { name: 'Lanjutkan pola batiknya!' })).toBeVisible();
   const overflow = () =>

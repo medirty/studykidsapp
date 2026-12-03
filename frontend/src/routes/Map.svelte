@@ -58,6 +58,7 @@
     if (me && subjectIds.includes(subject)) void load(subject, me.grade, me.id);
   });
   const firstLocked = $derived(islands.findIndex((i) => i.locked));
+  const lastOpen = $derived(islands.findLastIndex((i) => !i.locked));
 </script>
 
 {#if !subjectIds.includes(subject)}
@@ -83,20 +84,13 @@
     <p role="status">{t('map.soon')}</p>
   {:else}
     <ul class="legend" aria-label={t('map.legend')}>
-      <li><Icon name="star" size={16} /> {t('map.done')}</li>
+      <li><Icon name="star" size={16} /> {t('map.stars')}</li>
       <li><span aria-hidden="true">▶</span> {t('map.open')}</li>
       <li><Icon name="lock" size={16} /> {t('ui.locked')}</li>
     </ul>
-    {#if game}
-      <p>
-        <a class="game" href={`#/game/${game.id}`}>
-          {game.icon}
-          {t('game.play', { name: gameName })}
-        </a>
-      </p>
-    {/if}
     {#each islands as island, i (island.id)}
       {#if !island.locked}
+        {#if i > 0}<p class="gap" aria-hidden="true">⋮</p>{/if}
         <section
           class="island"
           style:--sc="var(--subject-{subject})"
@@ -135,6 +129,17 @@
                 {/if}
               </li>
             {/each}
+            {#if game && i === lastOpen}
+              <li>
+                <a class="stop open" href={`#/game/${game.id}`}>
+                  <span class="dot" aria-hidden="true">{game.icon}</span>
+                  <span>
+                    <span class="name">{gameName}</span>
+                    <small>{t('map.gameReady')}</small>
+                  </span>
+                </a>
+              </li>
+            {/if}
           </ol>
           {#if island.complete}
             <p class="chest">{t('map.chest', { n: String(i + 1) })}</p>
@@ -143,16 +148,23 @@
       {/if}
     {/each}
     {#if firstLocked >= 0}
+      <p class="gap" aria-hidden="true">⋮</p>
       <section class="island more" aria-labelledby="h-more">
         <h2 id="h-more">
           <Icon name="lock" size={24} />
           {t('map.more', { n: String(firstLocked + 1) })}
         </h2>
         <p>{t('map.moreBody')}</p>
-        <Button onclick={() => (showUnlock = true)}>{t('map.unlock')}</Button>
+        <div class="cta">
+          <Button onclick={() => (showUnlock = true)}>{t('map.unlock')}</Button>
+        </div>
       </section>
     {/if}
   {/if}
+  <nav class="actions" aria-label={t('map.nav')}>
+    <a class="pill" href="#/home">{t('map.back')}</a>
+    <a class="pill" href="#/report">{t('home.report')}</a>
+  </nav>
   {#if showUnlock}
     <Modal title={t('map.unlockTitle')} onclose={() => (showUnlock = false)}>
       <p>{t('map.unlockBody')}</p>
@@ -177,17 +189,43 @@
     color: var(--color-ink);
     font-weight: var(--weight-strong);
   }
-  .game {
+  .cta :global(.btn) {
+    width: 100%;
+  }
+  .gap {
+    margin: 0;
+    text-align: center;
+    font-size: var(--text-xl);
+  }
+  .stop:not(.lock):not(.open) .dot {
+    background: var(--color-success);
+  }
+  .actions {
+    display: flex;
+    gap: var(--space-3);
+    margin: var(--space-4) 0;
+  }
+  .pill {
+    flex: 1;
     display: inline-flex;
     align-items: center;
-    gap: var(--space-2);
+    justify-content: center;
     min-height: var(--tap-min);
     padding: 0 var(--space-4);
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-full);
-    background: var(--color-sunny);
+    background: var(--color-surface);
     color: var(--color-ink);
-    font-weight: var(--weight-strong);
+    font: var(--weight-heading) var(--text-md) var(--font-heading);
+    text-decoration: none;
+  }
+  @media (min-width: 768px) {
+    .actions {
+      justify-content: center;
+    }
+    .pill {
+      flex: 0 1 360px;
+    }
   }
   .legend {
     display: flex;
@@ -199,7 +237,7 @@
     font-size: var(--text-sm);
   }
   .island {
-    margin: var(--space-4) 0;
+    margin: 0;
     padding: var(--space-4);
     border: 3px solid var(--color-ink);
     border-radius: var(--radius-md);
@@ -245,7 +283,7 @@
     display: flex;
     align-items: center;
     gap: var(--space-3);
-    width: 82%;
+    width: min(82%, 30rem);
     min-height: 72px;
     padding: var(--space-2) var(--space-3);
     border: 3px solid var(--color-ink);
