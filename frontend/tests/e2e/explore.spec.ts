@@ -51,6 +51,7 @@ test('Explore tidak menulis progres; Challenge: 1 event per soal; ringkasan + Tu
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   await page.getByRole('button', { name: /Math/ }).click();
+  await page.getByRole('link', { name: /^Pulau 1 ·/ }).click();
   await page.getByRole('link', { name: /Menjumlah dua bilangan satu angka/ }).click();
 
   // Peta membuka Explore; alat dipakai, tidak ada yang tersimpan.

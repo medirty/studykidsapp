@@ -9,8 +9,9 @@ test('Balon Angka: peta → main → jeda → selesai → hasil', async ({ page 
   await page.getByText('Kelas 1', { exact: true }).click();
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
-  await page.getByRole('button', { name: /Math/ }).click();
-  await page.getByRole('link', { name: /Balon Angka/ }).click();
+  // Mini game terkunci di peta sampai Pulau 1 tuntas; tes membukanya lewat alamat langsung.
+  await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
+  await page.evaluate(() => (location.hash = '#/game/balloon'));
 
   const timer = page.getByRole('timer');
   await expect(timer).toBeVisible();
@@ -45,8 +46,8 @@ test('Pola Batik: peta → main → jeda → selesai → hasil', async ({ page }
   await page.getByText('Kelas 1', { exact: true }).click();
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
-  await page.getByRole('button', { name: /Art/ }).click();
-  await page.getByRole('link', { name: /Pola Batik/ }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Hai, Dina!' })).toBeVisible();
+  await page.evaluate(() => (location.hash = '#/game/batik'));
 
   await expect(page.getByRole('heading', { name: 'Lanjutkan pola batiknya!' })).toBeVisible();
   const overflow = () =>

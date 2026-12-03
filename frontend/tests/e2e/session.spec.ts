@@ -30,6 +30,7 @@ test('sesi offline: Beranda → Math → skill → 8 soal → ringkasan; progres
   await page.getByLabel('Nama panggilan').fill('Dina');
   await page.getByRole('button', { name: 'Mulai belajar' }).click();
   await page.getByRole('button', { name: /Math/ }).click();
+  await page.getByRole('link', { name: /^Pulau 1 ·/ }).click();
   await page.getByRole('link', { name: /Menjumlah dua bilangan satu angka/ }).click();
   // Skill ber-blok `explore` membuka Explore dulu (CR-013); toggle membawa ke Challenge.
   await page.getByRole('link', { name: 'Challenge' }).click();
