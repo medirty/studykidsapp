@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.21 · **Tanggal:** 2 Des 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.22 · **Tanggal:** 6 Des 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -449,6 +449,7 @@ Font: maksimal 2 keluarga font, self-hosted, `font-display: swap`, subset Latin.
 5. Maks. 3 level navigasi: Beranda → Mapel/Peta → Sesi.
 6. **Ceria penuh warna (CR-008).** Mapel dikenali dari ilustrasi/ikon besar dan warna penuh, bukan hanya teks atau garis tipis. Kiko hadir di Beranda dan bereaksi saat disentuh. Keceriaan diturunkan per band kelas lewat `data-grade-band` (kelas 5–6: ilustrasi lebih kecil, warna lebih kalem). Ikon mapel mengikuti larangan visual §9.4 (tanpa buku, pensil, huruf ABC, bola lampu, apel, dst.). Di kelas 1–2, mengetuk ubin mapel membacakan namanya (Web Speech, progressive enhancement). Animasi mengikuti `prefers-reduced-motion`. Landing: hanya hero dan ubin mapel yang ceria; harga/FAQ tetap tenang.
 7. **Mainan dulu, soal kemudian (CR-012).** Rasa mengikuti versi lama (`medirty/StudyKids`): setiap skill dibuka lewat alat yang bisa dipegang (Explore), lalu Challenge; kartu bulat, tombol 3D yang tertekan, tulisan seminimal mungkin dengan ikon besar + 🔊, Kiko bereaksi, umpan balik lembut. Header dan Landing yang sekarang tidak diubah. **Anti-sasaran:** terasa seperti lembar kerja/kuis pilihan ganda yang membosankan; anak kecil tidak bisa memakai sendiri karena terlalu banyak tulisan; umpan balik yang membuat kecil hati.
+8. **Kotak rapi & ikon seragam (CR-015).** Kotak berisi teks dalam satu baris grid selalu sama tinggi (tidak mengikuti panjang teks) di semua viewport. Status terkunci = tampilan keabu-abuan + gembok kecil, **tanpa tulisan** "Gratis/Terkunci" (teks hanya untuk pembaca layar); label "Gratis" dihapus. Ikon UI **dan ikon topik skill** memakai SVG Font Awesome Free (CC BY 4.0, atribusi wajib; per-ikon, tanpa webfont); **setiap skill punya ikon berbeda**. Ilustrasi mapel (CR-008) dan benda di alat Explore tetap. Grid Peta untuk 3–4 skill tidak boleh menyisakan ubin yatim. harness2 ditolak (bukan bagian produk).
 
 ### 9.2 Design system (token)
 
@@ -1162,3 +1163,4 @@ Masih terbuka:
 | 1.20 | 1 Des 2026 | CR-013: kerangka UX versi lama untuk semua skill. §6.4 (alat `items` berbasis data menggantikan `generic`), §9.3 (toggle Explore/Challenge, "Benda baru 🔄", Check hijau teks Ink, banner petunjuk kuning). Keputusan Bimo: setuju semua rekomendasi. Mockup v3 disetujui (B14). Header versi dirapikan (sebelumnya tertinggal di 1.18). |
 | 1.19 | 1 Des 2026 | CR-012 lanjutan: font judul **Fredoka** (bukan Baloo 2) atas keputusan Bimo; wordmark logo tetap Baloo 2; Nunito tetap. §9.2. Tidak ada perubahan lain. |
 | 1.21 | 2 Des 2026 | CR-014: suara on-device. K5, FR-8 (mesin Kokoro EN + arboTTS ID bila lolos gate; Web Speech tetap fallback; unduh model Wi-Fi otomatis, data seluler dengan konfirmasi; teks tidak dikirim ke jaringan), §11 (`speech.ts`), §19 (risiko). Dijadwalkan Fase 5, spike arboTTS lebih awal. Keputusan Bimo: setuju semua rekomendasi. |
+| 1.22 | 6 Des 2026 | CR-015: kotak sama tinggi, hapus label Gratis/Terkunci (grayout + gembok kecil), ikon Font Awesome untuk UI & topik skill (unik per skill), grid Peta 3–4 skill. §9.1 poin 8. harness2 ditolak. Keputusan Bimo: setuju semua rekomendasi. |
