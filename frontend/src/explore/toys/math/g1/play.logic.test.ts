@@ -1,0 +1,40 @@
+import { expect, test } from 'vitest';
+import { createRng } from '../../../../engine/rng';
+import { pickAdd, pickSub } from './play.logic';
+
+test('pickAdd: kedua kelompok ≥ 1, batas masing-masing dan jumlah dipatuhi', () => {
+  for (let s = 0; s < 300; s++) {
+    const { x, y } = pickAdd(createRng(s), 9, 9, 18);
+    expect(x).toBeGreaterThanOrEqual(1);
+    expect(y).toBeGreaterThanOrEqual(1);
+    expect(x).toBeLessThanOrEqual(9);
+    expect(y).toBeLessThanOrEqual(9);
+    expect(x + y).toBeLessThanOrEqual(18);
+    const small = pickAdd(createRng(s), 6, 4, 10);
+    expect(small.x + small.y).toBeLessThanOrEqual(10);
+  }
+});
+
+test('pickSub: tinggal ≥ 1, pergi ≥ 1, mulai dalam rentang', () => {
+  for (let s = 0; s < 300; s++) {
+    const { x, y } = pickSub(createRng(s), 3, 10);
+    expect(x).toBeGreaterThanOrEqual(1);
+    expect(y).toBeGreaterThanOrEqual(1);
+    expect(x + y).toBeGreaterThanOrEqual(3);
+    expect(x + y).toBeLessThanOrEqual(10);
+  }
+});
+
+test('pickSub melewati 10: mulai 11–18, sisa 1–9', () => {
+  for (let s = 0; s < 300; s++) {
+    const { x, y } = pickSub(createRng(s), 11, 18, true);
+    expect(x + y).toBeGreaterThanOrEqual(11);
+    expect(x + y).toBeLessThanOrEqual(18);
+    expect(x).toBeLessThanOrEqual(9);
+    expect(y).toBeLessThanOrEqual(9);
+  }
+});
+
+test('seed sama = hasil sama', () => {
+  expect(pickSub(createRng(5), 3, 10)).toEqual(pickSub(createRng(5), 3, 10));
+});

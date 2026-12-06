@@ -14,20 +14,29 @@
         "en": "Start at the first number, then count on by the second number."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "chick-yard",
+        "text": {
+          "place": {
+            "id": "Kandang",
+            "en": "Coop"
+          },
+          "a": {
+            "id": "Anak ayam kuning",
+            "en": "Yellow chick"
+          },
+          "b": {
+            "id": "Anak ayam kecil",
+            "en": "Little chick"
+          }
+        },
         "steps": [
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
+            "id": "Ketuk anak ayam atau seret ke kandang.",
+            "en": "Tap a chick or drag it to the coop."
           },
           {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
+            "id": "Hitung maju: berapa semuanya di kandang?",
+            "en": "Count on: how many are in the coop?"
           }
         ]
       }
@@ -361,20 +370,25 @@
         "en": "Find the two numbers in the story, then add them."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "duck-pond",
+        "text": {
+          "place": {
+            "id": "Kolam",
+            "en": "Pond"
+          },
+          "a": {
+            "id": "Bebek",
+            "en": "Duck"
+          },
+          "b": {
+            "id": "Katak",
+            "en": "Frog"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
-          },
-          {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
-          },
-          {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
+            "id": "Peragakan cerita: ketuk atau seret hewan ke kolam.",
+            "en": "Act out the story: tap or drag the animals to the pond."
           },
           {
             "id": "Baca jumlah semuanya di kalimat angka.",

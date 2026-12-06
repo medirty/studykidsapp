@@ -26,20 +26,33 @@
         "en": "Start at the big number, then count back by the second number."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 10 },
+        "toy": "balloon-sky",
+        "text": {
+          "place": {
+            "id": "Langit",
+            "en": "Sky"
+          },
+          "away": {
+            "id": "Terbang pergi",
+            "en": "Flying away"
+          },
+          "a": {
+            "id": "Balon",
+            "en": "Balloon"
+          },
+          "b": {
+            "id": "Layang-layang",
+            "en": "Kite"
+          }
+        },
         "steps": [
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
+            "id": "Ketuk layang-layang atau seret ke \"Terbang pergi\".",
+            "en": "Tap a kite or drag it to \"Flying away\"."
           },
           {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
+            "id": "Lihat sisanya di langit di kalimat angka.",
+            "en": "See what is left in the sky in the number sentence."
           }
         ]
       }
@@ -66,20 +79,33 @@
         "en": "Subtract down to 10 first, then take away the rest."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 20 },
+        "toy": "bird-branch",
+        "text": {
+          "place": {
+            "id": "Pohon",
+            "en": "Tree"
+          },
+          "away": {
+            "id": "Terbang pergi",
+            "en": "Flying away"
+          },
+          "a": {
+            "id": "Burung",
+            "en": "Bird"
+          },
+          "b": {
+            "id": "Kupu-kupu",
+            "en": "Butterfly"
+          }
+        },
         "steps": [
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
+            "id": "Kupu-kupu terbang satu per satu: ketuk atau seret.",
+            "en": "Let the butterflies fly away one by one: tap or drag."
           },
           {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
+            "id": "Kurangi sampai 10, lalu sisanya. Baca kalimat angka.",
+            "en": "Take away down to 10, then the rest. Read the number sentence."
           }
         ]
       }
@@ -730,24 +756,33 @@
         "en": "Find the starting number and the number taken away, then subtract."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 10 },
+        "toy": "cake-plate",
+        "text": {
+          "place": {
+            "id": "Piring",
+            "en": "Plate"
+          },
+          "away": {
+            "id": "Dimakan",
+            "en": "Eaten"
+          },
+          "a": {
+            "id": "Kue mangkuk",
+            "en": "Cupcake"
+          },
+          "b": {
+            "id": "Kue potong",
+            "en": "Cake slice"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
+            "id": "Peragakan cerita: ketuk atau seret kue yang diambil.",
+            "en": "Act out the story: tap or drag the cakes that are taken."
           },
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
-          },
-          {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
+            "id": "Lihat sisa kue di piring.",
+            "en": "See how many cakes are left on the plate."
           }
         ]
       }
