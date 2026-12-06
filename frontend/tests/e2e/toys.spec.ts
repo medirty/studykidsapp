@@ -39,6 +39,21 @@ const toys = [
   { skill: 'math.g1.u2.s2', tap: /Kupu-kupu/, result: /− 1 = |mencoba semua/ },
   { skill: 'math.g1.u2.s3', tap: /Kue potong/, result: /− 1 = |mencoba semua/ },
   { skill: 'gp.g1.u1.s3', tap: /Matikan keran saat sikat gigi/, then: 'Hemat', result: /Hemat!/ },
+  {
+    skill: 'gp.g1.u1.s1',
+    tap: /Kulit pisang/,
+    then: /Tempat sampah/,
+    result: /tempat sampah, bukan ke jalan/,
+  },
+  { skill: 'gp.g1.u1.s2', tap: /Air/, then: /Membantu tanaman/, result: /Air membuat tanaman/ },
+  { skill: 'gp.g1.u2.s1', tap: /Rendang/, then: /Makanan khas/, result: /Rendang makanan khas/ },
+  { skill: 'gp.g1.u2.s2', tap: /Menyapu/, then: /Membantu/, result: /Menyapu membantu/ },
+  {
+    skill: 'gp.g1.u2.s3',
+    tap: /Mengucap terima kasih/,
+    then: /Sopan/,
+    result: /terima kasih membuat/,
+  },
   { skill: 'art.g1.u2.s1', tap: /Zig-zag/, result: /garis zig-zag/ },
 ];
 

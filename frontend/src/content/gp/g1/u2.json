@@ -591,92 +591,73 @@
         "en": "Indonesia has many groups, languages and foods. We respect each other."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🇮🇩",
-            "label": {
-              "id": "Indonesia",
-              "en": "Indonesia"
-            }
+        "toy": "food-or-art",
+        "text": {
+          "a": {
+            "id": "Makanan khas",
+            "en": "Local food"
           },
-          "things": [
-            {
-              "icon": "👘",
-              "label": {
-                "id": "Batik",
-                "en": "Batik"
-              },
-              "result": {
-                "id": "Batik adalah kain khas Indonesia.",
-                "en": "Batik is a special cloth from Indonesia."
-              }
-            },
-            {
-              "icon": "💃",
-              "label": {
-                "id": "Tari",
-                "en": "Dance"
-              },
-              "result": {
-                "id": "Setiap daerah punya tarian sendiri.",
-                "en": "Every region has its own dances."
-              }
-            },
-            {
-              "icon": "🍛",
-              "label": {
-                "id": "Rendang",
-                "en": "Rendang"
-              },
-              "result": {
-                "id": "Rendang makanan khas Sumatra Barat.",
-                "en": "Rendang is a famous dish from West Sumatra."
-              }
-            },
-            {
-              "icon": "🏠",
-              "label": {
-                "id": "Rumah adat",
-                "en": "Traditional house"
-              },
-              "result": {
-                "id": "Setiap daerah punya rumah adat yang berbeda.",
-                "en": "Every region has its own traditional house."
-              }
-            },
-            {
-              "icon": "🗣️",
-              "label": {
-                "id": "Bahasa daerah",
-                "en": "Local language"
-              },
-              "result": {
-                "id": "Indonesia punya banyak bahasa daerah.",
-                "en": "Indonesia has many local languages."
-              }
-            },
-            {
-              "icon": "🎶",
-              "label": {
-                "id": "Angklung",
-                "en": "Angklung"
-              },
-              "result": {
-                "id": "Angklung adalah alat musik bambu dari Jawa Barat.",
-                "en": "The angklung is a bamboo instrument from West Java."
-              }
-            }
-          ]
+          "b": {
+            "id": "Seni daerah",
+            "en": "Local art"
+          },
+          "rendang": {
+            "id": "Rendang",
+            "en": "Rendang"
+          },
+          "rendangWhy": {
+            "id": "Rendang makanan khas Sumatra Barat.",
+            "en": "Rendang is a famous dish from West Sumatra."
+          },
+          "angklung": {
+            "id": "Angklung",
+            "en": "Angklung"
+          },
+          "angklungWhy": {
+            "id": "Angklung adalah alat musik bambu dari Jawa Barat.",
+            "en": "The angklung is a bamboo instrument from West Java."
+          },
+          "satay": {
+            "id": "Sate",
+            "en": "Satay"
+          },
+          "satayWhy": {
+            "id": "Sate dimakan di banyak daerah di Indonesia.",
+            "en": "Satay is eaten in many parts of Indonesia."
+          },
+          "dance": {
+            "id": "Tari",
+            "en": "Dance"
+          },
+          "danceWhy": {
+            "id": "Setiap daerah punya tarian sendiri.",
+            "en": "Every region has its own dances."
+          },
+          "gadogado": {
+            "id": "Gado-gado",
+            "en": "Gado-gado"
+          },
+          "gadogadoWhy": {
+            "id": "Gado-gado adalah sayur dengan bumbu kacang.",
+            "en": "Gado-gado is vegetables with peanut sauce."
+          },
+          "batik": {
+            "id": "Batik",
+            "en": "Batik"
+          },
+          "batikWhy": {
+            "id": "Batik adalah kain khas Indonesia.",
+            "en": "Batik is a special cloth from Indonesia."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Families love each other. We help at home and at school."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🏡",
-            "label": {
-              "id": "Keluarga",
-              "en": "Family"
-            }
+        "toy": "help-home",
+        "text": {
+          "a": {
+            "id": "Membantu",
+            "en": "Helps"
           },
-          "things": [
-            {
-              "icon": "🧹",
-              "label": {
-                "id": "Menyapu",
-                "en": "Sweeping"
-              },
-              "result": {
-                "id": "Menyapu membantu ayah dan ibu.",
-                "en": "Sweeping helps mum and dad."
-              }
-            },
-            {
-              "icon": "🍽️",
-              "label": {
-                "id": "Menata piring",
-                "en": "Setting plates"
-              },
-              "result": {
-                "id": "Menata piring membantu keluarga saat makan.",
-                "en": "Setting plates helps the family at mealtime."
-              }
-            },
-            {
-              "icon": "👵",
-              "label": {
-                "id": "Membantu nenek",
-                "en": "Helping grandma"
-              },
-              "result": {
-                "id": "Membantu nenek itu perbuatan baik.",
-                "en": "Helping grandma is a kind thing to do."
-              }
-            },
-            {
-              "icon": "🧸",
-              "label": {
-                "id": "Merapikan mainan",
-                "en": "Tidying toys"
-              },
-              "result": {
-                "id": "Merapikan mainan membuat rumah rapi.",
-                "en": "Tidying toys keeps the house neat."
-              }
-            },
-            {
-              "icon": "🤗",
-              "label": {
-                "id": "Menyayangi adik",
-                "en": "Caring for a sibling"
-              },
-              "result": {
-                "id": "Menyayangi adik membuat rumah hangat.",
-                "en": "Caring for a sibling makes home warm."
-              }
-            },
-            {
-              "icon": "🪴",
-              "label": {
-                "id": "Menyiram tanaman",
-                "en": "Watering plants"
-              },
-              "result": {
-                "id": "Menyiram tanaman bersama itu menyenangkan.",
-                "en": "Watering plants together is fun."
-              }
-            }
-          ]
+          "b": {
+            "id": "Tidak membantu",
+            "en": "Does not help"
+          },
+          "sweep": {
+            "id": "Menyapu",
+            "en": "Sweeping"
+          },
+          "sweepWhy": {
+            "id": "Menyapu membantu ayah dan ibu.",
+            "en": "Sweeping helps mum and dad."
+          },
+          "scatter": {
+            "id": "Menyebar mainan",
+            "en": "Scattering toys"
+          },
+          "scatterWhy": {
+            "id": "Mainan yang berserakan membuat rumah berantakan.",
+            "en": "Scattered toys make the house messy."
+          },
+          "plates": {
+            "id": "Menata piring",
+            "en": "Setting plates"
+          },
+          "platesWhy": {
+            "id": "Menata piring membantu keluarga saat makan.",
+            "en": "Setting plates helps the family at mealtime."
+          },
+          "shout": {
+            "id": "Berteriak pada adik",
+            "en": "Shouting at sibling"
+          },
+          "shoutWhy": {
+            "id": "Berteriak membuat adik sedih.",
+            "en": "Shouting makes a little sibling sad."
+          },
+          "grandma": {
+            "id": "Membantu nenek",
+            "en": "Helping grandma"
+          },
+          "grandmaWhy": {
+            "id": "Membantu nenek itu perbuatan baik.",
+            "en": "Helping grandma is a kind thing to do."
+          },
+          "plants": {
+            "id": "Menyiram tanaman",
+            "en": "Watering plants"
+          },
+          "plantsWhy": {
+            "id": "Menyiram tanaman bersama itu menyenangkan.",
+            "en": "Watering plants together is fun."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Say please, sorry and thank you. Be kind to everyone."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "😊",
-            "label": {
-              "id": "Teman",
-              "en": "Friend"
-            }
+        "toy": "kind-words",
+        "text": {
+          "a": {
+            "id": "Sopan",
+            "en": "Polite"
           },
-          "things": [
-            {
-              "icon": "🙏",
-              "label": {
-                "id": "Terima kasih",
-                "en": "Thank you"
-              },
-              "result": {
-                "id": "Mengucapkan terima kasih membuat teman senang.",
-                "en": "Saying thank you makes friends happy."
-              }
-            },
-            {
-              "icon": "🙋",
-              "label": {
-                "id": "Tolong",
-                "en": "Please"
-              },
-              "result": {
-                "id": "Kata \"tolong\" sopan untuk meminta bantuan.",
-                "en": "Saying \"please\" is polite when asking for help."
-              }
-            },
-            {
-              "icon": "🙇",
-              "label": {
-                "id": "Maaf",
-                "en": "Sorry"
-              },
-              "result": {
-                "id": "Minta maaf kalau berbuat salah.",
-                "en": "Say sorry when you make a mistake."
-              }
-            },
-            {
-              "icon": "👋",
-              "label": {
-                "id": "Salam",
-                "en": "Greeting"
-              },
-              "result": {
-                "id": "Memberi salam pada orang yang lebih tua itu sopan.",
-                "en": "Greeting older people is polite."
-              }
-            },
-            {
-              "icon": "🎁",
-              "label": {
-                "id": "Berbagi",
-                "en": "Sharing"
-              },
-              "result": {
-                "id": "Berbagi membuat teman gembira.",
-                "en": "Sharing makes friends happy."
-              }
-            },
-            {
-              "icon": "🧍",
-              "label": {
-                "id": "Mengantre",
-                "en": "Queuing"
-              },
-              "result": {
-                "id": "Mengantre dengan tertib itu sopan.",
-                "en": "Waiting in line patiently is polite."
-              }
-            }
-          ]
+          "b": {
+            "id": "Kurang sopan",
+            "en": "Not polite"
+          },
+          "thanks": {
+            "id": "Mengucap terima kasih",
+            "en": "Saying thank you"
+          },
+          "thanksWhy": {
+            "id": "Mengucapkan terima kasih membuat teman senang.",
+            "en": "Saying thank you makes friends happy."
+          },
+          "cut": {
+            "id": "Menyerobot antrean",
+            "en": "Cutting in line"
+          },
+          "cutWhy": {
+            "id": "Menyerobot membuat teman lain kesal. Mengantre itu sopan.",
+            "en": "Cutting in line upsets others. Waiting your turn is polite."
+          },
+          "please": {
+            "id": "Berkata \"tolong\"",
+            "en": "Saying \"please\""
+          },
+          "pleaseWhy": {
+            "id": "Kata \"tolong\" sopan untuk meminta bantuan.",
+            "en": "Saying \"please\" is polite when asking for help."
+          },
+          "grab": {
+            "id": "Merebut mainan teman",
+            "en": "Grabbing a friend's toy"
+          },
+          "grabWhy": {
+            "id": "Merebut itu tidak sopan. Mintalah dengan baik.",
+            "en": "Grabbing is not polite. Ask nicely."
+          },
+          "sorry": {
+            "id": "Minta maaf",
+            "en": "Saying sorry"
+          },
+          "sorryWhy": {
+            "id": "Minta maaf kalau berbuat salah.",
+            "en": "Say sorry when you make a mistake."
+          },
+          "greet": {
+            "id": "Memberi salam",
+            "en": "Greeting"
+          },
+          "greetWhy": {
+            "id": "Memberi salam pada orang yang lebih tua itu sopan.",
+            "en": "Greeting older people is polite."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
