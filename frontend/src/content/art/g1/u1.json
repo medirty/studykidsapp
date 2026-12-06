@@ -591,92 +591,69 @@
         "en": "There are many colours around us. We can name colours and find them on things nearby."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "colour-parade",
+        "text": {
           "target": {
-            "icon": "🎨",
-            "label": {
-              "id": "Palet",
-              "en": "Palette"
-            }
+            "id": "Palet",
+            "en": "Palette"
           },
-          "things": [
-            {
-              "icon": "🍎",
-              "label": {
-                "id": "Apel",
-                "en": "Apple"
-              },
-              "result": {
-                "id": "Apel berwarna merah.",
-                "en": "An apple is red."
-              }
-            },
-            {
-              "icon": "🍌",
-              "label": {
-                "id": "Pisang",
-                "en": "Banana"
-              },
-              "result": {
-                "id": "Pisang berwarna kuning.",
-                "en": "A banana is yellow."
-              }
-            },
-            {
-              "icon": "🌿",
-              "label": {
-                "id": "Daun",
-                "en": "Leaf"
-              },
-              "result": {
-                "id": "Daun berwarna hijau.",
-                "en": "A leaf is green."
-              }
-            },
-            {
-              "icon": "🌊",
-              "label": {
-                "id": "Laut",
-                "en": "Sea"
-              },
-              "result": {
-                "id": "Laut berwarna biru.",
-                "en": "The sea is blue."
-              }
-            },
-            {
-              "icon": "🍊",
-              "label": {
-                "id": "Jeruk",
-                "en": "Orange"
-              },
-              "result": {
-                "id": "Jeruk berwarna oranye.",
-                "en": "An orange is orange."
-              }
-            },
-            {
-              "icon": "🍇",
-              "label": {
-                "id": "Anggur",
-                "en": "Grapes"
-              },
-              "result": {
-                "id": "Anggur berwarna ungu.",
-                "en": "Grapes are purple."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Apel",
+            "en": "Apple"
+          },
+          "t1Say": {
+            "id": "Apel berwarna merah.",
+            "en": "An apple is red."
+          },
+          "t2": {
+            "id": "Pisang",
+            "en": "Banana"
+          },
+          "t2Say": {
+            "id": "Pisang berwarna kuning.",
+            "en": "A banana is yellow."
+          },
+          "t3": {
+            "id": "Daun",
+            "en": "Leaf"
+          },
+          "t3Say": {
+            "id": "Daun berwarna hijau.",
+            "en": "A leaf is green."
+          },
+          "t4": {
+            "id": "Laut",
+            "en": "Sea"
+          },
+          "t4Say": {
+            "id": "Laut berwarna biru.",
+            "en": "The sea is blue."
+          },
+          "t5": {
+            "id": "Jeruk",
+            "en": "Orange"
+          },
+          "t5Say": {
+            "id": "Jeruk berwarna oranye.",
+            "en": "An orange is orange."
+          },
+          "t6": {
+            "id": "Anggur",
+            "en": "Grapes"
+          },
+          "t6Say": {
+            "id": "Anggur berwarna ungu.",
+            "en": "Grapes are purple."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
@@ -1267,92 +1244,69 @@
         "en": "Yellow + blue = green. Red + yellow = orange. Red + blue = purple. White makes a colour lighter."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "colour-mixer",
+        "text": {
           "target": {
-            "icon": "🎨",
-            "label": {
-              "id": "Campuran",
-              "en": "Mix"
-            }
+            "id": "Campuran",
+            "en": "Mix"
           },
-          "things": [
-            {
-              "icon": "🔴🟡",
-              "label": {
-                "id": "Merah + kuning",
-                "en": "Red + yellow"
-              },
-              "result": {
-                "id": "Merah + kuning = oranye!",
-                "en": "Red + yellow = orange!"
-              }
-            },
-            {
-              "icon": "🔵🟡",
-              "label": {
-                "id": "Biru + kuning",
-                "en": "Blue + yellow"
-              },
-              "result": {
-                "id": "Biru + kuning = hijau!",
-                "en": "Blue + yellow = green!"
-              }
-            },
-            {
-              "icon": "🔴🔵",
-              "label": {
-                "id": "Merah + biru",
-                "en": "Red + blue"
-              },
-              "result": {
-                "id": "Merah + biru = ungu!",
-                "en": "Red + blue = purple!"
-              }
-            },
-            {
-              "icon": "🔴⚪",
-              "label": {
-                "id": "Merah + putih",
-                "en": "Red + white"
-              },
-              "result": {
-                "id": "Merah + putih = merah muda!",
-                "en": "Red + white = pink!"
-              }
-            },
-            {
-              "icon": "🔵⚪",
-              "label": {
-                "id": "Biru + putih",
-                "en": "Blue + white"
-              },
-              "result": {
-                "id": "Biru + putih = biru muda!",
-                "en": "Blue + white = light blue!"
-              }
-            },
-            {
-              "icon": "🟡⚪",
-              "label": {
-                "id": "Kuning + putih",
-                "en": "Yellow + white"
-              },
-              "result": {
-                "id": "Kuning + putih = kuning muda!",
-                "en": "Yellow + white = pale yellow!"
-              }
-            }
-          ]
+          "t1": {
+            "id": "Merah + kuning",
+            "en": "Red + yellow"
+          },
+          "t1Say": {
+            "id": "Merah + kuning = oranye!",
+            "en": "Red + yellow = orange!"
+          },
+          "t2": {
+            "id": "Biru + kuning",
+            "en": "Blue + yellow"
+          },
+          "t2Say": {
+            "id": "Biru + kuning = hijau!",
+            "en": "Blue + yellow = green!"
+          },
+          "t3": {
+            "id": "Merah + biru",
+            "en": "Red + blue"
+          },
+          "t3Say": {
+            "id": "Merah + biru = ungu!",
+            "en": "Red + blue = purple!"
+          },
+          "t4": {
+            "id": "Merah + putih",
+            "en": "Red + white"
+          },
+          "t4Say": {
+            "id": "Merah + putih = merah muda!",
+            "en": "Red + white = pink!"
+          },
+          "t5": {
+            "id": "Biru + putih",
+            "en": "Blue + white"
+          },
+          "t5Say": {
+            "id": "Biru + putih = biru muda!",
+            "en": "Blue + white = light blue!"
+          },
+          "t6": {
+            "id": "Kuning + putih",
+            "en": "Yellow + white"
+          },
+          "t6Say": {
+            "id": "Kuning + putih = kuning muda!",
+            "en": "Yellow + white = pale yellow!"
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
@@ -1943,92 +1897,69 @@
         "en": "Basic shapes are circle, square, triangle and rectangle. We can find them in things around us."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "shape-hunt",
+        "text": {
           "target": {
-            "icon": "🖼️",
-            "label": {
-              "id": "Gambar",
-              "en": "Picture"
-            }
+            "id": "Gambar",
+            "en": "Picture"
           },
-          "things": [
-            {
-              "icon": "⚽",
-              "label": {
-                "id": "Bola",
-                "en": "Ball"
-              },
-              "result": {
-                "id": "Bola berbentuk lingkaran.",
-                "en": "A ball is shaped like a circle."
-              }
-            },
-            {
-              "icon": "🎁",
-              "label": {
-                "id": "Kotak kado",
-                "en": "Gift box"
-              },
-              "result": {
-                "id": "Kotak kado berbentuk persegi.",
-                "en": "A gift box is shaped like a square."
-              }
-            },
-            {
-              "icon": "🔺",
-              "label": {
-                "id": "Topi pesta",
-                "en": "Party hat"
-              },
-              "result": {
-                "id": "Topi pesta berbentuk segitiga.",
-                "en": "A party hat is shaped like a triangle."
-              }
-            },
-            {
-              "icon": "🚪",
-              "label": {
-                "id": "Pintu",
-                "en": "Door"
-              },
-              "result": {
-                "id": "Pintu berbentuk persegi panjang.",
-                "en": "A door is shaped like a rectangle."
-              }
-            },
-            {
-              "icon": "⭐",
-              "label": {
-                "id": "Bintang",
-                "en": "Star"
-              },
-              "result": {
-                "id": "Bintang punya ujung yang runcing.",
-                "en": "A star has pointy tips."
-              }
-            },
-            {
-              "icon": "❤️",
-              "label": {
-                "id": "Hati",
-                "en": "Heart"
-              },
-              "result": {
-                "id": "Hati berbentuk lengkung dan runcing di bawah.",
-                "en": "A heart is curved with a point at the bottom."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Bola",
+            "en": "Ball"
+          },
+          "t1Say": {
+            "id": "Bola berbentuk lingkaran.",
+            "en": "A ball is shaped like a circle."
+          },
+          "t2": {
+            "id": "Kotak kado",
+            "en": "Gift box"
+          },
+          "t2Say": {
+            "id": "Kotak kado berbentuk persegi.",
+            "en": "A gift box is shaped like a square."
+          },
+          "t3": {
+            "id": "Topi pesta",
+            "en": "Party hat"
+          },
+          "t3Say": {
+            "id": "Topi pesta berbentuk segitiga.",
+            "en": "A party hat is shaped like a triangle."
+          },
+          "t4": {
+            "id": "Pintu",
+            "en": "Door"
+          },
+          "t4Say": {
+            "id": "Pintu berbentuk persegi panjang.",
+            "en": "A door is shaped like a rectangle."
+          },
+          "t5": {
+            "id": "Bintang",
+            "en": "Star"
+          },
+          "t5Say": {
+            "id": "Bintang punya ujung yang runcing.",
+            "en": "A star has pointy tips."
+          },
+          "t6": {
+            "id": "Hati",
+            "en": "Heart"
+          },
+          "t6Say": {
+            "id": "Hati berbentuk lengkung dan runcing di bawah.",
+            "en": "A heart is curved with a point at the bottom."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }

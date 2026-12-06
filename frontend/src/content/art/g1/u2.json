@@ -1228,92 +1228,69 @@
         "en": "A pattern is an arrangement that repeats. We continue a pattern by looking at its order."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "pattern-cloth",
+        "text": {
           "target": {
-            "icon": "🧵",
-            "label": {
-              "id": "Kain",
-              "en": "Cloth"
-            }
+            "id": "Kain",
+            "en": "Cloth"
           },
-          "things": [
-            {
-              "icon": "🔴🔵🔴🔵",
-              "label": {
-                "id": "Merah biru",
-                "en": "Red blue"
-              },
-              "result": {
-                "id": "Merah, biru, merah, biru: pola AB berulang.",
-                "en": "Red, blue, red, blue: an AB pattern repeating."
-              }
-            },
-            {
-              "icon": "🔴🔴🔵",
-              "label": {
-                "id": "Dua merah satu biru",
-                "en": "Two red one blue"
-              },
-              "result": {
-                "id": "Dua merah lalu satu biru: pola AAB.",
-                "en": "Two reds then a blue: an AAB pattern."
-              }
-            },
-            {
-              "icon": "🟡🟢🔵",
-              "label": {
-                "id": "Tiga warna",
-                "en": "Three colours"
-              },
-              "result": {
-                "id": "Kuning, hijau, biru berulang: pola ABC.",
-                "en": "Yellow, green, blue repeating: an ABC pattern."
-              }
-            },
-            {
-              "icon": "🔺🔵🔺🔵",
-              "label": {
-                "id": "Segitiga lingkaran",
-                "en": "Triangle circle"
-              },
-              "result": {
-                "id": "Segitiga dan lingkaran bergantian: pola AB.",
-                "en": "Triangle and circle taking turns: an AB pattern."
-              }
-            },
-            {
-              "icon": "⭐⭐🌙",
-              "label": {
-                "id": "Dua bintang satu bulan",
-                "en": "Two stars one moon"
-              },
-              "result": {
-                "id": "Dua bintang lalu satu bulan: pola AAB.",
-                "en": "Two stars then a moon: an AAB pattern."
-              }
-            },
-            {
-              "icon": "🍎🍌🍎🍌",
-              "label": {
-                "id": "Apel pisang",
-                "en": "Apple banana"
-              },
-              "result": {
-                "id": "Apel dan pisang bergantian: pola AB.",
-                "en": "Apple and banana taking turns: an AB pattern."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Merah biru",
+            "en": "Red blue"
+          },
+          "t1Say": {
+            "id": "Merah, biru, merah, biru: pola AB berulang.",
+            "en": "Red, blue, red, blue: an AB pattern repeating."
+          },
+          "t2": {
+            "id": "Dua merah satu biru",
+            "en": "Two red one blue"
+          },
+          "t2Say": {
+            "id": "Dua merah lalu satu biru: pola AAB.",
+            "en": "Two reds then a blue: an AAB pattern."
+          },
+          "t3": {
+            "id": "Tiga warna",
+            "en": "Three colours"
+          },
+          "t3Say": {
+            "id": "Kuning, hijau, biru berulang: pola ABC.",
+            "en": "Yellow, green, blue repeating: an ABC pattern."
+          },
+          "t4": {
+            "id": "Segitiga lingkaran",
+            "en": "Triangle circle"
+          },
+          "t4Say": {
+            "id": "Segitiga dan lingkaran bergantian: pola AB.",
+            "en": "Triangle and circle taking turns: an AB pattern."
+          },
+          "t5": {
+            "id": "Dua bintang satu bulan",
+            "en": "Two stars one moon"
+          },
+          "t5Say": {
+            "id": "Dua bintang lalu satu bulan: pola AAB.",
+            "en": "Two stars then a moon: an AAB pattern."
+          },
+          "t6": {
+            "id": "Apel pisang",
+            "en": "Apple banana"
+          },
+          "t6Say": {
+            "id": "Apel dan pisang bergantian: pola AB.",
+            "en": "Apple and banana taking turns: an AB pattern."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
@@ -1904,92 +1881,69 @@
         "en": "Batik is cloth with drawings made from wax and dye. Wayang is a shadow puppet made of leather, played by a puppeteer."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "batik-corner",
+        "text": {
           "target": {
-            "icon": "🇮🇩",
-            "label": {
-              "id": "Seni Jawa",
-              "en": "Javanese art"
-            }
+            "id": "Seni Jawa",
+            "en": "Javanese art"
           },
-          "things": [
-            {
-              "icon": "👘",
-              "label": {
-                "id": "Batik",
-                "en": "Batik"
-              },
-              "result": {
-                "id": "Batik adalah kain bergambar dengan lilin dan pewarna.",
-                "en": "Batik is cloth decorated with wax and dye."
-              }
-            },
-            {
-              "icon": "🕯️",
-              "label": {
-                "id": "Canting",
-                "en": "Canting"
-              },
-              "result": {
-                "id": "Canting adalah alat menggambar lilin pada kain batik.",
-                "en": "A canting is a tool that draws wax on batik cloth."
-              }
-            },
-            {
-              "icon": "🎭",
-              "label": {
-                "id": "Wayang kulit",
-                "en": "Shadow puppet"
-              },
-              "result": {
-                "id": "Wayang kulit dimainkan di balik layar.",
-                "en": "Shadow puppets are played behind a screen."
-              }
-            },
-            {
-              "icon": "🧑‍🎤",
-              "label": {
-                "id": "Dalang",
-                "en": "Puppeteer"
-              },
-              "result": {
-                "id": "Dalang memainkan wayang dan bercerita.",
-                "en": "The dalang moves the puppets and tells the story."
-              }
-            },
-            {
-              "icon": "🧵",
-              "label": {
-                "id": "Kain putih",
-                "en": "White cloth"
-              },
-              "result": {
-                "id": "Batik dimulai dari kain polos.",
-                "en": "Batik starts from plain cloth."
-              }
-            },
-            {
-              "icon": "🌸",
-              "label": {
-                "id": "Motif",
-                "en": "Motif"
-              },
-              "result": {
-                "id": "Motif batik bisa berupa bunga, daun, dan hewan.",
-                "en": "Batik motifs can be flowers, leaves and animals."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Batik",
+            "en": "Batik"
+          },
+          "t1Say": {
+            "id": "Batik adalah kain bergambar dengan lilin dan pewarna.",
+            "en": "Batik is cloth decorated with wax and dye."
+          },
+          "t2": {
+            "id": "Canting",
+            "en": "Canting"
+          },
+          "t2Say": {
+            "id": "Canting adalah alat menggambar lilin pada kain batik.",
+            "en": "A canting is a tool that draws wax on batik cloth."
+          },
+          "t3": {
+            "id": "Wayang kulit",
+            "en": "Shadow puppet"
+          },
+          "t3Say": {
+            "id": "Wayang kulit dimainkan di balik layar.",
+            "en": "Shadow puppets are played behind a screen."
+          },
+          "t4": {
+            "id": "Dalang",
+            "en": "Puppeteer"
+          },
+          "t4Say": {
+            "id": "Dalang memainkan wayang dan bercerita.",
+            "en": "The dalang moves the puppets and tells the story."
+          },
+          "t5": {
+            "id": "Kain putih",
+            "en": "White cloth"
+          },
+          "t5Say": {
+            "id": "Batik dimulai dari kain polos.",
+            "en": "Batik starts from plain cloth."
+          },
+          "t6": {
+            "id": "Motif",
+            "en": "Motif"
+          },
+          "t6Say": {
+            "id": "Motif batik bisa berupa bunga, daun, dan hewan.",
+            "en": "Batik motifs can be flowers, leaves and animals."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
