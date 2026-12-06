@@ -591,92 +591,53 @@
         "en": "Lines can be straight, curved, zig-zag or dotted. We use lines to draw."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "✏️",
-            "label": {
-              "id": "Pensil",
-              "en": "Pencil"
-            }
+        "toy": "line-studio",
+        "text": {
+          "paper": {
+            "id": "Kertas gambar",
+            "en": "Drawing paper"
           },
-          "things": [
-            {
-              "icon": "➖",
-              "label": {
-                "id": "Garis lurus",
-                "en": "Straight line"
-              },
-              "result": {
-                "id": "Garis lurus tidak bengkok.",
-                "en": "A straight line does not bend."
-              }
-            },
-            {
-              "icon": "〰️",
-              "label": {
-                "id": "Garis bergelombang",
-                "en": "Wavy line"
-              },
-              "result": {
-                "id": "Garis bergelombang naik turun seperti ombak.",
-                "en": "A wavy line goes up and down like waves."
-              }
-            },
-            {
-              "icon": "⚡",
-              "label": {
-                "id": "Garis zig-zag",
-                "en": "Zig-zag line"
-              },
-              "result": {
-                "id": "Garis zig-zag patah-patah ke kiri dan kanan.",
-                "en": "A zig-zag line turns sharply left and right."
-              }
-            },
-            {
-              "icon": "🌀",
-              "label": {
-                "id": "Garis spiral",
-                "en": "Spiral line"
-              },
-              "result": {
-                "id": "Garis spiral berputar melingkar.",
-                "en": "A spiral line winds round and round."
-              }
-            },
-            {
-              "icon": "➰",
-              "label": {
-                "id": "Garis lengkung",
-                "en": "Curved line"
-              },
-              "result": {
-                "id": "Garis lengkung membentuk busur.",
-                "en": "A curved line makes an arc."
-              }
-            },
-            {
-              "icon": "┄",
-              "label": {
-                "id": "Garis putus-putus",
-                "en": "Dotted line"
-              },
-              "result": {
-                "id": "Garis putus-putus terdiri dari titik-titik kecil.",
-                "en": "A dotted line is made of little dots."
-              }
-            }
-          ]
+          "straight": {
+            "id": "Lurus",
+            "en": "Straight"
+          },
+          "straightSay": {
+            "id": "Ini garis lurus!",
+            "en": "This is a straight line!"
+          },
+          "wavy": {
+            "id": "Bergelombang",
+            "en": "Wavy"
+          },
+          "wavySay": {
+            "id": "Ini garis bergelombang!",
+            "en": "This is a wavy line!"
+          },
+          "zigzag": {
+            "id": "Zig-zag",
+            "en": "Zigzag"
+          },
+          "zigzagSay": {
+            "id": "Ini garis zig-zag!",
+            "en": "This is a zigzag line!"
+          },
+          "curly": {
+            "id": "Melingkar",
+            "en": "Curly"
+          },
+          "curlySay": {
+            "id": "Ini garis melingkar!",
+            "en": "This is a curly line!"
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih sebuah pena, lalu ketuk kertas atau seret ke kertas.",
+            "en": "Pick a pen, then tap the paper or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba keempat jenis garis!",
+            "en": "Try all four kinds of lines!"
           }
         ]
       }

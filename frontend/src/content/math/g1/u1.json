@@ -48,20 +48,29 @@
         "en": "The answer is 9 or less. Use your fingers to count on."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 10 },
+        "toy": "apple-baskets",
+        "text": {
+          "basket": {
+            "id": "Keranjang",
+            "en": "Basket"
+          },
+          "red": {
+            "id": "Apel merah",
+            "en": "Red apple"
+          },
+          "green": {
+            "id": "Apel hijau",
+            "en": "Green apple"
+          }
+        },
         "steps": [
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
+            "id": "Ketuk apel atau seret ke keranjang. Lihat jumlahnya bertambah!",
+            "en": "Tap an apple or drag it to the basket. Watch the total grow!"
           },
           {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
+            "id": "Hitung semua apel di keranjang.",
+            "en": "Count all the apples in the basket."
           }
         ]
       }

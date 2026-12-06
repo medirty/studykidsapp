@@ -1,0 +1,62 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+
+// T3.33d: mainan contoh (Math, GP, Art) — ketuk bekerja, tanpa overflow, axe bersih, Explore tidak menulis progres.
+const sizes = [
+  { width: 360, height: 740 },
+  { width: 820, height: 1180 },
+  { width: 1180, height: 820 },
+];
+
+async function signUp(page: Page) {
+  await page.goto('/#/start');
+  await page.getByText('Kelas 1', { exact: true }).click();
+  await page.getByLabel('Nama panggilan').fill('Dina');
+  await page.getByRole('button', { name: 'Mulai belajar' }).click();
+  await expect(page).toHaveURL(/#\/home/);
+}
+
+const stored = (page: Page) =>
+  page.evaluate(
+    () =>
+      new Promise<number>((resolve, reject) => {
+        const open = indexedDB.open('studykids');
+        open.onerror = () => reject(open.error);
+        open.onsuccess = () => {
+          const names = ['progressEvents', 'syncQueue', 'skillHistory'];
+          const tx = open.result.transaction(names, 'readonly');
+          const r = names.map((n) => tx.objectStore(n).count());
+          tx.oncomplete = () => resolve(r.reduce((a, x) => a + x.result, 0));
+        };
+      }),
+  );
+
+const toys = [
+  { skill: 'math.g1.u1.s2', tap: /Apel merah|Apel hijau/, result: /🍎 \+ \d+ 🍏 = 1/ },
+  { skill: 'gp.g1.u1.s3', tap: /Matikan keran saat sikat gigi/, then: 'Hemat', result: /Hemat!/ },
+  { skill: 'art.g1.u2.s1', tap: /Zig-zag/, result: /garis zig-zag/ },
+];
+
+for (const toy of toys) {
+  test(`mainan ${toy.skill}: ketuk, tanpa overflow, axe, tanpa progres`, async ({ page }) => {
+    await page.setViewportSize(sizes[0]!);
+    await signUp(page);
+    for (const size of sizes) {
+      await page.setViewportSize(size);
+      await page.goto(`/#/explore/${toy.skill}`);
+      await page.reload(); // mainan baru tiap ukuran (hash sama tidak me-mount ulang)
+      await expect(page.getByRole('region').first()).toBeVisible();
+      await page.getByRole('button', { name: toy.tap }).first().click();
+      if (toy.then) await page.getByRole('button', { name: toy.then }).first().click();
+      await expect(page.getByRole('status', { name: 'Hasil' })).toContainText(toy.result);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= document.documentElement.clientWidth,
+        ),
+      ).toBe(true);
+    }
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.filter((v) => v.impact === 'serious' || v.impact === 'critical')).toEqual([]);
+    expect(await stored(page)).toBe(0);
+  });
+}

@@ -13,15 +13,24 @@
   import { loadUnit } from '../engine/content';
   import { unitOf } from '../engine/map';
   import { rngFor } from '../engine/rng';
-  import type { ExploreBlock, ExploreToolProps, LocalizedText, Skill } from '../engine/types';
+  import type {
+    ExploreBlock,
+    ExploreToolProps,
+    LocalizedText,
+    Skill,
+    ToyHost,
+  } from '../engine/types';
+  import { celebrate } from '../lib/confetti';
+  import * as sfx from '../lib/sfx';
   import { tools } from '../explore/registry';
+  import { toys } from '../explore/toys';
   import { getLocale, t } from '../i18n';
   import { speak, stopSpeaking } from '../services/speech';
   import { profile } from '../stores/profile.svelte';
   import { settings } from '../stores/settings.svelte';
 
   // Explore tidak menulis progres apa pun (D-015 e): hanya membaca profil dan pref, tanpa api/Dexie.
-  type Phase = 'loading' | 'locked' | 'ready';
+  type Phase = 'loading' | 'locked' | 'ready' | 'failed';
   type AnyTool = Component<ExploreToolProps<never, never>>;
 
   let { params = {} }: { params?: { skillId?: string } } = $props();
@@ -32,6 +41,8 @@
   let phase = $state<Phase>('loading');
   let skill = $state.raw<Skill | null>(null);
   let Tool = $state.raw<AnyTool | null>(null);
+  let Toy = $state.raw<Component<ToyHost> | null>(null);
+  let allDone = $state(false);
   let icons = $state.raw<Record<string, IconDefinition>>({});
   let round = $state(0);
   let step = $state(0);
@@ -51,19 +62,40 @@
     round = 0;
     step = 0;
     sentence = null;
+    allDone = false;
+    Tool = Toy = null;
     const unit = await loadUnit(id.split('.').slice(0, 3).join('.'));
     skill = unit?.skills.find((s) => s.id === id) ?? null;
     icons = await loadSkillIcons(id.split('.')[0] ?? '');
     if (!skill) return (phase = 'locked');
-    const load = skill.explore && tools[skill.explore.tool];
+    const e = skill.explore;
+    const load = e && ('toy' in e ? toys[e.toy]?.load : tools[e.tool]);
     // Tanpa blok atau alatnya belum ada: langsung Challenge (D-018 a), tanpa entri riwayat.
     if (!load) return location.replace(`#/session/${id}`);
-    Tool = (await load()).default as unknown as AnyTool;
-    phase = 'ready';
+    try {
+      const mod = await load();
+      if (e && 'toy' in e) Toy = mod.default as Component<ToyHost>;
+      else Tool = mod.default as unknown as AnyTool;
+      phase = 'ready';
+    } catch {
+      phase = 'failed'; // offline / chunk lama hilang (D-021 g): pesan ramah, bukan layar kosong
+    }
   }
+
+  const host = {
+    speak: (x: LocalizedText) => speak(loc(x), getLocale(), undefined),
+    sfx,
+    celebrate() {
+      if (allDone) return; // sekali per putaran
+      allDone = true;
+      sfx.chime();
+      void celebrate(reduceMotion);
+    },
+  };
 
   function onchange(next: LocalizedText) {
     sentence = next;
+    if (Toy && settings.prefs.autoRead) speak(loc(next), getLocale(), undefined); // toy: baca hasilnya
     step = Math.min(step + 1, (block?.steps.length ?? 1) - 1);
   }
 
@@ -71,6 +103,7 @@
     round += 1;
     step = 0;
     sentence = null;
+    allDone = false;
   }
 
   $effect(() => {
@@ -92,7 +125,16 @@
 {:else if phase === 'locked'}
   <p role="status">{t('session.locked')}</p>
   <BackButton href="#/home" label={t('map.back')} />
-{:else if skill && block && Tool}
+{:else if phase === 'failed'}
+  <div class="failed" role="alert">
+    <Kiko mood="semangat" size={96} />
+    <p>{t('explore.loadFailed')}</p>
+    <Button onclick={() => (location.hash = `#/session/${skillId}`)}>
+      {t('explore.toChallenge')}
+    </Button>
+    <BackButton href={`#/map/${skillId.split('.')[0]}`} label={t('map.back')} />
+  </div>
+{:else if skill && block && (Tool || Toy)}
   <header class="top">
     <div class="topic">
       <BackButton
@@ -109,7 +151,23 @@
   </header>
   <div class="stage">
     {#key round}
-      <Tool params={block.params as never} {rng} {reduceMotion} {onchange} />
+      {#if Toy && 'toy' in block}
+        <svelte:boundary>
+          <Toy
+            text={block.text ?? {}}
+            locale={getLocale()}
+            {rng}
+            {reduceMotion}
+            {onchange}
+            {...host}
+          />
+          {#snippet failed()}
+            <p role="alert">{t('explore.loadFailed')}</p>
+          {/snippet}
+        </svelte:boundary>
+      {:else if Tool && 'tool' in block}
+        <Tool params={block.params as never} {rng} {reduceMotion} {onchange} />
+      {/if}
     {/key}
   </div>
   <div class="hint">
@@ -124,7 +182,9 @@
   </div>
   <div class="result" role="status" aria-label={t('explore.resultLabel')}>
     <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />
-    {#if sentence}
+    {#if allDone}
+      <p>{t('explore.allTried')}</p>
+    {:else if sentence}
       <p>{loc(sentence)}</p>
       <SpeakButton text={loc(sentence)} />
     {/if}
@@ -154,6 +214,12 @@
     flex: 1;
     margin: 0;
     font-size: var(--text-lg);
+  }
+  .failed {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-4);
+    text-align: center;
   }
   .stage {
     margin-bottom: var(--space-4);

@@ -49,3 +49,10 @@ export function soft(): void {
   if (!c) return;
   tone(c, 330, 0, 0.2, 'triangle', 0.07);
 }
+
+/** Toy action (D-021 b): a very short soft tick, ± 40 ms. */
+export function tick(): void {
+  const c = audio();
+  if (!c) return;
+  tone(c, 520, 0, 0.04, 'sine', 0.08);
+}

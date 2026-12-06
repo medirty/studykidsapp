@@ -92,12 +92,30 @@ function checkItems(p: Record<string, unknown>, id: string): Errors {
   return errors;
 }
 
+/** Toy block (D-021 e, h): shape only; the registry tie is tested in explore/toys/toys.test.ts. */
+function checkToy(e: Record<string, unknown>, id: string): Errors {
+  const errors: Errors = [];
+  if (typeof e.toy !== 'string' || !/^[a-z][a-z0-9-]{2,39}$/.test(e.toy))
+    errors.push(`${id}: bad toyId (kebab-case, 3–40 chars)`);
+  if ('tool' in e || 'params' in e) errors.push(`${id}: a toy block cannot also have tool/params`);
+  for (const [key, value] of Object.entries((e.text ?? {}) as Record<string, unknown>)) {
+    if (!/^[a-zA-Z][\w-]*$/.test(key)) errors.push(`${id}: bad text key "${key}"`);
+    errors.push(...text(id, `explore text ${key}`, value));
+  }
+  return errors;
+}
+
 function checkExplore(skill: Skill): Errors {
-  const e = skill.explore as { tool: string; params?: Record<string, unknown>; steps?: unknown[] };
+  const e = skill.explore as unknown as Record<string, unknown> & {
+    tool: string;
+    params?: Record<string, unknown>;
+    steps?: unknown[];
+  };
   const id = skill.id;
   const steps = Array.isArray(e.steps) ? e.steps : [];
   const errors = steps.length >= 1 && steps.length <= 4 ? [] : [`${id}: explore needs 1–4 steps`];
   steps.forEach((s, i) => errors.push(...text(id, `explore step ${i + 1}`, s)));
+  if ('toy' in e) return [...errors, ...checkToy(e, id)];
   if (e.tool === 'items') return [...errors, ...checkItems(e.params ?? {}, id)];
   const valid = TOOL_PARAMS[e.tool];
   if (!valid) return [...errors, `${id}: unknown explore tool "${e.tool}"`];

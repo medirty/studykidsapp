@@ -63,9 +63,38 @@ export interface ExploreDemoCore {
 }
 
 /** 1–4 short instruction sentences; the line shows one at a time (D-018 e). */
-export type ExploreBlock = {
+export type ToolBlock = {
   [T in ExploreToolId]: { tool: T; params: ExploreToolParams[T]; steps: LocalizedText[] };
 }[ExploreToolId];
+
+/** A skill's own toy (D-021 e): the code owns behaviour, the JSON owns every word (`text`, `steps`). */
+export interface ToyBlock {
+  toy: string; // toyId, kebab-case, unique per skill
+  text?: Record<string, LocalizedText>;
+  steps: LocalizedText[];
+}
+export type ExploreBlock = ToolBlock | ToyBlock;
+
+/** Props of a toy component (D-021 b). Flat, no Dexie/api; the host reads aloud and celebrates. */
+export interface ToyHost {
+  text: Record<string, LocalizedText>;
+  locale: Locale;
+  /** Fresh per "Benda baru" round, read at mount only. */
+  rng: Rng;
+  reduceMotion: boolean;
+  /** After every meaningful action: aria-live line, Kiko, next step. */
+  onchange: (sentence: LocalizedText) => void;
+  speak: (text: LocalizedText) => void;
+  sfx: { tick: () => void; chime: () => void; soft: () => void };
+  /** Everything was tried; the host plays chime + confetti at most once per round. */
+  celebrate: () => void;
+}
+
+export interface ToyInfo {
+  text: readonly string[]; // keys the skill's `explore.text` must have, no more, no less
+  load: () => Promise<{ default: Component<ToyHost> }>; // the only import of the toy → own lazy chunk
+}
+export type ToyRegistry = Record<string, ToyInfo>;
 
 /** Props of a tool component. No Dexie, no api: state lives in the component and dies with it. */
 export interface ExploreToolProps<P, D> {

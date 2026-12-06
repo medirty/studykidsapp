@@ -20,10 +20,14 @@
   type AnyTool = Component<ExploreToolProps<never, never>>;
   let Tool = $state.raw<AnyTool | null>(null);
   let said = $state.raw<LocalizedText | null>(null);
+  let failed = $state(false);
 
   $effect(() => {
     const load = tools[demo.tool];
-    if (load) void load().then((m) => (Tool = m.default as unknown as AnyTool));
+    if (load)
+      load()
+        .then((m) => (Tool = m.default as unknown as AnyTool))
+        .catch(() => (failed = true)); // D-021 g: penjelasan teks di ringkasan tetap ada
   });
   const text = $derived(said ? loc(said) : '');
 </script>
@@ -44,7 +48,7 @@
     onchange={(s) => (said = s)}
   />
 {:else}
-  <p role="status">{t('show.loading')}</p>
+  <p role="status">{failed ? t('show.loadFailed') : t('show.loading')}</p>
 {/if}
 <section class="guide" aria-live="polite">
   <Kiko mood="senang" size={72} />

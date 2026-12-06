@@ -234,3 +234,34 @@ describe('checkContentSet', () => {
     expect(errors.join('\n')).toMatch(/math\.g1\.u2.*not listed/);
   });
 });
+
+describe('toy block (D-021 e, h)', () => {
+  const steps = [t('a')];
+  const check = (explore: unknown) =>
+    checkUnit(
+      unit('math.g1.u1', [
+        skill('math.g1.u1.s1', { explore } as Partial<Skill>),
+        skill('math.g1.u1.s2'),
+        skill('math.g1.u1.s3'),
+      ]),
+      P,
+    );
+
+  it('accepts a toy with or without text', () => {
+    expect(check({ toy: 'apple-baskets', steps })).toEqual([]);
+    expect(check({ toy: 'apple-baskets', text: { basket: t('Keranjang') }, steps })).toEqual([]);
+  });
+
+  it('rejects bad toyId, mixed tool + toy, bad text keys/values, bad step count', () => {
+    expect(check({ toy: 'Apple_Baskets', steps }).join()).toMatch(/toyId/);
+    expect(check({ toy: 'ab', steps }).join()).toMatch(/toyId/);
+    expect(check({ toy: 'apple-baskets', tool: 'counters', steps }).join()).toMatch(/toy.*tool/);
+    expect(check({ toy: 'apple-baskets', text: { '1x': t('a') }, steps }).join()).toMatch(
+      /text key/,
+    );
+    expect(
+      check({ toy: 'apple-baskets', text: { basket: { id: 'x', en: '' } }, steps }).join(),
+    ).toMatch(/explore text basket/);
+    expect(check({ toy: 'apple-baskets', steps: [] }).join()).toMatch(/1–4 steps/);
+  });
+});

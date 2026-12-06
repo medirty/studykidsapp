@@ -1943,92 +1943,73 @@
         "en": "Turn off lights and taps when not in use."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🏠",
-            "label": {
-              "id": "Rumah",
-              "en": "House"
-            }
+        "toy": "save-or-waste",
+        "text": {
+          "save": {
+            "id": "Hemat",
+            "en": "Saves"
           },
-          "things": [
-            {
-              "icon": "🚰",
-              "label": {
-                "id": "Keran terbuka",
-                "en": "Open tap"
-              },
-              "result": {
-                "id": "Tutup keran setelah dipakai supaya air tidak terbuang.",
-                "en": "Close the tap after use so water is not wasted."
-              }
-            },
-            {
-              "icon": "💡",
-              "label": {
-                "id": "Lampu menyala",
-                "en": "Light on"
-              },
-              "result": {
-                "id": "Matikan lampu kalau tidak dipakai.",
-                "en": "Turn off the light when you do not need it."
-              }
-            },
-            {
-              "icon": "🪥",
-              "label": {
-                "id": "Sikat gigi",
-                "en": "Toothbrush"
-              },
-              "result": {
-                "id": "Matikan keran saat menyikat gigi.",
-                "en": "Turn off the tap while you brush your teeth."
-              }
-            },
-            {
-              "icon": "📺",
-              "label": {
-                "id": "TV menyala",
-                "en": "TV on"
-              },
-              "result": {
-                "id": "Matikan TV kalau tidak ditonton.",
-                "en": "Turn off the TV when nobody is watching."
-              }
-            },
-            {
-              "icon": "🪣",
-              "label": {
-                "id": "Ember",
-                "en": "Bucket"
-              },
-              "result": {
-                "id": "Mandi dengan gayung lebih hemat air.",
-                "en": "Washing with a scoop saves water."
-              }
-            },
-            {
-              "icon": "🔌",
-              "label": {
-                "id": "Colokan",
-                "en": "Plug"
-              },
-              "result": {
-                "id": "Cabut colokan yang tidak dipakai.",
-                "en": "Unplug things you are not using."
-              }
-            }
-          ]
+          "waste": {
+            "id": "Boros",
+            "en": "Wastes"
+          },
+          "tapOff": {
+            "id": "Matikan keran saat sikat gigi",
+            "en": "Turn off the tap when brushing"
+          },
+          "tapOffWhy": {
+            "id": "Hemat! Air tidak terbuang saat menyikat gigi.",
+            "en": "Saved! No water is wasted while brushing."
+          },
+          "tapOn": {
+            "id": "Keran dibiarkan mengalir",
+            "en": "Tap left running"
+          },
+          "tapOnWhy": {
+            "id": "Boros! Air terus mengalir, padahal tidak dipakai.",
+            "en": "Waste! Water keeps running and nobody uses it."
+          },
+          "lampOff": {
+            "id": "Matikan lampu saat keluar kamar",
+            "en": "Switch off the light when leaving"
+          },
+          "lampOffWhy": {
+            "id": "Hemat! Lampu mati, listrik tidak terbuang.",
+            "en": "Saved! The light is off, so no electricity is wasted."
+          },
+          "tvOn": {
+            "id": "TV menyala tanpa ditonton",
+            "en": "TV on but nobody watching"
+          },
+          "tvOnWhy": {
+            "id": "Boros! TV menyala, listrik terbuang percuma.",
+            "en": "Waste! The TV is on and electricity is wasted."
+          },
+          "rainBucket": {
+            "id": "Siram tanaman pakai air bekas",
+            "en": "Water plants with spare water"
+          },
+          "rainBucketWhy": {
+            "id": "Hemat! Air bekas masih berguna untuk tanaman.",
+            "en": "Saved! Spare water is still good for plants."
+          },
+          "longBath": {
+            "id": "Mandi berendam lama",
+            "en": "A very long bath"
+          },
+          "longBathWhy": {
+            "id": "Boros! Mandi lama memakai banyak air.",
+            "en": "Waste! A long bath uses a lot of water."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih kebiasaan, lalu ketuk Hemat atau Boros. Boleh juga diseret.",
+            "en": "Pick a habit, then tap Saves or Wastes. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kebiasaannya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
