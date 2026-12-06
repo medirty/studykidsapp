@@ -55,6 +55,11 @@ const toys = [
     result: /terima kasih membuat/,
   },
   { skill: 'art.g1.u2.s1', tap: /Zig-zag/, result: /garis zig-zag/ },
+  { skill: 'art.g1.u1.s1', tap: /Apel/, result: /Apel berwarna merah/ },
+  { skill: 'art.g1.u1.s2', tap: /Merah \+ kuning/, result: /= oranye/ },
+  { skill: 'art.g1.u1.s3', tap: /Bola/, result: /berbentuk lingkaran/ },
+  { skill: 'art.g1.u2.s2', tap: /Dua merah satu biru/, result: /pola AAB/ },
+  { skill: 'art.g1.u2.s3', tap: /Canting/, result: /alat menggambar lilin/ },
 ];
 
 for (const toy of toys) {
