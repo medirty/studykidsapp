@@ -80,7 +80,11 @@ describe('SubjectCard', () => {
   });
 
   it('plain (etalase Landing): div statis, bukan tombol, kelas plain untuk gaya non-interaktif', () => {
-    const { container } = render(SubjectCard, { subject: 'math', title: 'Matematika', plain: true });
+    const { container } = render(SubjectCard, {
+      subject: 'math',
+      title: 'Matematika',
+      plain: true,
+    });
     expect(screen.queryByRole('button')).toBeNull();
     const card = container.querySelector<HTMLElement>('.subject')!;
     expect(card.tagName).toBe('DIV');
