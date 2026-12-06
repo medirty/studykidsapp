@@ -59,7 +59,7 @@
           <SubjectCard
             subject={s}
             title={t(`subject.${s}` as MessageKey)}
-            showTag={free(s)}
+            locked={!free(s)}
             plain
           />
         </li>

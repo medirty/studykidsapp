@@ -64,7 +64,7 @@ describe('ProgressBar & Stars', () => {
 });
 
 describe('SubjectCard', () => {
-  it('memakai token warna mapel; terkunci = ikon + teks', () => {
+  it('memakai token warna mapel; terkunci = grayout + gembok + teks sr-only', () => {
     const { container } = render(SubjectCard, {
       subject: 'math',
       title: 'Matematika',
@@ -74,13 +74,15 @@ describe('SubjectCard', () => {
     expect(container.querySelector<HTMLElement>('.subject')!.getAttribute('style')).toContain(
       '--subject-math',
     );
-    expect(screen.getByText('Terkunci')).toBeTruthy();
-    expect(container.querySelector('.icon')).toBeTruthy();
+    // CR-015: tanpa tulisan terlihat; teks Terkunci hanya untuk pembaca layar.
+    expect(screen.getByText('Terkunci').classList.contains('sr-only')).toBe(true);
+    expect(container.querySelector('.lockmark .icon')).toBeTruthy();
   });
 
-  it('tidak terkunci: badge Gratis + catatan; tanpa handler tidak error', async () => {
-    render(SubjectCard, { subject: 'art', title: 'Art', note: 'Unit 1–2' });
-    expect(screen.getByText('Gratis')).toBeTruthy();
+  it('tidak terkunci: tanpa badge Gratis/gembok + catatan; tanpa handler tidak error', async () => {
+    const { container } = render(SubjectCard, { subject: 'art', title: 'Art', note: 'Unit 1–2' });
+    expect(screen.queryByText('Gratis')).toBeNull();
+    expect(container.querySelector('.lockmark')).toBeNull();
     expect(screen.getByText('Unit 1–2')).toBeTruthy();
     await fireEvent.click(screen.getByRole('button', { name: /Art/ }));
   });

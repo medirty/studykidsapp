@@ -4,13 +4,12 @@
   import Icon from './Icon.svelte';
   import { subjectEmoji } from './subjectArt';
 
-  // title = nama mapel (sudah lewat t()). Warna & teks dari token mapel; status = ikon + teks.
+  // title = nama mapel (sudah lewat t()). Warna & teks dari token mapel. Terkunci = grayout + gembok kecil (CR-015), teks hanya sr-only.
   let {
     subject,
     title,
     locked = false,
     note,
-    showTag = true,
     plain = false,
     onclick,
   }: {
@@ -18,7 +17,6 @@
     title: string;
     locked?: boolean;
     note?: string;
-    showTag?: boolean;
     plain?: boolean;
     onclick?: () => void;
   } = $props();
@@ -34,10 +32,9 @@
   style:--tt="var(--subject-{subject}-text)"
   {onclick}
 >
-  {#if showTag}
-    <span class="tag">
-      <Icon name={locked ? 'lock' : 'check'} size={16} />{locked ? t('ui.locked') : t('ui.free')}
-    </span>
+  {#if locked}
+    <span class="lockmark" aria-hidden="true"><Icon name="lock" size={14} /></span>
+    <span class="sr-only">{t('ui.locked')}</span>
   {/if}
   <span class="art" aria-hidden="true">{subjectEmoji(subject)}</span>
   <span class="title">{title}</span>
@@ -83,20 +80,19 @@
   small {
     font: var(--weight-strong) var(--text-xs) var(--font-body);
   }
-  .tag {
+  .locked {
+    filter: grayscale(1);
+    opacity: 0.75;
+  }
+  .lockmark {
     position: absolute;
     top: var(--space-2);
     right: var(--space-2);
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-1);
-    padding: 2px var(--space-2);
+    display: grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
     border-radius: var(--radius-full);
-    background: var(--color-surface);
-    color: var(--color-ink);
-    font: var(--weight-strong) var(--text-xs) var(--font-body);
-  }
-  .locked .tag {
     background: var(--color-ink);
     color: var(--color-ink-on-dark);
   }

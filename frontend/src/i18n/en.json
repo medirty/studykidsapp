@@ -10,7 +10,6 @@
   "ui.close": "Close",
   "ui.stars": "{n} of {max} stars",
   "ui.locked": "Locked",
-  "ui.free": "Free",
   "header.switchLang": "ID / EN: switch language to ID",
   "header.langCode": "ID / EN",
   "header.home": "{brand} home",
