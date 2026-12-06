@@ -183,8 +183,9 @@
   .subjects {
     grid-template-columns: repeat(2, 1fr);
   }
-  .subjects > li {
-    display: grid;
+  .subjects > li,
+  .list > li {
+    display: grid; /* kartu meregang setinggi baris */
   }
   .list strong {
     font: var(--weight-heading) var(--text-md) var(--font-heading);

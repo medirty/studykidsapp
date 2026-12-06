@@ -58,6 +58,9 @@
     padding: 0;
     list-style: none;
   }
+  .choices > li {
+    display: grid; /* tombol meregang setinggi baris */
+  }
   .choice {
     display: flex;
     align-items: center;
