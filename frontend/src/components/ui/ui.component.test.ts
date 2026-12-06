@@ -79,6 +79,18 @@ describe('SubjectCard', () => {
     expect(container.querySelector('.lockmark .icon')).toBeTruthy();
   });
 
+  it('plain (etalase Landing): div statis, bukan tombol, kelas plain untuk gaya non-interaktif', () => {
+    const { container } = render(SubjectCard, {
+      subject: 'math',
+      title: 'Matematika',
+      plain: true,
+    });
+    expect(screen.queryByRole('button')).toBeNull();
+    const card = container.querySelector<HTMLElement>('.subject')!;
+    expect(card.tagName).toBe('DIV');
+    expect(card.classList.contains('plain')).toBe(true);
+  });
+
   it('tidak terkunci: tanpa badge Gratis/gembok + catatan; tanpa handler tidak error', async () => {
     const { container } = render(SubjectCard, { subject: 'art', title: 'Art', note: 'Unit 1–2' });
     expect(screen.queryByText('Gratis')).toBeNull();

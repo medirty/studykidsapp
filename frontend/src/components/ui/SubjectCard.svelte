@@ -27,6 +27,7 @@
 <svelte:element
   this={plain ? 'div' : 'button'}
   class="subject"
+  class:plain
   class:locked
   style:--c="var(--subject-{subject})"
   style:--tt="var(--subject-{subject}-text)"
@@ -79,6 +80,14 @@
   }
   small {
     font: var(--weight-strong) var(--text-xs) var(--font-body);
+  }
+  /* Etalase (Landing, CR-016): bukan tombol, jadi tanpa kursor, tekan, atau bayangan 3D. */
+  .subject.plain {
+    cursor: default;
+    box-shadow: none;
+  }
+  .subject.plain:active {
+    transform: none;
   }
   .locked {
     filter: grayscale(1);

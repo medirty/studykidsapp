@@ -29,7 +29,6 @@
     .then((s) => (pub = s))
     .catch(() => (pub = null));
 
-  const free = (s: SubjectId) => (pub?.demo.subjects ?? ['math', 'gp', 'art']).includes(s);
   const rp = (n: number) => n.toLocaleString(getLocale() === 'id' ? 'id-ID' : 'en-US');
   const money = (n: number) => `Rp${rp(n)}`;
 
@@ -56,12 +55,7 @@
     <ul class="subjects">
       {#each subjects as s (s)}
         <li>
-          <SubjectCard
-            subject={s}
-            title={t(`subject.${s}` as MessageKey)}
-            locked={!free(s)}
-            plain
-          />
+          <SubjectCard subject={s} title={t(`subject.${s}` as MessageKey)} plain />
         </li>
       {/each}
     </ul>

@@ -13,7 +13,10 @@ test('Landing: CTA ke pilih kelas, harga dari config lokal, ubin mapel', async (
   expect(screen.getAllByRole('listitem').length).toBeGreaterThanOrEqual(8);
   expect(screen.queryByText('Coba satu soal!')).toBeNull(); // tidak ada di mockup landing-v2
   expect(screen.queryByText('Gratis')).toBeNull(); // CR-015: label dihapus
-  expect(screen.getAllByText('Terkunci').length).toBe(5); // mapel selain demo (sr-only)
+  // CR-016: 8 mapel = etalase statis, tanpa gembok/grayout (berlaku di Beranda/Peta saja).
+  expect(screen.queryByText('Terkunci')).toBeNull();
+  expect(document.querySelectorAll('.subjects .lockmark, .subjects .locked')).toHaveLength(0);
+  expect(document.querySelectorAll('.subjects button')).toHaveLength(0);
 });
 
 test('Landing: teks mengikuti bahasa', () => {
