@@ -5,7 +5,7 @@
     {
       "id": "math.g4.u2.s1",
       "title": { "id": "Pembagian dasar", "en": "Basic division" },
-      "icon": "➗",
+      "icon": "divide",
       "generators": [
         {
           "type": "arith.div",
@@ -39,7 +39,7 @@
     {
       "id": "math.g4.u2.s2",
       "title": { "id": "Pembagian bilangan besar", "en": "Dividing bigger numbers" },
-      "icon": "➗",
+      "icon": "sitemap",
       "generators": [
         {
           "type": "arith.div",
@@ -77,7 +77,7 @@
     {
       "id": "math.g4.u2.s3",
       "title": { "id": "Cerita pembagian", "en": "Division stories" },
-      "icon": "📖",
+      "icon": "pizza-slice",
       "generators": [
         {
           "type": "bank",

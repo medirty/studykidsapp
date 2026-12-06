@@ -11,7 +11,7 @@
         "id": "Energi di sekitar kita",
         "en": "Energy around us"
       },
-      "icon": "⚡",
+      "icon": "bolt",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Listrik dan keselamatan",
         "en": "Electricity and safety"
       },
-      "icon": "⚡",
+      "icon": "plug-circle-exclamation",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Transportasi dan energi",
         "en": "Transport and energy"
       },
-      "icon": "🚌",
+      "icon": "bus",
       "generators": [
         {
           "type": "bank",

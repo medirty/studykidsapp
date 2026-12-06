@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { faPlus, faSquarePlus } from '@fortawesome/free-solid-svg-icons';
 import { fireEvent, render, screen, waitFor } from '@testing-library/svelte';
 import 'fake-indexeddb/auto';
 import { beforeAll, expect, test } from 'vitest';
@@ -34,10 +35,11 @@ test('Halaman pulau: kotak skill terbuka & terkunci, status berupa teks, tombol 
   const first = await screen.findByRole('link', { name: /Menjumlah dua bilangan satu angka/ });
   expect(first.getAttribute('href')).toBe('#/explore/math.g1.u1.s1');
   expect(first.textContent).toContain('Siap dimainkan');
-  // Ikon sesuai topik skill (math.g1.u1.s1 = penjumlahan → ➕), bukan ▶ yang sama untuk semua.
-  expect(first.querySelector('.emoji')?.textContent).toBe('➕');
+  // Ikon sesuai topik skill (s1 = plus), unik per skill, bukan ▶ yang sama untuk semua.
+  const path = (el: Element) => el.querySelector('.emoji path')?.getAttribute('d');
+  expect(path(first)).toBe(faPlus.icon[4]);
   const second = screen.getByText('Menjumlah tanpa melewati 10').closest('.tile')!;
-  expect(second.querySelector('.emoji')?.textContent).toBe('➕');
+  expect(path(second)).toBe(faSquarePlus.icon[4]);
   expect(second.querySelector('.mark')).not.toBeNull(); // lencana kunci
   expect(screen.getAllByText('Terkunci').length).toBe(2);
   const back = screen.getByRole('link', { name: 'Peta belajar' });

@@ -11,7 +11,7 @@
         "id": "Bagi dengan satu atau dua digit",
         "en": "Divide by one or two digits"
       },
-      "icon": "➗",
+      "icon": "code-fork",
       "generators": [
         {
           "type": "arith.div",
@@ -57,7 +57,7 @@
         "id": "Bagi dengan 11–25",
         "en": "Divide by 11–25"
       },
-      "icon": "➗",
+      "icon": "share-nodes",
       "generators": [
         {
           "type": "arith.div",
@@ -103,7 +103,7 @@
         "id": "Cerita pembagian",
         "en": "Division stories"
       },
-      "icon": "📖",
+      "icon": "people-carry-box",
       "generators": [
         {
           "type": "bank",

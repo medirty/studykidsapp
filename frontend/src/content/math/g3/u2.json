@@ -5,7 +5,7 @@
     {
       "id": "math.g3.u2.s1",
       "title": { "id": "Tabel kali 2–6", "en": "Times tables 2–6" },
-      "icon": "✖️",
+      "icon": "border-all",
       "generators": [
         {
           "type": "arith.mul",
@@ -36,7 +36,7 @@
     {
       "id": "math.g3.u2.s2",
       "title": { "id": "Tabel kali 7–10", "en": "Times tables 7–10" },
-      "icon": "✖️",
+      "icon": "table-cells",
       "generators": [
         {
           "type": "arith.mul",
@@ -67,7 +67,7 @@
     {
       "id": "math.g3.u2.s3",
       "title": { "id": "Cerita perkalian", "en": "Multiplication stories" },
-      "icon": "📖",
+      "icon": "boxes-stacked",
       "generators": [
         {
           "type": "bank",

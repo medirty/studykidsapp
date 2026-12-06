@@ -11,7 +11,7 @@
         "id": "Warna primer dan sekunder",
         "en": "Primary and secondary colours"
       },
-      "icon": "🎨",
+      "icon": "swatchbook",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Warna hangat dan dingin",
         "en": "Warm and cool colours"
       },
-      "icon": "🎨",
+      "icon": "temperature-half",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Warna terang dan gelap",
         "en": "Light and dark colours"
       },
-      "icon": "🎨",
+      "icon": "circle-half-stroke",
       "generators": [
         {
           "type": "bank",

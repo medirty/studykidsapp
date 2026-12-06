@@ -5,7 +5,7 @@ import Avatar from './Avatar.svelte';
 import Icon from './Icon.svelte';
 import Kiko from './Kiko.svelte';
 import { avatarIds } from './avatars';
-import { iconEmoji } from './icons';
+import { iconDefs } from './icons';
 
 describe('Icon', () => {
   it('dekoratif: aria-hidden, tanpa role', () => {
@@ -20,8 +20,14 @@ describe('Icon', () => {
     expect(screen.getByRole('img', { name: 'Terkunci' })).toBeTruthy();
   });
 
-  it('semua ikon berupa emoji', () => {
-    for (const e of Object.values(iconEmoji)) expect(e).toMatch(/\p{Extended_Pictographic}/u);
+  it('semua ikon UI = SVG Font Awesome (path ada), tanpa teks emoji', () => {
+    for (const name of Object.keys(iconDefs)) {
+      const { container } = render(Icon, { name: name as keyof typeof iconDefs });
+      const svg = container.querySelector('svg')!;
+      expect(svg.getAttribute('aria-hidden')).toBe('true');
+      expect(svg.querySelector('path')!.getAttribute('d')!.length).toBeGreaterThan(10);
+      expect(container.textContent!.trim()).toBe('');
+    }
   });
 });
 

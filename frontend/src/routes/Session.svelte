@@ -8,6 +8,7 @@
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
   import ProgressBar from '../components/ui/ProgressBar.svelte';
+  import Icon from '../components/ui/Icon.svelte';
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import Stars from '../components/ui/Stars.svelte';
   import { loadGradeIndex, loadUnit } from '../engine/content';
@@ -295,7 +296,7 @@
                 {#if m.demo}
                   {@const demo = m.demo}
                   <Button onclick={() => (showing = demo)}>
-                    <span aria-hidden="true">👀</span>
+                    <Icon name="show" size={20} />
                     {t('show.button')}
                   </Button>
                 {/if}
@@ -327,12 +328,12 @@
       {/key}
       {#if retry}
         <p class="banner" role="note">
-          <span aria-hidden="true">🤔</span>
+          <Icon name="think" size={22} />
           <strong>{t('session.tryAgain')} {retry.hint}</strong>
         </p>
         <SpeakButton text={retry.hint} />
       {:else if sq.hint}
-        <p class="banner" role="note"><span aria-hidden="true">💡</span> {loc(sq.hint)}</p>
+        <p class="banner" role="note"><Icon name="hint" size={20} /> {loc(sq.hint)}</p>
       {/if}
     {:else if verdict}
       <section class="panel" class:ok={verdict.correct} aria-live="polite">

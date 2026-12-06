@@ -11,7 +11,7 @@
         "id": "Makanan sehat dan hidup bersih",
         "en": "Healthy food and clean living"
       },
-      "icon": "🍎",
+      "icon": "carrot",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Kebersihan diri dan lingkungan",
         "en": "Personal and environmental hygiene"
       },
-      "icon": "💛",
+      "icon": "soap",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Bergerak aktif dan istirahat",
         "en": "Staying active and resting"
       },
-      "icon": "💛",
+      "icon": "person-running",
       "generators": [
         {
           "type": "bank",

@@ -1,4 +1,6 @@
 // Data bersama tiga halaman peta (daftar pulau, isi pulau, mini game). UI hanya membaca state ini.
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+import { loadSkillIcons } from '../components/ui/skillIcons';
 import { loadGradeIndex, loadUnit } from '../engine/content';
 import { buildMap, type MapIsland } from '../engine/map';
 import type { Unit } from '../engine/types';
@@ -23,6 +25,7 @@ export class MapView {
   state = $state<MapViewState>('loading');
   islands = $state<MapIsland[]>([]);
   seenGames = $state<string[]>([]);
+  icons = $state<Record<string, IconDefinition>>({});
 
   async load(s: SubjectId, grade: Grade, profileId: string): Promise<void> {
     this.state = 'loading';
@@ -36,6 +39,7 @@ export class MapView {
     await Promise.all(
       index.units.slice(0, limit).map(async (u) => (units[u.id] = await loadUnit(u.id))),
     );
+    this.icons = await loadSkillIcons(s);
     const mastery = await api.listMastery(profileId);
     this.seenGames = (await api.getSetting('seenGames')) ?? [];
     this.islands = buildMap(index, units, mastery, { unitLimit: entitlement.unitLimit, full });

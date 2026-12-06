@@ -113,7 +113,14 @@
     {/each}
   </section>
 
-  <footer class="note">{t('landing.disclaimer')}</footer>
+  <footer class="note">
+    {t('landing.disclaimer')}
+    {t('landing.iconCredit')}
+    <a href="https://fontawesome.com" rel="noopener noreferrer">{t('landing.iconLib')}</a>,
+    <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">
+      {t('landing.iconLicense')}
+    </a>.
+  </footer>
 
   {#if health}
     {#await health then h}

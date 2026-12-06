@@ -1,5 +1,6 @@
 <script lang="ts">
   import { t } from '../../i18n';
+  import Icon from './Icon.svelte';
 
   // Halaman skill punya dua mode = dua route (D-018 a); pindah mode = pindah route.
   let { skillId, active }: { skillId: string; active: 'explore' | 'challenge' } = $props();
@@ -11,7 +12,7 @@
     aria-current={active === 'explore' ? 'page' : undefined}
     class:on={active === 'explore'}
   >
-    <span aria-hidden="true">🧭</span>
+    <Icon name="explore" size={20} />
     {t('mode.explore')}
   </a>
   <a
@@ -19,7 +20,7 @@
     aria-current={active === 'challenge' ? 'page' : undefined}
     class:on={active === 'challenge'}
   >
-    <span aria-hidden="true">⭐</span>
+    <Icon name="star" size={20} />
     {t('mode.challenge')}
   </a>
 </nav>

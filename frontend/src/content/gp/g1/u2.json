@@ -11,7 +11,7 @@
         "id": "Mengenal keberagaman Indonesia",
         "en": "Getting to know Indonesia's diversity"
       },
-      "icon": "🤝",
+      "icon": "people-group",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Keluarga dan tolong-menolong",
         "en": "Family and helping each other"
       },
-      "icon": "🤝",
+      "icon": "people-roof",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Sopan santun dan baik hati",
         "en": "Manners and kindness"
       },
-      "icon": "💛",
+      "icon": "face-smile",
       "generators": [
         {
           "type": "bank",
