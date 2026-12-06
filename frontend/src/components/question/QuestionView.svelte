@@ -1,5 +1,8 @@
 <script lang="ts">
+  import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
   import type { Answer, Question } from '../../engine/types';
+  import { questionArt } from './art';
+  import QuestionArt from './QuestionArt.svelte';
   import DragDrop from './DragDrop.svelte';
   import Draw from './Draw.svelte';
   import Input from './Input.svelte';
@@ -15,17 +18,22 @@
     question,
     disabled = false,
     blocked = [],
+    icon,
+    images,
     onchange,
   }: {
     question: Question;
     disabled?: boolean;
     blocked?: string[];
+    icon?: IconDefinition; // skill topic icon for the picture panel
+    images?: Record<string, string>;
     onchange: (a: Answer | null) => void;
   } = $props();
 </script>
 
+<QuestionArt art={questionArt(question)} {icon} />
 {#if question.format === 'mcq'}
-  <Mcq {question} {disabled} {blocked} {onchange} />
+  <Mcq {question} {disabled} {blocked} {images} {onchange} />
 {:else if question.format === 'input'}
   <Input {question} {disabled} {onchange} />
 {:else if question.format === 'tf'}

@@ -25,6 +25,7 @@
     type SessionQuestion,
     type SessionState,
   } from '../engine/session';
+  import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
   import type { Answer, Skill } from '../engine/types';
   import Demonstrate from '../explore/Demonstrate.svelte';
   import { demoFor, type ExploreDemo } from '../explore/demo';
@@ -32,6 +33,7 @@
   import { t } from '../i18n';
   import { celebrate } from '../lib/confetti';
   import { chime, soft } from '../lib/sfx';
+  import { loadSkillIcons } from '../components/ui/skillIcons';
   import { uuidV4 } from '../lib/uuid';
   import { api } from '../services/api';
   import type { Grade, ProgressEvent, SkillMastery, SubjectId } from '../services/types';
@@ -69,6 +71,7 @@
   let saveFailed = $state(false);
   let showing = $state.raw<ExploreDemo | null>(null);
   let topic = $state('');
+  let topicIcon = $state.raw<IconDefinition | undefined>(); // picture panel for bank questions
   let hasExplore = $state(false); // skill punya blok `explore` → toggle Explore/Challenge tampil
   let summary = $state<{
     stars: number;
@@ -110,6 +113,7 @@
     if (!skill || !unlocked) return (phase = 'locked');
     hasExplore = skill.explore !== undefined;
     topic = loc(skill.title);
+    topicIcon = skill.icon ? (await loadSkillIcons(subject))[skill.icon] : undefined;
     before = Object.fromEntries(mastery.map((m) => [m.skillId, m.mastery]));
     run = startSession({
       ...{ profileId: me.id, grade: me.grade, skill, others, now: new Date() },
@@ -323,6 +327,7 @@
         <QuestionView
           question={sq.question}
           blocked={retry?.blocked ?? []}
+          icon={topicIcon}
           onchange={(a) => (given = a)}
         />
       {/key}
@@ -337,10 +342,13 @@
       {/if}
     {:else if verdict}
       <section class="panel" class:ok={verdict.correct} aria-live="polite">
-        <div class:hop={verdict.correct}>
+        <div class:hop={verdict.correct} class:shake={!verdict.correct}>
           <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
         </div>
-        <h1>{t(verdict.correct ? 'session.right' : 'session.almost')}</h1>
+        <h1>
+          <Icon name={verdict.correct ? 'check' : 'cross'} size={28} />
+          {t(verdict.correct ? 'session.right' : 'session.almost')}
+        </h1>
         {#if verdict.correct}
           <p><span class="badge">{t('session.xp', { n: String(verdict.xp) })}</span></p>
         {:else}
@@ -430,7 +438,21 @@
       transform: translateY(-14px) scale(1.08);
     }
   }
+  .shake {
+    animation: kiko-shake var(--duration-slow) var(--ease-out);
+  }
+  @keyframes kiko-shake {
+    20%,
+    60% {
+      transform: translateX(-0.25rem);
+    }
+    40%,
+    80% {
+      transform: translateX(0.25rem);
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
+    .shake,
     .hop {
       animation: none;
     }
