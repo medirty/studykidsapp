@@ -591,92 +591,73 @@
         "en": "Put rubbish in the bin, save water and electricity, and care for plants."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🗑️",
-            "label": {
-              "id": "Tempat sampah",
-              "en": "Bin"
-            }
+        "toy": "street-clean",
+        "text": {
+          "a": {
+            "id": "Tempat sampah",
+            "en": "Bin"
           },
-          "things": [
-            {
-              "icon": "🍌",
-              "label": {
-                "id": "Kulit pisang",
-                "en": "Banana peel"
-              },
-              "result": {
-                "id": "Kulit pisang masuk tempat sampah, bukan ke jalan.",
-                "en": "A banana peel goes in the bin, not on the road."
-              }
-            },
-            {
-              "icon": "🥤",
-              "label": {
-                "id": "Gelas plastik",
-                "en": "Plastic cup"
-              },
-              "result": {
-                "id": "Gelas plastik dibuang ke tempat sampah.",
-                "en": "A plastic cup goes in the bin."
-              }
-            },
-            {
-              "icon": "📄",
-              "label": {
-                "id": "Kertas bekas",
-                "en": "Used paper"
-              },
-              "result": {
-                "id": "Kertas bekas dibuang ke tempat sampah atau dipakai lagi.",
-                "en": "Used paper goes in the bin or gets used again."
-              }
-            },
-            {
-              "icon": "🍬",
-              "label": {
-                "id": "Bungkus permen",
-                "en": "Candy wrapper"
-              },
-              "result": {
-                "id": "Bungkus permen jangan dibuang sembarangan!",
-                "en": "Never drop a candy wrapper on the ground!"
-              }
-            },
-            {
-              "icon": "🍎",
-              "label": {
-                "id": "Sisa apel",
-                "en": "Apple core"
-              },
-              "result": {
-                "id": "Sisa apel masuk tempat sampah.",
-                "en": "An apple core goes in the bin."
-              }
-            },
-            {
-              "icon": "🧃",
-              "label": {
-                "id": "Kotak jus",
-                "en": "Juice box"
-              },
-              "result": {
-                "id": "Kotak jus kosong dibuang ke tempat sampah.",
-                "en": "An empty juice box goes in the bin."
-              }
-            }
-          ]
+          "b": {
+            "id": "Simpan dulu",
+            "en": "Keep it"
+          },
+          "peel": {
+            "id": "Kulit pisang",
+            "en": "Banana peel"
+          },
+          "peelWhy": {
+            "id": "Kulit pisang masuk tempat sampah, bukan ke jalan.",
+            "en": "A banana peel goes in the bin, not on the road."
+          },
+          "ball": {
+            "id": "Bola mainan",
+            "en": "Toy ball"
+          },
+          "ballWhy": {
+            "id": "Bola masih bisa dimainkan, jangan dibuang!",
+            "en": "A ball can still be played with. Do not throw it away!"
+          },
+          "cup": {
+            "id": "Gelas plastik bekas",
+            "en": "Used plastic cup"
+          },
+          "cupWhy": {
+            "id": "Gelas plastik bekas dibuang ke tempat sampah.",
+            "en": "A used plastic cup goes in the bin."
+          },
+          "book": {
+            "id": "Buku cerita",
+            "en": "Story book"
+          },
+          "bookWhy": {
+            "id": "Buku cerita disimpan, bukan dibuang.",
+            "en": "A story book is kept, not thrown away."
+          },
+          "wrapper": {
+            "id": "Bungkus permen",
+            "en": "Candy wrapper"
+          },
+          "wrapperWhy": {
+            "id": "Bungkus permen jangan dibuang sembarangan!",
+            "en": "Never drop a candy wrapper on the ground!"
+          },
+          "shoe": {
+            "id": "Sepatu",
+            "en": "Shoe"
+          },
+          "shoeWhy": {
+            "id": "Sepatu dipakai lagi, bukan sampah.",
+            "en": "A shoe gets worn again. It is not rubbish."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Animals and plants are living things. We love and care for them."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🌳",
-            "label": {
-              "id": "Kebun",
-              "en": "Garden"
-            }
+        "toy": "garden-help",
+        "text": {
+          "a": {
+            "id": "Membantu tanaman",
+            "en": "Helps plants"
           },
-          "things": [
-            {
-              "icon": "💧",
-              "label": {
-                "id": "Air",
-                "en": "Water"
-              },
-              "result": {
-                "id": "Air membuat tanaman segar dan tumbuh.",
-                "en": "Water keeps plants fresh and growing."
-              }
-            },
-            {
-              "icon": "☀️",
-              "label": {
-                "id": "Sinar matahari",
-                "en": "Sunshine"
-              },
-              "result": {
-                "id": "Tanaman butuh cahaya matahari untuk tumbuh.",
-                "en": "Plants need sunlight to grow."
-              }
-            },
-            {
-              "icon": "🐝",
-              "label": {
-                "id": "Lebah",
-                "en": "Bee"
-              },
-              "result": {
-                "id": "Lebah membantu bunga menjadi buah.",
-                "en": "Bees help flowers turn into fruit."
-              }
-            },
-            {
-              "icon": "🪱",
-              "label": {
-                "id": "Cacing",
-                "en": "Earthworm"
-              },
-              "result": {
-                "id": "Cacing membuat tanah menjadi gembur.",
-                "en": "Earthworms make the soil loose and rich."
-              }
-            },
-            {
-              "icon": "🐦",
-              "label": {
-                "id": "Burung",
-                "en": "Bird"
-              },
-              "result": {
-                "id": "Burung memakan ulat dan menyebarkan biji.",
-                "en": "Birds eat caterpillars and spread seeds."
-              }
-            },
-            {
-              "icon": "🍬",
-              "label": {
-                "id": "Permen",
-                "en": "Sweets"
-              },
-              "result": {
-                "id": "Permen bukan makanan tanaman!",
-                "en": "Sweets are not food for plants!"
-              }
-            }
-          ]
+          "b": {
+            "id": "Tidak membantu",
+            "en": "Does not help"
+          },
+          "water": {
+            "id": "Air",
+            "en": "Water"
+          },
+          "waterWhy": {
+            "id": "Air membuat tanaman segar dan tumbuh.",
+            "en": "Water keeps plants fresh and growing."
+          },
+          "candy": {
+            "id": "Permen",
+            "en": "Sweets"
+          },
+          "candyWhy": {
+            "id": "Permen bukan makanan tanaman!",
+            "en": "Sweets are not food for plants!"
+          },
+          "sun": {
+            "id": "Sinar matahari",
+            "en": "Sunshine"
+          },
+          "sunWhy": {
+            "id": "Tanaman butuh cahaya matahari untuk tumbuh.",
+            "en": "Plants need sunlight to grow."
+          },
+          "plastic": {
+            "id": "Kantong plastik",
+            "en": "Plastic bag"
+          },
+          "plasticWhy": {
+            "id": "Plastik tidak membantu tanaman, malah mengotori kebun.",
+            "en": "Plastic does not help plants. It dirties the garden."
+          },
+          "bee": {
+            "id": "Lebah",
+            "en": "Bee"
+          },
+          "beeWhy": {
+            "id": "Lebah membantu bunga menjadi buah.",
+            "en": "Bees help flowers turn into fruit."
+          },
+          "worm": {
+            "id": "Cacing",
+            "en": "Earthworm"
+          },
+          "wormWhy": {
+            "id": "Cacing membuat tanah menjadi gembur.",
+            "en": "Earthworms make the soil loose and rich."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
