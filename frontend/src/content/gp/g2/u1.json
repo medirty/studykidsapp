@@ -11,7 +11,7 @@
         "id": "Air dan sampah",
         "en": "Water and waste"
       },
-      "icon": "♻️",
+      "icon": "trash-can",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Sumber air dan hemat air",
         "en": "Water sources and saving water"
       },
-      "icon": "💧",
+      "icon": "faucet-drip",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Kurangi, pakai ulang, daur ulang",
         "en": "Reduce, reuse, recycle"
       },
-      "icon": "♻️",
+      "icon": "arrows-rotate",
       "generators": [
         {
           "type": "bank",

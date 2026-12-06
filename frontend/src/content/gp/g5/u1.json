@@ -11,7 +11,7 @@
         "id": "Keanekaragaman hayati dan ancamannya",
         "en": "Biodiversity and its threats"
       },
-      "icon": "🐾",
+      "icon": "frog",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Rantai makanan dan ekosistem",
         "en": "Food chains and ecosystems"
       },
-      "icon": "♻️",
+      "icon": "fish",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Melindungi alam",
         "en": "Protecting nature"
       },
-      "icon": "🌿",
+      "icon": "tree",
       "generators": [
         {
           "type": "bank",

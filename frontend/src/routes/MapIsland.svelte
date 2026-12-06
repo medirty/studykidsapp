@@ -67,7 +67,7 @@
               status={s.status}
               title={loc(s.title)}
               stars={s.stars}
-              icon={s.icon}
+              def={map.icons[s.icon ?? '']}
               href={`#/${s.explore ? 'explore' : 'session'}/${s.id}`}
             />
           </li>

@@ -8,7 +8,7 @@
     {
       "id": "math.g3.u1.s1",
       "title": { "id": "Menjumlah sampai 1000", "en": "Adding to 1000" },
-      "icon": "➕",
+      "icon": "calculator",
       "generators": [
         {
           "type": "arith.add",
@@ -46,7 +46,7 @@
     {
       "id": "math.g3.u1.s2",
       "title": { "id": "Mengurang sampai 1000", "en": "Subtracting to 1000" },
-      "icon": "➖",
+      "icon": "arrow-trend-down",
       "generators": [
         { "type": "arith.sub", "params": { "max": 1000 }, "formats": ["mcq", "input", "tf"] }
       ],
@@ -80,7 +80,7 @@
     {
       "id": "math.g3.u1.s3",
       "title": { "id": "Cerita sampai 1000", "en": "Stories to 1000" },
-      "icon": "📖",
+      "icon": "store",
       "generators": [
         {
           "type": "bank",

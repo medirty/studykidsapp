@@ -1,5 +1,6 @@
 <script lang="ts">
   import { choiceLabel, loc } from '../../components/question/text';
+  import Icon from '../../components/ui/Icon.svelte';
   import SpeakButton from '../../components/ui/SpeakButton.svelte';
   import type { GameProps, QuestionOf } from '../../engine/types';
   import { t } from '../../i18n';
@@ -48,7 +49,10 @@
 <section class="world" class:still={host.reduceMotion} aria-labelledby="h-balloon">
   <div class="stats">
     <span class="badge">{t('game.score', { n: String(scoreOf(right)) })}</span>
-    <span class="badge" role="timer" aria-label={t('game.time')}>⏱ {formatTime(left)}</span>
+    <span class="badge" role="timer" aria-label={t('game.time')}>
+      <Icon name="timer" size={18} />
+      {formatTime(left)}
+    </span>
   </div>
   <div class="prompt">
     <h1 id="h-balloon">{loc(q.prompt)}</h1>

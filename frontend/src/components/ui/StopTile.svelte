@@ -1,16 +1,18 @@
 <script lang="ts">
+  import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
   import { t } from '../../i18n';
   import Icon from './Icon.svelte';
   import Stars from './Stars.svelte';
 
   // Satu kotak materi di halaman peta. Status = ikon + teks (bukan warna saja).
-  // Warna mapel datang dari --sc / --sct milik halaman. icon = emoji topik (konten) atau ikon game.
+  // Warna mapel datang dari --sc / --sct milik halaman. def = ikon topik skill (Font Awesome), icon = emoji ikon game.
   let {
     status,
     title,
     href,
     stars = 0,
     icon,
+    def,
     tag,
     badge,
     onclick,
@@ -20,6 +22,7 @@
     href?: string;
     stars?: number;
     icon?: string;
+    def?: IconDefinition;
     tag?: string;
     badge?: string;
     onclick?: () => void;
@@ -29,7 +32,9 @@
 {#snippet inner()}
   {#if badge}<span class="badge"><Icon name="star" size={16} />{badge}</span>{/if}
   <span class="node">
-    <span class="emoji" aria-hidden="true">{icon ?? '▶️'}</span>
+    {#if icon}<span class="emoji" aria-hidden="true">{icon}</span>{:else}<span class="emoji">
+        <Icon name="play" {def} size={44} />
+      </span>{/if}
     {#if status !== 'open'}
       <span class="mark" class:ok={status === 'done'}>
         <Icon name={status === 'done' ? 'check' : 'lock'} size={14} />

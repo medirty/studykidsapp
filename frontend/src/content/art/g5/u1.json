@@ -11,7 +11,7 @@
         "id": "Perspektif",
         "en": "Perspective"
       },
-      "icon": "👀",
+      "icon": "road",
       "generators": [
         {
           "type": "bank",
@@ -688,7 +688,7 @@
         "id": "Cahaya dan bayangan",
         "en": "Light and shadow"
       },
-      "icon": "☀️",
+      "icon": "sun",
       "generators": [
         {
           "type": "bank",
@@ -1365,7 +1365,7 @@
         "id": "Proporsi",
         "en": "Proportion"
       },
-      "icon": "🔷",
+      "icon": "ruler-combined",
       "generators": [
         {
           "type": "bank",

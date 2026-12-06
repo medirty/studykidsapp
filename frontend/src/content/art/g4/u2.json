@@ -11,7 +11,7 @@
         "id": "Poster dan logo",
         "en": "Posters and logos"
       },
-      "icon": "🖼️",
+      "icon": "rectangle-ad",
       "generators": [
         {
           "type": "bank",
@@ -688,7 +688,7 @@
         "id": "Kemasan dan produk",
         "en": "Packaging and products"
       },
-      "icon": "🖼️",
+      "icon": "box-open",
       "generators": [
         {
           "type": "bank",
@@ -1365,7 +1365,7 @@
         "id": "Ikon dan rambu",
         "en": "Icons and signs"
       },
-      "icon": "🖼️",
+      "icon": "signs-post",
       "generators": [
         {
           "type": "bank",
@@ -2042,7 +2042,7 @@
         "id": "Lanjutkan pola",
         "en": "Continue the pattern"
       },
-      "icon": "🧩",
+      "icon": "grip",
       "generators": [
         {
           "type": "art.pattern",

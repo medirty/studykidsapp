@@ -11,7 +11,7 @@
         "id": "Komposisi",
         "en": "Composition"
       },
-      "icon": "🖼️",
+      "icon": "image",
       "generators": [
         {
           "type": "bank",
@@ -688,7 +688,7 @@
         "id": "Warna hangat dan dingin",
         "en": "Warm and cool colours"
       },
-      "icon": "🎨",
+      "icon": "snowflake",
       "generators": [
         {
           "type": "bank",
@@ -1365,7 +1365,7 @@
         "id": "Garis, tekstur, dan pola",
         "en": "Line, texture and pattern"
       },
-      "icon": "🧩",
+      "icon": "bars-staggered",
       "generators": [
         {
           "type": "bank",

@@ -11,7 +11,7 @@
         "id": "Bagi ratusan",
         "en": "Dividing hundreds"
       },
-      "icon": "➗",
+      "icon": "boxes-packing",
       "generators": [
         {
           "type": "arith.div",
@@ -57,7 +57,7 @@
         "id": "Bagi dengan 12–30",
         "en": "Divide by 12–30"
       },
-      "icon": "➗",
+      "icon": "users",
       "generators": [
         {
           "type": "arith.div",
@@ -103,7 +103,7 @@
         "id": "Cerita pembagian",
         "en": "Division stories"
       },
-      "icon": "📖",
+      "icon": "money-bill-wave",
       "generators": [
         {
           "type": "bank",

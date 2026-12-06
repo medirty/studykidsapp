@@ -6,6 +6,9 @@
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
   import Spoken from '../components/ui/Spoken.svelte';
+  import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+  import Icon from '../components/ui/Icon.svelte';
+  import { loadSkillIcons } from '../components/ui/skillIcons';
   import SpeakButton from '../components/ui/SpeakButton.svelte';
   import { loadUnit } from '../engine/content';
   import { unitOf } from '../engine/map';
@@ -29,6 +32,7 @@
   let phase = $state<Phase>('loading');
   let skill = $state.raw<Skill | null>(null);
   let Tool = $state.raw<AnyTool | null>(null);
+  let icons = $state.raw<Record<string, IconDefinition>>({});
   let round = $state(0);
   let step = $state(0);
   let sentence = $state.raw<LocalizedText | null>(null);
@@ -49,6 +53,7 @@
     sentence = null;
     const unit = await loadUnit(id.split('.').slice(0, 3).join('.'));
     skill = unit?.skills.find((s) => s.id === id) ?? null;
+    icons = await loadSkillIcons(id.split('.')[0] ?? '');
     if (!skill) return (phase = 'locked');
     const load = skill.explore && tools[skill.explore.tool];
     // Tanpa blok atau alatnya belum ada: langsung Challenge (D-018 a), tanpa entri riwayat.
@@ -96,7 +101,7 @@
         iconOnly
       />
       <h1>
-        {#if skill.icon}<span aria-hidden="true">{skill.icon}</span>{/if}
+        {#if skill.icon}<Icon def={icons[skill.icon]} size={28} />{/if}
         {loc(skill.title)}
       </h1>
     </div>
@@ -112,7 +117,10 @@
     <SpeakButton text={stepText} {onword} />
   </div>
   <div class="again">
-    <Button variant="secondary" onclick={newThings}>🔄 {t('explore.newThings')}</Button>
+    <Button variant="secondary" onclick={newThings}>
+      <Icon name="refresh" size={20} />
+      {t('explore.newThings')}
+    </Button>
   </div>
   <div class="result" role="status" aria-label={t('explore.resultLabel')}>
     <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />

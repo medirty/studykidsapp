@@ -1,6 +1,7 @@
 <script lang="ts">
   import type { Component } from 'svelte';
   import BackButton from '../components/ui/BackButton.svelte';
+  import Icon from '../components/ui/Icon.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import { loadGradeIndex, loadUnit } from '../engine/content';
@@ -155,7 +156,10 @@
   <header class="top">
     <BackButton href={`#/map/${subject}/games`} label={t('game.leave')} iconOnly />
     <h2>{t(`game.${info.id}` as MessageKey)}</h2>
-    <Button variant="secondary" onclick={() => (paused = true)}>⏸ {t('game.pause')}</Button>
+    <Button variant="secondary" onclick={() => (paused = true)}>
+      <Icon name="pause" size={20} />
+      {t('game.pause')}
+    </Button>
   </header>
   <div inert={paused}><Game {host} {paused} /></div>
   {#if paused}

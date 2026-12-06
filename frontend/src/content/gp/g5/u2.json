@@ -11,7 +11,7 @@
         "id": "Hak anak dan hidup sehat bersama",
         "en": "Children's rights and healthy living together"
       },
-      "icon": "🤝",
+      "icon": "child",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Hidup sehat dan kebersihan",
         "en": "Healthy living and hygiene"
       },
-      "icon": "💛",
+      "icon": "hands-bubbles",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Anak di berbagai negara",
         "en": "Children around the world"
       },
-      "icon": "🌏",
+      "icon": "earth-asia",
       "generators": [
         {
           "type": "bank",

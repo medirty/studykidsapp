@@ -11,7 +11,7 @@
         "id": "Menjadi warga dunia yang peduli",
         "en": "Being a caring global citizen"
       },
-      "icon": "🌏",
+      "icon": "globe",
       "generators": [
         {
           "type": "bank",
@@ -687,7 +687,7 @@
         "id": "Ekonomi dan perdagangan dunia",
         "en": "The world economy and trade"
       },
-      "icon": "💰",
+      "icon": "coins",
       "generators": [
         {
           "type": "bank",
@@ -1363,7 +1363,7 @@
         "id": "Teknologi dan informasi yang bijak",
         "en": "Wise use of technology and information"
       },
-      "icon": "💻",
+      "icon": "laptop",
       "generators": [
         {
           "type": "bank",

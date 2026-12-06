@@ -11,7 +11,7 @@
         "id": "Ratusan × satu digit",
         "en": "Hundreds × one-digit"
       },
-      "icon": "✖️",
+      "icon": "rocket",
       "generators": [
         {
           "type": "arith.mul",
@@ -54,7 +54,7 @@
         "id": "Dua digit × dua digit",
         "en": "Two-digit × two-digit"
       },
-      "icon": "✖️",
+      "icon": "mountain",
       "generators": [
         {
           "type": "arith.mul",
@@ -97,7 +97,7 @@
         "id": "Cerita perkalian",
         "en": "Multiplication stories"
       },
-      "icon": "📖",
+      "icon": "receipt",
       "generators": [
         {
           "type": "bank",
