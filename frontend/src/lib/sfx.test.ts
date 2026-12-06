@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { chime, soft } from './sfx';
+import { chime, soft, tick } from './sfx';
 
 afterEach(() => vi.unstubAllGlobals());
 
@@ -41,6 +41,7 @@ describe('sfx', () => {
     vi.stubGlobal('AudioContext', undefined);
     expect(() => chime()).not.toThrow();
     expect(() => soft()).not.toThrow();
+    expect(() => tick()).not.toThrow();
   });
 
   it('chime = dua nada naik, soft = satu nada, konteks dibuat sekali', async () => {
@@ -53,5 +54,16 @@ describe('sfx', () => {
     sfx.soft();
     expect(ctx.createOscillator).toHaveBeenCalledTimes(3);
     expect(ctor).toHaveBeenCalledTimes(1);
+  });
+
+  it('tick = satu nada sangat singkat (< 100 ms), diam tanpa Web Audio', async () => {
+    const { ctx, ctor } = fakeAudio();
+    vi.stubGlobal('AudioContext', ctor);
+    vi.resetModules();
+    const sfx = await import('./sfx');
+    sfx.tick();
+    expect(ctx.createOscillator).toHaveBeenCalledTimes(1);
+    const osc = ctx.createOscillator.mock.results[0]!.value;
+    expect(osc.stop.mock.calls[0][0]).toBeLessThan(0.1);
   });
 });
