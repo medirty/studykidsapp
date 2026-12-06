@@ -425,7 +425,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-015 — Mode Explore: route, blok konten `explore`, kontrak alat (CR-011, T3.23b, 1 Des 2026)
 
-- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi). Diperluas oleh **D-017** (T3.23k: `demonstrate`, alat `pattern` menggantikan `art.pattern → generic` di b) dan **D-018** (T3.23x: alat `items` menggantikan `generic` di a/b/d/g, toggle Explore/Challenge menggantikan "Tantang aku!", `steps` 1–4).
+- **Status:** diusulkan (T3.23b; berlaku setelah PR di-review Bimo — menyentuh skema konten & alur sesi). Diperluas oleh **D-017** (T3.23k: `demonstrate`, alat `pattern` menggantikan `art.pattern → generic` di b) dan **D-018** (T3.23x: alat `items` menggantikan `generic` di a/b/d/g, toggle Explore/Challenge menggantikan "Tantang aku!", `steps` 1–4). Diperluas/digantikan sebagian oleh **D-021** (CR-016: blok `explore` = `toy` per skill + registri `toyId`; `tools` tinggal untuk "Tunjukkan"; fallback gagal-muat; budget per mainan).
 - **Konteks:** CR-011 (diterima 30 Nov 2026), PRD v1.17 FR-4, FR-5 (Explore), §6.4, §8.1, §14 (Fase 3). Rencana task: [plans/phase-3-T3.23b.md](plans/phase-3-T3.23b.md). Melanjutkan D-011 a (route lazy) dan D-014 a/b/h/i (skema konten, generator, pola komponen lazy `GameInfo`). Kontrak tipe: [`frontend/src/engine/types.ts`](../frontend/src/engine/types.ts) (`ExploreBlock`, `ExploreToolParams`, `ExploreToolProps`, `ExploreTools`), diuji `engine/types.test.ts` lewat `satisfies` + `@ts-expect-error`.
 - **Keputusan:**
 
@@ -507,7 +507,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-017 — Perluasan D-015: `demonstrate`, alat `pattern`, coba lagi di UI, sfx/confetti, baca otomatis (CR-012, T3.23k, 1 Des 2026)
 
-- **Status:** diusulkan (T3.23k; berlaku setelah PR di-review Bimo). Memperluas D-015 (butir a–g tetap berlaku kecuali yang disebut di sini) dan merinci UI D-016. Diperluas oleh **D-018** (T3.23x: prop `rng` + "Benda baru" juga untuk alat Math; "Skill Art berbasis bank tetap `generic`" di b → `items`).
+- **Status:** diusulkan (T3.23k; berlaku setelah PR di-review Bimo). Memperluas D-015 (butir a–g tetap berlaku kecuali yang disebut di sini) dan merinci UI D-016. Diperluas oleh **D-018** (T3.23x: prop `rng` + "Benda baru" juga untuk alat Math; "Skill Art berbasis bank tetap `generic`" di b → `items`). Butir e diperluas oleh **D-021** b (confetti juga saat semua benda mainan Explore dicoba); `demonstrate` tetap hanya di alat dasar.
 - **Konteks:** CR-012 (keputusan Bimo no. 1–3, tinjauan architect no. 4–7), PRD v1.19 §6.4, FR-5, FR-8, §8.1. Rencana: [plans/phase-3-T3.23k.md](plans/phase-3-T3.23k.md). Kontrak tipe: `engine/types.ts` (`ExploreToolParams.pattern`, `ExploreDemoCore`, `ExploreToolProps<P, D>.demonstrate`), diuji `engine/types.test.ts`; pemetaan: `explore/demo.ts` + `explore/demo.test.ts`; `content-check.ts` menerima `pattern`.
 - **Keputusan:**
 
@@ -565,7 +565,7 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 
 ## D-018 — Perluasan D-015/D-017: alat `items` "coba benda", toggle Explore/Challenge, "Benda baru" (CR-013, T3.23x, 1 Des 2026)
 
-- **Status:** disetujui lewat CR-013 (Bimo, 1 Des 2026: "setuju semua rekomendasi"); rincian teknis di sini. Memperluas D-015 dan D-017 (butir lain tetap berlaku).
+- **Status:** disetujui lewat CR-013 (Bimo, 1 Des 2026: "setuju semua rekomendasi"); rincian teknis di sini. Memperluas D-015 dan D-017 (butir lain tetap berlaku). **Butir b (alat `items`) dan alternatif (2) digantikan D-021** (CR-016: mainan khusus per skill; `items` dipensiunkan di T3.37); butir a, c (`rng` + `{#key round}`), d, e tetap, diperluas D-021 b.
 - **Konteks:** CR-013, PRD v1.20 §6.4, §9.3, FR-5. Mockup v3 (B14): `mockups/explore-benda.html`, `explore-counters.html`, `sesi-coba-lagi.html`. Rencana: [plans/phase-3-T3.23x.md](plans/phase-3-T3.23x.md). Kontrak tipe: `engine/types.ts` (`ExploreToolParams.items`, `ExploreThing`, `ExploreItem`, `ExploreToolProps.rng`), diuji `engine/types.test.ts`; skema: `content-check.ts` (`checkItems`) + `content-check.test.ts`.
 - **Keputusan:**
 
@@ -685,3 +685,107 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 - **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
   1. Keunikan ikon: global di semua mapel & kelas (default, sesuai kata "setiap skill"), atau cukup unik dalam satu mapel? Konten penuh Fase 5 bisa ratusan skill; global masih mungkin (1.422 ikon) tetapi makna sebagian ikon makin jauh.
   2. Ikon mini game (🎈 Balon, 🪷 Batik) ikut Font Awesome, atau tetap emoji seperti ilustrasi mapel (default: tetap emoji; PRD §9.1 poin 8 tidak menyebutnya)?
+
+## D-021 — Mainan khusus per skill: registri `toyId`, toy kit, chunk, fallback, Challenge visual (CR-016, T3.33c, 6 Des 2026)
+
+- **Status:** diusulkan (T3.33c; berlaku setelah PR di-review Bimo, menyentuh skema konten & alur Explore). **Menggantikan** D-018 b (alat `items`) dan alternatif (2) D-018 ("komponen khusus per skill tidak mungkin"); **memperluas** D-015 (a, c, e, f, g), D-017 e (confetti), D-018 c/e. Butir lain D-015/D-016/D-017/D-018 tetap berlaku.
+- **Konteks:** CR-016 (keputusan Bimo no. 3–5, 6 Des 2026: pendekatan data-driven ditolak, **mainan khusus per skill untuk semua mapel**, mockup dulu), PRD v1.23 §9.1 poin 9, catatan §6.4, §8.1. Rencana: [plans/cr-016-explore-challenge-seru.md](plans/cr-016-explore-challenge-seru.md). Acuan rasa: mainan Science versi lama (`medirty/StudyKids` → `src/toys/science/*`, mis. magnet: benda bergerak, seret/ketuk, lencana hasil, bunyi "tik", confetti saat semua dicoba). Kondisi kode 6 Des 2026: `explore/registry.ts` (`tools` = `counters | array | pattern | items`, `satisfies ExploreTools`), `engine/types.ts` (`ExploreBlock`, `ExploreToolProps`), `routes/Explore.svelte` (`{#key round}`, `await load()` tanpa penanganan gagal), `explore/Demonstrate.svelte` (`load().then` tanpa `catch`), `explore/demo.ts` (D-017 c), `engine/content-check.ts` (`checkExplore`, `checkItems`), `lib/sfx.ts` (`chime`/`soft`), `lib/confetti.ts` (`celebrate(reduceMotion)`), `scripts/lib/bundle-size.mjs` (`exploreChunk: 10 KB` per chunk `src/explore/`). Konten: 114 skill demo = `items` 72, `array` 21, `counters` 15, `pattern` 6. JS awal 48,28 KB gzip.
+- **Keputusan:**
+
+  **(a) Registri `toyId → mainan`, satu mainan per skill.** Skill menunjuk mainannya lewat JSON (`explore.toy`, butir e); kode memetakan `toyId → loader`. Tidak ada fungsi `registerToy` (efek samping sulit di-tree-shake dan di-typecheck): pola objek `satisfies` seperti `explore/registry.ts` dan `games/registry.ts`.
+  ```ts
+  // engine/types.ts (tipe saja)
+  export interface ToyInfo {
+    text: readonly string[];                       // kunci teks wajib di explore.text skill (e)
+    load: () => Promise<{ default: Component<ToyHost> }>; // satu-satunya import mainan → chunk lazy sendiri
+  }
+  export type ToyRegistry = Record<string, ToyInfo>; // kunci = toyId
+  ```
+  - Berkas: `frontend/src/explore/toys/<subject>/g<n>/<NamaMainan>.svelte` (+ `<nama>.logic.ts` + test bila ada logika), dan satu registri per mapel-kelas `explore/toys/<subject>/g<n>/index.ts` → `export default { 'magnet-sort': { text: [...], load: () => import('./MagnetSort.svelte') } } satisfies ToyRegistry`. Satu batch (butir i) = satu folder + satu `index.ts`, tanpa konflik dengan batch lain.
+  - Gabungan: `explore/toys/index.ts` = `import.meta.glob('./*/g*/index.ts', { eager: true, import: 'default' })` (pola `engine/content.ts`), digabung ke satu `toys: ToyRegistry`. Hanya objek loader yang eager (± 2 KB gzip untuk 114 entri, di chunk route Explore), komponen tetap lazy.
+  - `toyId` = kebab-case `^[a-z][a-z0-9-]{2,39}$`, bahasa Inggris, menggambarkan mainan (`magnet-sort`, `paint-mixer`), **unik global** dan dipakai **tepat satu** skill (1:1). Folder mainan wajib sama dengan prefix skill (`toys/math/g1/*` hanya untuk `math.g1.*`).
+
+  **(b) Kontrak props mainan = `ToyHost`** (datar, seperti `ExploreToolProps`; mainan tidak mengimpor `services/`, `stores/`, `engine/session.ts`, `lib/confetti`, `services/speech`, ditegakkan test statis D-015 e yang sudah mencakup `src/explore/**`).
+  ```ts
+  export interface ToyHost {
+    text: Record<string, LocalizedText>; // dari explore.text, kuncinya = ToyInfo.text (diuji, e)
+    locale: Locale;                      // reaktif: ganti ID ↔ EN tidak me-remount, state mainan tetap
+    rng: Rng;                            // baru tiap putaran "Benda baru"; dibaca hanya saat mount (D-018 c)
+    reduceMotion: boolean;               // pref profil ∨ prefers-reduced-motion (sama dengan sekarang)
+    onchange(sentence: LocalizedText): void; // tiap aksi bermakna: host aria-live, Kiko, langkah berikutnya
+    speak(text: LocalizedText): void;    // host → services/speech di locale aktif; tanpa Web Speech = diam
+    sfx: { tick(): void; chime(): void; soft(): void }; // dari lib/sfx; tick = baru (± 40 ms, sintesis)
+    celebrate(): void;                   // "semua sudah dicoba": host = chime + confetti, maks 1×/putaran
+  }
+  ```
+  - **`autoRead` bukan prop**: host yang membacakan. Bila `prefs.autoRead`: langkah aktif dibacakan saat mount/putaran baru (perilaku sekarang), dan setiap `onchange` dibacakan kalimat hasilnya (bukan langkah yang ikut maju, agar tidak dua suara beruntun; 🔊 tetap ada). Mainan tidak perlu tahu.
+  - `celebrate` memperluas D-017 e: confetti boleh di Explore saat semua benda dicoba (PRD §9.1 poin 9). Host menjaga sekali per putaran; `reduceMotion` → tanpa confetti (`lib/confetti` tidak di-import), tetap chime + teks kit "Kamu sudah mencoba semua!" (i18n `explore.allTried`). Challenge per soal tetap tanpa confetti (D-017 e).
+  - `demonstrate` **tidak** ada di mainan. "Tunjukkan" tetap memakai alat dasar via `explore/demo.ts` (D-017 a/c tidak berubah).
+
+  **(c) Toy kit** (`frontend/src/explore/kit/`, T3.33d; dipakai semua mainan, tidak memuat konten):
+  - `drag.ts`: action Svelte `use:drag` berbasis pointer events (tanpa dependency; `setPointerCapture`, `touch-action: none` hanya pada benda) + fungsi murni `dropTarget(point, rects) → targetId | null` (di-unit-test). Lepas di luar target atau di target yang tidak menerima → benda **kembali ke tempat asal**, tanpa `onchange`, tanpa hasil (Review Focus 1).
+  - **Seret selalu punya alternatif ketuk** dengan handler yang sama: setiap benda dan target = `<button>` ≥ `--tap-min` dengan `aria-label` dari `text`. Satu target: ketuk benda = kirim ke target. Banyak target: ketuk benda (terpilih, `aria-pressed="true"`) lalu ketuk target; ketuk benda lagi = batal. Keyboard: Enter/Spasi = ketuk (Review Focus 2).
+  - `Scene.svelte` (panggung responsif, lebar penuh, rasio lewat CSS, rem), `Basket.svelte` (target/keranjang = tombol), `Badge.svelte` (lencana hasil = ikon **dan** teks, bukan warna saja), `tried.ts` (murni: catat benda yang sudah dicoba → `true` sekali saat semua dicoba → mainan memanggil `celebrate`).
+  - `reduceMotion`: tanpa terbang/transisi; posisi akhir dan lencana langsung tampil; tidak ada konten yang hanya muncul lewat animasi (Review Focus 3). CSS juga memakai `@media (prefers-reduced-motion: reduce)` sebagai pengaman.
+  - Warna dari `styles/tokens.css`, ukuran rem, target ≥ 48 px, benar di 360×740, 820×1180, 1180×820 dan desktop (CLAUDE.md DoD).
+
+  **(d) Chunk & budget (§8.1).**
+  - **Satu chunk per mainan** (dynamic import di `index.ts` mapel-kelas = pengelompokan berkas/registri, bukan satu chunk gabungan). Kit = chunk bersama yang dibuat Rollup otomatis. Cek yang sudah ada `exploreChunk: 10 KB` per chunk `src/explore/` langsung berlaku untuk setiap mainan **dan** kit, tanpa ubah `bundle-size.mjs` dan tanpa `manualChunks`. Target nyata: mainan 3–6 KB gzip, kit ≤ 8 KB.
+  - JS awal **+0 KB** (route Explore sudah lazy); route Explore + registri ± +2 KB di chunk route. `canvas-confetti` tetap chunk lazy sendiri (D-017 e).
+  - Teks mainan di JSON: aturan 15 KB gzip/unit (`content.test.ts`) tetap; penulis konten menjaga ≤ ± 25 kunci teks per mainan.
+  - Bunyi = sintesis Web Audio di `lib/sfx.ts` (tambah `tick`); gambar = emoji atau SVG inline buatan sendiri di komponen. Tanpa berkas audio/gambar berlisensi, tanpa aset Cambridge (§9.4). SVG/berkas baru → baris di `docs/ASSET_LICENSES.md` dalam PR batch yang menambahkannya; baris "Sfx" diperbarui saat `tick` ditambah (T3.33d).
+
+  **(e) Blok `explore` di JSON & tipe.**
+  ```json
+  "explore": { "toy": "magnet-sort",
+    "text": { "magnet": { "id": "magnet", "en": "magnet" },
+              "clip":   { "id": "Penjepit kertas menempel!", "en": "The paper clip sticks!" } },
+    "steps": [{ "id": "Seret benda ke magnet, atau ketuk bendanya.", "en": "Drag a thing to the magnet, or tap it." }] }
+  ```
+  ```ts
+  export interface ToyBlock { toy: string; text?: Record<string, LocalizedText>; steps: LocalizedText[] } // steps 1–4 (D-018 e)
+  export type ExploreBlock = ToolBlock | ToyBlock; // ToolBlock = union lama; setelah T3.37: ExploreBlock = ToyBlock
+  ```
+  - Kode mainan memegang perilaku dan data non-teks (benda mana menempel, kelompok keranjang, ikon); JSON memegang **semua kata** ID/EN. `text` boleh tidak ada bila `ToyInfo.text` kosong.
+  - Route Explore: blok dengan `toy` → `toys[toy]`; blok lama dengan `tool` → `tools[tool]` (masa transisi). Tidak dikenal → langsung Challenge (perilaku D-018 a sekarang).
+
+  **(f) Nasib alat lama.**
+  - `counters`, `array`, `pattern` **tetap** sebagai komponen dasar: dipakai "Tunjukkan" (`Demonstrate.svelte` + `demo.ts`, D-017 a/c tidak berubah) dan boleh dipakai di dalam mainan Math/Art sebagai bagian adegan, asal mainan menambah adegan/tujuannya sendiri (bukan pembungkus params lain → tidak lolos B-gate).
+  - `items` **dipensiunkan** di T3.37 setelah 72 skill GP/Art punya mainan: hapus `explore/items/*`, `ExploreToolParams.items`, `ExploreThing`/`ExploreItem`, `checkItems`, entri `tools.items`, dan kunci i18n `explore.items.*` yang tidak terpakai.
+  - Setelah T3.37 blok `tool` di konten tidak diterima lagi; `ExploreTools`/`tools` tinggal untuk "Tunjukkan".
+  - Explore **tetap tidak menulis progres** (D-015 e): tanpa bintang, XP, mastery, streak, `skillHistory`, `syncQueue`; E2E T3.23j tetap berlaku untuk mainan.
+
+  **(g) Fallback gagal-muat** (Review Focus 5).
+  - `routes/Explore.svelte`: `await load()` dibungkus `try/catch` → fase `failed`: Kiko + pesan ramah `explore.loadFailed` ("Mainannya belum bisa dibuka. Langsung main Challenge, yuk!") + tombol utama ke `#/session/:skillId` + tombol kembali ke peta. Bukan `location.replace` (anak perlu tahu kenapa). Tidak ada layar kosong.
+  - Galat saat mainan berjalan: mainan dibungkus `<svelte:boundary>` (Svelte 5.59) dengan snippet `failed` yang sama.
+  - `Demonstrate.svelte`: `load()` gagal → pesan `show.loadFailed` + tombol tutup (penjelasan teks + 🔊 di ringkasan tetap ada, D-017 a). Kunci i18n baru ID + EN.
+  - Konteks: chunk ikut precache PWA, jadi gagal muat terutama terjadi sebelum service worker terpasang atau saat hash chunk lama hilang setelah deploy.
+
+  **(h) Validator** (dua lapis, agar `engine/` tetap tidak mengimpor `explore/`).
+  - `engine/content-check.ts` `checkExplore` (bentuk, murni): blok `toy` → `toy` cocok pola (a); tidak boleh ada `tool`/`params` bersamaan; `text` (bila ada) objek dengan kunci `^[a-zA-Z][\w-]*$` dan nilai ID + EN tidak kosong; `steps` 1–4 (D-018 e). Blok `tool` lama tetap divalidasi seperti D-018 f sampai T3.37; **sejak T3.37** `tool` = galat dan `checkContentSet` mewajibkan setiap skill demo punya `explore.toy`.
+  - `explore/toys/toys.test.ts` (lintas lapis, pola `content/content-icons.test.ts`): (1) setiap `explore.toy` di konten ada di registri; (2) setiap `toyId` dipakai tepat satu skill di seluruh konten; (3) setiap entri registri dipakai (tanpa chunk mati); (4) kunci `explore.text` skill = `ToyInfo.text` (tanpa kurang/lebih); (5) tidak ada `toyId` ganda antar `index.ts`; (6) path `import()` di semua `index.ts` unik (dibaca `?raw`) → dua skill tidak bisa memakai komponen yang sama; (7) folder registri = prefix `skillId`. Sebelum T3.37 aturan (1)–(7) hanya untuk skill yang sudah ber-`toy`.
+  - **Ikon:** `Skill.icon` tetap aturan D-020 d (unik global, Font Awesome). Mainan bebas memakai emoji/SVG di adegannya; tidak ada aturan keunikan ikon tambahan, keunikan mainan dijaga `toyId` + (6).
+
+  **(i) Kerangka Challenge visual** (T3.33e, PRD §9.1 poin 9) — **hanya lapisan UI**.
+  - Panel gambar soal `components/question/QuestionArt.svelte` di atas prompt, dari fungsi murni `components/question/art.ts` `questionArt(q, skill)` (pola `demo.ts`: membaca `q.generator` + `q.core`, hanya impor tipe): `arith.*` dengan angka kecil (≤ 20 benda) → kelompok benda; `art.pattern` → pita motif; lainnya/bank → ikon topik skill besar (FA, warna token mapel); angka besar → tanpa panel (teks saja).
+  - Jawaban bergambar: `Choice.image` (`AssetKey`, sudah ada di tipe dan diteruskan `bank.ts`) akhirnya dirender, menutup `shortcut` di `components/question/text.ts`. Resolver = registri per mapel `content/<subject>/art.ts` (`AssetKey → emoji` atau SVG path sendiri), dimuat lazy bersama `loadSkillIcons` (pola D-020 e). Kunci tak dikenal → teks saja (string konten tidak pernah dirender sebagai markup). Test konten: setiap `image` di bank ada di registri mapelnya.
+  - Umpan balik beranimasi lembut: benar → ✓ + pop kecil (± 200 ms) + Kiko senang + `chime`; salah → ✗ + goyang kecil (≤ 4 px, ± 300 ms) + `soft`; `reduceMotion` → ikon + teks saja. Nada CR-012 dan coba lagi D-016/D-017 d tidak berubah. Mini game tidak disentuh.
+  - **Batas (tidak ada campur tangan):** tidak mengubah `engine/session.ts`, `engine/mastery.ts`, `engine/generators/*`, bentuk `Question`/`Answer`/`Choice` di `engine/types.ts`, fingerprint, `checkAnswer`, Dexie, tabel DB, API, maupun aturan D-016. Gambar tingkat soal untuk soal bank (field baru) **tidak** dibuat (pertanyaan no. 5).
+
+  **(j) Urutan & persetujuan.**
+  - T3.33d kit + 3 mainan contoh (1 Math, 1 GP, 1 Art) + mockup arah → T3.33e kerangka Challenge visual (mockup ikut) → **B16** Bimo menilai arah "seru" → gelombang 1 T3.34a–f (Math g1, GP g1, Art g1, Math g2, GP g2, Art g2) → **B17** → gelombang 2 T3.35a–f → **B18** → gelombang 3 T3.36a–f (gaya kelas 5–6 lebih tenang, `data-grade-band`) → **B19** → T3.37 pensiun `items` + kewajiban `toy` + verifikasi akhir.
+  - **Satu batch = satu mapel × satu kelas (unit 1–2, ± 6–7 skill) = satu sesi = satu PR = satu mockup.** Urutan dalam sesi: mockup HTML adegan semua mainan batch di `docs/mockups/` + potret 3 viewport → Bimo menulis "Batch T3.3xy disetujui" → baru kode (TDD logika, `impeccable`, teks ID/EN, test (h), satu e2e asap 360 px, ukur chunk). PR batch **tidak** auto-merge (CLAUDE.md: mockup/perubahan besar tampilan wajib tanya Bimo). B17–B19 = penilaian mainan jadi di perangkat untuk satu gelombang.
+
+- **Dampak ke task:**
+  - **T3.33d** `[sonnet]`: tipe `ToyInfo`/`ToyRegistry`/`ToyHost`/`ToyBlock` di `engine/types.ts` + `types.test.ts`; `explore/kit/*` + test (seret→lepas di target/di luar, ketuk setara seret, `tried`, reduced-motion); `lib/sfx.ts` `tick` + test; `explore/toys/index.ts` + 3 mainan contoh; `Explore.svelte` (cabang `toy`, `ToyHost`, autoRead hasil, `celebrate` sekali/putaran, fallback g + `<svelte:boundary>`); `Demonstrate.svelte` fallback; `checkExplore` (h); `toys.test.ts`; i18n `explore.allTried`, `explore.loadFailed`, `explore.toChallenge`, `show.loadFailed`; mockup → B16.
+  - **T3.33e** `[sonnet]`: butir i + test (`questionArt`, resolver `image`, animasi reduced-motion) + mockup → B16.
+  - **T3.34a–T3.36f** `[sonnet]`: tiap batch sesuai j; blok `explore` skill batch itu diganti `{ toy, text, steps }`.
+  - **T3.37** `[sonnet]`: butir f + kewajiban h; potret + axe semua mainan; budget.
+- **Alternatif:** (1) satu chunk gabungan per mapel-kelas (`manualChunks`): ± 20–40 KB per chunk, melanggar cek 10 KB yang sudah ada, dan memuat 6 mainan untuk memainkan satu. (2) registri berkunci `skillId` tanpa `toyId` di JSON: satu nama lebih sedikit, tetapi nomor skill bisa bergeser saat konten Fase 5 disusun ulang dan konten tidak bisa menunjuk mainannya sendiri untuk dicek. (3) `registerToy()` dengan efek samping: tidak ter-typecheck lewat `satisfies` dan sulit di-tree-shake. (4) teks mainan di i18n: 114 × ± 15 kunci membengkakkan berkas i18n di JS awal; teks topik = konten (CLAUDE.md "konten = JSON"). (5) `items` v2 berbasis data (rekomendasi CR-016): ditolak Bimo. (6) mainan ikut `demonstrate`: 114 peragaan tambahan tanpa permintaan; `demo.ts` sudah menutup soal yang bisa diperagakan. (7) library seret (mis. dnd-kit, interact.js): dependency untuk ± 60 baris pointer events. (8) gambar soal lewat field baru di generator/`Question`: menyentuh engine dan fingerprint.
+- **Konsekuensi:** tidak ada tabel DB, API, migrasi, Dexie, dependency baru, atau perubahan engine/mastery/D-016. JS awal tetap. ± 114 komponen + test → beban review dan konsistensi gaya dijaga kit + B16–B19. PRD §9.3 (baris alat Explore: "tanpa komponen baru per skill", "berbasis ketuk (bukan seret)") tertinggal dari §9.1 poin 9 → disesuaikan setelah ADR ini disetujui (catatan status CR-016: "§9.3 menyusul lewat ADR D-021"). Privasi §8.4: mainan tidak menyimpan apa pun; `visit`/`round` hanya di memori.
+- **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
+  1. Persetujuan mockup **per batch** sebelum kode (default, ± 18 kali "Batch … disetujui"), atau cukup per gelombang (B17–B19) setelah B16 menetapkan gaya, agar lebih cepat?
+  2. Mainan dimuat **satu chunk per mainan** (default, lebih kecil per kunjungan, cek budget sudah ada), bukan satu chunk per mapel-kelas seperti tertulis di rencana?
+  3. "Tunjukkan" di ringkasan Challenge tetap memakai alat dasar `counters`/`array`/`pattern` (default), bukan mainan khusus skill itu?
+  4. Bila baca otomatis aktif, kalimat hasil tiap aksi di mainan ikut dibacakan otomatis (default: ya)?
+  5. Soal bank (GP/Art) memakai ikon topik skill besar + gambar di pilihan jawaban (default), tanpa gambar khusus per soal (butuh field baru di engine, lewat ADR lain)?
