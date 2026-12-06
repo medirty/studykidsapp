@@ -3,6 +3,7 @@
   import { t } from '../../i18n';
   import Icon from '../ui/Icon.svelte';
   import type { IconName } from '../ui/icons';
+  import { choiceArt } from './assets';
   import { choiceLabel } from './text';
 
   // Terpilih = border tebal + ikon ✓ (bukan warna saja, §8.5). `label`/`icon` opsional (Tf).
@@ -41,6 +42,9 @@
         onclick={() => onselect(c.id)}
       >
         {#if lead}<Icon name={lead} size={24} />{/if}
+        {#if choiceArt(c.image)}<span class="pic" aria-hidden="true">
+            {choiceArt(c.image)}
+          </span>{/if}
         {label(c)}
         {#if on}<Icon name="check" size={24} />{/if}
         {#if blocked.includes(c.id)}<small class="tried">✗ {t('session.tried')}</small>{/if}
@@ -109,6 +113,9 @@
   .choice:focus-visible {
     outline: var(--focus-ring);
     outline-offset: var(--focus-offset);
+  }
+  .pic {
+    font-size: var(--text-2xl);
   }
   .tried {
     font: var(--weight-strong) var(--text-xs) var(--font-body);

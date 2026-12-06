@@ -1,6 +1,8 @@
 <script lang="ts">
   import { answerText, givenText } from '../components/question/answerText';
   import { canRetry } from '../components/question/retry';
+  import { questionArt } from '../components/question/art';
+  import QuestionArt from '../components/question/QuestionArt.svelte';
   import QuestionView from '../components/question/QuestionView.svelte';
   import { loc } from '../components/question/text';
   import BackButton from '../components/ui/BackButton.svelte';
@@ -211,6 +213,9 @@
   $effect(() => {
     if (me && skillId) void start();
   });
+  const art = $derived(
+    run && sq ? questionArt(sq.question, run.slots[run.index]?.skill ?? {}) : null,
+  );
   const total = $derived(run?.slots.length ?? 0);
   const position = $derived(run ? (phase === 'ask' ? run.index + 1 : run.index) : 0);
 </script>
@@ -319,6 +324,7 @@
   <div class="stack">
     {@render topline()}
     {#if phase === 'ask'}
+      {#if art}{#key run.index}<QuestionArt spec={art} {subject} />{/key}{/if}
       {#key `${run.index}:${retry ? 1 : 0}`}
         <QuestionView
           question={sq.question}
@@ -340,7 +346,10 @@
         <div class:hop={verdict.correct}>
           <Kiko mood={verdict.correct ? 'senang' : 'semangat'} size={140} />
         </div>
-        <h1>{t(verdict.correct ? 'session.right' : 'session.almost')}</h1>
+        <h1 class="verdict" class:pop={verdict.correct} class:shake={!verdict.correct}>
+          <span aria-hidden="true">{verdict.correct ? '✓' : '✗'}</span>
+          {t(verdict.correct ? 'session.right' : 'session.almost')}
+        </h1>
         {#if verdict.correct}
           <p><span class="badge">{t('session.xp', { n: String(verdict.xp) })}</span></p>
         {:else}
@@ -430,8 +439,29 @@
       transform: translateY(-14px) scale(1.08);
     }
   }
+  .pop {
+    animation: mark-pop 200ms var(--ease-bounce);
+  }
+  .shake {
+    animation: mark-shake 300ms var(--ease-out);
+  }
+  @keyframes mark-pop {
+    from {
+      transform: scale(0.8);
+    }
+  }
+  @keyframes mark-shake {
+    25% {
+      transform: translateX(-4px);
+    }
+    75% {
+      transform: translateX(4px);
+    }
+  }
   @media (prefers-reduced-motion: reduce) {
-    .hop {
+    .hop,
+    .pop,
+    .shake {
       animation: none;
     }
   }
