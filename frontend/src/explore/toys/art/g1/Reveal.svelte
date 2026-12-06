@@ -65,5 +65,12 @@
   }
   .tray > li {
     display: grid;
+    min-width: 0;
+  }
+  /* some things are 2–4 emoji wide: smaller + wrap so a 360 px row never overflows */
+  .tray :global(.icon) {
+    font-size: 1.75rem;
+    overflow-wrap: anywhere;
+    text-align: center;
   }
 </style>
