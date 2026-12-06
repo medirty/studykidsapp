@@ -105,6 +105,14 @@
   .tiles > li {
     display: grid;
   }
+  /* Ponsel 2 kolom: ubin ganjil terakhir ditengah, lebar sama (bukan yatim di kiri). */
+  @media (max-width: 767px) {
+    .tiles > li:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      justify-self: center;
+      width: calc(50% - var(--space-3) / 2);
+    }
+  }
   .chest {
     display: flex;
     align-items: center;
