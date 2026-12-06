@@ -4,7 +4,7 @@
   import Icon from './Icon.svelte';
   import Stars from './Stars.svelte';
 
-  // Satu kotak materi di halaman peta. Status = ikon + teks (bukan warna saja).
+  // Satu kotak materi di halaman peta. Terkunci = putus-putus + gembok kecil, teks hanya sr-only (CR-015).
   // Warna mapel datang dari --sc / --sct milik halaman. def = ikon topik skill (Font Awesome), icon = emoji ikon game.
   let {
     status,
@@ -46,8 +46,10 @@
     <Stars value={stars} size={20} />
   {:else if status === 'open'}
     <span class="tag go">{tag ?? t('map.open')}</span>
+  {:else if tag}
+    <span class="tag">{tag}</span>
   {:else}
-    <span class="tag">{tag ?? t('ui.locked')}</span>
+    <span class="sr-only">{t('ui.locked')}</span>
   {/if}
 {/snippet}
 
@@ -124,7 +126,7 @@
     filter: grayscale(1);
     opacity: 0.55; /* terkunci: emoji redup */
   }
-  /* Lencana status di pojok node: ✓ selesai, kunci terkunci (teks status tetap ada di bawah). */
+  /* Lencana status di pojok node: ✓ selesai, kunci terkunci (teks status hanya untuk pembaca layar). */
   .mark {
     position: absolute;
     right: -0.5rem;

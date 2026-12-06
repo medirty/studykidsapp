@@ -10,7 +10,6 @@
   "ui.close": "Tutup",
   "ui.stars": "{n} dari {max} bintang",
   "ui.locked": "Terkunci",
-  "ui.free": "Gratis",
   "header.switchLang": "ID / EN: Ganti bahasa ke EN",
   "header.langCode": "ID / EN",
   "header.home": "Ke beranda {brand}",

@@ -31,11 +31,11 @@ afterEach(() => {
   profile.activeId = null;
 });
 
-test('ubin: nama mapel, status Gratis/Terkunci (ikon + teks), emoji dekoratif', async () => {
+test('ubin: nama mapel, tanpa label Gratis, terkunci = gembok + sr-only, emoji dekoratif', async () => {
   setGrade(3);
   const { container } = render(Home);
   expect(await screen.findByRole('button', { name: /Math/ })).toBeTruthy();
-  expect(screen.getAllByText('Gratis')).toHaveLength(3); // math, gp, art
+  expect(screen.queryByText('Gratis')).toBeNull(); // CR-015
   expect(screen.getAllByText('Terkunci')).toHaveLength(5);
   const arts = container.querySelectorAll('.subject .art');
   expect(arts).toHaveLength(8);

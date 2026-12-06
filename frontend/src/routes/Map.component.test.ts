@@ -41,7 +41,8 @@ test('Halaman pulau: kotak skill terbuka & terkunci, status berupa teks, tombol 
   const second = screen.getByText('Menjumlah tanpa melewati 10').closest('.tile')!;
   expect(path(second)).toBe(faSquarePlus.icon[4]);
   expect(second.querySelector('.mark')).not.toBeNull(); // lencana kunci
-  expect(screen.getAllByText('Terkunci').length).toBe(2);
+  expect(screen.getAllByText('Terkunci').length).toBe(2); // sr-only; tak terlihat (CR-015)
+  expect(second.querySelector('.tag')).toBeNull();
   const back = screen.getByRole('link', { name: 'Peta belajar' });
   expect(back.getAttribute('href')).toBe('#/map/math');
   expect(back.className).toContain('back');

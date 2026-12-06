@@ -46,7 +46,7 @@
     backLabel={t('map.title')}
     title={t('map.island', { n: String(at + 1), title: loc(island.title) })}
     subtitle={island.locked
-      ? t('ui.locked')
+      ? undefined
       : t('map.progress', {
           done: String(island.skills.filter((s) => s.status === 'done').length),
           total: String(island.skills.length),
