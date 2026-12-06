@@ -183,7 +183,11 @@
     align-items: center;
     justify-content: space-between;
     gap: var(--space-3);
-    margin-bottom: var(--space-3);
+    margin: calc(-1 * var(--space-6)) calc(-1 * var(--space-4)) var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border-bottom: 3px solid var(--color-ink);
+    background: var(--color-sunny);
+    color: var(--color-ink);
   }
   .top h2 {
     margin: 0;

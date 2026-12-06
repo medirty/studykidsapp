@@ -36,11 +36,13 @@
   <p>{t('home.noProfile')}</p>
   <BackButton href="#/start" label={t('home.switch')} arrow={false} />
 {:else}
-  <BackButton href="#/home" label={t('map.back')} />
+  {#if !report || report.enough}
+    <BackButton href="#/home" label={t('map.back')} />
+  {/if}
   {#if !report}
     <p role="status">{t('map.loading')}</p>
   {:else if !report.enough}
-    <section class="panel" aria-labelledby="h-rep">
+    <section class="panel ok" aria-labelledby="h-rep">
       <Kiko mood="semangat" size={120} />
       <h1 id="h-rep">{t('report.notEnough')}</h1>
       <p>{t('report.notEnoughHint', { n: String(MIN_ATTEMPTS - report.progress) })}</p>
@@ -52,8 +54,11 @@
         max={MIN_ATTEMPTS}
         label={t('report.count', { n: String(report.progress), max: String(MIN_ATTEMPTS) })}
       />
-      <a class="cta" href="#/home">{t('report.start')}</a>
     </section>
+    <div class="bottom-bar">
+      <BackButton href="#/home" label={t('map.back')} />
+      <a class="cta" href="#/home">{t('report.start')}</a>
+    </div>
   {:else}
     <section class="panel ok">
       <Kiko mood="senang" size={120} />
@@ -131,6 +136,31 @@
   }
   .panel > :global(.bar) {
     width: 100%;
+  }
+  /* Aksi di jangkauan jempol: bar menempel di bawah (sama dengan Sesi). */
+  .bottom-bar {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    gap: var(--space-3);
+    margin: var(--space-4) calc(-1 * var(--space-4)) calc(-1 * var(--space-6));
+    padding: var(--space-3) var(--space-4);
+    border-top: 1px solid var(--color-line);
+    background: var(--color-surface);
+  }
+  .bottom-bar > :global(*) {
+    flex: 1;
+    margin-top: 0;
+    padding-inline: var(--space-3);
+    white-space: nowrap;
+  }
+  @media (min-width: 768px) {
+    .bottom-bar {
+      justify-content: center;
+    }
+    .bottom-bar > :global(*) {
+      flex: 0 1 22.5rem;
+    }
   }
   .cta {
     display: inline-flex;

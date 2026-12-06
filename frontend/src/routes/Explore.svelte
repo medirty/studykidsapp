@@ -89,12 +89,17 @@
   <BackButton href="#/home" label={t('map.back')} />
 {:else if skill && block && Tool}
   <header class="top">
-    <BackButton
-      href={`#/map/${skillId.split('.')[0]}/island/${unitOf(skillId)}`}
-      label={t('explore.leave')}
-      iconOnly
-    />
-    <h1>{loc(skill.title)}</h1>
+    <div class="topic">
+      <BackButton
+        href={`#/map/${skillId.split('.')[0]}/island/${unitOf(skillId)}`}
+        label={t('explore.leave')}
+        iconOnly
+      />
+      <h1>
+        {#if skill.icon}<span aria-hidden="true">{skill.icon}</span>{/if}
+        {loc(skill.title)}
+      </h1>
+    </div>
     <ModeToggle {skillId} active="explore" />
   </header>
   <div class="stage">
@@ -106,6 +111,9 @@
     <p><Spoken text={stepText} {range} /></p>
     <SpeakButton text={stepText} {onword} />
   </div>
+  <div class="again">
+    <Button variant="secondary" onclick={newThings}>🔄 {t('explore.newThings')}</Button>
+  </div>
   <div class="result" role="status" aria-label={t('explore.resultLabel')}>
     <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />
     {#if sentence}
@@ -113,7 +121,6 @@
       <SpeakButton text={loc(sentence)} />
     {/if}
   </div>
-  <Button variant="secondary" onclick={newThings}>🔄 {t('explore.newThings')}</Button>
 {/if}
 
 <style>
@@ -124,8 +131,19 @@
     gap: var(--space-3);
     margin-bottom: var(--space-4);
   }
+  .topic {
+    display: flex;
+    flex: 1 1 100%;
+    align-items: center;
+    gap: var(--space-3);
+  }
+  .again {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-3);
+  }
   .top h1 {
-    flex: 1 1 8rem;
+    flex: 1;
     margin: 0;
     font-size: var(--text-lg);
   }
