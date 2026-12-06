@@ -615,3 +615,72 @@ D-001 s.d. D-007 dibuat di T0.3 (22 Nov 2026) sebagai acuan T0.4–T0.11. Rencan
 - **Keputusan:** `Skill.icon?: string` (satu emoji) diisi di JSON konten; kosong = ▶. `components/ui/icons.ts` kini memetakan nama ikon UI ke emoji (API `<Icon name>` tidak berubah). `subjectArt.ts` memetakan mapel ke emoji; 8 SVG ilustrasi mapel di `src/assets/subject/` dihapus. Tes `content/content-icons.test.ts` memastikan setiap skill punya tepat satu emoji.
 - **Alternatif:** (1) SVG ikon sendiri (~30 ikon): sudah dicoba, gayanya tidak seperti referensi Bimo. (2) paket emoji (Twemoji/Noto) agar seragam: menambah ukuran dan lisensi; ditolak untuk saat ini.
 - **Konsekuensi:** tanpa aset/lisensi gambar baru (emoji = karakter Unicode); tampilan sedikit berbeda antar perangkat (3D di Windows 11/iOS, lebih datar di sebagian Android). Hindari emoji bendera (tidak tampil di Windows). Konten Fase 5 wajib mengisi `icon`.
+
+## D-020 — Ikon UI + ikon topik skill = SVG Font Awesome Free per-ikon; satu ikon unik per skill (CR-015, T3.32a, 6 Des 2026)
+
+- **Status:** diusulkan (menggantikan D-019 untuk ikon UI dan ikon topik skill; ikon mapel, benda alat Explore, dan ikon mini game tetap emoji D-019).
+- **Konteks:** CR-015 poin 3 + keputusan Bimo (2): ikon UI **dan** emoji topik skill diganti Font Awesome, **setiap skill wajib punya ikon berbeda** (PRD §9.1 poin 8). Emoji tampil beda per perangkat; konten saat ini 114 skill (Math 36, GP 36, Art 42) dengan hanya ±50 emoji berbeda. Budget §8.1: JS awal ≤ 120 KB gzip (sekarang ±44,5 KB).
+- **Keputusan:**
+  **(a) Dependency.** Satu paket runtime: `@fortawesome/free-solid-svg-icons` ^7.3.1 (`dependencies` di `frontend/`). Lisensi npm `(CC-BY-4.0 AND MIT)`: data ikon CC BY 4.0, kode MIT. Unpacked ±5,1 MB (hanya di `node_modules`), 1.422 ikon solid; ESM `index.mjs` + `"sideEffects": false` → hanya ikon yang di-import masuk bundle. Ikut terpasang otomatis: `@fortawesome/fontawesome-common-types` (tipe saja, MIT). **Tidak dipakai:** `free-regular-svg-icons` (gaya campur, set gratis kecil), `free-brands-svg-icons` (logo merek, aturan merek dagang; tidak dibutuhkan), `@fortawesome/fontawesome-free` (paket webfont + CSS ±25 MB unpacked; browser memuat font berisi semua glif → boros terhadap §8.1), `fontawesome-svg-core` / komponen framework (runtime JS tambahan, tidak perlu), Kit/CDN Font Awesome (skrip pihak ketiga di area anak, dilarang CLAUDE.md; tidak jalan offline).
+  **(b) Cara impor.** Named import per ikon dari indeks paket, mis. `import { faStar, faLock } from '@fortawesome/free-solid-svg-icons'`. Satu ikon = `IconDefinition` `{ icon: [width, height, aliases, unicode, svgPathData] }`; semua ikon solid yang dipilih memakai satu path. Render sendiri tanpa runtime: `<svg viewBox="0 0 {width} {height}" fill="currentColor" aria-hidden="true" focusable="false"><path d={svgPathData} /></svg>` (atribut Svelte biasa, **tanpa `{@html}`**). Ukuran memakai `em`/`rem` (bukan px), warna lewat `currentColor` + token mapel/brand (`styles/tokens.css`) agar tetap ceria (risiko CR-015 no. 2). Bila build menunjukkan tree-shaking gagal (JS awal naik > 10 KB), fallback = deep import `@fortawesome/free-solid-svg-icons/faStar` (diizinkan `exports: "./*"`); jangan pindah ke webfont.
+  **(c) Ikon UI** tetap lewat `<Icon name>` (API tidak berubah). `components/ui/icons.ts` memetakan `IconName` → `IconDefinition` (masuk JS awal). Set = 11 nama sekarang + emoji yang dipakai sebagai ikon langsung di markup komponen (ditemukan lewat grep, 6 Des 2026): `lock`→`lock`, `speaker`→`volume-high`, `star`→`star`, `flame`→`fire`, `play`→`play`, `check`→`check`, `cross`→`xmark`, `arrow-left`→`arrow-left`, `arrow-right`→`arrow-right`, `home`→`house`, `settings`→`gear`; tambahan `explore`→`compass` (🧭 `ModeToggle`), `refresh`→`rotate` (🔄 `Explore`), `pause`→`pause` (⏸ `Game`), `timer`→`stopwatch` (⏱ Balon), `show`→`eye` (👀 `Session`), `hint`→`lightbulb` (💡 `Session`), `think`→`circle-question` (🤔 `Session`). ⭐ 🔥 ▶️ ✅ di markup memakai nama yang sudah ada. Data soal (mis. ♥ di generator pola) dan teks i18n **bukan** ikon UI, tidak diubah.
+  **(d) Kontrak ikon topik skill.** `Skill.icon` (JSON konten) = **nama ikon Font Awesome solid** dalam kebab-case tanpa awalan (`"palette"`, bukan `"fa-palette"`/`"faPalette"`). Aturan, dijaga tes `content/content-icons.test.ts` (ditulis ulang di T3.32b): (1) setiap skill punya `icon`; (2) nama ada di registri ikon mapelnya; (3) **unik secara global** di seluruh konten (semua mapel/kelas/unit); (4) tidak memakai ikon set UI di (c) agar tidak tertukar dengan status ✓/▶/🔒 di ubin; (5) setiap entri registri dipakai minimal satu skill (tanpa ikon mati di bundle). Nama tak dikenal saat runtime → ikon UI `play` (tidak pernah merender string konten sebagai markup).
+  **(e) Registri per mapel, lazy.** `frontend/src/content/<subject>/icons.ts` mengekspor `default` objek `{ 'nama-ikon': faNamaIkon, … }` (`satisfies Record<string, IconDefinition>`) untuk ikon skill mapel itu saja. Dimuat dengan `import.meta.glob('../../content/*/icons.ts', { import: 'default' })` (pola sama dengan `engine/content.ts`) oleh helper kecil di `components/ui/`, di-`await` bersama konten di loader Peta pulau & Explore. Alasan per mapel, bukan satu file: ukuran terukur (gzip data path, 6 Des 2026) Math ±5,5 KB, GP ±8,9 KB, Art ±8,1 KB; satu registri = ±21 KB sekarang dan ±60–100 KB setelah konten penuh 8 mapel (Fase 5). Engine tidak meng-import Font Awesome (tetap logika murni); `engine/map.ts` meneruskan string nama apa adanya.
+  **(f) Budget (§8.1).** JS awal: +±3 KB gzip (18 ikon UI, terukur 3,0 KB gzip data) → ±47–48 KB, jauh di bawah 120 KB. Chunk registri per mapel ≤ 10 KB gzip, hanya dimuat di Peta pulau/Explore (lazy, ikut precache PWA). Tanpa font/CSS baru. Angka nyata dicatat di bukti T3.32b.
+  **(g) A11y.** Ikon dekoratif (di samping teks: ubin skill, tombol berlabel) = `aria-hidden="true"` + `focusable="false"`. Tombol hanya-ikon wajib nama aksesibel di tombolnya (`aria-label` lewat `t()`), bukan di `<svg>`. `<Icon label>` yang berdiri sendiri = `role="img"` + `aria-label` (perilaku sekarang dipertahankan). Status terkunci: gembok + teks sr-only (T3.32c). Kontras ikon bermakna ≥ 3:1 (WCAG 1.4.11) dengan token yang ada.
+  **(h) Lisensi & atribusi.** CC BY 4.0 wajib atribusi: teks kecil di footer `Landing` (satu-satunya footer; halaman Tentang belum ada) lewat i18n ID/EN, mis. "Ikon: Font Awesome Free oleh Fonticons, Inc., CC BY 4.0" dengan tautan ke https://fontawesome.com dan https://creativecommons.org/licenses/by/4.0/; jika halaman Tentang dibuat (Fase 5), atribusi ikut di sana. Komentar lisensi di berkas paket tidak sengaja dihapus (permintaan Font Awesome). Ikon tidak diubah bentuknya (hanya warna/ukuran) → tidak perlu catatan "diubah". Dicatat di `ASSET_LICENSES.md`.
+  **(i) Peta ikon unik per skill** (114 skill, 114 nama berbeda, semua ada di paket 7.3.1 dan tidak bentrok dengan set UI; diverifikasi skrip terhadap isi paket + `frontend/src/content`, 6 Des 2026). `skillId` = `<Unit>.<kolom>`; `—` = unit tanpa s4. Pemilihan: makna topik dulu, lalu benda konteks cerita (Math "Cerita …"); tanpa simbol agama, senjata, merek, atau bendera. Boleh ditukar di T3.32b/B15 selama aturan (d) tetap lulus; perubahan dicatat di sini.
+
+| Unit | s1 | s2 | s3 | s4 |
+| --- | --- | --- | --- | --- |
+| `art.g1.u1` | `palette` | `fill-drip` | `shapes` | — |
+| `art.g1.u2` | `wave-square` | `chess-board` | `masks-theater` | `ellipsis` |
+| `art.g2.u1` | `swatchbook` | `temperature-half` | `circle-half-stroke` | — |
+| `art.g2.u2` | `grip-lines` | `shirt` | `recycle` | `puzzle-piece` |
+| `art.g3.u1` | `draw-polygon` | `cube` | `paintbrush` | — |
+| `art.g3.u2` | `brush` | `hands` | `scissors` | `cubes-stacked` |
+| `art.g4.u1` | `image` | `snowflake` | `bars-staggered` | — |
+| `art.g4.u2` | `rectangle-ad` | `box-open` | `signs-post` | `grip` |
+| `art.g5.u1` | `road` | `sun` | `ruler-combined` | — |
+| `art.g5.u2` | `landmark` | `building-columns` | `wand-magic-sparkles` | `dice` |
+| `art.g6.u1` | `couch` | `chart-pie` | `trash-arrow-up` | — |
+| `art.g6.u2` | `eye-dropper` | `scroll` | `thumbs-up` | `chess-knight` |
+| `gp.g1.u1` | `broom` | `paw` | `plug` | — |
+| `gp.g1.u2` | `people-group` | `people-roof` | `face-smile` | — |
+| `gp.g2.u1` | `trash-can` | `faucet-drip` | `arrows-rotate` | — |
+| `gp.g2.u2` | `carrot` | `soap` | `person-running` | — |
+| `gp.g3.u1` | `bolt` | `plug-circle-exclamation` | `bus` | — |
+| `gp.g3.u2` | `drum` | `bowl-rice` | `medal` | — |
+| `gp.g4.u1` | `cloud-sun-rain` | `volcano` | `seedling` | — |
+| `gp.g4.u2` | `handshake` | `drum-steelpan` | `scale-balanced` | — |
+| `gp.g5.u1` | `frog` | `fish` | `tree` | — |
+| `gp.g5.u2` | `child` | `hands-bubbles` | `earth-asia` | — |
+| `gp.g6.u1` | `temperature-arrow-up` | `solar-panel` | `house-flood-water` | — |
+| `gp.g6.u2` | `globe` | `coins` | `laptop` | — |
+| `math.g1.u1` | `plus` | `square-plus` | `basket-shopping` | — |
+| `math.g1.u2` | `minus` | `square-minus` | `cookie-bite` | — |
+| `math.g2.u1` | `circle-plus` | `angles-up` | `cart-shopping` | — |
+| `math.g2.u2` | `circle-minus` | `angles-down` | `piggy-bank` | — |
+| `math.g3.u1` | `calculator` | `arrow-trend-down` | `store` | — |
+| `math.g3.u2` | `border-all` | `table-cells` | `boxes-stacked` | — |
+| `math.g4.u1` | `layer-group` | `cubes` | `truck` | — |
+| `math.g4.u2` | `divide` | `sitemap` | `pizza-slice` | — |
+| `math.g5.u1` | `hashtag` | `chart-column` | `warehouse` | — |
+| `math.g5.u2` | `code-fork` | `share-nodes` | `people-carry-box` | — |
+| `math.g6.u1` | `rocket` | `mountain` | `receipt` | — |
+| `math.g6.u2` | `boxes-packing` | `users` | `money-bill-wave` | — |
+
+- **Dampak ke T3.32b** (`[sonnet]`):
+  1. `npm i @fortawesome/free-solid-svg-icons@^7.3.1` di `frontend/` (dependency; ADR ini = alasan). Tanpa paket FA lain.
+  2. `icons.ts` → `IconDefinition` (18 nama, c); `Icon.svelte` render `<svg>` (b, g), ukuran rem/em; test komponen Icon (svg ada, `aria-hidden`, `role="img"` saat ber-label) — TDD.
+  3. Ganti emoji ikon di markup (`ModeToggle`, `StopTile`, `Explore`, `Game`, Balon, Batik, `Home`, `Session`) dengan `<Icon>`; perbarui test yang mencari karakter emoji.
+  4. `content/{math,gp,art}/icons.ts` + helper loader (e); isi `icon` di 36 berkas unit sesuai tabel (i); `StopTile`/`Explore` menerima `IconDefinition` (ikon game tetap emoji); komentar `types.ts`/`map.ts` diperbarui.
+  5. Tulis ulang `content-icons.test.ts` (aturan d1–d5), dibuat merah dulu (konten masih emoji) lalu hijau.
+  6. Atribusi footer Landing + kunci i18n ID/EN (h).
+  7. Bukti budget: JS awal sebelum/sesudah + ukuran chunk registri per mapel (f); `npm run check`, `test:e2e`, cek 360 / 820×1180 / 1180×820 (impeccable).
+  8. `ASSET_LICENSES.md` status → "Dipakai"; D-019 diberi catatan "sebagian digantikan D-020"; status D-020 → diterapkan.
+- **Alternatif:** (1) tetap emoji (D-019): tampilan beda per HP, ditolak Bimo di CR-015. (2) webfont Font Awesome: satu berkas font berisi seluruh glif solid + CSS, jauh lebih besar dari 18 ikon yang dipakai; boros terhadap §8.1. (3) `fontawesome-svg-core` + komponen Svelte pihak ketiga: runtime tambahan untuk hal yang cukup satu `<svg>`. (4) salin path SVG ke JSON konten: konten membengkak, penulis konten menyalin data mentah, lisensi sulit dilacak. (5) satu registri ikon skill global: paling sederhana sekarang (±21 KB lazy) tapi tumbuh ±60–100 KB di Fase 5. (6) keunikan ikon hanya per mapel/unit: lebih mudah di Fase 5, tetapi Bimo meminta "setiap skill punya ikon berbeda" → global (lihat pertanyaan 1).
+- **Konsekuensi:** satu dependency runtime baru; tidak ada DB, API, migrasi, Dexie, atau perubahan engine/mastery. Tidak ada permintaan jaringan baru (ikon dibundel, tanpa CDN). Penulis konten Fase 5 wajib memilih nama ikon unik dan menambahkannya ke registri mapel (tes gagal bila lupa). Ikon monokrom: keceriaan dijaga warna token mapel.
+- **Pertanyaan terbuka untuk Bimo** (default dipakai bila tidak dijawab):
+  1. Keunikan ikon: global di semua mapel & kelas (default, sesuai kata "setiap skill"), atau cukup unik dalam satu mapel? Konten penuh Fase 5 bisa ratusan skill; global masih mungkin (1.422 ikon) tetapi makna sebagian ikon makin jauh.
+  2. Ikon mini game (🎈 Balon, 🪷 Batik) ikut Font Awesome, atau tetap emoji seperti ilustrasi mapel (default: tetap emoji; PRD §9.1 poin 8 tidak menyebutnya)?
