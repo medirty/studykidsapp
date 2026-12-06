@@ -31,6 +31,7 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 | CR-009 | Auto-posting media sosial (FB/IG/TikTok) | Diterima, dijadwalkan Fase 5 (27 Nov 2026) | v1.15 |
 | CR-010 | Latar titik-titik krem jadi latar global (termasuk layar soal) | Diterima, dijadwalkan Fase 3 bersama T3.8 (28 Nov 2026) | v1.16 |
 | CR-014 | Suara on-device: Kokoro (EN) + kandidat arboTTS (ID), Web Speech fallback | Diterima, dijadwalkan Fase 5; spike arboTTS lebih awal (2 Des 2026) | v1.21 |
+| CR-016 | Landing mapel statis, kotak rata di Landing/Explore/Challenge, mainan khusus per skill (semua mapel) | Diterima, Fase 3 sebelum T3.32 (6 Des 2026) | v1.23 |
 
 ## CR-001 — Aturan subagent & auto-merge PR
 - **Tanggal / Pengaju:** 21 Nov 2026 / Bimo
@@ -346,3 +347,53 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Pertanyaan untuk Bimo:** (1) Yang terkunci: grayout saja, atau grayout + ikon gembok kecil tanpa tulisan (disarankan, lebih jelas untuk anak)? (2) Font Awesome hanya untuk ikon UI (tombol, gembok, bintang, speaker), atau juga ganti emoji topik skill? (3) harness2: setuju ditolak, atau ada tujuan khusus? (4) Mockup HTML ikut diperbarui, atau cukup ditandai "disengaja" di `mockup-parity.md`?
 - **Keputusan Bimo:** diterima (6 Des 2026), setuju semua rekomendasi. Jawaban: (1) grayout + **ikon gembok kecil tanpa tulisan** (teks hanya untuk pembaca layar); (2) Font Awesome untuk ikon UI **dan emoji topik skill diganti juga; setiap skill wajib punya ikon berbeda**; (3) harness2 **ditolak**; (4) mockup HTML tidak diubah, cukup ditandai "disengaja (CR-015)" di `mockup-parity.md`.
 - **Status:** diterapkan di dokumen: PRD v1.22 (§9.1 poin 8, riwayat), `PROGRESS.md` (T3.32a–e sebelum T3.32). Kode menyusul.
+
+## CR-016 — Landing 8 mapel statis, kotak sama tinggi di Explore/Challenge, Explore GP & Art semenarik versi lama
+- **Tanggal / Pengaju:** 6 Des 2026 / Bimo
+- **Deskripsi:**
+  1. **Landing, 8 mapel:** hanya etalase mapel yang ada di StudyKids. Tidak bisa diketuk, **tanpa grayout dan tanpa gembok** (CR-015 poin 2 tidak berlaku di Landing; tetap berlaku di Beranda/Peta).
+  2. **Kotak sama tinggi juga di Explore dan Challenge** ("aku bilang semuanya"). T3.32d hanya mengaudit Landing/Beranda/Peta/Laporan/ringkasan/FAQ; layar Explore dan soal terlewat.
+  3. **Explore GP dan Art & Design kurang menarik** dibanding versi lama (`medirty.github.io/StudyKids`). Harus semenarik versi lama.
+- **Alasan:** Landing = informasi, bukan navigasi; gembok di Landing memberi kesan "barang terkunci" ke calon pembeli. Kotak tidak rata tampak tidak rapi. Explore GP/Art adalah ⅔ demo gratis, jadi kesan pertama anak dan orang tua.
+- **Prioritas:** tinggi (1, 2 = cacat visual sebelum B15; 3 = rasa produk untuk uji anak E3).
+- **Temuan saat analisis:**
+  - (1) `SubjectCard` dengan `plain` sudah berupa `div`, tetapi tetap `cursor: pointer`, bayangan 3D, dan efek tekan `:active` → tampak bisa diklik. `Landing.svelte` mengirim `locked={!free(s)}`.
+  - (2) Akar masalah: di grid, `<li>` sudah sama tinggi tetapi tombol di dalamnya tidak (`height: 100%` tidak ada). Contoh: `components/question/ChoiceList.svelte` (`.choice`), `explore/items/Tool.svelte` (`.thing`). Kemungkinan sama di Match/Order/Tap/Tile/DragDrop dan alat Explore lain.
+  - (3) **Versi lama tidak punya Explore GP maupun Art** (mainan hanya Math, English, Science; GP/Art hanya ada di daftar mapel). Jadi acuan "semenarik" = mainan **Science** lama, mis. `toys/science/magnets`: benda terbang ke magnet lalu menempel atau jatuh (animasi CSS), bisa **diseret atau diketuk**, ubin berubah warna + lencana hasil (🧲/💨), bunyi "tik", **confetti saat semua benda sudah dicoba** ("You tested them all!"), suara otomatis; juga `aliveOrNot`/`materials` (memilah ke keranjang). Alat `items` sekarang (dipakai **72 skill** GP/Art demo) hanya: ketuk → ikon target berganti + satu kalimat. Tanpa gerak, seret, warna hasil, bunyi, atau perayaan.
+- **Analisis dampak:**
+  - **PRD:** §9.3 (Landing: mapel = etalase statis; Explore `items` v2), §9.1 poin 8 (pengecualian Landing), §6.4 (blok `explore` tipe `items`: jenis adegan), riwayat v1.23. DB, API, auth, harga, engine, mastery: **tidak berubah** (Explore tetap tidak menulis progres, D-015 e).
+  - **Kode (1):** `SubjectCard.svelte` (`plain` = tanpa cursor/tekan/bayangan tombol), `Landing.svelte` (tanpa `locked`), test komponen/e2e Landing.
+  - **Kode (2):** CSS tombol di semua format soal + 4 alat Explore (`height: 100%` / grid stretch); perluas tes ukur T3.32d ke layar Explore dan 8 format soal di 3 viewport.
+  - **Kode (3):** ADR perluasan **D-018** (alat `items` v2, tetap berbasis data, tanpa komponen per skill): jenis adegan, mis. `try` (benda bergerak ke target + reaksi), `sort` (seret/ketuk ke 2–3 keranjang, seperti `aliveOrNot`/`materials` lama), `mix` (Art: campur warna/bahan, target berubah). Tambahan: seret + ketuk, warna/lencana hasil per ubin, bunyi `chime`/`soft` yang sudah ada (`lib/`), `celebrate` saat semua dicoba, `autoRead`. `engine/types.ts`, `content-check.ts`, `explore/items/*` (chunk lazy ≤ 10 KB gzip), i18n, **konten 72 skill** (pilih jenis adegan + data keranjang/hasil ID/EN).
+  - **Task (perkiraan 7 + B16):**
+    - T3.33a `[sonnet]` Landing: 8 mapel statis tanpa grayout/gembok/efek tekan; update test.
+    - T3.33b `[sonnet]` Kotak sama tinggi di Explore (4 alat) dan Challenge (8 format) di 360/820×1180/1180×820 + tes ukur.
+    - T3.33c `[opus]` ADR perluasan D-018: `items` v2 (jenis adegan `try`/`sort`/`mix`, skema, validator, budget, a11y seret+ketuk).
+    - T3.33d `[sonnet]` Mockup Explore GP & Art v2 (2–3 skill contoh, 3 viewport) → **B16** persetujuan visual Bimo.
+    - T3.33e `[sonnet]` Bangun `items` v2 (TDD logika, chunk lazy, reduced-motion).
+    - T3.33f `[sonnet]` Konten 72 skill GP/Art demo → jenis adegan + data ID/EN; validator lolos.
+    - T3.33g `[sonnet]` E2E Explore GP/Art 3 viewport + axe + `npm run check`.
+  - **Risiko:**
+    1. **Konten besar:** 72 skill harus dipetakan ulang; tidak semua topik GP (mis. "keluarga", "aturan kelas") cocok dengan adegan fisik → `sort` (memilah) jadi andalan; teks perlu dibaca Bimo.
+    2. **Selera visual:** "menarik" subjektif → mockup + B16 wajib sebelum kode, supaya tidak bolak-balik.
+    3. Seret harus punya alternatif ketuk (sudah begitu di versi lama); animasi patuh `prefers-reduced-motion`; hasil tidak hanya lewat warna (lencana + teks).
+    4. Bundle: chunk alat ≤ 10 KB gzip; JS awal tetap (confetti & suara sudah lazy).
+    5. Poin 1 bertentangan sebagian dengan CR-015 (gembok di semua kartu) → dicatat sebagai pengecualian Landing.
+  - **Mengganggu fase aktif (3)?** Ya, sedang: poin 1–2 ±1 sesi; poin 3 ±5 sesi + B16. Semuanya sebelum T3.32 (verifikasi akhir) agar Bimo menilai visual sekali di B15. Gate Fase 3 mundur.
+- **Rekomendasi:**
+  - **Poin 1 & 2: terima sekarang** (Fase 3, sebelum T3.32). Kecil, tanpa risiko arsitektur; poin 2 sebenarnya kekurangan cakupan T3.32d (CR-015), bukan fitur baru.
+  - **Poin 3: terima di Fase 3** dengan pendekatan **alat berbasis data v2** (bukan mainan khusus per skill; 72 mainan khusus tidak realistis dan menunggu Fase 5). Mockup dulu (B16), kode setelah disetujui. Alasan tidak ditunda: GP & Art = ⅔ demo, dan uji anak E3 menilai rasa Explore.
+- **Pertanyaan untuk Bimo:**
+  1. Landing: catatan di bawah 8 mapel ("Demo gratis: … unit 1–2") **tetap ada** (rekomendasi, supaya orang tua tahu apa yang gratis) atau dihapus juga?
+  2. Versi lama tidak punya Explore GP/Art. Setuju acuannya **mainan Science lama** (magnet: benda bergerak + menempel/jatuh, seret/ketuk, lencana hasil, bunyi, confetti saat semua dicoba)?
+  3. Pendekatan: **alat berbasis data dengan 3 jenis adegan** (`try`, `sort`, `mix`; rekomendasi) atau mainan khusus per skill (jauh lebih lama, Fase 5)?
+  4. Mockup Explore v2 dulu lalu Bimo setujui (B16) sebelum kode (rekomendasi)?
+- **Keputusan Bimo:** diterima di Fase 3, sebelum T3.32 (6 Des 2026). Jawaban:
+  1. Poin 1 setuju; catatan "Demo gratis … unit 1–2" **tetap ada**.
+  2. Poin 2: kotak **di Landing juga masih tidak sama** → diperiksa ulang di browser sungguhan (T3.33b), bukan hanya selektor tes lama.
+  3. Poin 3: acuan = mainan Science lama, **disesuaikan untuk semua mapel**; Explore dan Challenge sekarang "sangat garing dan hambar". Pastikan **semua mapel** punya Explore dan Challenge yang menarik.
+  4. **Pendekatan alat data-driven ditolak. Dipilih: mainan khusus per skill** (jauh lebih besar dari usulan; menggantikan rekomendasi D-018 b "tanpa komponen per skill").
+  5. Mockup dulu, kode setelah Bimo menyetujui (B16).
+- **Dampak keputusan 4 (perhitungan ulang):** 114 skill demo (Math 36, GP 36, Art 42) masing-masing satu mainan berbeda ≈ 18 batch (mapel × kelas) + 5 task fondasi + 4 titik persetujuan (B16–B19) ≈ 25 sesi. Gate Fase 3 mundur jauh. Rencana: `docs/plans/cr-016-explore-challenge-seru.md`.
+- **Pertanyaan terbuka (default dipakai sampai dijawab):** apakah gelombang 2–3 (kelas 3–6) tetap sebelum gate Fase 3 (default: ya, mengikuti kata "semua mapel"), atau gate Fase 3 setelah gelombang 1 (kelas 1–2 = sasaran uji anak E3) dan gelombang 2–3 dibuka sebagai awal Fase 5.
+- **Status:** diterapkan di dokumen: PRD v1.23 (§9.1 poin 9, catatan §6.4, riwayat; §9.3 menyusul lewat ADR D-021), `PROGRESS.md` (T3.33a–e, T3.34a–T3.36f, T3.37, B16–B19), rencana `docs/plans/cr-016-explore-challenge-seru.md`. Kode menyusul.

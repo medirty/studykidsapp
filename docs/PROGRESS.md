@@ -144,6 +144,18 @@
   - Bukti (6 Des 2026, branch `feat/f3-lock-grayout`): `SubjectCard` tanpa label Gratis; terkunci = grayscale + gembok bulat kecil + `.sr-only` "Terkunci" (prop `showTag` dihapus; Landing memakai `locked={!free(s)}`). `StopTile` terkunci: tanpa teks terlihat, gembok `mark` tetap + sr-only. `MapIsland` subtitle terkunci dihapus. Kelas global `.sr-only` di `base.css`; key `ui.free` dihapus. Test diperbarui (ui, Landing, Map, home): `vitest run` 1058/1058, eslint & svelte-check 0, build + budget OK (JS awal 48,24 KB), `test:e2e` 261 lulus (axe bersih). Potret 360/820/1180 Landing dicek (gembok + grayout tampil). **Catatan:** `npm run test` (mode `--coverage`) gagal 62 suite "failed to find the runner" juga di `main` tanpa perubahan (lingkungan, perlu diselidiki); prettier hanya mengeluh `.impeccable/hook.cache.json` (gitignored). Belum: potret layar Peta/Beranda terkunci satu per satu (T3.32d/T3.32).
 - [x] T3.32d `[sonnet]` Audit semua kotak (Landing, Beranda, Peta, Laporan, ringkasan, FAQ/harga) → sama tinggi per baris di 360/768/820×1180/1180×820; grid Peta untuk 3–4 skill tanpa ubin yatim (CR-015).
   - Bukti (6 Des 2026, branch `feat/f3-equal-boxes`): tes baru `tests/e2e/equal-boxes.spec.ts` mengukur tinggi kotak sebaris (Landing, Beranda, Peta, Pulau, Game, Laporan) di 360/768/820×1180/1180×820. Temuan: ubin mapel Landing & Beranda (4 kolom) tidak rata saat judul 2 baris (172 vs 148) → `li` jadi grid agar ubin meregang. Pulau di ponsel: ubin ganjil terakhir ditengah dengan lebar sama (tanpa yatim). Hasil: vitest 1058/1058, eslint & svelte-check 0, build OK, `test:e2e` 273 lulus (12 tes baru lolos). **Belum:** potret visual manual Pulau 360 px (browser potret tanpa profil), FAQ/harga/ringkasan sesi hanya diukur lewat selektor umum Landing.
+- **CR-016 (diterima 6 Des 2026, PRD v1.23; rencana `docs/plans/cr-016-explore-challenge-seru.md`) — dikerjakan sebelum T3.32e/T3.32:**
+- [ ] T3.33a `[sonnet]` Landing: 8 mapel statis (tanpa grayout, gembok, efek tekan); catatan "Demo gratis" tetap.
+- [ ] T3.33b `[sonnet]` Kotak sama tinggi: reproduksi ulang Landing di browser sungguhan + Explore (4 alat) + Challenge (8 format), 4 viewport + tes ukur.
+- [ ] T3.33c `[opus]` ADR D-021: mainan khusus per skill (registri, toy kit, chunk, fallback, kerangka Challenge visual).
+- [ ] T3.33d `[sonnet]` Toy kit + 3 mainan contoh (Math, GP, Art) + mockup.
+- [ ] B16 Bimo menilai arah mainan "seru" (mockup + 3 contoh) sebelum gelombang konten.
+- [ ] T3.33e `[sonnet]` Challenge visual & hidup (kerangka bersama).
+- [ ] T3.34a–f `[sonnet]` Gelombang 1 (kelas 1–2): Math g1 · GP g1 · Art g1 · Math g2 · GP g2 · Art g2 (mainan per skill + Challenge visual; 1 batch = 1 sesi) → B17.
+- [ ] T3.35a–f `[sonnet]` Gelombang 2 (kelas 3–4, urutan sama) → B18.
+- [ ] T3.36a–f `[sonnet]` Gelombang 3 (kelas 5–6, urutan sama) → B19.
+- [ ] T3.37 `[sonnet]` Pensiunkan alat `items`, `content-check` wajibkan `toyId`, e2e + axe + budget.
+- Pertanyaan terbuka CR-016: gelombang 2–3 sebelum gate Fase 3 (default) atau sesudah gelombang 1 saja.
 - [ ] T3.32e `[sonnet]` Tandai baris terkait "disengaja (CR-015)" di `mockup-parity.md` (mockup tidak diubah).
 - [ ] T3.32 `[sonnet]` Verifikasi akhir kesetiaan: `impeccable shot` live vs mockup semua layar di 3 viewport + axe + `npm run check` + `test:e2e`; update `mockup-parity.md` (semua baris ✅/disengaja) → Bimo menilai visual (B15).
 - [ ] B15 Bimo menilai ulang tampilan Pages vs mockup ("sudah sesuai")
