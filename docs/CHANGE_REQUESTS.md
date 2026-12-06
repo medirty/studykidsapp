@@ -397,3 +397,19 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Dampak keputusan 4 (perhitungan ulang):** 114 skill demo (Math 36, GP 36, Art 42) masing-masing satu mainan berbeda ≈ 18 batch (mapel × kelas) + 5 task fondasi + 4 titik persetujuan (B16–B19) ≈ 25 sesi. Gate Fase 3 mundur jauh. Rencana: `docs/plans/cr-016-explore-challenge-seru.md`.
 - **Pertanyaan terbuka (default dipakai sampai dijawab):** apakah gelombang 2–3 (kelas 3–6) tetap sebelum gate Fase 3 (default: ya, mengikuti kata "semua mapel"), atau gate Fase 3 setelah gelombang 1 (kelas 1–2 = sasaran uji anak E3) dan gelombang 2–3 dibuka sebagai awal Fase 5.
 - **Status:** diterapkan di dokumen: PRD v1.23 (§9.1 poin 9, catatan §6.4, riwayat; §9.3 menyusul lewat ADR D-021), `PROGRESS.md` (T3.33a–e, T3.34a–T3.36f, T3.37, B16–B19), rencana `docs/plans/cr-016-explore-challenge-seru.md`. Kode menyusul.
+
+## CR-017 — Selaraskan PRD dengan D-021: mainan khusus per skill (§6.4, FR-4 baris alat, §9.3)
+- **Tanggal / Pengaju:** 6 Des 2026 / Bimo (lewat Claude; tindak lanjut ADR D-021 yang disetujui Bimo 6 Des 2026)
+- **Deskripsi:** Setelah CR-016 (PRD v1.23, §9.1 poin 9) dan ADR D-021, tiga bagian PRD masih memakai model lama (alat `items` data-driven, "tanpa komponen baru per skill", "berbasis ketuk (bukan seret)") sehingga bertentangan:
+  1. **§6.4 baris 203** (kontrak alat Explore): alat `items` "menggantikan `generic`" → ganti: setiap skill menunjuk mainan lewat `explore.toy` (`toyId` unik, registri per mapel-kelas); `counters`/`array`/`pattern` tetap sebagai komponen dasar untuk "Tunjukkan"; `items` dipensiunkan (T3.37).
+  2. **FR-5, baris alat manipulatif (baris 248):** hapus "memakai alat `items` ... tanpa komponen baru per skill" dan "Berbasis ketuk (bukan seret)" → "mainan khusus per skill; seret **selalu** punya alternatif ketuk; label per kotak, target ≥ 48 px, `prefers-reduced-motion`; satu chunk per mainan ≤ ~10 KB gzip".
+  3. **§9.3 butir 5 (baris 485):** "alat 'coba benda' berbasis data" → "mainan khusus per skill (toy kit bersama) + Challenge visual (CR-016)".
+- **Alasan:** PRD adalah sumber kebenaran; implementator (T3.33d dst.) bisa salah arah bila PRD masih melarang seret/komponen per skill. Tidak ada keputusan baru: hanya menyalin D-021 (disetujui Bimo, semua default) ke PRD.
+- **Prioritas:** sedang (harus selesai sebelum T3.33d dikodekan).
+- **Analisis dampak:**
+  - **PRD:** 3 baris di atas + riwayat v1.24. Tidak ada FR baru, tabel DB, API, auth, harga, engine, mastery (Explore tetap tidak menulis progres, D-015 e).
+  - **File lain:** `docs/PROGRESS.md` (catatan), `docs/mockups/README.md` bila menyebut `items` (cek saat T3.33d). Kode: tidak ada.
+  - **Task:** 1 `[sonnet]` (edit dokumen, ± 15 menit) — T3.33c2 "Selaraskan PRD v1.24 dengan D-021", dikerjakan sebelum T3.33d.
+  - **Risiko:** rendah. Hanya risiko salah salin; mitigasi: tiap kalimat PRD merujuk butir D-021. Tidak mengganggu fase aktif (Fase 3).
+- **Rekomendasi:** **terima sekarang** (jadwalkan di Fase 3, sebelum T3.33d). Alasan: murni sinkronisasi dokumen, biaya kecil, mencegah salah implementasi.
+- **Status:** diterima Bimo 6 Des 2026 ("terima CR-017, lanjutkan"); diterapkan: PRD v1.24 (§6.4, FR-5, §9.3 butir 5, riwayat).
