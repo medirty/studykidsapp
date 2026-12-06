@@ -33,6 +33,11 @@ const stored = (page: Page) =>
 
 const toys = [
   { skill: 'math.g1.u1.s2', tap: /Apel merah|Apel hijau/, result: /🍎 \+ \d+ 🍏 = 1/ },
+  { skill: 'math.g1.u1.s1', tap: /Anak ayam/, result: /= 1/ },
+  { skill: 'math.g1.u1.s3', tap: /Bebek|Katak/, result: /= 1/ },
+  { skill: 'math.g1.u2.s1', tap: /Layang-layang/, result: /− 1 = |mencoba semua/ },
+  { skill: 'math.g1.u2.s2', tap: /Kupu-kupu/, result: /− 1 = |mencoba semua/ },
+  { skill: 'math.g1.u2.s3', tap: /Kue potong/, result: /− 1 = |mencoba semua/ },
   { skill: 'gp.g1.u1.s3', tap: /Matikan keran saat sikat gigi/, then: 'Hemat', result: /Hemat!/ },
   { skill: 'art.g1.u2.s1', tap: /Zig-zag/, result: /garis zig-zag/ },
 ];

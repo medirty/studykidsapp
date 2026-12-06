@@ -58,7 +58,10 @@ test('Explore tidak menulis progres; Challenge: 1 event per soal; ringkasan + Tu
   await expect(page).toHaveURL(/#\/explore\//);
   await expect(page.getByRole('link', { name: 'Challenge' })).toBeVisible();
   const before = await counts(page);
-  await page.getByRole('button', { name: 'Taruh benda di kotak' }).first().click();
+  await page
+    .getByRole('button', { name: /Anak ayam/ })
+    .first()
+    .click();
   await page.getByRole('button', { name: /Benda baru/ }).click();
   expect(await noOverflow(page)).toBe(true);
   await expectAxeClean(page);
