@@ -14,6 +14,7 @@
     lang,
     label = choiceLabel,
     icon,
+    images = {},
     onselect,
   }: {
     choices: Choice[];
@@ -23,6 +24,7 @@
     lang?: string;
     label?: (c: Choice) => string;
     icon?: (c: Choice) => IconName | undefined;
+    images?: Record<string, string>; // AssetKey → emoji; unknown key = text only (D-021 i)
     onselect: (id: string) => void;
   } = $props();
 </script>
@@ -41,6 +43,9 @@
         onclick={() => onselect(c.id)}
       >
         {#if lead}<Icon name={lead} size={24} />{/if}
+        {#if c.image && images[c.image]}<span class="pic" aria-hidden="true">
+            {images[c.image]}
+          </span>{/if}
         {label(c)}
         {#if on}<Icon name="check" size={24} />{/if}
         {#if blocked.includes(c.id)}<small class="tried">✗ {t('session.tried')}</small>{/if}
@@ -109,6 +114,10 @@
   .choice:focus-visible {
     outline: var(--focus-ring);
     outline-offset: var(--focus-offset);
+  }
+  .pic {
+    font-size: var(--text-3xl);
+    line-height: 1;
   }
   .tried {
     font: var(--weight-strong) var(--text-xs) var(--font-body);
