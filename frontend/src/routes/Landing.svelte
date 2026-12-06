@@ -189,6 +189,9 @@
   .subjects {
     grid-template-columns: repeat(2, 1fr);
   }
+  .subjects > li {
+    display: grid;
+  }
   .list strong {
     font: var(--weight-heading) var(--text-md) var(--font-heading);
   }

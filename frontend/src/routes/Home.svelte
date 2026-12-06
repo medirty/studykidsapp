@@ -241,6 +241,9 @@
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-3);
   }
+  .subjects > :global(li) {
+    display: grid;
+  }
   /* Tablet/desktop: 4 kolom; layar lebar membagi dua blok atas berdampingan. */
   @media (min-width: 768px) {
     .subjects {
