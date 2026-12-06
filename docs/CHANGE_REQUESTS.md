@@ -412,4 +412,4 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
   - **Task:** 1 `[sonnet]` (edit dokumen, ± 15 menit) — T3.33c2 "Selaraskan PRD v1.24 dengan D-021", dikerjakan sebelum T3.33d.
   - **Risiko:** rendah. Hanya risiko salah salin; mitigasi: tiap kalimat PRD merujuk butir D-021. Tidak mengganggu fase aktif (Fase 3).
 - **Rekomendasi:** **terima sekarang** (jadwalkan di Fase 3, sebelum T3.33d). Alasan: murni sinkronisasi dokumen, biaya kecil, mencegah salah implementasi.
-- **Status:** diusulkan, menunggu keputusan Bimo.
+- **Status:** diterima Bimo 6 Des 2026 ("terima CR-017, lanjutkan"); diterapkan: PRD v1.24 (§6.4, FR-5, §9.3 butir 5, riwayat).

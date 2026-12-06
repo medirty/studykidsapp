@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.23 · **Tanggal:** 6 Des 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.24 · **Tanggal:** 6 Des 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -200,7 +200,7 @@ Konten disimpan sebagai **JSON** di `src/content/{subject}/g{grade}/u{unit}.json
 }
 ```
 
-**Kontrak alat Explore (CR-011, CR-012; ADR D-015, perluasan T3.23k):** `tool` ∈ `counters` (benda + kotak sepuluh), `array` (kisi susun), `pattern` (pola Art), **`items`** (alat "coba benda" berbasis data, CR-013: satu target + daftar benda + hasil ID/EN dari JSON skill; ketuk/seret benda ke target, "Benda baru 🔄" mengacak; menggantikan `generic`). Setiap alat = komponen lazy tanpa akses data progres, menerima `params` dan, opsional, **`demonstrate`** = parameter inti satu soal Challenge (`core`) agar alat memperagakan jawaban benar langkah demi langkah (instan bila reduced-motion). Pemetaan generator → alat ditentukan kode (`arith.add/sub` → `counters`, `arith.mul/div` → `array`, `art.pattern` → `pattern`); soal di luar batas alat atau soal bank tidak punya peragaan. **CR-016 (v1.23):** kontrak ini digantikan bertahap oleh **mainan khusus per skill** (registri `skillId → toy`, satu per skill; ADR D-021, T3.33c); alat `items` dipensiunkan di T3.37.
+**Kontrak alat Explore (CR-011, CR-012; ADR D-015, perluasan T3.23k):** `tool` ∈ `counters` (benda + kotak sepuluh), `array` (kisi susun), `pattern` (pola Art), **`items`** (alat "coba benda" berbasis data, CR-013; **dipensiunkan di T3.37**, digantikan mainan khusus per skill). Setiap alat = komponen lazy tanpa akses data progres, menerima `params` dan, opsional, **`demonstrate`** = parameter inti satu soal Challenge (`core`) agar alat memperagakan jawaban benar langkah demi langkah (instan bila reduced-motion). Pemetaan generator → alat ditentukan kode (`arith.add/sub` → `counters`, `arith.mul/div` → `array`, `art.pattern` → `pattern`); soal di luar batas alat atau soal bank tidak punya peragaan. **CR-016/CR-017 (v1.24, ADR D-021):** tiap skill menunjuk mainan lewat `explore.toy` (`toyId` unik, registri per mapel-kelas, satu chunk per mainan ≤ ~10 KB gzip, teks ID/EN di JSON); `counters`/`array`/`pattern` tetap sebagai komponen dasar untuk "Tunjukkan"; gagal muat = pesan ramah + tombol ke Challenge.
 
 ### 6.5 Jumlah konten minimum untuk launch
 
@@ -245,7 +245,7 @@ Format: setiap FR punya **Acceptance Criteria (AC)**. Fitur dianggap selesai han
 **Alur sesi:** pilih skill → **Explore** (opsional) → **Challenge** = 8–10 soal → feedback tiap soal → ringkasan (bintang, XP, skill yang naik/turun).
 
 **Explore (CR-011):** mode coba-dulu sebelum Challenge. Anak bebas mencoba **tanpa benar/salah dan tanpa skor**, sambil konsep dijelaskan (teks pendek ID/EN + 🔊, Kiko bereaksi). Dua bentuk:
-- **Alat manipulatif (Math `arith.*`, Art `art.pattern`):** benda + kotak sepuluh (tambah/kurang), kisi susun (kali/bagi), dan pola (lanjutkan pola, CR-012). Logika & desain boleh dipindahkan dari "toys" versi lama milik Bimo (`medirty/StudyKids`). Skill non-Math (GP, Art bank, mapel Full nanti) memakai alat **`items`** berbasis data (CR-013), tanpa komponen baru per skill. Alat lain versi lama (jam, pecahan, nilai tempat, bentuk, garis bilangan) = Fase 5. Berbasis ketuk (bukan seret), label per kotak, target ≥ 48 px, hormati `prefers-reduced-motion`. Benda boleh apel (larangan §9.4 hanya untuk logo & ikon mapel).
+- **Alat manipulatif (Math `arith.*`, Art `art.pattern`):** benda + kotak sepuluh (tambah/kurang), kisi susun (kali/bagi), dan pola (lanjutkan pola, CR-012). Logika & desain boleh dipindahkan dari "toys" versi lama milik Bimo (`medirty/StudyKids`). Setiap skill (semua mapel) punya **mainan khusus** sendiri (CR-016, ADR D-021) di atas toy kit bersama; alat `items` dipensiunkan. Alat lain versi lama (jam, pecahan, nilai tempat, bentuk, garis bilangan) = Fase 5. Seret **selalu** punya alternatif ketuk (CR-017), label per kotak, target ≥ 48 px, hormati `prefers-reduced-motion`. Benda boleh apel (larangan §9.4 hanya untuk logo & ikon mapel).
 - **Coba-coba generik (bank GP & Art, skill tanpa alat):** anak menjawab soal bank, langsung dapat umpan balik + `explain`, boleh ganti soal sesukanya, tanpa tombol Periksa/skor.
 - Explore **tidak** mengubah bintang, XP, mastery, streak, `skillHistory`, dan tidak diantrekan ke sinkron. Boleh dilewati (tombol "⭐ Tantang aku!" selalu terlihat). Dari Challenge anak bisa kembali ke Explore.
 - Konten: blok `explore` opsional per skill (§6.4). Fase 3 hanya skill demo (unit 1–2); sisanya Fase 5. Setiap alat = chunk lazy terpisah (JS awal tidak naik, §8.1).
@@ -482,7 +482,7 @@ Token disimpan di `src/styles/tokens.css` sebagai CSS variables. **TIDAK BOLEH**
 2. Pilih kelas / pilih profil anak
 3. Beranda anak (mapel, streak, lanjutkan belajar)
 4. Peta belajar mapel
-5. Layar soal (tiap format soal) + **layar Explore** (CR-011: alat manipulatif Math, alat pola Art, alat "coba benda" berbasis data; CR-012/CR-013: mockup v3, toggle Explore/Challenge, kerangka sama dengan versi lama)
+5. Layar soal (tiap format soal) + **layar Explore** (CR-011: alat manipulatif Math, alat pola Art, mainan khusus per skill (CR-016/CR-017, toy kit bersama) + Challenge visual; CR-012/CR-013: mockup v3, toggle Explore/Challenge, kerangka sama dengan versi lama)
 6. Feedback benar / salah (CR-012: petunjuk + coba sekali lagi)
 7. Ringkasan sesi (CR-012: penjelasan tiap soal salah + "Tunjukkan")
 8. Mini game (1 contoh)
@@ -1166,3 +1166,4 @@ Masih terbuka:
 | 1.21 | 2 Des 2026 | CR-014: suara on-device. K5, FR-8 (mesin Kokoro EN + arboTTS ID bila lolos gate; Web Speech tetap fallback; unduh model Wi-Fi otomatis, data seluler dengan konfirmasi; teks tidak dikirim ke jaringan), §11 (`speech.ts`), §19 (risiko). Dijadwalkan Fase 5, spike arboTTS lebih awal. Keputusan Bimo: setuju semua rekomendasi. |
 | 1.22 | 6 Des 2026 | CR-015: kotak sama tinggi, hapus label Gratis/Terkunci (grayout + gembok kecil), ikon Font Awesome untuk UI & topik skill (unik per skill), grid Peta 3–4 skill. §9.1 poin 8. harness2 ditolak. Keputusan Bimo: setuju semua rekomendasi. |
 | 1.23 | 6 Des 2026 | CR-016: Landing 8 mapel statis (tanpa grayout/gembok), kotak sama tinggi juga di Landing/Explore/Challenge, **mainan khusus per skill untuk semua mapel** (menggantikan alat `items` data-driven, D-018 b) + Challenge visual. §9.1 poin 9. Keputusan Bimo: mainan khusus per skill; mockup dulu (B16). |
+| 1.24 | 6 Des 2026 | CR-017: selaraskan PRD dengan ADR D-021 (disetujui Bimo). §6.4 (`explore.toy`, `items` dipensiunkan), FR-5 (mainan khusus per skill, seret + alternatif ketuk), §9.3 butir 5. Tidak ada FR/DB/API/harga/auth baru. |
