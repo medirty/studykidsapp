@@ -160,6 +160,10 @@
     </div>
     <ModeToggle {skillId} active="explore" />
   </header>
+  <div class="hint">
+    <p><Spoken text={stepText} {range} /></p>
+    <SpeakButton text={stepText} {onword} />
+  </div>
   <div class="stage">
     {#key round}
       {#if Toy && 'toy' in block}
@@ -180,10 +184,6 @@
         <Tool params={block.params as never} {rng} {reduceMotion} {onchange} />
       {/if}
     {/key}
-  </div>
-  <div class="hint">
-    <p><Spoken text={stepText} {range} /></p>
-    <SpeakButton text={stepText} {onword} />
   </div>
   <div class="again">
     <Button variant="secondary" onclick={newThings}>
