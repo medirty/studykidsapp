@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id" data-lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore v4 (less text) — Mockup StudyKids</title>
+<link rel="icon" href="../brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/mockup.css">
+<link rel="stylesheet" href="assets/soal.css">
+<link rel="stylesheet" href="assets/mockup-v3.css">
+<link rel="stylesheet" href="assets/mockup-v4.css">
+<script src="assets/mockup.js" defer></script>
+<script src="assets/mockup-v3.js" defer></script>
+</head>
+<body>
+<header class="app-header">
+  <a href="index.html"><img src="../brand/logo-horizontal.svg" alt="StudyKids"></a>
+  <div class="row"><a class="btn btn-secondary" href="beranda-v2.html">🏠 <span lang="id">Kelas</span><span lang="en">Grades</span></a><button class="btn btn-secondary" type="button" data-lang-toggle aria-label="ID / EN, ganti bahasa">ID / EN</button></div>
+</header>
+<div class="container topline">
+  <a class="btn btn-secondary round" href="peta-belajar-v2.html" aria-label="Kembali ke peta / Back to map">←</a>
+  <p class="topic"><span aria-hidden="true">🐣</span> <span lang="id">Hewan di sekitar kita</span><span lang="en">Animals around us</span></p>
+  <div class="mode-toggle" role="group" aria-label="Mode">
+    <a class="mode" href="explore-v4.html" aria-current="page">🧭 Explore</a><a class="mode" href="sesi-coba-lagi.html">⭐ Challenge</a>
+  </div>
+</div>
+<main class="container q-main stack">
+  <h1 class="sr"><span lang="id">Explore kelas 1–2: instruksi di atas, benda tanpa label</span><span lang="en">Explore grades 1–2: instruction on top, things without labels</span></h1>
+
+  <section class="stack" aria-labelledby="g12">
+    <h2 id="g12" class="variant"><span lang="id">Kelas 1–2 (pembaca awal)</span><span lang="en">Grades 1–2 (early readers)</span></h2>
+    <div class="instr instr-top"><p aria-live="polite"><span lang="id">Ketuk hewan, dengarkan namanya, lalu lihat di mana ia tinggal!</span><span lang="en">Tap an animal, hear its name, then see where it lives!</span></p><button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></div>
+    <section class="toy" aria-label="Hewan / Animals">
+      <ul class="items icon-only" aria-label="Hewan / Animals">
+        <li><button class="item tried" type="button" aria-label="anak ayam / chick"><span aria-hidden="true">🐥</span></button></li>
+        <li><button class="item" type="button" aria-label="ikan / fish"><span aria-hidden="true">🐟</span></button></li>
+        <li><button class="item" type="button" aria-label="kucing / cat"><span aria-hidden="true">🐱</span></button></li>
+        <li><button class="item" type="button" aria-label="kelinci / rabbit"><span aria-hidden="true">🐰</span></button></li>
+        <li><button class="item" type="button" aria-label="burung / bird"><span aria-hidden="true">🐦</span></button></li>
+        <li><button class="item" type="button" aria-label="sapi / cow"><span aria-hidden="true">🐮</span></button></li>
+      </ul>
+    </section>
+    <p class="result status status-ok" aria-live="polite"><span lang="id">Anak ayam tinggal di kandang.</span><span lang="en">The chick lives in the coop.</span> <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></p>
+  </section>
+
+  <section class="stack" aria-labelledby="g36">
+    <h2 id="g36" class="variant"><span lang="id">Kelas 3+ (label tetap tampil)</span><span lang="en">Grades 3+ (labels stay)</span></h2>
+    <div class="instr instr-top"><p aria-live="polite"><span lang="id">Ketuk hewan lalu lihat di mana ia tinggal.</span><span lang="en">Tap an animal and see where it lives.</span></p><button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></div>
+    <section class="toy" aria-label="Hewan / Animals">
+      <ul class="items" aria-label="Hewan / Animals">
+        <li><button class="item tried" type="button"><span aria-hidden="true">🐥</span><span><span lang="id">anak ayam</span><span lang="en">chick</span></span></button></li>
+        <li><button class="item" type="button"><span aria-hidden="true">🐟</span><span><span lang="id">ikan</span><span lang="en">fish</span></span></button></li>
+        <li><button class="item" type="button"><span aria-hidden="true">🐱</span><span><span lang="id">kucing</span><span lang="en">cat</span></span></button></li>
+      </ul>
+    </section>
+    <p class="result status status-ok" aria-live="polite"><span lang="id">Anak ayam tinggal di kandang.</span><span lang="en">The chick lives in the coop.</span> <button class="btn btn-secondary speak" type="button" aria-label="Dengarkan lagi / Hear it again">🔊</button></p>
+  </section>
+
+  <p class="design-note"><strong>Catatan desain (CR-018, menunggu B20):</strong> urutan atas → bawah = instruksi (🔊) → mainan → penjelasan hasil (🔊). Kelas 1–2: benda hanya ikon besar; nama ada di <code>aria-label</code>/<code>title</code> dan <strong>dibacakan saat benda diketuk atau diambil</strong>; kelas 3+ tetap berlabel. Benda yang sudah dicoba ditandai ✓ + garis putus-putus (bukan warna saja). Urutan suara: instruksi (sekali saat masuk) &gt; hasil &gt; nama benda; nama benda tidak memotong instruksi/hasil. Tanpa Web Speech: benda diam, ikon tetap jelas. Mockup ini memakai emoji sebagai ikon; target sentuh ≥ 48 px; <code>prefers-reduced-motion</code>: tanpa gerak.</p>
+</main>
+</body>
+</html>

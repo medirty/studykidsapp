@@ -1,0 +1,10 @@
+/* CR-018: Explore less text — instruksi di atas, benda tanpa label (kelas 1-2) */
+.variant { margin: 0; font: var(--weight-heading) var(--text-lg) var(--font-heading); }
+.instr-top { padding: var(--space-3); border: 3px solid var(--color-sunny); border-radius: var(--radius-md); background: var(--color-surface); }
+.items.icon-only .item { min-height: 112px; }
+.items.icon-only .item > span:first-child { font-size: var(--text-3xl); }
+.result { align-items: center; justify-content: center; text-align: center; }
+.result .speak { flex: none; min-width: var(--tap-min); min-height: var(--tap-min); padding: 0; }
+@media (min-width: 820px) {
+  .items.icon-only .item { min-height: 140px; }
+}

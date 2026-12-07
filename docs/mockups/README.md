@@ -50,6 +50,8 @@ File: `peta-belajar-v2` (unit = pulau, skill = simpul zig-zag, ≥ 72 px; selesa
 
 ## Mockup v3 — CR-012 "mainan dulu, soal kemudian" (T3.23l, 1 Des 2026) — menunggu B14
 
+**CR-018 (B20, menunggu persetujuan):** `explore-v4` = Explore "less text" (instruksi + 🔊 di atas, benda hanya ikon untuk kelas 1–2 dengan nama via `aria-label` + suara ketuk, penjelasan hasil di bawah; kelas 3+ tetap berlabel), gaya `assets/mockup-v4.css`.
+
 File (8; diperbarui mengikuti UX versi lama, CR-013: toggle Explore/Challenge, "Benda baru 🔄", tombol Check hijau, banner petunjuk kuning): `explore-counters` (benda + kotak sepuluh, tambah/kurang), `explore-array` (kisi susun, kali/bagi), `explore-pola` (pita pola Art), `explore-benda` (alat "coba benda" berbasis data, seperti Tes Magnet versi lama, CR-013), `sesi-coba-lagi` (petunjuk + coba sekali lagi, pilihan salah "✗ dicoba" + garis putus-putus), `ringkasan-v3` (penjelasan tiap soal salah + 🔊 + "Tunjukkan"), `tunjukkan` (peragaan jawaban benar), `gaya-v3` (font Fredoka, tombol 3D, kartu bulat, Kiko bereaksi). Gaya: `assets/mockup-v3.css` + `mockup-v3.js` (hanya token; font judul Fredoka lewat `--font-heading`, berkas ttf di `assets/fonts/` hanya untuk pratinjau mockup, versi aplikasi self-host woff2 di T3.23m). Header aplikasi & Landing tidak diubah (CR-012 no. 4). Status tidak hanya warna; `prefers-reduced-motion` dan sorot kata (kelas 1–2) dicatat di tiap catatan desain.
 
 ### Kontras (rumus WCAG, sama dengan `contrast.test.ts`)
