@@ -591,92 +591,73 @@
         "en": "Eat fruit and vegetables, drink water, wash your hands and sleep enough."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🍽️",
-            "label": {
-              "id": "Piring makan",
-              "en": "Dinner plate"
-            }
+        "toy": "healthy-plate",
+        "text": {
+          "a": {
+            "id": "Setiap hari",
+            "en": "Every day"
           },
-          "things": [
-            {
-              "icon": "🥦",
-              "label": {
-                "id": "Sayur",
-                "en": "Vegetables"
-              },
-              "result": {
-                "id": "Sayur membuat tubuh kuat dan sehat.",
-                "en": "Vegetables keep your body strong and healthy."
-              }
-            },
-            {
-              "icon": "🍎",
-              "label": {
-                "id": "Buah",
-                "en": "Fruit"
-              },
-              "result": {
-                "id": "Buah kaya vitamin.",
-                "en": "Fruit is full of vitamins."
-              }
-            },
-            {
-              "icon": "🍚",
-              "label": {
-                "id": "Nasi",
-                "en": "Rice"
-              },
-              "result": {
-                "id": "Nasi memberi tenaga.",
-                "en": "Rice gives you energy."
-              }
-            },
-            {
-              "icon": "🥚",
-              "label": {
-                "id": "Telur",
-                "en": "Egg"
-              },
-              "result": {
-                "id": "Telur membantu tubuh tumbuh.",
-                "en": "Eggs help your body grow."
-              }
-            },
-            {
-              "icon": "🥛",
-              "label": {
-                "id": "Susu",
-                "en": "Milk"
-              },
-              "result": {
-                "id": "Susu baik untuk tulang dan gigi.",
-                "en": "Milk is good for bones and teeth."
-              }
-            },
-            {
-              "icon": "🍬",
-              "label": {
-                "id": "Permen",
-                "en": "Sweets"
-              },
-              "result": {
-                "id": "Permen enak, tetapi jangan terlalu sering.",
-                "en": "Sweets are tasty, but not too often."
-              }
-            }
-          ]
+          "b": {
+            "id": "Sesekali saja",
+            "en": "Only sometimes"
+          },
+          "veg": {
+            "id": "Sayur",
+            "en": "Vegetables"
+          },
+          "vegWhy": {
+            "id": "Sayur membuat tubuh kuat dan sehat.",
+            "en": "Vegetables keep your body strong and healthy."
+          },
+          "fruit": {
+            "id": "Buah",
+            "en": "Fruit"
+          },
+          "fruitWhy": {
+            "id": "Buah kaya vitamin.",
+            "en": "Fruit is full of vitamins."
+          },
+          "milk": {
+            "id": "Susu",
+            "en": "Milk"
+          },
+          "milkWhy": {
+            "id": "Susu baik untuk tulang dan gigi.",
+            "en": "Milk is good for bones and teeth."
+          },
+          "sweets": {
+            "id": "Permen",
+            "en": "Sweets"
+          },
+          "sweetsWhy": {
+            "id": "Permen enak, tetapi jangan terlalu sering.",
+            "en": "Sweets are tasty, but not too often."
+          },
+          "soda": {
+            "id": "Minuman manis",
+            "en": "Sugary drink"
+          },
+          "sodaWhy": {
+            "id": "Minuman manis cukup sesekali. Air putih lebih baik.",
+            "en": "Sugary drinks are for sometimes. Water is better."
+          },
+          "chips": {
+            "id": "Keripik",
+            "en": "Chips"
+          },
+          "chipsWhy": {
+            "id": "Keripik enak, tetapi jangan terlalu sering.",
+            "en": "Chips are tasty, but not too often."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Bathing, brushing teeth and keeping the class clean keep us healthy."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🧼",
-            "label": {
-              "id": "Sabun",
-              "en": "Soap"
-            }
+        "toy": "clean-habits",
+        "text": {
+          "a": {
+            "id": "Kebiasaan bersih",
+            "en": "Clean habit"
           },
-          "things": [
-            {
-              "icon": "🖐️",
-              "label": {
-                "id": "Tangan kotor",
-                "en": "Dirty hands"
-              },
-              "result": {
-                "id": "Cuci tangan dengan sabun sebelum makan.",
-                "en": "Wash your hands with soap before eating."
-              }
-            },
-            {
-              "icon": "🪥",
-              "label": {
-                "id": "Gigi",
-                "en": "Teeth"
-              },
-              "result": {
-                "id": "Sikat gigi pagi dan malam.",
-                "en": "Brush your teeth morning and night."
-              }
-            },
-            {
-              "icon": "🛁",
-              "label": {
-                "id": "Mandi",
-                "en": "Bath"
-              },
-              "result": {
-                "id": "Mandi membuat badan segar dan bersih.",
-                "en": "A bath makes you fresh and clean."
-              }
-            },
-            {
-              "icon": "👕",
-              "label": {
-                "id": "Baju kotor",
-                "en": "Dirty shirt"
-              },
-              "result": {
-                "id": "Ganti baju yang kotor dengan yang bersih.",
-                "en": "Change a dirty shirt for a clean one."
-              }
-            },
-            {
-              "icon": "✂️",
-              "label": {
-                "id": "Kuku panjang",
-                "en": "Long nails"
-              },
-              "result": {
-                "id": "Potong kuku supaya kuman tidak bersembunyi.",
-                "en": "Cut your nails so germs cannot hide."
-              }
-            },
-            {
-              "icon": "🤧",
-              "label": {
-                "id": "Bersin",
-                "en": "Sneeze"
-              },
-              "result": {
-                "id": "Tutup mulut dan hidung saat bersin.",
-                "en": "Cover your mouth and nose when you sneeze."
-              }
-            }
-          ]
+          "b": {
+            "id": "Kuman senang",
+            "en": "Germs love it"
+          },
+          "hands": {
+            "id": "Cuci tangan sebelum makan",
+            "en": "Wash hands before eating"
+          },
+          "handsWhy": {
+            "id": "Cuci tangan dengan sabun sebelum makan.",
+            "en": "Wash your hands with soap before eating."
+          },
+          "teeth": {
+            "id": "Sikat gigi pagi dan malam",
+            "en": "Brush teeth morning and night"
+          },
+          "teethWhy": {
+            "id": "Sikat gigi pagi dan malam.",
+            "en": "Brush your teeth morning and night."
+          },
+          "bath": {
+            "id": "Mandi",
+            "en": "Taking a bath"
+          },
+          "bathWhy": {
+            "id": "Mandi membuat badan segar dan bersih.",
+            "en": "A bath makes you fresh and clean."
+          },
+          "shirt": {
+            "id": "Memakai baju kotor",
+            "en": "Wearing a dirty shirt"
+          },
+          "shirtWhy": {
+            "id": "Ganti baju yang kotor dengan yang bersih.",
+            "en": "Change a dirty shirt for a clean one."
+          },
+          "nails": {
+            "id": "Kuku panjang dan kotor",
+            "en": "Long, dirty nails"
+          },
+          "nailsWhy": {
+            "id": "Potong kuku supaya kuman tidak bersembunyi.",
+            "en": "Cut your nails so germs cannot hide."
+          },
+          "sneeze": {
+            "id": "Bersin tanpa menutup mulut",
+            "en": "Sneezing without covering"
+          },
+          "sneezeWhy": {
+            "id": "Tutup mulut dan hidung saat bersin.",
+            "en": "Cover your mouth and nose when you sneeze."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Active play, regular meals and enough sleep make the body strong."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🧒",
-            "label": {
-              "id": "Tubuhku",
-              "en": "My body"
-            }
+        "toy": "rest-and-play",
+        "text": {
+          "a": {
+            "id": "Baik untuk tubuhku",
+            "en": "Good for my body"
           },
-          "things": [
-            {
-              "icon": "🏃",
-              "label": {
-                "id": "Berlari",
-                "en": "Running"
-              },
-              "result": {
-                "id": "Berlari membuat jantung dan kaki kuat.",
-                "en": "Running makes your heart and legs strong."
-              }
-            },
-            {
-              "icon": "⚽",
-              "label": {
-                "id": "Bermain bola",
-                "en": "Playing ball"
-              },
-              "result": {
-                "id": "Bermain bola membuat tubuh aktif dan senang.",
-                "en": "Playing ball keeps you active and happy."
-              }
-            },
-            {
-              "icon": "😴",
-              "label": {
-                "id": "Tidur",
-                "en": "Sleeping"
-              },
-              "result": {
-                "id": "Tidur cukup membuat tubuh dan otak segar.",
-                "en": "Enough sleep keeps your body and brain fresh."
-              }
-            },
-            {
-              "icon": "📱",
-              "label": {
-                "id": "Layar",
-                "en": "Screen"
-              },
-              "result": {
-                "id": "Terlalu lama menatap layar membuat mata lelah. Istirahatkan matamu.",
-                "en": "Looking at a screen too long tires your eyes. Give them a rest."
-              }
-            },
-            {
-              "icon": "🧘",
-              "label": {
-                "id": "Peregangan",
-                "en": "Stretching"
-              },
-              "result": {
-                "id": "Peregangan membuat badan lentur.",
-                "en": "Stretching keeps your body bendy."
-              }
-            },
-            {
-              "icon": "💧",
-              "label": {
-                "id": "Minum air",
-                "en": "Drinking water"
-              },
-              "result": {
-                "id": "Minum air setelah bermain supaya tidak haus.",
-                "en": "Drink water after playing so you do not get thirsty."
-              }
-            }
-          ]
+          "b": {
+            "id": "Kurangi dulu",
+            "en": "Take it easy"
+          },
+          "run": {
+            "id": "Berlari",
+            "en": "Running"
+          },
+          "runWhy": {
+            "id": "Berlari membuat jantung dan kaki kuat.",
+            "en": "Running makes your heart and legs strong."
+          },
+          "stretch": {
+            "id": "Peregangan",
+            "en": "Stretching"
+          },
+          "stretchWhy": {
+            "id": "Peregangan membuat badan lentur.",
+            "en": "Stretching keeps your body bendy."
+          },
+          "sleep": {
+            "id": "Tidur cukup",
+            "en": "Enough sleep"
+          },
+          "sleepWhy": {
+            "id": "Tidur cukup membuat tubuh dan otak segar.",
+            "en": "Enough sleep keeps your body and brain fresh."
+          },
+          "screen": {
+            "id": "Layar berjam-jam",
+            "en": "Screen for hours"
+          },
+          "screenWhy": {
+            "id": "Terlalu lama menatap layar membuat mata lelah. Istirahatkan matamu.",
+            "en": "Looking at a screen too long tires your eyes. Give them a rest."
+          },
+          "late": {
+            "id": "Begadang",
+            "en": "Staying up late"
+          },
+          "lateWhy": {
+            "id": "Begadang membuat tubuh lelah. Tidurlah tepat waktu.",
+            "en": "Staying up late makes you tired. Go to bed on time."
+          },
+          "thirst": {
+            "id": "Menahan haus setelah main",
+            "en": "Skipping a drink after play"
+          },
+          "thirstWhy": {
+            "id": "Minum air setelah bermain supaya tidak haus.",
+            "en": "Drink water after playing so you do not get thirsty."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
