@@ -46,9 +46,12 @@
     if (to !== target || moved.includes(id)) return;
     moved.push(id);
     sfx.tick();
-    const sentence = adding
-      ? `${amount} + ${total - amount} = ${total}`
-      : `${n1} − ${amount} = ${n1 - amount}`;
+    // add: only what is placed so far, the full sum once everything is in (never the remainder)
+    const sentence = !adding
+      ? `${n1} − ${amount} = ${n1 - amount}`
+      : moved.length < movers.length
+        ? `${amount}`
+        : `${n1} + ${n2} = ${total}`;
     onchange({ id: sentence, en: sentence });
     if (tried.mark(id)) celebrate();
   }
