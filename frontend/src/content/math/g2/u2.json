@@ -27,24 +27,33 @@
         "en": "Subtract the ones from the ones, then the tens from the tens."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 20 },
+        "toy": "coin-jar",
+        "text": {
+          "place": {
+            "id": "Toples",
+            "en": "Jar"
+          },
+          "away": {
+            "id": "Dibelanjakan",
+            "en": "Spent"
+          },
+          "ten": {
+            "id": "Koin puluhan",
+            "en": "Ten coin"
+          },
+          "one": {
+            "id": "Koin satuan",
+            "en": "One coin"
+          }
+        },
         "steps": [
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
+            "id": "Ketuk koin atau seret ke \"Dibelanjakan\". Puluhan dulu, lalu satuan.",
+            "en": "Tap a coin or drag it to \"Spent\". Tens first, then ones."
           },
           {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Lihat sisa koin di toples di kalimat angka.",
+            "en": "See the coins left in the jar in the number sentence."
           }
         ]
       }
@@ -71,24 +80,33 @@
         "en": "If the ones are too small, borrow 1 ten and turn it into 10 ones."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 20 },
+        "toy": "sticker-book",
+        "text": {
+          "place": {
+            "id": "Buku stiker",
+            "en": "Sticker book"
+          },
+          "away": {
+            "id": "Dihadiahkan",
+            "en": "Given away"
+          },
+          "ten": {
+            "id": "Bintang puluhan",
+            "en": "Ten star"
+          },
+          "one": {
+            "id": "Stiker satuan",
+            "en": "One sticker"
+          }
+        },
         "steps": [
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
+            "id": "Ambil satuan. Kalau satuan habis, satu puluhan pecah jadi 10 satuan!",
+            "en": "Take ones. When the ones run out, a ten breaks into 10 ones!"
           },
           {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Itu cara meminjam: 1 puluhan jadi 10 satuan.",
+            "en": "That is borrowing: 1 ten becomes 10 ones."
           }
         ]
       }
@@ -739,24 +757,33 @@
         "en": "Find the starting number and the number taken away, then subtract."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 20 },
+        "toy": "market-basket",
+        "text": {
+          "place": {
+            "id": "Keranjang",
+            "en": "Basket"
+          },
+          "away": {
+            "id": "Dibeli orang",
+            "en": "Bought"
+          },
+          "ten": {
+            "id": "Ikat 10 wortel",
+            "en": "Bunch of 10 carrots"
+          },
+          "one": {
+            "id": "Tomat",
+            "en": "Tomato"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
+            "id": "Peragakan cerita: ketuk atau seret barang yang diambil.",
+            "en": "Act out the story: tap or drag the things that are taken."
           },
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
-          },
-          {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
+            "id": "Baca sisa barang di keranjang.",
+            "en": "Read what is left in the basket."
           }
         ]
       }
