@@ -591,92 +591,69 @@
         "en": "Geometric shapes (square, circle) are neat. Organic shapes (leaves, clouds) flow freely. Lines make the edges of shapes."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "line-shape",
+        "text": {
           "target": {
-            "icon": "🖼️",
-            "label": {
-              "id": "Gambar",
-              "en": "Picture"
-            }
+            "id": "Gambar",
+            "en": "Picture"
           },
-          "things": [
-            {
-              "icon": "➖",
-              "label": {
-                "id": "Garis datar",
-                "en": "Horizontal line"
-              },
-              "result": {
-                "id": "Garis datar terasa tenang.",
-                "en": "A horizontal line feels calm."
-              }
-            },
-            {
-              "icon": "📈",
-              "label": {
-                "id": "Garis miring",
-                "en": "Slanted line"
-              },
-              "result": {
-                "id": "Garis miring terasa bergerak.",
-                "en": "A slanted line feels like movement."
-              }
-            },
-            {
-              "icon": "⬆️",
-              "label": {
-                "id": "Garis tegak",
-                "en": "Vertical line"
-              },
-              "result": {
-                "id": "Garis tegak terasa kuat dan tinggi.",
-                "en": "A vertical line feels strong and tall."
-              }
-            },
-            {
-              "icon": "⚡",
-              "label": {
-                "id": "Garis zig-zag",
-                "en": "Zig-zag line"
-              },
-              "result": {
-                "id": "Garis zig-zag terasa ramai dan tegang.",
-                "en": "A zig-zag line feels busy and tense."
-              }
-            },
-            {
-              "icon": "🔵",
-              "label": {
-                "id": "Bentuk geometris",
-                "en": "Geometric shape"
-              },
-              "result": {
-                "id": "Lingkaran, persegi, dan segitiga adalah bentuk geometris.",
-                "en": "Circles, squares and triangles are geometric shapes."
-              }
-            },
-            {
-              "icon": "🍃",
-              "label": {
-                "id": "Bentuk organik",
-                "en": "Organic shape"
-              },
-              "result": {
-                "id": "Bentuk organik tidak beraturan, seperti daun dan awan.",
-                "en": "Organic shapes are irregular, like leaves and clouds."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Garis datar",
+            "en": "Horizontal line"
+          },
+          "t1Say": {
+            "id": "Garis datar terasa tenang.",
+            "en": "A horizontal line feels calm."
+          },
+          "t2": {
+            "id": "Garis miring",
+            "en": "Slanted line"
+          },
+          "t2Say": {
+            "id": "Garis miring terasa bergerak.",
+            "en": "A slanted line feels like movement."
+          },
+          "t3": {
+            "id": "Garis tegak",
+            "en": "Vertical line"
+          },
+          "t3Say": {
+            "id": "Garis tegak terasa kuat dan tinggi.",
+            "en": "A vertical line feels strong and tall."
+          },
+          "t4": {
+            "id": "Garis zig-zag",
+            "en": "Zig-zag line"
+          },
+          "t4Say": {
+            "id": "Garis zig-zag terasa ramai dan tegang.",
+            "en": "A zig-zag line feels busy and tense."
+          },
+          "t5": {
+            "id": "Bentuk geometris",
+            "en": "Geometric shape"
+          },
+          "t5Say": {
+            "id": "Lingkaran, persegi, dan segitiga adalah bentuk geometris.",
+            "en": "Circles, squares and triangles are geometric shapes."
+          },
+          "t6": {
+            "id": "Bentuk organik",
+            "en": "Organic shape"
+          },
+          "t6Say": {
+            "id": "Bentuk organik tidak beraturan, seperti daun dan awan.",
+            "en": "Organic shapes are irregular, like leaves and clouds."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
@@ -1267,92 +1244,69 @@
         "en": "Texture is how a surface feels: smooth, rough, soft. A drawing can look near (foreground) or far (background)."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "texture-touch",
+        "text": {
           "target": {
-            "icon": "🖐️",
-            "label": {
-              "id": "Raba",
-              "en": "Touch"
-            }
+            "id": "Raba",
+            "en": "Touch"
           },
-          "things": [
-            {
-              "icon": "🪨",
-              "label": {
-                "id": "Batu",
-                "en": "Stone"
-              },
-              "result": {
-                "id": "Batu terasa kasar.",
-                "en": "A stone feels rough."
-              }
-            },
-            {
-              "icon": "🧶",
-              "label": {
-                "id": "Wol",
-                "en": "Wool"
-              },
-              "result": {
-                "id": "Wol terasa lembut.",
-                "en": "Wool feels soft."
-              }
-            },
-            {
-              "icon": "🪟",
-              "label": {
-                "id": "Kaca",
-                "en": "Glass"
-              },
-              "result": {
-                "id": "Kaca terasa licin.",
-                "en": "Glass feels smooth."
-              }
-            },
-            {
-              "icon": "🌵",
-              "label": {
-                "id": "Kaktus",
-                "en": "Cactus"
-              },
-              "result": {
-                "id": "Kaktus terasa tajam.",
-                "en": "A cactus feels prickly."
-              }
-            },
-            {
-              "icon": "🏔️",
-              "label": {
-                "id": "Gunung jauh",
-                "en": "Distant mountain"
-              },
-              "result": {
-                "id": "Benda yang jauh tampak lebih kecil dan pudar.",
-                "en": "Faraway things look smaller and fainter."
-              }
-            },
-            {
-              "icon": "🌳",
-              "label": {
-                "id": "Pohon dekat",
-                "en": "Near tree"
-              },
-              "result": {
-                "id": "Benda yang dekat tampak besar dan jelas.",
-                "en": "Close things look big and clear."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Batu",
+            "en": "Stone"
+          },
+          "t1Say": {
+            "id": "Batu terasa kasar.",
+            "en": "A stone feels rough."
+          },
+          "t2": {
+            "id": "Wol",
+            "en": "Wool"
+          },
+          "t2Say": {
+            "id": "Wol terasa lembut.",
+            "en": "Wool feels soft."
+          },
+          "t3": {
+            "id": "Kaca",
+            "en": "Glass"
+          },
+          "t3Say": {
+            "id": "Kaca terasa licin.",
+            "en": "Glass feels smooth."
+          },
+          "t4": {
+            "id": "Kaktus",
+            "en": "Cactus"
+          },
+          "t4Say": {
+            "id": "Kaktus terasa tajam.",
+            "en": "A cactus feels prickly."
+          },
+          "t5": {
+            "id": "Gunung jauh",
+            "en": "Distant mountain"
+          },
+          "t5Say": {
+            "id": "Benda yang jauh tampak lebih kecil dan pudar.",
+            "en": "Faraway things look smaller and fainter."
+          },
+          "t6": {
+            "id": "Pohon dekat",
+            "en": "Near tree"
+          },
+          "t6Say": {
+            "id": "Benda yang dekat tampak besar dan jelas.",
+            "en": "Close things look big and clear."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
@@ -1943,92 +1897,69 @@
         "en": "Opposite colours (like blue–orange) make a picture stand out. Neighbouring colours look harmonious."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "mood-colour",
+        "text": {
           "target": {
-            "icon": "🖼️",
-            "label": {
-              "id": "Lukisan",
-              "en": "Painting"
-            }
+            "id": "Lukisan",
+            "en": "Painting"
           },
-          "things": [
-            {
-              "icon": "🌅",
-              "label": {
-                "id": "Matahari terbenam",
-                "en": "Sunset"
-              },
-              "result": {
-                "id": "Warna hangat memberi suasana hangat.",
-                "en": "Warm colours give a warm feeling."
-              }
-            },
-            {
-              "icon": "🌌",
-              "label": {
-                "id": "Malam",
-                "en": "Night sky"
-              },
-              "result": {
-                "id": "Biru tua memberi suasana tenang.",
-                "en": "Dark blue gives a calm feeling."
-              }
-            },
-            {
-              "icon": "🌷",
-              "label": {
-                "id": "Taman bunga",
-                "en": "Flower garden"
-              },
-              "result": {
-                "id": "Warna cerah membuat suasana ceria.",
-                "en": "Bright colours make a cheerful feeling."
-              }
-            },
-            {
-              "icon": "🌫️",
-              "label": {
-                "id": "Kabut",
-                "en": "Fog"
-              },
-              "result": {
-                "id": "Warna pudar memberi kesan sendu.",
-                "en": "Faded colours give a gloomy feeling."
-              }
-            },
-            {
-              "icon": "🟥🟩",
-              "label": {
-                "id": "Merah dan hijau",
-                "en": "Red and green"
-              },
-              "result": {
-                "id": "Warna yang berlawanan tampak mencolok.",
-                "en": "Opposite colours look striking."
-              }
-            },
-            {
-              "icon": "🎭",
-              "label": {
-                "id": "Suasana",
-                "en": "Mood"
-              },
-              "result": {
-                "id": "Pelukis memilih warna untuk menciptakan suasana.",
-                "en": "Painters choose colours to create a mood."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Matahari terbenam",
+            "en": "Sunset"
+          },
+          "t1Say": {
+            "id": "Warna hangat memberi suasana hangat.",
+            "en": "Warm colours give a warm feeling."
+          },
+          "t2": {
+            "id": "Malam",
+            "en": "Night sky"
+          },
+          "t2Say": {
+            "id": "Biru tua memberi suasana tenang.",
+            "en": "Dark blue gives a calm feeling."
+          },
+          "t3": {
+            "id": "Taman bunga",
+            "en": "Flower garden"
+          },
+          "t3Say": {
+            "id": "Warna cerah membuat suasana ceria.",
+            "en": "Bright colours make a cheerful feeling."
+          },
+          "t4": {
+            "id": "Kabut",
+            "en": "Fog"
+          },
+          "t4Say": {
+            "id": "Warna pudar memberi kesan sendu.",
+            "en": "Faded colours give a gloomy feeling."
+          },
+          "t5": {
+            "id": "Merah dan hijau",
+            "en": "Red and green"
+          },
+          "t5Say": {
+            "id": "Warna yang berlawanan tampak mencolok.",
+            "en": "Opposite colours look striking."
+          },
+          "t6": {
+            "id": "Suasana",
+            "en": "Mood"
+          },
+          "t6Say": {
+            "id": "Pelukis memilih warna untuk menciptakan suasana.",
+            "en": "Painters choose colours to create a mood."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu benda, lalu ketuk kotak atau seret ke kotak.",
+            "en": "Pick a thing, then tap the box or drag it there."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Coba semua benda!",
+            "en": "Try every thing!"
           }
         ]
       }
