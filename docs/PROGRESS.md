@@ -174,7 +174,7 @@
 - [x] Fix kalimat Math g2 (CR-018 butir 3, 7 Des 2026, branch `fix/math-g2-sentence`): akar = `Blocks.svelte` menulis `amount + (total − amount)`; kini yang ditaruh saja, kalimat penuh di akhir; tes merah → hijau, `npm run check` hijau (vitest 1130, JS awal 48,70 KB).
 - [x] T3.34g `[sonnet]` CR-018 mockup Explore v4: instruksi di atas, benda tanpa label (ikon + suara), penjelasan di bawah (360/820/1180, axe) → B20.
   - Bukti (7 Des 2026, branch `feat/f3-mockup-explore-v4`): `docs/mockups/explore-v4.html` (kelas 1–2 ikon tanpa label + kelas 3+ berlabel; urutan instruksi 🔊 → mainan → hasil; catatan suara), ditautkan di `index.html`. `mockups.spec.ts` (overflow 360/1280 + axe + lang) lolos untuk halaman baru; potret 360 dicek, 820/1180 hanya via spec overflow. **PR belum di-merge: menunggu B20 (Bimo).**
-- [ ] B20 Bimo menyetujui mockup T3.34g (perubahan besar tampilan).
+- [x] B20 Bimo menyetujui mockup T3.34g — "mockup v4 disetujui", 7 Des 2026.
 - [ ] T3.34h `[sonnet]` CR-018 kit `Thing`: label tersembunyi kelas 1–2 (`aria-label`/`title` tetap), ketuk/ambil = `host.speak(nama)` + tick; kelas 3+ tetap berlabel; tes + axe; cek nama benda ID/EN.
 - [ ] T3.34i `[sonnet]` CR-018 tata letak Explore: instruksi (🔊) di atas mainan, penjelasan hasil di bawah; 360/820/1180.
 - [ ] T3.34j `[opus]` CR-018 antrian suara di `speech.ts` (menyentuh engine suara): prioritas instruksi > hasil > nama benda, instruksi sekali saat masuk, tanpa saling memotong; audit auto-baca vs `SpeakButton`/`QuestionPrompt`; TDD.
