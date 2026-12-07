@@ -56,7 +56,7 @@ test('Explore: toggle (Explore aktif), petunjuk pertama, lalu kalimat hasil + pe
   expect(screen.getByText('Lihat hasilnya.')).toBeTruthy();
 });
 
-test('Explore: instruksi dibaca sekali saat masuk, tidak lagi saat langkah berganti (CR-018)', async () => {
+test('Explore: petunjuk teks saja, tanpa baca otomatis dan tanpa tombol suara; hasil tetap bisa didengar (CR-019)', async () => {
   const spoken: string[] = [];
   vi.stubGlobal(
     'SpeechSynthesisUtterance',
@@ -78,7 +78,11 @@ test('Explore: instruksi dibaca sekali saat masuk, tidak lagi saat langkah berga
     render(Explore, { params: { skillId: S1 } });
     await fireEvent.click(await screen.findByRole('button', { name: 'Ketuk alat' }));
     expect(screen.getByText('Lihat hasilnya.')).toBeTruthy();
-    expect(spoken).toEqual(['Ketuk alatnya.']);
+    expect(spoken).toEqual([]);
+    // satu-satunya 🔊 = milik kalimat hasil, bukan petunjuk
+    const listen = screen.getAllByRole('button', { name: 'Dengarkan' });
+    expect(listen).toHaveLength(1);
+    expect(screen.getByRole('status', { name: 'Hasil' }).contains(listen[0]!)).toBe(true);
   } finally {
     settings.prefs.autoRead = false;
     cleanup();

@@ -1,11 +1,10 @@
 <script lang="ts">
-  import { untrack, type Component } from 'svelte';
+  import type { Component } from 'svelte';
   import { loc } from '../components/question/text';
   import BackButton from '../components/ui/BackButton.svelte';
   import Button from '../components/ui/Button.svelte';
   import Kiko from '../components/ui/Kiko.svelte';
   import ModeToggle from '../components/ui/ModeToggle.svelte';
-  import Spoken from '../components/ui/Spoken.svelte';
   import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
   import Icon from '../components/ui/Icon.svelte';
   import { loadSkillIcons } from '../components/ui/skillIcons';
@@ -55,8 +54,6 @@
     (me?.prefs.reduceMotion ?? false) || matchMedia('(prefers-reduced-motion: reduce)').matches,
   );
   const stepText = $derived(block ? loc(block.steps[step]) : '');
-  let range = $state<[number, number]>([-1, -1]);
-  const onword = (a: number, b: number) => (range = [a, b]);
 
   async function start(id: string) {
     phase = 'loading';
@@ -120,13 +117,8 @@
   $effect(() => {
     if (me && skillId) void start(skillId);
   });
-  // Baca otomatis hanya bila diaktifkan (FR-8); tanpa Web Speech = diam. Instruksi dibaca
-  // sekali saat layar siap, bukan tiap langkah (CR-018); langkah berikutnya lewat 🔊.
-  $effect(() => {
-    const text = untrack(() => stepText);
-    if (phase === 'ready' && settings.prefs.autoRead && text) speak(text, getLocale(), onword);
-    return stopSpeaking;
-  });
+  // Petunjuk = teks saja (CR-019); hanya hentikan suara nama/hasil saat layar ditinggalkan.
+  $effect(() => stopSpeaking);
 </script>
 
 {#if !me}
@@ -162,8 +154,7 @@
     <ModeToggle {skillId} active="explore" />
   </header>
   <div class="hint">
-    <p><Spoken text={stepText} {range} /></p>
-    <SpeakButton text={stepText} {onword} />
+    <p>{stepText}</p>
   </div>
   <div class="stage">
     {#key round}
