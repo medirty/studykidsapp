@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Component } from 'svelte';
+  import { untrack, type Component } from 'svelte';
   import { loc } from '../components/question/text';
   import BackButton from '../components/ui/BackButton.svelte';
   import Button from '../components/ui/Button.svelte';
@@ -89,12 +89,12 @@
     },
     say(name) {
       sfx.tick();
-      speak(name, getLocale(), undefined);
+      speak(name, getLocale(), undefined, 'name');
     },
   });
 
   const host = {
-    speak: (x: LocalizedText) => speak(loc(x), getLocale(), undefined),
+    speak: (x: LocalizedText) => speak(loc(x), getLocale(), undefined, 'result'),
     sfx,
     celebrate() {
       if (allDone) return; // sekali per putaran
@@ -106,7 +106,7 @@
 
   function onchange(next: LocalizedText) {
     sentence = next;
-    if (Toy && settings.prefs.autoRead) speak(loc(next), getLocale(), undefined); // toy: baca hasilnya
+    if (Toy && settings.prefs.autoRead) speak(loc(next), getLocale(), undefined, 'result'); // toy: baca hasilnya
     step = Math.min(step + 1, (block?.steps.length ?? 1) - 1);
   }
 
@@ -120,10 +120,11 @@
   $effect(() => {
     if (me && skillId) void start(skillId);
   });
-  // Baca otomatis hanya bila diaktifkan (FR-8); tanpa Web Speech = diam.
+  // Baca otomatis hanya bila diaktifkan (FR-8); tanpa Web Speech = diam. Instruksi dibaca
+  // sekali saat layar siap, bukan tiap langkah (CR-018); langkah berikutnya lewat 🔊.
   $effect(() => {
-    if (phase === 'ready' && settings.prefs.autoRead && stepText)
-      speak(stepText, getLocale(), onword);
+    const text = untrack(() => stepText);
+    if (phase === 'ready' && settings.prefs.autoRead && text) speak(text, getLocale(), onword);
     return stopSpeaking;
   });
 </script>
