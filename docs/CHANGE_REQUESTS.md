@@ -32,6 +32,7 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 | CR-010 | Latar titik-titik krem jadi latar global (termasuk layar soal) | Diterima, dijadwalkan Fase 3 bersama T3.8 (28 Nov 2026) | v1.16 |
 | CR-014 | Suara on-device: Kokoro (EN) + kandidat arboTTS (ID), Web Speech fallback | Diterima, dijadwalkan Fase 5; spike arboTTS lebih awal (2 Des 2026) | v1.21 |
 | CR-016 | Landing mapel statis, kotak rata di Landing/Explore/Challenge, mainan khusus per skill (semua mapel) | Diterima, Fase 3 sebelum T3.32 (6 Des 2026) | v1.23 |
+| CR-019 | Petunjuk Explore tanpa audio | Diterima, Fase 3 sebelum T3.35b (7 Des 2026) | v1.26 |
 
 ## CR-001 — Aturan subagent & auto-merge PR
 - **Tanggal / Pengaju:** 21 Nov 2026 / Bimo
@@ -441,3 +442,22 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Rekomendasi:** **terima sekarang di Fase 3, sebelum T3.35a**; butir (3) dikerjakan lewat `/fix` segera (tanpa menunggu).
 - **Keputusan Bimo (7 Des 2026):** "terima CR-018, setuju semua": label hanya kelas 1–2; suara nama benda saat ketuk/ambil; kalimat Math g2 = yang sudah ditaruh, kalimat penuh di akhir; mockup dulu (B20). Fix butir 3 dikerjakan lebih dulu (branch `fix/math-g2-sentence`).
 - **Status:** diterima; PRD v1.25 + task (mockup B20, kit label/suara, tata letak, antrian suara `[opus]`, E2E) menyusul.
+
+## CR-019 — Petunjuk Explore tanpa audio
+- **Tanggal / Pengaju:** 7 Des 2026 / Bimo
+- **Deskripsi:** Petunjuk (instruksi langkah) di atas mainan pada setiap Explore tidak perlu ada audionya.
+- **Alasan:** (dari Bimo, belum dirinci) kemungkinan suara instruksi mengganggu/bertabrakan dengan suara nama benda & kalimat hasil yang justru menjadi inti mainan "less text" (CR-018).
+- **Prioritas:** bagus-jika-ada (perubahan kecil, tanpa risiko data).
+- **Analisis dampak:**
+  - **Kode (1 file):** `frontend/src/routes/Explore.svelte` — hapus auto-baca instruksi saat layar siap (`$effect` baris ±123–129), tombol 🔊 petunjuk (`SpeakButton`, baris ±166) dan sorot kata (`Spoken` + `range`/`onword`, baris ±58–59, 165) → petunjuk jadi teks biasa. Suara nama benda (`'name'`) dan kalimat hasil (`'result'`) **tetap**. `speech.ts` tidak perlu diubah (prioritas `instruction` tetap dipakai soal Challenge).
+  - **Tidak terpengaruh:** Challenge (`QuestionPrompt`, `Session`), `Demonstrate.svelte` (demo di Session), Home, mini game. Tidak ada DB/API/auth/harga/engine/mastery.
+  - **PRD:** FR-8 ("Tombol 🔊 pada setiap instruksi … langkah Explore dibacakan"; "instruksi dibaca sekali saat layar masuk") dan FR-5 baris tata letak ("instruksi (🔊)") → dikecualikan untuk petunjuk Explore; riwayat v1.26.
+  - **Tes:** sesuaikan/ tambah tes komponen Explore (petunjuk tidak memanggil `speak`, tanpa tombol 🔊) + cek E2E/axe yang mencari tombol 🔊 di Explore; viewport 360/820/1180.
+  - **Task:** 1 task `[sonnet]` (± 1 sesi). Tidak mengganggu Fase 3; bisa disisipkan sebelum T3.35b.
+- **Risiko:** kelas 1–2 (pembaca awal) kehilangan cara mendengar petunjuk — padahal FR-8 mewajibkan 🔊 untuk kelas 1–2. Mitigasi: petunjuk dibuat sangat pendek/ikonik, Kiko/demonstrasi mainan menjelaskan lewat gerak, kalimat hasil tetap bersuara. Alternatif lebih lunak: hanya matikan **auto-baca** (tombol 🔊 tetap ada bila anak mau).
+- **Pertanyaan untuk Bimo:**
+  1. Hapus **semua** audio petunjuk (auto-baca + tombol 🔊), atau hanya **auto-baca** dan tombol 🔊 tetap ada?
+  2. Berlaku untuk semua kelas (1–6), termasuk kelas 1–2?
+- **Rekomendasi:** **terima sekarang di Fase 3** (1 task `[sonnet]`, sebelum T3.35b). Saran saya: hapus auto-baca untuk semua kelas, tombol 🔊 tetap untuk kelas 1–2 (memenuhi aksesibilitas pembaca awal tanpa suara tabrakan); bila Bimo ingin tanpa audio sama sekali, juga bisa — risikonya di atas.
+- **Keputusan Bimo (7 Des 2026):** "terima CR-019, hapus semua audio petunjuk untuk semua kelas, cukup text": tanpa auto-baca, tanpa tombol 🔊, semua kelas 1–6 (rekomendasi lunak untuk kelas 1–2 tidak dipakai).
+- **Status:** diterima; PRD v1.26; task T3.34l `[sonnet]` sebelum T3.35b.
