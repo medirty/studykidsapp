@@ -591,92 +591,73 @@
         "en": "Differences make us richer. Tolerance means respecting others."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🤝",
-            "label": {
-              "id": "Rukun",
-              "en": "Harmony"
-            }
+        "toy": "tolerance-sort",
+        "text": {
+          "a": {
+            "id": "Toleransi",
+            "en": "Tolerance"
           },
-          "things": [
-            {
-              "icon": "👂",
-              "label": {
-                "id": "Mendengarkan",
-                "en": "Listening"
-              },
-              "result": {
-                "id": "Mendengarkan teman membuat kita saling paham.",
-                "en": "Listening to friends helps us understand each other."
-              }
-            },
-            {
-              "icon": "🧒",
-              "label": {
-                "id": "Berteman",
-                "en": "Making friends"
-              },
-              "result": {
-                "id": "Berteman tanpa membedakan suku dan agama.",
-                "en": "We make friends whatever their background or religion."
-              }
-            },
-            {
-              "icon": "🙏",
-              "label": {
-                "id": "Menghormati ibadah",
-                "en": "Respecting worship"
-              },
-              "result": {
-                "id": "Kita menghormati teman yang sedang beribadah.",
-                "en": "We respect friends who are worshipping."
-              }
-            },
-            {
-              "icon": "🧩",
-              "label": {
-                "id": "Perbedaan",
-                "en": "Differences"
-              },
-              "result": {
-                "id": "Perbedaan membuat kita saling melengkapi seperti potongan puzzle.",
-                "en": "Differences complete each other like puzzle pieces."
-              }
-            },
-            {
-              "icon": "😠",
-              "label": {
-                "id": "Mengejek",
-                "en": "Teasing"
-              },
-              "result": {
-                "id": "Mengejek menyakiti hati. Berhenti dan minta maaf.",
-                "en": "Teasing hurts feelings. Stop and say sorry."
-              }
-            },
-            {
-              "icon": "🗳️",
-              "label": {
-                "id": "Musyawarah",
-                "en": "Group discussion"
-              },
-              "result": {
-                "id": "Musyawarah mencari keputusan bersama.",
-                "en": "A group discussion finds a decision together."
-              }
-            }
-          ]
+          "b": {
+            "id": "Bukan toleransi",
+            "en": "Not tolerance"
+          },
+          "befriend": {
+            "id": "Berteman dengan suku lain",
+            "en": "Befriending another ethnic group"
+          },
+          "befriendWhy": {
+            "id": "Berteman tanpa memilih suku membuat kita rukun.",
+            "en": "Making friends without choosing a group keeps us in harmony."
+          },
+          "forbid": {
+            "id": "Melarang bahasa daerah teman",
+            "en": "Forbidding a friend's local language"
+          },
+          "forbidWhy": {
+            "id": "Melarang bahasa daerah teman tidak menghargai perbedaan.",
+            "en": "Forbidding a friend's local language does not respect differences."
+          },
+          "listen": {
+            "id": "Mendengarkan pendapat teman",
+            "en": "Listening to a friend's idea"
+          },
+          "listenWhy": {
+            "id": "Mendengarkan teman menunjukkan kita menghargai dia.",
+            "en": "Listening shows we respect our friend."
+          },
+          "refuse": {
+            "id": "Tidak mau duduk dengan teman baru",
+            "en": "Refusing to sit with a new friend"
+          },
+          "refuseWhy": {
+            "id": "Menjauhi teman karena berbeda bukan sikap toleran.",
+            "en": "Avoiding a friend for being different is not tolerant."
+          },
+          "tease": {
+            "id": "Mengejek teman yang berbeda",
+            "en": "Teasing a friend who is different"
+          },
+          "teaseWhy": {
+            "id": "Mengejek menyakiti hati dan bukan sikap toleran.",
+            "en": "Teasing hurts feelings and is not tolerant."
+          },
+          "worship": {
+            "id": "Menghormati teman yang beribadah",
+            "en": "Respecting a friend who worships"
+          },
+          "worshipWhy": {
+            "id": "Menghormati ibadah teman adalah sikap toleran.",
+            "en": "Respecting a friend's worship is being tolerant."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Indonesia is rich in culture. We learn to respect other regions' traditions as we do our own."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🇮🇩",
-            "label": {
-              "id": "Nusantara",
-              "en": "The archipelago"
-            }
+        "toy": "music-dance",
+        "text": {
+          "a": {
+            "id": "Musik daerah",
+            "en": "Regional music"
           },
-          "things": [
-            {
-              "icon": "🎭",
-              "label": {
-                "id": "Wayang kulit",
-                "en": "Shadow puppets"
-              },
-              "result": {
-                "id": "Wayang kulit berasal dari Jawa dan diakui UNESCO.",
-                "en": "Wayang kulit comes from Java and is recognised by UNESCO."
-              }
-            },
-            {
-              "icon": "🥁",
-              "label": {
-                "id": "Gamelan",
-                "en": "Gamelan"
-              },
-              "result": {
-                "id": "Gamelan adalah musik tradisional Jawa dan Bali.",
-                "en": "Gamelan is traditional music of Java and Bali."
-              }
-            },
-            {
-              "icon": "👘",
-              "label": {
-                "id": "Batik",
-                "en": "Batik"
-              },
-              "result": {
-                "id": "Batik adalah warisan budaya Indonesia.",
-                "en": "Batik is part of Indonesia’s cultural heritage."
-              }
-            },
-            {
-              "icon": "💃",
-              "label": {
-                "id": "Tari Saman",
-                "en": "Saman dance"
-              },
-              "result": {
-                "id": "Tari Saman dari Aceh dibawakan dengan tepukan yang kompak.",
-                "en": "The Saman dance from Aceh is performed with synchronised clapping."
-              }
-            },
-            {
-              "icon": "🎶",
-              "label": {
-                "id": "Angklung",
-                "en": "Angklung"
-              },
-              "result": {
-                "id": "Angklung adalah alat musik bambu dari Jawa Barat.",
-                "en": "The angklung is a bamboo instrument from West Java."
-              }
-            },
-            {
-              "icon": "🍲",
-              "label": {
-                "id": "Soto",
-                "en": "Soto"
-              },
-              "result": {
-                "id": "Soto ada di banyak daerah dengan rasa yang berbeda.",
-                "en": "Soto is found in many regions, each with its own taste."
-              }
-            }
-          ]
+          "angklung": {
+            "id": "Angklung",
+            "en": "Angklung"
+          },
+          "angklungWhy": {
+            "id": "Angklung adalah alat musik bambu dari Jawa Barat.",
+            "en": "The angklung is a bamboo instrument from West Java."
+          },
+          "b": {
+            "id": "Tarian daerah",
+            "en": "Regional dance"
+          },
+          "gamelan": {
+            "id": "Gamelan",
+            "en": "Gamelan"
+          },
+          "gamelanWhy": {
+            "id": "Gamelan adalah musik dari Jawa dan Bali.",
+            "en": "Gamelan is music from Java and Bali."
+          },
+          "kolintang": {
+            "id": "Kolintang",
+            "en": "Kolintang"
+          },
+          "kolintangWhy": {
+            "id": "Kolintang adalah alat musik kayu dari Sulawesi Utara.",
+            "en": "The kolintang is a wooden instrument from North Sulawesi."
+          },
+          "pendet": {
+            "id": "Tari Pendet",
+            "en": "Pendet dance"
+          },
+          "pendetWhy": {
+            "id": "Tari Pendet berasal dari Bali.",
+            "en": "The Pendet dance comes from Bali."
+          },
+          "piring": {
+            "id": "Tari Piring",
+            "en": "Plate dance"
+          },
+          "piringWhy": {
+            "id": "Tari Piring berasal dari Sumatra Barat.",
+            "en": "The plate dance comes from West Sumatra."
+          },
+          "saman": {
+            "id": "Tari Saman",
+            "en": "Saman dance"
+          },
+          "samanWhy": {
+            "id": "Tari Saman berasal dari Aceh dan ditarikan bersama-sama.",
+            "en": "The Saman dance comes from Aceh and is danced together."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Everyone has rights and responsibilities. Living in harmony means doing both."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "⚖️",
-            "label": {
-              "id": "Hak dan kewajiban",
-              "en": "Rights and duties"
-            }
+        "toy": "rights-duties",
+        "text": {
+          "a": {
+            "id": "Hak",
+            "en": "Right"
           },
-          "things": [
-            {
-              "icon": "📚",
-              "label": {
-                "id": "Belajar",
-                "en": "Learning"
-              },
-              "result": {
-                "id": "Hak: mendapat pendidikan.",
-                "en": "A right: getting an education."
-              }
-            },
-            {
-              "icon": "🧹",
-              "label": {
-                "id": "Piket kelas",
-                "en": "Class cleaning"
-              },
-              "result": {
-                "id": "Kewajiban: menjaga kebersihan kelas.",
-                "en": "A duty: keeping the classroom clean."
-              }
-            },
-            {
-              "icon": "🏥",
-              "label": {
-                "id": "Kesehatan",
-                "en": "Health care"
-              },
-              "result": {
-                "id": "Hak: mendapat perawatan kesehatan.",
-                "en": "A right: getting health care."
-              }
-            },
-            {
-              "icon": "🙇",
-              "label": {
-                "id": "Menghormati guru",
-                "en": "Respecting teachers"
-              },
-              "result": {
-                "id": "Kewajiban: menghormati guru dan teman.",
-                "en": "A duty: respecting teachers and friends."
-              }
-            },
-            {
-              "icon": "🎈",
-              "label": {
-                "id": "Bermain",
-                "en": "Playing"
-              },
-              "result": {
-                "id": "Hak: bermain dan beristirahat.",
-                "en": "A right: playing and resting."
-              }
-            },
-            {
-              "icon": "📜",
-              "label": {
-                "id": "Taat aturan",
-                "en": "Following rules"
-              },
-              "result": {
-                "id": "Kewajiban: menaati aturan bersama.",
-                "en": "A duty: following shared rules."
-              }
-            }
-          ]
+          "b": {
+            "id": "Kewajiban",
+            "en": "Duty"
+          },
+          "clean": {
+            "id": "Membersihkan kelas",
+            "en": "Cleaning the classroom"
+          },
+          "cleanWhy": {
+            "id": "Menjaga kebersihan kelas adalah kewajiban kita.",
+            "en": "Keeping the classroom clean is our duty."
+          },
+          "health": {
+            "id": "Mendapat perawatan kesehatan",
+            "en": "Getting health care"
+          },
+          "healthWhy": {
+            "id": "Perawatan kesehatan adalah hak setiap anak.",
+            "en": "Health care is every child's right."
+          },
+          "learn": {
+            "id": "Belajar di sekolah",
+            "en": "Learning at school"
+          },
+          "learnWhy": {
+            "id": "Belajar adalah hak setiap anak.",
+            "en": "Learning is every child's right."
+          },
+          "play": {
+            "id": "Bermain",
+            "en": "Playing"
+          },
+          "playWhy": {
+            "id": "Bermain adalah hak setiap anak.",
+            "en": "Playing is every child's right."
+          },
+          "respect": {
+            "id": "Menghormati guru",
+            "en": "Respecting teachers"
+          },
+          "respectWhy": {
+            "id": "Menghormati guru adalah kewajiban murid.",
+            "en": "Respecting teachers is a pupil's duty."
+          },
+          "rules": {
+            "id": "Menaati peraturan",
+            "en": "Following the rules"
+          },
+          "rulesWhy": {
+            "id": "Menaati peraturan adalah kewajiban kita.",
+            "en": "Following the rules is our duty."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }

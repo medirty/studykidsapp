@@ -152,6 +152,42 @@ const toys = [
     then: /Menjaga persatuan/,
     result: /semangat bersatu/,
   },
+  {
+    skill: 'gp.g4.u1.s1',
+    tap: /Hujan sore ini/,
+    then: /Cuaca/,
+    result: /hanya terjadi hari ini/,
+  },
+  {
+    skill: 'gp.g4.u1.s2',
+    tap: /Siapkan tas siaga/,
+    then: /Sebelum bencana/,
+    result: /disiapkan sebelum bencana/,
+  },
+  {
+    skill: 'gp.g4.u1.s3',
+    tap: /Menanam pohon/,
+    then: /Menjaga bumi/,
+    result: /udara lebih bersih/,
+  },
+  {
+    skill: 'gp.g4.u2.s1',
+    tap: /Mendengarkan pendapat teman/,
+    then: /Toleransi/,
+    result: /menghargai dia/,
+  },
+  {
+    skill: 'gp.g4.u2.s2',
+    tap: /Gamelan/,
+    then: /Musik daerah/,
+    result: /dari Jawa dan Bali/,
+  },
+  {
+    skill: 'gp.g4.u2.s3',
+    tap: /Belajar di sekolah/,
+    then: /Hak/,
+    result: /hak setiap anak/,
+  },
 ];
 
 for (const toy of toys) {
