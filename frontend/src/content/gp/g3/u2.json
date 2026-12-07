@@ -591,92 +591,73 @@
         "en": "Each region has traditions. We celebrate special days with mutual respect."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🎉",
-            "label": {
-              "id": "Perayaan",
-              "en": "Celebration"
-            }
+        "toy": "festival-sort",
+        "text": {
+          "a": {
+            "id": "Hari nasional",
+            "en": "National day"
           },
-          "things": [
-            {
-              "icon": "🌙",
-              "label": {
-                "id": "Idulfitri",
-                "en": "Eid al-Fitr"
-              },
-              "result": {
-                "id": "Idulfitri: berkumpul dengan keluarga dan saling memaafkan.",
-                "en": "Eid al-Fitr: gathering with family and forgiving each other."
-              }
-            },
-            {
-              "icon": "🎄",
-              "label": {
-                "id": "Natal",
-                "en": "Christmas"
-              },
-              "result": {
-                "id": "Natal: perayaan kelahiran Yesus bagi umat Kristiani.",
-                "en": "Christmas: Christians celebrate the birth of Jesus."
-              }
-            },
-            {
-              "icon": "🏮",
-              "label": {
-                "id": "Imlek",
-                "en": "Lunar New Year"
-              },
-              "result": {
-                "id": "Imlek dirayakan dengan lampion dan berkumpul bersama keluarga.",
-                "en": "Lunar New Year is celebrated with lanterns and family gatherings."
-              }
-            },
-            {
-              "icon": "🤫",
-              "label": {
-                "id": "Nyepi",
-                "en": "Nyepi"
-              },
-              "result": {
-                "id": "Nyepi: hari hening bagi umat Hindu di Bali.",
-                "en": "Nyepi: a quiet day for Hindus in Bali."
-              }
-            },
-            {
-              "icon": "🚩",
-              "label": {
-                "id": "17 Agustus",
-                "en": "17 August"
-              },
-              "result": {
-                "id": "17 Agustus memperingati kemerdekaan Indonesia.",
-                "en": "17 August marks Indonesia’s independence."
-              }
-            },
-            {
-              "icon": "🪷",
-              "label": {
-                "id": "Waisak",
-                "en": "Vesak"
-              },
-              "result": {
-                "id": "Waisak diperingati umat Buddha.",
-                "en": "Vesak is observed by Buddhists."
-              }
-            }
-          ]
+          "b": {
+            "id": "Hari raya agama",
+            "en": "Religious holiday"
+          },
+          "aug": {
+            "id": "17 Agustus",
+            "en": "17 August"
+          },
+          "augWhy": {
+            "id": "17 Agustus memperingati kemerdekaan Indonesia.",
+            "en": "17 August marks Indonesia’s independence."
+          },
+          "eid": {
+            "id": "Idulfitri",
+            "en": "Eid al-Fitr"
+          },
+          "eidWhy": {
+            "id": "Idulfitri dirayakan umat Islam.",
+            "en": "Eid al-Fitr is celebrated by Muslims."
+          },
+          "heroes": {
+            "id": "Hari Pahlawan",
+            "en": "Heroes’ Day"
+          },
+          "heroesWhy": {
+            "id": "Hari Pahlawan diperingati 10 November.",
+            "en": "Heroes’ Day is on 10 November."
+          },
+          "pledge": {
+            "id": "Sumpah Pemuda",
+            "en": "Youth Pledge"
+          },
+          "pledgeWhy": {
+            "id": "Sumpah Pemuda diperingati 28 Oktober.",
+            "en": "The Youth Pledge is remembered on 28 October."
+          },
+          "vesak": {
+            "id": "Waisak",
+            "en": "Vesak"
+          },
+          "vesakWhy": {
+            "id": "Waisak diperingati umat Buddha.",
+            "en": "Vesak is observed by Buddhists."
+          },
+          "xmas": {
+            "id": "Natal",
+            "en": "Christmas"
+          },
+          "xmasWhy": {
+            "id": "Natal dirayakan umat Kristiani.",
+            "en": "Christmas is celebrated by Christians."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Each region has its own traditional clothes, foods and houses."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🇮🇩",
-            "label": {
-              "id": "Adat Nusantara",
-              "en": "Traditions of Indonesia"
-            }
+        "toy": "region-sort",
+        "text": {
+          "a": {
+            "id": "Dari Sumatra",
+            "en": "From Sumatra"
           },
-          "things": [
-            {
-              "icon": "👘",
-              "label": {
-                "id": "Kebaya",
-                "en": "Kebaya"
-              },
-              "result": {
-                "id": "Kebaya adalah pakaian adat dari Jawa.",
-                "en": "The kebaya is traditional clothing from Java."
-              }
-            },
-            {
-              "icon": "🏠",
-              "label": {
-                "id": "Rumah Gadang",
-                "en": "Rumah Gadang"
-              },
-              "result": {
-                "id": "Rumah Gadang adalah rumah adat Minangkabau.",
-                "en": "Rumah Gadang is the traditional house of the Minangkabau."
-              }
-            },
-            {
-              "icon": "🍖",
-              "label": {
-                "id": "Rendang",
-                "en": "Rendang"
-              },
-              "result": {
-                "id": "Rendang adalah makanan khas Sumatra Barat.",
-                "en": "Rendang is a famous dish from West Sumatra."
-              }
-            },
-            {
-              "icon": "🍢",
-              "label": {
-                "id": "Sate",
-                "en": "Satay"
-              },
-              "result": {
-                "id": "Sate dikenal di banyak daerah Indonesia.",
-                "en": "Satay is enjoyed in many parts of Indonesia."
-              }
-            },
-            {
-              "icon": "🧣",
-              "label": {
-                "id": "Ulos",
-                "en": "Ulos"
-              },
-              "result": {
-                "id": "Ulos adalah kain adat suku Batak.",
-                "en": "Ulos is a traditional cloth of the Batak people."
-              }
-            },
-            {
-              "icon": "🛖",
-              "label": {
-                "id": "Honai",
-                "en": "Honai"
-              },
-              "result": {
-                "id": "Honai adalah rumah adat Papua.",
-                "en": "The honai is a traditional house from Papua."
-              }
-            }
-          ]
+          "b": {
+            "id": "Dari Jawa",
+            "en": "From Java"
+          },
+          "gadang": {
+            "id": "Rumah Gadang",
+            "en": "Rumah Gadang"
+          },
+          "gadangWhy": {
+            "id": "Rumah Gadang adalah rumah adat Minangkabau di Sumatra Barat.",
+            "en": "Rumah Gadang is the Minangkabau house in West Sumatra."
+          },
+          "joglo": {
+            "id": "Rumah Joglo",
+            "en": "Joglo house"
+          },
+          "jogloWhy": {
+            "id": "Joglo adalah rumah adat Jawa.",
+            "en": "The joglo is a traditional Javanese house."
+          },
+          "kebaya": {
+            "id": "Kebaya",
+            "en": "Kebaya"
+          },
+          "kebayaWhy": {
+            "id": "Kebaya adalah pakaian adat dari Jawa.",
+            "en": "The kebaya is traditional clothing from Java."
+          },
+          "rendang": {
+            "id": "Rendang",
+            "en": "Rendang"
+          },
+          "rendangWhy": {
+            "id": "Rendang adalah makanan khas Sumatra Barat.",
+            "en": "Rendang is a famous dish from West Sumatra."
+          },
+          "ulos": {
+            "id": "Ulos",
+            "en": "Ulos"
+          },
+          "ulosWhy": {
+            "id": "Ulos adalah kain adat suku Batak di Sumatra Utara.",
+            "en": "Ulos is a traditional cloth of the Batak people in North Sumatra."
+          },
+          "wayang": {
+            "id": "Wayang kulit",
+            "en": "Wayang kulit"
+          },
+          "wayangWhy": {
+            "id": "Wayang kulit adalah pertunjukan boneka dari Jawa.",
+            "en": "Wayang kulit is a shadow puppet show from Java."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Heroes fought for the nation. We follow their courage, honesty and care."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🚩",
-            "label": {
-              "id": "Bendera",
-              "en": "Flag"
-            }
+        "toy": "unity-sort",
+        "text": {
+          "a": {
+            "id": "Menjaga persatuan",
+            "en": "Keeps us united"
           },
-          "things": [
-            {
-              "icon": "🚩",
-              "label": {
-                "id": "Merah Putih",
-                "en": "Red and White"
-              },
-              "result": {
-                "id": "Merah Putih adalah bendera negara kita.",
-                "en": "The Red and White is our national flag."
-              }
-            },
-            {
-              "icon": "🤝",
-              "label": {
-                "id": "Gotong royong",
-                "en": "Working together"
-              },
-              "result": {
-                "id": "Gotong royong menunjukkan semangat bersatu.",
-                "en": "Working together shows the spirit of unity."
-              }
-            },
-            {
-              "icon": "📚",
-              "label": {
-                "id": "Belajar giat",
-                "en": "Studying hard"
-              },
-              "result": {
-                "id": "Belajar giat adalah cara anak meneruskan perjuangan pahlawan.",
-                "en": "Studying hard is how children continue the heroes’ work."
-              }
-            },
-            {
-              "icon": "🎤",
-              "label": {
-                "id": "Sumpah Pemuda",
-                "en": "Youth Pledge"
-              },
-              "result": {
-                "id": "Sumpah Pemuda (28 Oktober): satu nusa, satu bangsa, satu bahasa.",
-                "en": "The Youth Pledge (28 October): one land, one nation, one language."
-              }
-            },
-            {
-              "icon": "🎖️",
-              "label": {
-                "id": "Upacara",
-                "en": "Ceremony"
-              },
-              "result": {
-                "id": "Upacara bendera menghormati jasa pahlawan.",
-                "en": "A flag ceremony honours the heroes."
-              }
-            },
-            {
-              "icon": "🕊️",
-              "label": {
-                "id": "Hidup rukun",
-                "en": "Living in peace"
-              },
-              "result": {
-                "id": "Hidup rukun menjaga persatuan.",
-                "en": "Living in peace keeps us united."
-              }
-            }
-          ]
+          "b": {
+            "id": "Merusak persatuan",
+            "en": "Breaks us apart"
+          },
+          "ceremony": {
+            "id": "Upacara bendera",
+            "en": "Flag ceremony"
+          },
+          "ceremonyWhy": {
+            "id": "Upacara bendera menghormati jasa pahlawan.",
+            "en": "A flag ceremony honours the heroes."
+          },
+          "fight": {
+            "id": "Bertengkar",
+            "en": "Fighting"
+          },
+          "fightWhy": {
+            "id": "Bertengkar membuat teman menjauh.",
+            "en": "Fighting pushes friends away."
+          },
+          "peace": {
+            "id": "Hidup rukun",
+            "en": "Living in peace"
+          },
+          "peaceWhy": {
+            "id": "Hidup rukun menjaga persatuan.",
+            "en": "Living in peace keeps us united."
+          },
+          "selfish": {
+            "id": "Mau menang sendiri",
+            "en": "Always wanting to win"
+          },
+          "selfishWhy": {
+            "id": "Mau menang sendiri membuat kerja sama gagal.",
+            "en": "Always wanting to win spoils teamwork."
+          },
+          "tease": {
+            "id": "Mengejek teman yang berbeda",
+            "en": "Teasing a different friend"
+          },
+          "teaseWhy": {
+            "id": "Mengejek menyakiti hati teman. Kita boleh berbeda tetapi tetap bersatu.",
+            "en": "Teasing hurts a friend. We can be different and still united."
+          },
+          "together": {
+            "id": "Gotong royong",
+            "en": "Working together"
+          },
+          "togetherWhy": {
+            "id": "Gotong royong menunjukkan semangat bersatu.",
+            "en": "Working together shows the spirit of unity."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }

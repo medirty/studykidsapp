@@ -104,6 +104,42 @@ const toys = [
   { skill: 'art.g2.u2.s1', tap: /Merah biru/, result: /pola ABAB/ },
   { skill: 'art.g2.u2.s2', tap: /Pewarna/, result: /dicelup ke pewarna/ },
   { skill: 'art.g2.u2.s3', tap: /Kardus/, result: /rumah-rumahan/ },
+  {
+    skill: 'gp.g3.u1.s1',
+    tap: /Minyak bumi/,
+    then: /Energi tak terbarukan/,
+    result: /Minyak bumi bisa habis/,
+  },
+  {
+    skill: 'gp.g3.u1.s2',
+    tap: /Tangan basah/,
+    then: /Berbahaya/,
+    result: /Tangan basah dan listrik berbahaya/,
+  },
+  {
+    skill: 'gp.g3.u1.s3',
+    tap: /Mobil sendirian/,
+    then: /Banyak asap/,
+    result: /satu orang memakai banyak bensin/,
+  },
+  {
+    skill: 'gp.g3.u2.s1',
+    tap: /Idulfitri/,
+    then: /Hari raya agama/,
+    result: /dirayakan umat Islam/,
+  },
+  {
+    skill: 'gp.g3.u2.s2',
+    tap: /Rumah Gadang/,
+    then: /Dari Sumatra/,
+    result: /rumah adat Minangkabau/,
+  },
+  {
+    skill: 'gp.g3.u2.s3',
+    tap: /Gotong royong/,
+    then: /Menjaga persatuan/,
+    result: /semangat bersatu/,
+  },
 ];
 
 for (const toy of toys) {
