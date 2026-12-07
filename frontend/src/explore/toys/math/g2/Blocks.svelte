@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Shared body of the Math g2 add/subtract toys (D-021): tens and ones blocks. The place always shows
+  // Shared body of the Math g2–g3 add/subtract toys (D-021): tens and ones blocks (+ hundreds when `icons.hundred` is set). The place always shows
   // its number as tens + ones, so 13 ones turn into 1 ten (carry) and a ten gives ones back (borrow).
   // add: tap/drag the blocks of both numbers into the place. sub: tap/drag the blocks to take away.
   import { untrack } from 'svelte';
@@ -9,10 +9,11 @@
   import Thing from '../../../kit/Thing.svelte';
   import { createTried } from '../../../kit/tried';
   import { blocksOf } from './blocks.logic';
+  import { placesOf } from '../g3/g3.logic';
 
   type Cfg = {
     mode: 'add' | 'sub';
-    icons: { ten: string; one: string; place: string; away?: string };
+    icons: { hundred?: string; ten: string; one: string; place: string; away?: string };
     // add: the two numbers; sub: [start, amount taken away]
     pick: (rng: Rng) => [number, number];
   };
@@ -20,11 +21,17 @@
 
   const [n1, n2] = untrack(() => pick(rng));
   const adding = untrack(() => mode === 'add');
-  const part = (id: string, n: number, kind: 'ten' | 'one', count: number) =>
+  const hundreds = untrack(() => !!icons.hundred);
+  const split = (n: number) => (hundreds ? placesOf(n) : { hundreds: 0, ...blocksOf(n) });
+  const part = (id: string, n: number, kind: 'hundred' | 'ten' | 'one', count: number) =>
     Array.from({ length: count }, (_, i) => ({ id: `${id}${kind}${i}`, kind, value: n }));
   const unit = (id: string, n: number) => {
-    const { tens, ones } = blocksOf(n);
-    return [...part(id, 10, 'ten', tens), ...part(id, 1, 'one', ones)];
+    const p = split(n);
+    return [
+      ...part(id, 100, 'hundred', p.hundreds),
+      ...part(id, 10, 'ten', p.tens),
+      ...part(id, 1, 'one', p.ones),
+    ];
   };
   const movers = untrack(() => (adding ? [...unit('a', n1), ...unit('b', n2)] : unit('y', n2)));
   const total = adding ? n1 + n2 : n1;
@@ -36,11 +43,13 @@
   const amount = $derived(
     moved.reduce((sum, id) => sum + (movers.find((m) => m.id === id)?.value ?? 0), 0),
   );
-  const shown = $derived(blocksOf(adding ? amount : n1 - amount));
-  const gone = $derived(blocksOf(amount));
+  const shown = $derived(split(adding ? amount : n1 - amount));
+  const gone = $derived(split(amount));
   const target = adding ? 'place' : 'away';
-  const row = (b: { tens: number; ones: number }) =>
-    icons.ten.repeat(b.tens) + icons.one.repeat(b.ones);
+  const iconOf = (kind: 'hundred' | 'ten' | 'one') =>
+    kind === 'hundred' ? icons.hundred! : icons[kind];
+  const row = (b: { hundreds: number; tens: number; ones: number }) =>
+    (icons.hundred ?? '').repeat(b.hundreds) + icons.ten.repeat(b.tens) + icons.one.repeat(b.ones);
 
   function put(id: string, to: string | null) {
     if (to !== target || moved.includes(id)) return;
@@ -70,7 +79,7 @@
     {#each tray as m (m.id)}
       <li>
         <Thing
-          icon={m.kind === 'ten' ? icons.ten : icons.one}
+          icon={iconOf(m.kind)}
           label={word(m.kind)}
           onpick={() => put(m.id, target)}
           ondrop={(to) => put(m.id, to)}

@@ -1,15 +1,26 @@
 {
   "id": "math.g3.u2",
-  "title": { "id": "Perkalian", "en": "Multiplication" },
+  "title": {
+    "id": "Perkalian",
+    "en": "Multiplication"
+  },
   "skills": [
     {
       "id": "math.g3.u2.s1",
-      "title": { "id": "Tabel kali 2–6", "en": "Times tables 2–6" },
+      "title": {
+        "id": "Tabel kali 2–6",
+        "en": "Times tables 2–6"
+      },
       "icon": "border-all",
       "generators": [
         {
           "type": "arith.mul",
-          "params": { "aMin": 2, "aMax": 6, "bMin": 2, "bMax": 12 },
+          "params": {
+            "aMin": 2,
+            "aMax": 6,
+            "bMin": 2,
+            "bMax": 12
+          },
           "formats": ["mcq", "input", "tf"]
         }
       ],
@@ -18,29 +29,45 @@
         "en": "Multiplying is repeated adding. Learn the tables."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 6 },
+        "toy": "cookie-plates",
+        "text": {
+          "place": {
+            "id": "Meja",
+            "en": "Table"
+          },
+          "group": {
+            "id": "Piring kue",
+            "en": "Plate of cookies"
+          }
+        },
         "steps": [
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk piring atau seret ke meja. Tiap piring isinya sama.",
+            "en": "Tap a plate or drag it to the table. Every plate holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
     },
     {
       "id": "math.g3.u2.s2",
-      "title": { "id": "Tabel kali 7–10", "en": "Times tables 7–10" },
+      "title": {
+        "id": "Tabel kali 7–10",
+        "en": "Times tables 7–10"
+      },
       "icon": "table-cells",
       "generators": [
         {
           "type": "arith.mul",
-          "params": { "aMin": 7, "aMax": 10, "bMin": 2, "bMax": 15 },
+          "params": {
+            "aMin": 7,
+            "aMax": 10,
+            "bMin": 2,
+            "bMax": 15
+          },
           "formats": ["mcq", "input", "tf"]
         }
       ],
@@ -49,24 +76,35 @@
         "en": "Multiplying is repeated adding. Learn the tables."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 10 },
+        "toy": "egg-crates",
+        "text": {
+          "place": {
+            "id": "Rak",
+            "en": "Shelf"
+          },
+          "group": {
+            "id": "Peti telur",
+            "en": "Crate of eggs"
+          }
+        },
         "steps": [
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk peti atau seret ke rak. Tiap peti isinya sama.",
+            "en": "Tap a crate or drag it to the shelf. Every crate holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
     },
     {
       "id": "math.g3.u2.s3",
-      "title": { "id": "Cerita perkalian", "en": "Multiplication stories" },
+      "title": {
+        "id": "Cerita perkalian",
+        "en": "Multiplication stories"
+      },
       "icon": "boxes-stacked",
       "generators": [
         {
@@ -80,11 +118,33 @@
                   "id": "Ani punya 2 kotak. Tiap kotak berisi 10 kelereng. Berapa kelereng seluruhnya?",
                   "en": "Ani has 2 boxes. Each box holds 10 marbles. How many marbles in all?"
                 },
-                "correct": [{ "text": { "id": "20", "en": "20" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "20",
+                      "en": "20"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "12", "en": "12" } },
-                  { "text": { "id": "30", "en": "30" } },
-                  { "text": { "id": "10", "en": "10" } }
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "30",
+                      "en": "30"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "10",
+                      "en": "10"
+                    }
+                  }
                 ]
               },
               {
@@ -94,11 +154,33 @@
                   "id": "Budi punya 6 kotak. Tiap kotak berisi 8 apel. Berapa apel seluruhnya?",
                   "en": "Budi has 6 boxes. Each box holds 8 apples. How many apples in all?"
                 },
-                "correct": [{ "text": { "id": "48", "en": "48" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "48",
+                      "en": "48"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "14", "en": "14" } },
-                  { "text": { "id": "56", "en": "56" } },
-                  { "text": { "id": "40", "en": "40" } }
+                  {
+                    "text": {
+                      "id": "14",
+                      "en": "14"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "56",
+                      "en": "56"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "40",
+                      "en": "40"
+                    }
+                  }
                 ]
               },
               {
@@ -108,11 +190,33 @@
                   "id": "Citra punya 6 kotak. Tiap kotak berisi 8 buku. Berapa buku seluruhnya?",
                   "en": "Citra has 6 boxes. Each box holds 8 books. How many books in all?"
                 },
-                "correct": [{ "text": { "id": "48", "en": "48" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "48",
+                      "en": "48"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "14", "en": "14" } },
-                  { "text": { "id": "56", "en": "56" } },
-                  { "text": { "id": "40", "en": "40" } }
+                  {
+                    "text": {
+                      "id": "14",
+                      "en": "14"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "56",
+                      "en": "56"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "40",
+                      "en": "40"
+                    }
+                  }
                 ]
               },
               {
@@ -122,11 +226,33 @@
                   "id": "Dodi punya 6 kotak. Tiap kotak berisi 6 pensil. Berapa pensil seluruhnya?",
                   "en": "Dodi has 6 boxes. Each box holds 6 pencils. How many pencils in all?"
                 },
-                "correct": [{ "text": { "id": "36", "en": "36" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "36",
+                      "en": "36"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "12", "en": "12" } },
-                  { "text": { "id": "42", "en": "42" } },
-                  { "text": { "id": "30", "en": "30" } }
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "42",
+                      "en": "42"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "30",
+                      "en": "30"
+                    }
+                  }
                 ]
               },
               {
@@ -145,11 +271,33 @@
                   "id": "Fajar punya 6 kotak. Tiap kotak berisi 2 jeruk. Berapa jeruk seluruhnya?",
                   "en": "Fajar has 6 boxes. Each box holds 2 oranges. How many oranges in all?"
                 },
-                "correct": [{ "text": { "id": "12", "en": "12" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "8", "en": "8" } },
-                  { "text": { "id": "14", "en": "14" } },
-                  { "text": { "id": "10", "en": "10" } }
+                  {
+                    "text": {
+                      "id": "8",
+                      "en": "8"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "14",
+                      "en": "14"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "10",
+                      "en": "10"
+                    }
+                  }
                 ]
               },
               {
@@ -159,11 +307,33 @@
                   "id": "Gita punya 6 kotak. Tiap kotak berisi 3 kue. Berapa kue seluruhnya?",
                   "en": "Gita has 6 boxes. Each box holds 3 cakes. How many cakes in all?"
                 },
-                "correct": [{ "text": { "id": "18", "en": "18" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "18",
+                      "en": "18"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "9", "en": "9" } },
-                  { "text": { "id": "21", "en": "21" } },
-                  { "text": { "id": "15", "en": "15" } }
+                  {
+                    "text": {
+                      "id": "9",
+                      "en": "9"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "21",
+                      "en": "21"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "15",
+                      "en": "15"
+                    }
+                  }
                 ]
               },
               {
@@ -173,11 +343,33 @@
                   "id": "Hadi punya 6 kotak. Tiap kotak berisi 9 layang-layang. Berapa layang-layang seluruhnya?",
                   "en": "Hadi has 6 boxes. Each box holds 9 kites. How many kites in all?"
                 },
-                "correct": [{ "text": { "id": "54", "en": "54" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "54",
+                      "en": "54"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "15", "en": "15" } },
-                  { "text": { "id": "63", "en": "63" } },
-                  { "text": { "id": "45", "en": "45" } }
+                  {
+                    "text": {
+                      "id": "15",
+                      "en": "15"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "63",
+                      "en": "63"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "45",
+                      "en": "45"
+                    }
+                  }
                 ]
               },
               {
@@ -188,11 +380,33 @@
                   "id": "Indah punya 5 kotak. Tiap kotak berisi 3 bunga. Berapa bunga seluruhnya?",
                   "en": "Indah has 5 boxes. Each box holds 3 flowers. How many flowers in all?"
                 },
-                "correct": [{ "text": { "id": "15", "en": "15" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "15",
+                      "en": "15"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "8", "en": "8" } },
-                  { "text": { "id": "18", "en": "18" } },
-                  { "text": { "id": "12", "en": "12" } }
+                  {
+                    "text": {
+                      "id": "8",
+                      "en": "8"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "18",
+                      "en": "18"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  }
                 ]
               },
               {
@@ -213,11 +427,33 @@
                   "id": "Kirana punya 6 kotak. Tiap kotak berisi 5 kerang. Berapa kerang seluruhnya?",
                   "en": "Kirana has 6 boxes. Each box holds 5 shells. How many shells in all?"
                 },
-                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "30",
+                      "en": "30"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "11", "en": "11" } },
-                  { "text": { "id": "35", "en": "35" } },
-                  { "text": { "id": "25", "en": "25" } }
+                  {
+                    "text": {
+                      "id": "11",
+                      "en": "11"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "35",
+                      "en": "35"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  }
                 ]
               },
               {
@@ -228,11 +464,33 @@
                   "id": "Lani punya 6 kotak. Tiap kotak berisi 10 stiker. Berapa stiker seluruhnya?",
                   "en": "Lani has 6 boxes. Each box holds 10 stickers. How many stickers in all?"
                 },
-                "correct": [{ "text": { "id": "60", "en": "60" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "60",
+                      "en": "60"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "16", "en": "16" } },
-                  { "text": { "id": "70", "en": "70" } },
-                  { "text": { "id": "50", "en": "50" } }
+                  {
+                    "text": {
+                      "id": "16",
+                      "en": "16"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "70",
+                      "en": "70"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "50",
+                      "en": "50"
+                    }
+                  }
                 ]
               },
               {
@@ -243,11 +501,33 @@
                   "id": "Made punya 6 kotak. Tiap kotak berisi 5 mangga. Berapa mangga seluruhnya?",
                   "en": "Made has 6 boxes. Each box holds 5 mangoes. How many mangoes in all?"
                 },
-                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "30",
+                      "en": "30"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "11", "en": "11" } },
-                  { "text": { "id": "35", "en": "35" } },
-                  { "text": { "id": "25", "en": "25" } }
+                  {
+                    "text": {
+                      "id": "11",
+                      "en": "11"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "35",
+                      "en": "35"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  }
                 ]
               },
               {
@@ -258,11 +538,33 @@
                   "id": "Nina punya 6 kotak. Tiap kotak berisi 9 topi. Berapa topi seluruhnya?",
                   "en": "Nina has 6 boxes. Each box holds 9 hats. How many hats in all?"
                 },
-                "correct": [{ "text": { "id": "54", "en": "54" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "54",
+                      "en": "54"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "15", "en": "15" } },
-                  { "text": { "id": "63", "en": "63" } },
-                  { "text": { "id": "45", "en": "45" } }
+                  {
+                    "text": {
+                      "id": "15",
+                      "en": "15"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "63",
+                      "en": "63"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "45",
+                      "en": "45"
+                    }
+                  }
                 ]
               },
               {
@@ -283,11 +585,33 @@
                   "id": "Putri punya 6 kotak. Tiap kotak berisi 5 sendok. Berapa sendok seluruhnya?",
                   "en": "Putri has 6 boxes. Each box holds 5 spoons. How many spoons in all?"
                 },
-                "correct": [{ "text": { "id": "30", "en": "30" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "30",
+                      "en": "30"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "11", "en": "11" } },
-                  { "text": { "id": "35", "en": "35" } },
-                  { "text": { "id": "25", "en": "25" } }
+                  {
+                    "text": {
+                      "id": "11",
+                      "en": "11"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "35",
+                      "en": "35"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "25",
+                      "en": "25"
+                    }
+                  }
                 ]
               },
               {
@@ -298,11 +622,33 @@
                   "id": "Rudi punya 3 kotak. Tiap kotak berisi 3 ikan. Berapa ikan seluruhnya?",
                   "en": "Rudi has 3 boxes. Each box holds 3 fish. How many fish in all?"
                 },
-                "correct": [{ "text": { "id": "9", "en": "9" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "9",
+                      "en": "9"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "6", "en": "6" } },
-                  { "text": { "id": "12", "en": "12" } },
-                  { "text": { "id": "19", "en": "19" } }
+                  {
+                    "text": {
+                      "id": "6",
+                      "en": "6"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "19",
+                      "en": "19"
+                    }
+                  }
                 ]
               },
               {
@@ -313,11 +659,33 @@
                   "id": "Sari punya 6 kotak. Tiap kotak berisi 2 pisang. Berapa pisang seluruhnya?",
                   "en": "Sari has 6 boxes. Each box holds 2 bananas. How many bananas in all?"
                 },
-                "correct": [{ "text": { "id": "12", "en": "12" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "12",
+                      "en": "12"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "8", "en": "8" } },
-                  { "text": { "id": "14", "en": "14" } },
-                  { "text": { "id": "10", "en": "10" } }
+                  {
+                    "text": {
+                      "id": "8",
+                      "en": "8"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "14",
+                      "en": "14"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "10",
+                      "en": "10"
+                    }
+                  }
                 ]
               },
               {
@@ -328,11 +696,33 @@
                   "id": "Tono punya 2 kotak. Tiap kotak berisi 7 batu. Berapa batu seluruhnya?",
                   "en": "Tono has 2 boxes. Each box holds 7 stones. How many stones in all?"
                 },
-                "correct": [{ "text": { "id": "14", "en": "14" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "14",
+                      "en": "14"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "9", "en": "9" } },
-                  { "text": { "id": "21", "en": "21" } },
-                  { "text": { "id": "7", "en": "7" } }
+                  {
+                    "text": {
+                      "id": "9",
+                      "en": "9"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "21",
+                      "en": "21"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "7",
+                      "en": "7"
+                    }
+                  }
                 ]
               },
               {
@@ -355,21 +745,25 @@
         "en": "Number of groups × size of each group."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 6 },
+        "toy": "sticker-sheets",
+        "text": {
+          "place": {
+            "id": "Buku",
+            "en": "Book"
+          },
+          "group": {
+            "id": "Lembar stiker",
+            "en": "Sheet of stickers"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
-          },
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
-          {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk lembar atau seret ke buku. Tiap lembar isinya sama.",
+            "en": "Tap a sheet or drag it to the book. Every sheet holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }

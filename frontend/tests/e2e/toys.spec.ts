@@ -44,6 +44,12 @@ const toys = [
   { skill: 'math.g2.u2.s1', tap: /Koin puluhan/, result: /− 10 = / },
   { skill: 'math.g2.u2.s2', tap: /Bintang puluhan|Stiker satuan/, result: /− \d+ = / },
   { skill: 'math.g2.u2.s3', tap: /Ikat 10 wortel|Tomat/, result: /− \d+ = / },
+  { skill: 'math.g3.u1.s1', tap: /Papan 100/, result: /^\s*\d+\s*$/ },
+  { skill: 'math.g3.u1.s2', tap: /Peti 100 apel/, result: /− \d+ = / },
+  { skill: 'math.g3.u1.s3', tap: /Lembar 100 tiket/, result: /^\s*\d+\s*$/ },
+  { skill: 'math.g3.u2.s1', tap: /Piring kue/, result: /1 × \d+ = / },
+  { skill: 'math.g3.u2.s2', tap: /Peti telur/, result: /1 × \d+ = / },
+  { skill: 'math.g3.u2.s3', tap: /Lembar stiker/, result: /1 × \d+ = / },
   { skill: 'gp.g1.u1.s3', tap: /Matikan keran saat sikat gigi/, then: 'Hemat', result: /Hemat!/ },
   {
     skill: 'gp.g1.u1.s1',
