@@ -25,11 +25,21 @@ test.each<[keyof typeof info, Component<ToyHost>]>([
   const count = blocks().length;
   expect(count).toBeGreaterThan(2);
   for (let i = 0; i < count; i++) await fireEvent.click(blocks()[0]!);
-  const [, got, rest, sum] = h.onchange.mock.lastCall![0].id.match(/^(\d+) \+ (\d+) = (\d+)$/)!;
-  expect([Number(got), Number(rest)]).toEqual([Number(sum), 0]);
+  const [, a, b, sum] = h.onchange.mock.lastCall![0].id.match(/^(\d+) \+ (\d+) = (\d+)$/)!;
+  expect(Number(a) + Number(b)).toBe(Number(sum));
   expect(Number(sum)).toBeLessThanOrEqual(100);
   expect(h.onchange).toHaveBeenCalledTimes(count);
   expect(h.celebrate).toHaveBeenCalledTimes(1);
+});
+
+test('brick-tower: sebelum semua balok masuk, kalimat hanya yang sudah ditaruh (tanpa sisa)', async () => {
+  const h = fakeHost(words(info['brick-tower'].text));
+  render(BrickTower, h);
+  const count = blocks().length;
+  await fireEvent.click(blocks()[0]!);
+  expect(h.onchange.mock.lastCall![0].id).toMatch(/^\d+( \+ \d+)?$/);
+  for (let i = 1; i < count - 1; i++) await fireEvent.click(blocks()[0]!);
+  expect(h.onchange.mock.lastCall![0].id).not.toContain('=');
 });
 
 test.each<[keyof typeof info, Component<ToyHost>]>([

@@ -413,3 +413,31 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
   - **Risiko:** rendah. Hanya risiko salah salin; mitigasi: tiap kalimat PRD merujuk butir D-021. Tidak mengganggu fase aktif (Fase 3).
 - **Rekomendasi:** **terima sekarang** (jadwalkan di Fase 3, sebelum T3.33d). Alasan: murni sinkronisasi dokumen, biaya kecil, mencegah salah implementasi.
 - **Status:** diterima Bimo 6 Des 2026 ("terima CR-017, lanjutkan"); diterapkan: PRD v1.24 (§6.4, FR-5, §9.3 butir 5, riwayat).
+
+## CR-018 — Mainan "less text": suara ketuk alih-alih label, instruksi di atas, kalimat hasil yang jelas, urutan suara (umpan balik B17)
+- **Tanggal / Pengaju:** 7 Des 2026 / Bimo (menilai gelombang 1, T3.34a–f)
+- **Deskripsi:** Empat masukan: (1) label teks di bawah benda (mis. "little chick/little chicken") terlalu banyak → kurangi teks; usul ketuk benda = suara nama benda. (2) Di Explore, instruksi ada di bawah mainan; seharusnya instruksi di atas sebelum bermain, penjelasan hasil di bawah. (3) Math g2: seret 2 puluhan, penjelasan "20 + 68 = 88" membingungkan. (4) Suara instruksi, penjelasan, dan suara benda kacau.
+- **Alasan:** Sasaran kelas 1–2 (pembaca awal): ikon + suara lebih cocok daripada teks. Instruksi-dulu = pola umum game anak.
+- **Prioritas:** tinggi (menentukan bentuk semua 114 mainan; gelombang 2–3 belum dimulai, jadi sekarang waktu termurah).
+- **Analisis akar masalah (dari kode, belum diubah):**
+  - **(3) = bug penjelasan, bukan salah hitung.** `explore/toys/math/g2/Blocks.svelte` `put()` (mode tambah) membuat kalimat `${amount} + ${total - amount} = ${total}`: 20 = yang sudah diseret, **68 = sisa yang belum diseret**. Anak benar: 2 puluhan = 20, tetapi kalimat menampilkan sisa seolah angka ketiga. Perbaikan: tampilkan yang sudah ditaruh saja ("20"), dan kalimat penuh `a + b = total` hanya setelah semua blok masuk (atau tiap grup: "20 + 8 = 28"). Mode kurang (`n1 − amount = …`) punya masalah serupa (hasil sementara sebelum selesai). Kemungkinan pola yang sama di mainan lain yang memakai `sentence` sebagian (perlu audit).
+  - **(4) Suara:** `speak()` selalu `cancel()` lalu bicara (`services/speech.ts:55`), jadi tidak bertumpuk, tetapi **saling memotong**: auto-baca instruksi/langkah (`Explore.svelte:114`), auto-baca kalimat hasil di tiap ketukan (`:98`, `:86`), dan baca prompt soal (`QuestionPrompt`) memakai satu kanal tanpa prioritas; ketukan cepat memotong kalimat di tengah. Benda belum punya suara sendiri.
+  - **(1) & (2):** `Thing.svelte` merender `<span class="name">{label}</span>` untuk semua benda (kit bersama, 114 mainan); posisi instruksi diatur `Explore.svelte`/`Scene`.
+- **Usulan (butuh keputusan Bimo):**
+  - **A. Bug, tanpa CR, `/fix` sekarang `[sonnet]`:** kalimat hasil Math g2 (butir 3) + audit mainan lain yang menulis kalimat sebagian. Tes merah dulu.
+  - **B. Perubahan desain (CR ini):**
+    1. **Kit `Thing`:** label teks disembunyikan untuk kelas 1–2 (tetap ada sebagai `aria-label` + `title`; kelas 3+ tetap tampil); ketuk benda = `speak(nama)` + efek ketuk. Satu perubahan di kit memengaruhi semua mainan.
+    2. **Tata letak Explore:** urutan atas→bawah = instruksi (🔊) → mainan → penjelasan hasil. 1 perubahan di `Explore.svelte`.
+    3. **Antrian suara** `[opus]` (menyentuh `speech.ts`, dipakai di mana-mana): prioritas instruksi > hasil > nama benda; nama benda tidak memotong instruksi/hasil yang sedang dibaca, ketukan beruntun tidak memotong kalimat hasil; instruksi dibaca sekali saat masuk. Cek juga auto-baca vs `SpeakButton`.
+    4. Mockup Explore diperbarui (instruksi di atas, tanpa label) → persetujuan Bimo (B20) sebelum kode, sesuai pola B16 dan aturan "perubahan besar tampilan".
+  - **Dampak PRD:** §9.3/§6.4 (kata "label per kotak" di FR-5 baris alat → "label nama via suara + `aria-label` pada kelas 1–2"), FR-8 (prioritas suara); riwayat v1.25. Tidak menyentuh DB/API/auth/harga/engine/mastery.
+  - **Task (±):** 1 fix (A) + 1 mockup (B20) + 3 implementasi (kit label/suara benda, tata letak, antrian suara `[opus]`) + 1 E2E/axe/360–1180 = ± 6 sesi, sebelum T3.35a.
+  - **Risiko:** (i) Tanpa label, aksesibilitas bergantung `aria-label` dan suara: wajib tes axe; perangkat tanpa Web Speech = benda tanpa suara (ikon harus tetap jelas; baseline FR-8). (ii) Nama benda yang dibaca di kelas 1–2 pada ID/EN harus dipastikan benar di dua bahasa. (iii) Gelombang 2–3 menunggu ± 6 sesi. (iv) Hindari mengubah mekanik 114 mainan: perubahan hanya di kit dan host.
+- **Pertanyaan untuk Bimo:**
+  1. Label disembunyikan **hanya kelas 1–2** (rekomendasi) atau semua kelas?
+  2. Suara benda: ketuk/seret-ambil = baca nama (rekomendasi), atau hanya saat ketuk?
+  3. Kalimat hasil Math g2: tampil per grup ("20 + 8 = 28") atau hanya sesudah semua blok masuk? (rekomendasi: tiap langkah tampil yang sudah ditaruh, kalimat penuh di akhir)
+  4. Setuju mockup dulu (B20) sebelum kode?
+- **Rekomendasi:** **terima sekarang di Fase 3, sebelum T3.35a**; butir (3) dikerjakan lewat `/fix` segera (tanpa menunggu).
+- **Keputusan Bimo (7 Des 2026):** "terima CR-018, setuju semua": label hanya kelas 1–2; suara nama benda saat ketuk/ambil; kalimat Math g2 = yang sudah ditaruh, kalimat penuh di akhir; mockup dulu (B20). Fix butir 3 dikerjakan lebih dulu (branch `fix/math-g2-sentence`).
+- **Status:** diterima; PRD v1.25 + task (mockup B20, kit label/suara, tata letak, antrian suara `[opus]`, E2E) menyusul.
