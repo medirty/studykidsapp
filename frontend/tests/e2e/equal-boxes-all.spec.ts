@@ -14,6 +14,16 @@ const EXPLORE = ['math.g1.u1.s1', 'gp.g1.u1.s2', 'gp.g2.u1.s1', 'math.g3.u2.s1',
 const SESSION = ['gp.g1.u1.s2', 'gp.g2.u1.s1', 'math.g1.u1.s1'];
 
 async function unevenBoxes(page: Page): Promise<string[]> {
+  // Pilihan jawaban masuk dengan animasi scale/translate; ukur setelah selesai, kalau tidak
+  // getBoundingClientRect ikut terskala (flaky di CI lambat: 169 vs 167).
+  await page.evaluate(() =>
+    Promise.all(
+      document
+        .getAnimations()
+        .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+        .map((a) => a.finished.catch(() => undefined)),
+    ),
+  );
   return page.evaluate(() => {
     const out: string[] = [];
     const visual = (el: Element) => {
