@@ -7,12 +7,18 @@
   "skills": [
     {
       "id": "math.g3.u1.s1",
-      "title": { "id": "Menjumlah sampai 1000", "en": "Adding to 1000" },
+      "title": {
+        "id": "Menjumlah sampai 1000",
+        "en": "Adding to 1000"
+      },
       "icon": "calculator",
       "generators": [
         {
           "type": "arith.add",
-          "params": { "digits": 3, "max": 1000 },
+          "params": {
+            "digits": 3,
+            "max": 1000
+          },
           "formats": ["mcq", "input", "tf"]
         }
       ],
@@ -21,65 +27,99 @@
         "en": "Add ones, tens, then hundreds. Carry when a column is over 9."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "brick-castle",
+        "text": {
+          "place": {
+            "id": "Kastil",
+            "en": "Castle"
+          },
+          "hundred": {
+            "id": "Papan 100",
+            "en": "Board of 100"
+          },
+          "ten": {
+            "id": "Balok 10",
+            "en": "Block of 10"
+          },
+          "one": {
+            "id": "Balok 1",
+            "en": "Block of 1"
+          }
+        },
         "steps": [
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
+            "id": "Ketuk balok atau seret ke kastil. Ratusan dulu, lalu puluhan, lalu satuan.",
+            "en": "Tap a block or drag it to the castle. Hundreds first, then tens, then ones."
           },
           {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca jumlah di kalimat angka: ratusan, puluhan, dan satuan bergabung.",
+            "en": "Read the total in the number sentence: hundreds, tens and ones join."
           }
         ]
       }
     },
     {
       "id": "math.g3.u1.s2",
-      "title": { "id": "Mengurang sampai 1000", "en": "Subtracting to 1000" },
+      "title": {
+        "id": "Mengurang sampai 1000",
+        "en": "Subtracting to 1000"
+      },
       "icon": "arrow-trend-down",
       "generators": [
-        { "type": "arith.sub", "params": { "max": 1000 }, "formats": ["mcq", "input", "tf"] }
+        {
+          "type": "arith.sub",
+          "params": {
+            "max": 1000
+          },
+          "formats": ["mcq", "input", "tf"]
+        }
       ],
       "explain": {
         "id": "Kurangkan satuan, puluhan, lalu ratusan. Pinjam bila perlu.",
         "en": "Subtract ones, tens, then hundreds. Borrow when needed."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "sub", "max": 20 },
+        "toy": "fruit-truck",
+        "text": {
+          "place": {
+            "id": "Truk",
+            "en": "Truck"
+          },
+          "away": {
+            "id": "Terjual",
+            "en": "Sold"
+          },
+          "hundred": {
+            "id": "Peti 100 apel",
+            "en": "Crate of 100 apples"
+          },
+          "ten": {
+            "id": "Keranjang 10 apel",
+            "en": "Basket of 10 apples"
+          },
+          "one": {
+            "id": "Apel",
+            "en": "Apple"
+          }
+        },
         "steps": [
           {
-            "id": "Semua benda ada di kotak. Ketuk benda kuning untuk mengambilnya.",
-            "en": "All the things are in the box. Tap the yellow ones to take them away."
+            "id": "Ketuk atau seret ke \"Terjual\". Ratusan dulu, lalu puluhan, lalu satuan.",
+            "en": "Tap or drag to \"Sold\". Hundreds first, then tens, then ones."
           },
           {
-            "id": "Ambil sebanyak yang dikurangi.",
-            "en": "Take away as many as the number to subtract."
-          },
-          {
-            "id": "Baca sisanya di kalimat angka.",
-            "en": "Read what is left in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Lihat sisa apel di truk di kalimat angka. Kalau satuan kurang, satu puluhan dipecah.",
+            "en": "See the apples left on the truck in the number sentence. If ones run short, a ten breaks apart."
           }
         ]
       }
     },
     {
       "id": "math.g3.u1.s3",
-      "title": { "id": "Cerita sampai 1000", "en": "Stories to 1000" },
+      "title": {
+        "id": "Cerita sampai 1000",
+        "en": "Stories to 1000"
+      },
       "icon": "store",
       "generators": [
         {
@@ -93,11 +133,33 @@
                   "id": "Ani punya 300 kelereng. Lalu Ani mendapat 215 kelereng lagi. Berapa kelereng Ani sekarang?",
                   "en": "Ani has 300 marbles. Then Ani gets 215 more. How many marbles does Ani have now?"
                 },
-                "correct": [{ "text": { "id": "515", "en": "515" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "515",
+                      "en": "515"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "525", "en": "525" } },
-                  { "text": { "id": "505", "en": "505" } },
-                  { "text": { "id": "615", "en": "615" } }
+                  {
+                    "text": {
+                      "id": "525",
+                      "en": "525"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "505",
+                      "en": "505"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "615",
+                      "en": "615"
+                    }
+                  }
                 ]
               },
               {
@@ -107,11 +169,33 @@
                   "id": "Di toko ada 613 apel. Sebanyak 110 apel terjual. Berapa apel yang tersisa?",
                   "en": "A shop has 613 apples. 110 are sold. How many apples are left?"
                 },
-                "correct": [{ "text": { "id": "503", "en": "503" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "503",
+                      "en": "503"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "723", "en": "723" } },
-                  { "text": { "id": "513", "en": "513" } },
-                  { "text": { "id": "493", "en": "493" } }
+                  {
+                    "text": {
+                      "id": "723",
+                      "en": "723"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "513",
+                      "en": "513"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "493",
+                      "en": "493"
+                    }
+                  }
                 ]
               },
               {
@@ -121,11 +205,33 @@
                   "id": "Citra punya 349 buku. Lalu Citra mendapat 130 buku lagi. Berapa buku Citra sekarang?",
                   "en": "Citra has 349 books. Then Citra gets 130 more. How many books does Citra have now?"
                 },
-                "correct": [{ "text": { "id": "479", "en": "479" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "479",
+                      "en": "479"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "489", "en": "489" } },
-                  { "text": { "id": "469", "en": "469" } },
-                  { "text": { "id": "579", "en": "579" } }
+                  {
+                    "text": {
+                      "id": "489",
+                      "en": "489"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "469",
+                      "en": "469"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "579",
+                      "en": "579"
+                    }
+                  }
                 ]
               },
               {
@@ -135,11 +241,33 @@
                   "id": "Di toko ada 502 pensil. Sebanyak 289 pensil terjual. Berapa pensil yang tersisa?",
                   "en": "A shop has 502 pencils. 289 are sold. How many pencils are left?"
                 },
-                "correct": [{ "text": { "id": "213", "en": "213" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "213",
+                      "en": "213"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "791", "en": "791" } },
-                  { "text": { "id": "223", "en": "223" } },
-                  { "text": { "id": "203", "en": "203" } }
+                  {
+                    "text": {
+                      "id": "791",
+                      "en": "791"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "223",
+                      "en": "223"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "203",
+                      "en": "203"
+                    }
+                  }
                 ]
               },
               {
@@ -158,11 +286,33 @@
                   "id": "Di toko ada 889 jeruk. Sebanyak 270 jeruk terjual. Berapa jeruk yang tersisa?",
                   "en": "A shop has 889 oranges. 270 are sold. How many oranges are left?"
                 },
-                "correct": [{ "text": { "id": "619", "en": "619" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "619",
+                      "en": "619"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "1159", "en": "1159" } },
-                  { "text": { "id": "629", "en": "629" } },
-                  { "text": { "id": "609", "en": "609" } }
+                  {
+                    "text": {
+                      "id": "1159",
+                      "en": "1159"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "629",
+                      "en": "629"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "609",
+                      "en": "609"
+                    }
+                  }
                 ]
               },
               {
@@ -172,11 +322,33 @@
                   "id": "Gita punya 176 kue. Lalu Gita mendapat 163 kue lagi. Berapa kue Gita sekarang?",
                   "en": "Gita has 176 cakes. Then Gita gets 163 more. How many cakes does Gita have now?"
                 },
-                "correct": [{ "text": { "id": "339", "en": "339" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "339",
+                      "en": "339"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "349", "en": "349" } },
-                  { "text": { "id": "329", "en": "329" } },
-                  { "text": { "id": "439", "en": "439" } }
+                  {
+                    "text": {
+                      "id": "349",
+                      "en": "349"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "329",
+                      "en": "329"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "439",
+                      "en": "439"
+                    }
+                  }
                 ]
               },
               {
@@ -186,11 +358,33 @@
                   "id": "Di toko ada 508 layang-layang. Sebanyak 254 layang-layang terjual. Berapa layang-layang yang tersisa?",
                   "en": "A shop has 508 kites. 254 are sold. How many kites are left?"
                 },
-                "correct": [{ "text": { "id": "254", "en": "254" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "254",
+                      "en": "254"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "762", "en": "762" } },
-                  { "text": { "id": "264", "en": "264" } },
-                  { "text": { "id": "244", "en": "244" } }
+                  {
+                    "text": {
+                      "id": "762",
+                      "en": "762"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "264",
+                      "en": "264"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "244",
+                      "en": "244"
+                    }
+                  }
                 ]
               },
               {
@@ -201,11 +395,33 @@
                   "id": "Indah punya 392 bunga. Lalu Indah mendapat 365 bunga lagi. Berapa bunga Indah sekarang?",
                   "en": "Indah has 392 flowers. Then Indah gets 365 more. How many flowers does Indah have now?"
                 },
-                "correct": [{ "text": { "id": "757", "en": "757" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "757",
+                      "en": "757"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "767", "en": "767" } },
-                  { "text": { "id": "747", "en": "747" } },
-                  { "text": { "id": "857", "en": "857" } }
+                  {
+                    "text": {
+                      "id": "767",
+                      "en": "767"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "747",
+                      "en": "747"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "857",
+                      "en": "857"
+                    }
+                  }
                 ]
               },
               {
@@ -226,11 +442,33 @@
                   "id": "Kirana punya 231 kerang. Lalu Kirana mendapat 192 kerang lagi. Berapa kerang Kirana sekarang?",
                   "en": "Kirana has 231 shells. Then Kirana gets 192 more. How many shells does Kirana have now?"
                 },
-                "correct": [{ "text": { "id": "423", "en": "423" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "423",
+                      "en": "423"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "433", "en": "433" } },
-                  { "text": { "id": "413", "en": "413" } },
-                  { "text": { "id": "523", "en": "523" } }
+                  {
+                    "text": {
+                      "id": "433",
+                      "en": "433"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "413",
+                      "en": "413"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "523",
+                      "en": "523"
+                    }
+                  }
                 ]
               },
               {
@@ -241,11 +479,33 @@
                   "id": "Di toko ada 421 stiker. Sebanyak 238 stiker terjual. Berapa stiker yang tersisa?",
                   "en": "A shop has 421 stickers. 238 are sold. How many stickers are left?"
                 },
-                "correct": [{ "text": { "id": "183", "en": "183" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "183",
+                      "en": "183"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "659", "en": "659" } },
-                  { "text": { "id": "193", "en": "193" } },
-                  { "text": { "id": "173", "en": "173" } }
+                  {
+                    "text": {
+                      "id": "659",
+                      "en": "659"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "193",
+                      "en": "193"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "173",
+                      "en": "173"
+                    }
+                  }
                 ]
               },
               {
@@ -256,11 +516,33 @@
                   "id": "Made punya 138 mangga. Lalu Made mendapat 314 mangga lagi. Berapa mangga Made sekarang?",
                   "en": "Made has 138 mangoes. Then Made gets 314 more. How many mangoes does Made have now?"
                 },
-                "correct": [{ "text": { "id": "452", "en": "452" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "452",
+                      "en": "452"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "462", "en": "462" } },
-                  { "text": { "id": "442", "en": "442" } },
-                  { "text": { "id": "552", "en": "552" } }
+                  {
+                    "text": {
+                      "id": "462",
+                      "en": "462"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "442",
+                      "en": "442"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "552",
+                      "en": "552"
+                    }
+                  }
                 ]
               },
               {
@@ -271,11 +553,33 @@
                   "id": "Di toko ada 437 topi. Sebanyak 273 topi terjual. Berapa topi yang tersisa?",
                   "en": "A shop has 437 hats. 273 are sold. How many hats are left?"
                 },
-                "correct": [{ "text": { "id": "164", "en": "164" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "164",
+                      "en": "164"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "710", "en": "710" } },
-                  { "text": { "id": "174", "en": "174" } },
-                  { "text": { "id": "154", "en": "154" } }
+                  {
+                    "text": {
+                      "id": "710",
+                      "en": "710"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "174",
+                      "en": "174"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "154",
+                      "en": "154"
+                    }
+                  }
                 ]
               },
               {
@@ -296,11 +600,33 @@
                   "id": "Di toko ada 855 sendok. Sebanyak 139 sendok terjual. Berapa sendok yang tersisa?",
                   "en": "A shop has 855 spoons. 139 are sold. How many spoons are left?"
                 },
-                "correct": [{ "text": { "id": "716", "en": "716" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "716",
+                      "en": "716"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "994", "en": "994" } },
-                  { "text": { "id": "726", "en": "726" } },
-                  { "text": { "id": "706", "en": "706" } }
+                  {
+                    "text": {
+                      "id": "994",
+                      "en": "994"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "726",
+                      "en": "726"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "706",
+                      "en": "706"
+                    }
+                  }
                 ]
               },
               {
@@ -311,11 +637,33 @@
                   "id": "Rudi punya 441 ikan. Lalu Rudi mendapat 286 ikan lagi. Berapa ikan Rudi sekarang?",
                   "en": "Rudi has 441 fish. Then Rudi gets 286 more. How many fish does Rudi have now?"
                 },
-                "correct": [{ "text": { "id": "727", "en": "727" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "727",
+                      "en": "727"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "737", "en": "737" } },
-                  { "text": { "id": "717", "en": "717" } },
-                  { "text": { "id": "827", "en": "827" } }
+                  {
+                    "text": {
+                      "id": "737",
+                      "en": "737"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "717",
+                      "en": "717"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "827",
+                      "en": "827"
+                    }
+                  }
                 ]
               },
               {
@@ -326,11 +674,33 @@
                   "id": "Di toko ada 568 pisang. Sebanyak 290 pisang terjual. Berapa pisang yang tersisa?",
                   "en": "A shop has 568 bananas. 290 are sold. How many bananas are left?"
                 },
-                "correct": [{ "text": { "id": "278", "en": "278" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "278",
+                      "en": "278"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "858", "en": "858" } },
-                  { "text": { "id": "288", "en": "288" } },
-                  { "text": { "id": "268", "en": "268" } }
+                  {
+                    "text": {
+                      "id": "858",
+                      "en": "858"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "288",
+                      "en": "288"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "268",
+                      "en": "268"
+                    }
+                  }
                 ]
               },
               {
@@ -341,11 +711,33 @@
                   "id": "Tono punya 266 batu. Lalu Tono mendapat 378 batu lagi. Berapa batu Tono sekarang?",
                   "en": "Tono has 266 stones. Then Tono gets 378 more. How many stones does Tono have now?"
                 },
-                "correct": [{ "text": { "id": "644", "en": "644" } }],
+                "correct": [
+                  {
+                    "text": {
+                      "id": "644",
+                      "en": "644"
+                    }
+                  }
+                ],
                 "wrong": [
-                  { "text": { "id": "654", "en": "654" } },
-                  { "text": { "id": "634", "en": "634" } },
-                  { "text": { "id": "744", "en": "744" } }
+                  {
+                    "text": {
+                      "id": "654",
+                      "en": "654"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "634",
+                      "en": "634"
+                    }
+                  },
+                  {
+                    "text": {
+                      "id": "744",
+                      "en": "744"
+                    }
+                  }
                 ]
               },
               {
@@ -368,24 +760,33 @@
         "en": "Decide: joined (add) or taken away (subtract)."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "ticket-booth",
+        "text": {
+          "place": {
+            "id": "Loket",
+            "en": "Booth"
+          },
+          "hundred": {
+            "id": "Lembar 100 tiket",
+            "en": "Sheet of 100 tickets"
+          },
+          "ten": {
+            "id": "Gulungan 10 tiket",
+            "en": "Roll of 10 tickets"
+          },
+          "one": {
+            "id": "Tiket",
+            "en": "Ticket"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
+            "id": "Ketuk tiket atau seret ke loket. Ratusan dulu, lalu puluhan, lalu satuan.",
+            "en": "Tap a ticket or drag it to the booth. Hundreds first, then tens, then ones."
           },
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
-          },
-          {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
+            "id": "Baca jumlah semua tiket di kalimat angka.",
+            "en": "Read the total of all the tickets in the number sentence."
           }
         ]
       }
