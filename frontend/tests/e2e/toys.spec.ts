@@ -92,6 +92,12 @@ const toys = [
   { skill: 'art.g1.u1.s3', tap: /Bola/, result: /berbentuk lingkaran/ },
   { skill: 'art.g1.u2.s2', tap: /Dua merah satu biru/, result: /pola AAB/ },
   { skill: 'art.g1.u2.s3', tap: /Canting/, result: /alat menggambar lilin/ },
+  { skill: 'art.g2.u1.s1', tap: /Merah/, result: /warna primer/ },
+  { skill: 'art.g2.u1.s2', tap: /Api/, result: /warna hangat/ },
+  { skill: 'art.g2.u1.s3', tap: /Tambah putih/, result: /lebih terang/ },
+  { skill: 'art.g2.u2.s1', tap: /Merah biru/, result: /pola ABAB/ },
+  { skill: 'art.g2.u2.s2', tap: /Pewarna/, result: /dicelup ke pewarna/ },
+  { skill: 'art.g2.u2.s3', tap: /Kardus/, result: /rumah-rumahan/ },
 ];
 
 for (const toy of toys) {
