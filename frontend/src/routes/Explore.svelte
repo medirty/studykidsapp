@@ -23,6 +23,7 @@
   import { celebrate } from '../lib/confetti';
   import * as sfx from '../lib/sfx';
   import { tools } from '../explore/registry';
+  import { isEarlyGrade, provideThingVoice } from '../explore/kit/thingVoice';
   import { toys } from '../explore/toys';
   import { getLocale, t } from '../i18n';
   import { speak, stopSpeaking } from '../services/speech';
@@ -81,6 +82,16 @@
       phase = 'failed'; // offline / chunk lama hilang (D-021 g): pesan ramah, bukan layar kosong
     }
   }
+
+  provideThingVoice({
+    get hideLabel() {
+      return isEarlyGrade(skillId);
+    },
+    say(name) {
+      sfx.tick();
+      speak(name, getLocale(), undefined);
+    },
+  });
 
   const host = {
     speak: (x: LocalizedText) => speak(loc(x), getLocale(), undefined),

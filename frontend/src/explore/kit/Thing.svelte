@@ -1,6 +1,7 @@
 <script lang="ts">
   // A thing the child can drag onto a target, or tap (then tap a target). Same handler either way.
   import { drag } from './drag';
+  import { useThingVoice } from './thingVoice';
   let {
     icon,
     label,
@@ -16,6 +17,11 @@
     onpick: () => void;
     ondrop: (target: string | null) => void;
   } = $props();
+
+  const voice = useThingVoice();
+  const hidden = $derived(voice.hideLabel);
+  // Pointer down = tap or pick-up; keyboard activation (detail 0) has no pointer event.
+  const announce = () => voice.say(label);
 </script>
 
 <button
@@ -24,11 +30,17 @@
   class:selected
   class:tried
   aria-pressed={selected}
-  onclick={onpick}
+  aria-label={hidden ? label : undefined}
+  title={hidden ? label : undefined}
+  onpointerdown={announce}
+  onclick={(e) => {
+    if (e.detail === 0) announce();
+    onpick();
+  }}
   use:drag={ondrop}
 >
   <span class="icon" aria-hidden="true">{icon}</span>
-  <span class="name">{label}</span>
+  {#if !hidden}<span class="name">{label}</span>{/if}
   {#if tried}<span class="check" aria-hidden="true">✓</span>{/if}
 </button>
 
