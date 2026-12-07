@@ -1,6 +1,12 @@
 <script lang="ts">
   import { getLocale, t } from '../../i18n';
-  import { speak, speechSupported, stopSpeaking, type OnWord } from '../../services/speech';
+  import {
+    currentSpeech,
+    speak,
+    speechSupported,
+    stopSpeaking,
+    type OnWord,
+  } from '../../services/speech';
   import { onDestroy } from 'svelte';
   import Icon from './Icon.svelte';
 
@@ -14,13 +20,18 @@
 
   const supported = speechSupported();
 
-  // Suara soal/penjelasan lama tidak boleh menimpa layar berikutnya.
-  onDestroy(stopSpeaking);
+  // Suara dari tombol ini tidak boleh menimpa layar berikutnya; suara lain (mis. kalimat hasil
+  // terakhir saat tombol hasil diganti "semua dicoba") tidak ikut dipotong (CR-018).
+  let mine: object | null = null;
+  onDestroy(() => {
+    if (mine && mine === currentSpeech()) stopSpeaking();
+  });
 
   function onclick() {
     pulse = false;
     requestAnimationFrame(() => (pulse = true));
     fallback = speak(text, getLocale(), onword) === 'fallback';
+    mine = currentSpeech();
   }
 </script>
 

@@ -5,6 +5,7 @@ import { afterEach, beforeAll, expect, test, vi } from 'vitest';
 import FakeTool from '../explore/FakeTool.fixture.svelte';
 import { openDb } from '../services/db';
 import { profile } from '../stores/profile.svelte';
+import { settings } from '../stores/settings.svelte';
 import Explore from './Explore.svelte';
 import Session from './Session.svelte';
 
@@ -53,6 +54,37 @@ test('Explore: toggle (Explore aktif), petunjuk pertama, lalu kalimat hasil + pe
   await fireEvent.click(screen.getByRole('button', { name: 'Ketuk alat' }));
   expect(screen.getByRole('status', { name: 'Hasil' }).textContent).toContain('tiga');
   expect(screen.getByText('Lihat hasilnya.')).toBeTruthy();
+});
+
+test('Explore: instruksi dibaca sekali saat masuk, tidak lagi saat langkah berganti (CR-018)', async () => {
+  const spoken: string[] = [];
+  vi.stubGlobal(
+    'SpeechSynthesisUtterance',
+    class {
+      constructor(public text: string) {}
+    },
+  );
+  Object.defineProperty(window, 'speechSynthesis', {
+    configurable: true,
+    value: {
+      speaking: false,
+      getVoices: () => [],
+      cancel: () => {},
+      speak: (u: { text: string }) => spoken.push(u.text),
+    },
+  });
+  settings.prefs.autoRead = true;
+  try {
+    render(Explore, { params: { skillId: S1 } });
+    await fireEvent.click(await screen.findByRole('button', { name: 'Ketuk alat' }));
+    expect(screen.getByText('Lihat hasilnya.')).toBeTruthy();
+    expect(spoken).toEqual(['Ketuk alatnya.']);
+  } finally {
+    settings.prefs.autoRead = false;
+    cleanup();
+    vi.unstubAllGlobals();
+    Reflect.deleteProperty(window, 'speechSynthesis');
+  }
 });
 
 test('Explore: "Benda baru" memasang ulang alat dengan rng baru, hasil & petunjuk kembali ke awal', async () => {
