@@ -28,24 +28,29 @@
         "en": "Add the ones to the ones, then the tens to the tens."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "brick-tower",
+        "text": {
+          "place": {
+            "id": "Menara",
+            "en": "Tower"
+          },
+          "ten": {
+            "id": "Balok puluhan",
+            "en": "Tens brick"
+          },
+          "one": {
+            "id": "Balok satuan",
+            "en": "Ones brick"
+          }
+        },
         "steps": [
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
+            "id": "Ketuk balok atau seret ke menara. Puluhan dulu, lalu satuan.",
+            "en": "Tap a brick or drag it to the tower. Tens first, then ones."
           },
           {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca jumlah di kalimat angka: puluhan dan satuan bergabung.",
+            "en": "Read the total in the number sentence: tens and ones join."
           }
         ]
       }
@@ -73,24 +78,29 @@
         "en": "If the ones add up to more than 9, carry 1 ten to the tens column."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "egg-trays",
+        "text": {
+          "place": {
+            "id": "Keranjang",
+            "en": "Basket"
+          },
+          "ten": {
+            "id": "Nampan 10 telur",
+            "en": "Tray of 10 eggs"
+          },
+          "one": {
+            "id": "Anak ayam",
+            "en": "Chick"
+          }
+        },
         "steps": [
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
+            "id": "Ketuk atau seret satuan ke keranjang. Kalau sudah 10, jadi satu puluhan!",
+            "en": "Tap or drag the ones to the basket. At 10 they become one ten!"
           },
           {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Itu cara menyimpan: 10 satuan jadi 1 puluhan.",
+            "en": "That is carrying: 10 ones become 1 ten."
           }
         ]
       }
@@ -741,24 +751,29 @@
         "en": "Find the two numbers in the story, then add them."
       },
       "explore": {
-        "tool": "counters",
-        "params": { "op": "add", "max": 20 },
+        "toy": "shop-shelf",
+        "text": {
+          "place": {
+            "id": "Rak toko",
+            "en": "Shop shelf"
+          },
+          "ten": {
+            "id": "Kardus 10 permen",
+            "en": "Box of 10 sweets"
+          },
+          "one": {
+            "id": "Permen",
+            "en": "Sweet"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
+            "id": "Peragakan cerita: ketuk atau seret barang yang datang ke rak.",
+            "en": "Act out the story: tap or drag the new things onto the shelf."
           },
           {
-            "id": "Ketuk benda biru untuk menaruhnya di kotak.",
-            "en": "Tap the blue things to put them in the box."
-          },
-          {
-            "id": "Terus ketuk sampai semua benda ada di kotak.",
-            "en": "Keep tapping until all the things are in the box."
-          },
-          {
-            "id": "Baca jumlah semuanya di kalimat angka.",
-            "en": "Read the total in the number sentence."
+            "id": "Baca jumlah semua barang di rak.",
+            "en": "Read how many things are on the shelf now."
           }
         ]
       }
