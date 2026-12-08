@@ -248,6 +248,42 @@ const toys = [
     then: /Berbeda-beda/,
     result: /bahasa yang berbeda/,
   },
+  {
+    skill: 'gp.g6.u1.s1',
+    tap: /Asap pabrik/,
+    then: /Penyebab pemanasan/,
+    result: /Asap pabrik menambah gas/,
+  },
+  {
+    skill: 'gp.g6.u1.s2',
+    tap: /Panel surya/,
+    then: /Energi bersih/,
+    result: /Panel surya mengubah sina/,
+  },
+  {
+    skill: 'gp.g6.u1.s3',
+    tap: /Banjir rob/,
+    then: /Dampak pada manusia/,
+    result: /Air laut naik bisa membua/,
+  },
+  {
+    skill: 'gp.g6.u2.s1',
+    tap: /Memilih damai/,
+    then: /Warga dunia peduli/,
+    result: /Warga dunia memilih menye/,
+  },
+  {
+    skill: 'gp.g6.u2.s2',
+    tap: /Kopi Indonesia dijual ke luar negeri/,
+    then: /Ekspor/,
+    result: /Indonesia menjual kopi ke/,
+  },
+  {
+    skill: 'gp.g6.u2.s3',
+    tap: /Memeriksa sumber berita/,
+    then: /Aman dan bijak/,
+    result: /Periksa sumber berita seb/,
+  },
 ];
 
 for (const toy of toys) {
