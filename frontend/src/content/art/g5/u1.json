@@ -592,83 +592,60 @@
         "en": "Perspective makes a flat picture look deep. Faraway things look smaller and lines lead to a vanishing point on the horizon."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "perspective-road",
+        "text": {
           "target": {
-            "icon": "🛣️",
-            "label": {
-              "id": "Jalan",
-              "en": "Road"
-            }
+            "id": "Jalan",
+            "en": "Road"
           },
-          "things": [
-            {
-              "icon": "🛤️",
-              "label": {
-                "id": "Rel kereta",
-                "en": "Railway"
-              },
-              "result": {
-                "id": "Garis rel menyempit ke satu titik: titik hilang.",
-                "en": "The rails narrow to a single point: the vanishing point."
-              }
-            },
-            {
-              "icon": "🌲",
-              "label": {
-                "id": "Pohon jauh",
-                "en": "Distant tree"
-              },
-              "result": {
-                "id": "Semakin jauh, benda tampak semakin kecil.",
-                "en": "The farther away, the smaller things look."
-              }
-            },
-            {
-              "icon": "🏠",
-              "label": {
-                "id": "Rumah dekat",
-                "en": "Near house"
-              },
-              "result": {
-                "id": "Benda yang dekat tampak besar.",
-                "en": "Close things look big."
-              }
-            },
-            {
-              "icon": "👁️",
-              "label": {
-                "id": "Garis cakrawala",
-                "en": "Horizon line"
-              },
-              "result": {
-                "id": "Garis cakrawala setinggi mata pengamat.",
-                "en": "The horizon line is at the viewer’s eye level."
-              }
-            },
-            {
-              "icon": "🏢",
-              "label": {
-                "id": "Gedung",
-                "en": "Building"
-              },
-              "result": {
-                "id": "Garis tepi gedung mengarah ke titik hilang.",
-                "en": "A building’s edges lead to the vanishing point."
-              }
-            },
-            {
-              "icon": "🌫️",
-              "label": {
-                "id": "Udara",
-                "en": "Haze"
-              },
-              "result": {
-                "id": "Benda yang jauh tampak pucat dan buram: perspektif udara.",
-                "en": "Faraway things look pale and hazy: atmospheric perspective."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Rel kereta",
+            "en": "Railway"
+          },
+          "t1Say": {
+            "id": "Garis rel menyempit ke satu titik: titik hilang.",
+            "en": "The rails narrow to a single point: the vanishing point."
+          },
+          "t2": {
+            "id": "Pohon jauh",
+            "en": "Distant tree"
+          },
+          "t2Say": {
+            "id": "Semakin jauh, benda tampak semakin kecil.",
+            "en": "The farther away, the smaller things look."
+          },
+          "t3": {
+            "id": "Rumah dekat",
+            "en": "Near house"
+          },
+          "t3Say": {
+            "id": "Benda yang dekat tampak besar.",
+            "en": "Close things look big."
+          },
+          "t4": {
+            "id": "Garis cakrawala",
+            "en": "Horizon line"
+          },
+          "t4Say": {
+            "id": "Garis cakrawala setinggi mata pengamat.",
+            "en": "The horizon line is at the viewer’s eye level."
+          },
+          "t5": {
+            "id": "Gedung",
+            "en": "Building"
+          },
+          "t5Say": {
+            "id": "Garis tepi gedung mengarah ke titik hilang.",
+            "en": "A building’s edges lead to the vanishing point."
+          },
+          "t6": {
+            "id": "Udara",
+            "en": "Haze"
+          },
+          "t6Say": {
+            "id": "Benda yang jauh tampak pucat dan buram: perspektif udara.",
+            "en": "Faraway things look pale and hazy: atmospheric perspective."
+          }
         },
         "steps": [
           {
@@ -1269,83 +1246,60 @@
         "en": "Light from one direction makes the other side of an object dark. Shadows fall opposite to the light. Light and dark make objects look solid."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "light-shadow",
+        "text": {
           "target": {
-            "icon": "🔦",
-            "label": {
-              "id": "Cahaya",
-              "en": "Light"
-            }
+            "id": "Cahaya",
+            "en": "Light"
           },
-          "things": [
-            {
-              "icon": "🌞",
-              "label": {
-                "id": "Matahari tinggi",
-                "en": "High sun"
-              },
-              "result": {
-                "id": "Saat matahari tinggi, bayangan pendek.",
-                "en": "When the sun is high, shadows are short."
-              }
-            },
-            {
-              "icon": "🌇",
-              "label": {
-                "id": "Sore hari",
-                "en": "Late afternoon"
-              },
-              "result": {
-                "id": "Saat sore, bayangan panjang.",
-                "en": "In the late afternoon, shadows are long."
-              }
-            },
-            {
-              "icon": "⬅️",
-              "label": {
-                "id": "Cahaya dari kiri",
-                "en": "Light from the left"
-              },
-              "result": {
-                "id": "Cahaya dari kiri membuat bayangan jatuh ke kanan.",
-                "en": "Light from the left makes the shadow fall to the right."
-              }
-            },
-            {
-              "icon": "🌑",
-              "label": {
-                "id": "Sisi gelap",
-                "en": "Dark side"
-              },
-              "result": {
-                "id": "Bagian yang membelakangi cahaya paling gelap.",
-                "en": "The part facing away from the light is darkest."
-              }
-            },
-            {
-              "icon": "✨",
-              "label": {
-                "id": "Sisi terang",
-                "en": "Bright side"
-              },
-              "result": {
-                "id": "Bagian yang terkena cahaya paling terang.",
-                "en": "The part hit by light is brightest."
-              }
-            },
-            {
-              "icon": "🍎",
-              "label": {
-                "id": "Bola",
-                "en": "Sphere"
-              },
-              "result": {
-                "id": "Gradasi terang ke gelap membuat bola tampak bulat.",
-                "en": "A light-to-dark gradient makes a sphere look round."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Matahari tinggi",
+            "en": "High sun"
+          },
+          "t1Say": {
+            "id": "Saat matahari tinggi, bayangan pendek.",
+            "en": "When the sun is high, shadows are short."
+          },
+          "t2": {
+            "id": "Sore hari",
+            "en": "Late afternoon"
+          },
+          "t2Say": {
+            "id": "Saat sore, bayangan panjang.",
+            "en": "In the late afternoon, shadows are long."
+          },
+          "t3": {
+            "id": "Cahaya dari kiri",
+            "en": "Light from the left"
+          },
+          "t3Say": {
+            "id": "Cahaya dari kiri membuat bayangan jatuh ke kanan.",
+            "en": "Light from the left makes the shadow fall to the right."
+          },
+          "t4": {
+            "id": "Sisi gelap",
+            "en": "Dark side"
+          },
+          "t4Say": {
+            "id": "Bagian yang membelakangi cahaya paling gelap.",
+            "en": "The part facing away from the light is darkest."
+          },
+          "t5": {
+            "id": "Sisi terang",
+            "en": "Bright side"
+          },
+          "t5Say": {
+            "id": "Bagian yang terkena cahaya paling terang.",
+            "en": "The part hit by light is brightest."
+          },
+          "t6": {
+            "id": "Bola",
+            "en": "Sphere"
+          },
+          "t6Say": {
+            "id": "Gradasi terang ke gelap membuat bola tampak bulat.",
+            "en": "A light-to-dark gradient makes a sphere look round."
+          }
         },
         "steps": [
           {
@@ -1946,83 +1900,60 @@
         "en": "Proportion compares the size of parts. An adult head is roughly one sixth to one eighth of body height. Proportion can be changed on purpose for caricature."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "body-proportion",
+        "text": {
           "target": {
-            "icon": "🧍",
-            "label": {
-              "id": "Tubuh",
-              "en": "Body"
-            }
+            "id": "Tubuh",
+            "en": "Body"
           },
-          "things": [
-            {
-              "icon": "📏",
-              "label": {
-                "id": "Proporsi",
-                "en": "Proportion"
-              },
-              "result": {
-                "id": "Proporsi adalah perbandingan ukuran antarbagian.",
-                "en": "Proportion compares the sizes of the parts."
-              }
-            },
-            {
-              "icon": "🐘",
-              "label": {
-                "id": "Gajah dan semut",
-                "en": "Elephant and ant"
-              },
-              "result": {
-                "id": "Ukuran gajah dan semut dibandingkan untuk menunjukkan proporsi.",
-                "en": "Comparing an elephant and an ant shows proportion."
-              }
-            },
-            {
-              "icon": "🚪",
-              "label": {
-                "id": "Rumah dan pintu",
-                "en": "House and door"
-              },
-              "result": {
-                "id": "Pintu yang terlalu kecil membuat rumah tampak janggal.",
-                "en": "A door that is too small makes a house look odd."
-              }
-            },
-            {
-              "icon": "👁️",
-              "label": {
-                "id": "Mata",
-                "en": "Eyes"
-              },
-              "result": {
-                "id": "Mata biasanya ada di tengah-tengah tinggi kepala.",
-                "en": "Eyes usually sit about halfway down the head."
-              }
-            },
-            {
-              "icon": "🙆",
-              "label": {
-                "id": "Tangan",
-                "en": "Arms"
-              },
-              "result": {
-                "id": "Ujung jari tangan turun sampai sekitar paha.",
-                "en": "Fingertips reach down to about the thighs."
-              }
-            },
-            {
-              "icon": "🪑",
-              "label": {
-                "id": "Kursi dan meja",
-                "en": "Chair and table"
-              },
-              "result": {
-                "id": "Ukuran kursi dan meja harus sesuai agar tampak wajar.",
-                "en": "A chair and table must match in size to look natural."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Proporsi",
+            "en": "Proportion"
+          },
+          "t1Say": {
+            "id": "Proporsi adalah perbandingan ukuran antarbagian.",
+            "en": "Proportion compares the sizes of the parts."
+          },
+          "t2": {
+            "id": "Gajah dan semut",
+            "en": "Elephant and ant"
+          },
+          "t2Say": {
+            "id": "Ukuran gajah dan semut dibandingkan untuk menunjukkan proporsi.",
+            "en": "Comparing an elephant and an ant shows proportion."
+          },
+          "t3": {
+            "id": "Rumah dan pintu",
+            "en": "House and door"
+          },
+          "t3Say": {
+            "id": "Pintu yang terlalu kecil membuat rumah tampak janggal.",
+            "en": "A door that is too small makes a house look odd."
+          },
+          "t4": {
+            "id": "Mata",
+            "en": "Eyes"
+          },
+          "t4Say": {
+            "id": "Mata biasanya ada di tengah-tengah tinggi kepala.",
+            "en": "Eyes usually sit about halfway down the head."
+          },
+          "t5": {
+            "id": "Tangan",
+            "en": "Arms"
+          },
+          "t5Say": {
+            "id": "Ujung jari tangan turun sampai sekitar paha.",
+            "en": "Fingertips reach down to about the thighs."
+          },
+          "t6": {
+            "id": "Kursi dan meja",
+            "en": "Chair and table"
+          },
+          "t6Say": {
+            "id": "Ukuran kursi dan meja harus sesuai agar tampak wajar.",
+            "en": "A chair and table must match in size to look natural."
+          }
         },
         "steps": [
           {
