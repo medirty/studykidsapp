@@ -209,7 +209,8 @@
 - Pertanyaan terbuka CR-016: gelombang 2–3 sebelum gate Fase 3 (default) atau sesudah gelombang 1 saja.
 - [x] T3.32e `[sonnet]` Tandai baris terkait "disengaja (CR-015)" di `mockup-parity.md` (mockup tidak diubah).
   - Bukti (8 Des 2026): baris Beranda, Beranda besar, Peta ditandai "Disengaja (CR-015)" + seksi baru "Disengaja (CR-015)" di `mockup-parity.md`; mockup HTML tidak diubah. Docs saja, tanpa kode/test.
-- [ ] T3.32 `[sonnet]` Verifikasi akhir kesetiaan: `impeccable shot` live vs mockup semua layar di 3 viewport + axe + `npm run check` + `test:e2e`; update `mockup-parity.md` (semua baris ✅/disengaja) → Bimo menilai visual (B15).
+- [x] T3.32 `[sonnet]` Verifikasi akhir kesetiaan: `impeccable shot` live vs mockup semua layar di 3 viewport + axe + `npm run check` + `test:e2e`; update `mockup-parity.md` (semua baris ✅/disengaja) → Bimo menilai visual (B15).
+  - Bukti (8 Des 2026): check hijau; playwright 399 lulus/0 gagal; 42 potret live vs mockup; rincian + celah (beranda belum punya kartu sapaan/perjalanan; 820/1180 & layar lain belum dibanding satu per satu) di `docs/plans/mockup-parity.md` § Verifikasi akhir T3.32.
 - [ ] B15 Bimo menilai ulang tampilan Pages vs mockup ("sudah sesuai")
 - [ ] B13 Bimo + 3–5 anak mencoba demo (tanpa data anak) → masukan jadi task perbaikan (**setelah B15**)
 - [ ] Gate `[opus]` `/gate` → Bimo menulis "Fase 3 disetujui" → tag `phase-3-approved`

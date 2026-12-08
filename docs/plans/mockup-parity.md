@@ -29,3 +29,8 @@ Mockup HTML **tidak diubah** (keputusan Bimo no. 4); selisih berikut bukan cacat
 - Skrip potret: `shots.mjs` (di scratchpad sesi, bukan di repo); T3.32 sebaiknya menjadikannya skrip repo (`frontend/scripts/`) memakai `waitForSelector` bukan `waitForTimeout`.
 - Sebelum memotret peta/game: tunggu elemen khas (mis. `h2` pulau), jangan waktu tetap.
 - Jangan ubah selisih yang ternyata keputusan CR/ADR tanpa bertanya Bimo.
+
+## Verifikasi akhir T3.32 (8 Des 2026)
+- Otomatis: `npm run check` hijau (JS awal 48,95 KB gzip, budget OK); `playwright test` penuh 399 lulus / 0 gagal (424 dilewati per-project; mencakup axe + overflow di 3 viewport). Satu flake vitest (`Map.component.test.ts`, `findByRole` 1 dtk saat 91 worker berjalan) lolos 8/8 bila dijalankan sendiri.
+- Visual: 7 layar (landing, beranda, peta, soal, explore, laporan, game) dipotret live vs mockup di 360×740, 820×1180, 1180×820 (42 gambar, di scratchpad, tidak di-commit). Dibandingkan mata hanya Beranda dan Soal di 360 px: ubin mapel penuh warna sesuai; Soal kini memakai bar progres biru, judul besar, tombol "Periksa" penuh lebar (selisih lama T3.30 sudah tertutup); selisih sisanya = disengaja CR-013/CR-015 (toggle Explore/Challenge, grayout+gembok, FA). Beranda live **belum** punya kartu kuning "Hai, {nama}" + kartu toska "Perjalananmu" seperti `beranda-v2` (dicatat di baris T3.28 di atas, belum ditutup).
+- **Belum dibandingkan satu per satu:** 820/1180 dan layar lain (7 format soal, feedback, ringkasan, laporan lengkap, game hasil/pause). Penilaian visual akhir = B15 (Bimo).
