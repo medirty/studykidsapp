@@ -29,24 +29,25 @@
         "en": "Divide the tens first, then the ones."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "div", "max": 10 },
+        "toy": "rice-sacks",
+        "text": {
+          "place": {
+            "id": "Desa",
+            "en": "Villages"
+          },
+          "group": {
+            "id": "Bagi beras sama banyak",
+            "en": "Share rice evenly"
+          }
+        },
         "steps": [
           {
-            "id": "Kisi sudah punya baris sebanyak pembagi.",
-            "en": "The grid already has as many rows as the divisor."
+            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
+            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
           },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
-            "en": "Add columns with ＋ column until all squares are shared equally."
-          },
-          {
-            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
-            "en": "See how many squares are in each row: that is the answer."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
+            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
           }
         ]
       }
@@ -75,24 +76,25 @@
         "en": "Divide the tens first, then the ones."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "div", "max": 10 },
+        "toy": "bus-seats",
+        "text": {
+          "place": {
+            "id": "Bus",
+            "en": "Buses"
+          },
+          "group": {
+            "id": "Bagi anak sama banyak",
+            "en": "Share children evenly"
+          }
+        },
         "steps": [
           {
-            "id": "Kisi sudah punya baris sebanyak pembagi.",
-            "en": "The grid already has as many rows as the divisor."
+            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
+            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
           },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
-            "en": "Add columns with ＋ column until all squares are shared equally."
-          },
-          {
-            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
-            "en": "See how many squares are in each row: that is the answer."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
+            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
           }
         ]
       }
@@ -731,24 +733,25 @@
         "en": "Sharing equally: total ÷ number of groups."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "div", "max": 10 },
+        "toy": "class-trip",
+        "text": {
+          "place": {
+            "id": "Mobil",
+            "en": "Cars"
+          },
+          "group": {
+            "id": "Bagi tas sama banyak",
+            "en": "Share bags evenly"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
+            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
+            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
           },
           {
-            "id": "Kisi sudah punya baris sebanyak pembagi.",
-            "en": "The grid already has as many rows as the divisor."
-          },
-          {
-            "id": "Tambah kolom dengan ＋ kolom sampai semua kotak terbagi rata.",
-            "en": "Add columns with ＋ column until all squares are shared equally."
-          },
-          {
-            "id": "Lihat berapa kotak di tiap baris: itu hasilnya.",
-            "en": "See how many squares are in each row: that is the answer."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
+            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
           }
         ]
       }

@@ -62,6 +62,12 @@ const toys = [
   { skill: 'math.g5.u2.s1', tap: /Bagi pensil/, result: /\d+ ÷ \d+ = \d+/ },
   { skill: 'math.g5.u2.s2', tap: /Bagi uang/, result: /\d+ ÷ \d+ = \d+/ },
   { skill: 'math.g5.u2.s3', tap: /Bagi wortel/, result: /\d+ ÷ \d+ = \d+/ },
+  { skill: 'math.g6.u1.s1', tap: /Peti kontainer/, result: /1 × \d+ = / },
+  { skill: 'math.g6.u1.s2', tap: /Dus ubin/, result: /1 × \d+ = / },
+  { skill: 'math.g6.u1.s3', tap: /Rak makanan/, result: /1 × \d+ = / },
+  { skill: 'math.g6.u2.s1', tap: /Bagi beras/, result: /\d+ ÷ \d+ = \d+/ },
+  { skill: 'math.g6.u2.s2', tap: /Bagi anak/, result: /\d+ ÷ \d+ = \d+/ },
+  { skill: 'math.g6.u2.s3', tap: /Bagi tas/, result: /\d+ ÷ \d+ = \d+/ },
   { skill: 'gp.g1.u1.s3', tap: /Matikan keran saat sikat gigi/, then: 'Hemat', result: /Hemat!/ },
   {
     skill: 'gp.g1.u1.s1',
