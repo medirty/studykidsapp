@@ -591,92 +591,73 @@
         "en": "Climate change has causes and impacts. We can act from small steps to together."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🌡️",
-            "label": {
-              "id": "Suhu bumi",
-              "en": "Earth’s temperature"
-            }
+        "toy": "climate-action",
+        "text": {
+          "a": {
+            "id": "Penyebab pemanasan",
+            "en": "Causes warming"
           },
-          "things": [
-            {
-              "icon": "🏭",
-              "label": {
-                "id": "Asap pabrik",
-                "en": "Factory smoke"
-              },
-              "result": {
-                "id": "Asap pabrik menambah gas rumah kaca, suhu bumi naik.",
-                "en": "Factory smoke adds greenhouse gases, so Earth gets warmer."
-              }
-            },
-            {
-              "icon": "🚗",
-              "label": {
-                "id": "Kendaraan",
-                "en": "Vehicles"
-              },
-              "result": {
-                "id": "Knalpot kendaraan menambah gas rumah kaca.",
-                "en": "Vehicle exhaust adds greenhouse gases."
-              }
-            },
-            {
-              "icon": "🪓",
-              "label": {
-                "id": "Menebang hutan",
-                "en": "Cutting forests"
-              },
-              "result": {
-                "id": "Hutan yang hilang berarti lebih sedikit karbon dioksida terserap.",
-                "en": "Lost forests mean less carbon dioxide is absorbed."
-              }
-            },
-            {
-              "icon": "🌳",
-              "label": {
-                "id": "Menanam pohon",
-                "en": "Planting trees"
-              },
-              "result": {
-                "id": "Pohon menyerap karbon dioksida dan membantu menahan pemanasan.",
-                "en": "Trees absorb carbon dioxide and help slow warming."
-              }
-            },
-            {
-              "icon": "🧊",
-              "label": {
-                "id": "Es mencair",
-                "en": "Melting ice"
-              },
-              "result": {
-                "id": "Es mencair, permukaan air laut naik.",
-                "en": "Ice melts and sea levels rise."
-              }
-            },
-            {
-              "icon": "💡",
-              "label": {
-                "id": "Hemat listrik",
-                "en": "Saving electricity"
-              },
-              "result": {
-                "id": "Hemat listrik mengurangi gas rumah kaca.",
-                "en": "Saving electricity cuts greenhouse gases."
-              }
-            }
-          ]
+          "b": {
+            "id": "Membantu bumi",
+            "en": "Helps Earth"
+          },
+          "bike": {
+            "id": "Naik sepeda",
+            "en": "Riding a bike"
+          },
+          "bikeWhy": {
+            "id": "Sepeda tidak mengeluarkan asap, jadi itu membantu bumi.",
+            "en": "Bikes make no exhaust smoke, so it helps Earth."
+          },
+          "cut": {
+            "id": "Menebang hutan",
+            "en": "Cutting forests"
+          },
+          "cutWhy": {
+            "id": "Hutan yang hilang berarti lebih sedikit karbon dioksida terserap, jadi itu penyebab pemanasan.",
+            "en": "Lost forests mean less carbon dioxide is absorbed, so it causes warming."
+          },
+          "factory": {
+            "id": "Asap pabrik",
+            "en": "Factory smoke"
+          },
+          "factoryWhy": {
+            "id": "Asap pabrik menambah gas rumah kaca, jadi itu penyebab pemanasan.",
+            "en": "Factory smoke adds greenhouse gases, so it causes warming."
+          },
+          "plant": {
+            "id": "Menanam pohon",
+            "en": "Planting trees"
+          },
+          "plantWhy": {
+            "id": "Pohon menyerap karbon dioksida, jadi itu membantu bumi.",
+            "en": "Trees absorb carbon dioxide, so it helps Earth."
+          },
+          "save": {
+            "id": "Hemat listrik",
+            "en": "Saving electricity"
+          },
+          "saveWhy": {
+            "id": "Hemat listrik mengurangi gas rumah kaca, jadi itu membantu bumi.",
+            "en": "Saving electricity cuts greenhouse gases, so it helps Earth."
+          },
+          "vehicle": {
+            "id": "Asap kendaraan",
+            "en": "Vehicle exhaust"
+          },
+          "vehicleWhy": {
+            "id": "Knalpot kendaraan menambah gas rumah kaca, jadi itu penyebab pemanasan.",
+            "en": "Vehicle exhaust adds greenhouse gases, so it causes warming."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Renewable energy such as solar, wind and water helps cut carbon emissions."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "💡",
-            "label": {
-              "id": "Listrik",
-              "en": "Electricity"
-            }
+        "toy": "clean-energy",
+        "text": {
+          "a": {
+            "id": "Energi bersih",
+            "en": "Clean energy"
           },
-          "things": [
-            {
-              "icon": "☀️",
-              "label": {
-                "id": "Panel surya",
-                "en": "Solar panel"
-              },
-              "result": {
-                "id": "Panel surya mengubah sinar matahari menjadi listrik.",
-                "en": "Solar panels turn sunlight into electricity."
-              }
-            },
-            {
-              "icon": "💨",
-              "label": {
-                "id": "Turbin angin",
-                "en": "Wind turbine"
-              },
-              "result": {
-                "id": "Turbin angin mengubah gerak angin menjadi listrik.",
-                "en": "Wind turbines turn moving wind into electricity."
-              }
-            },
-            {
-              "icon": "💧",
-              "label": {
-                "id": "PLTA",
-                "en": "Hydropower"
-              },
-              "result": {
-                "id": "Pembangkit listrik tenaga air memakai aliran air.",
-                "en": "Hydropower uses flowing water."
-              }
-            },
-            {
-              "icon": "🌋",
-              "label": {
-                "id": "Panas bumi",
-                "en": "Geothermal"
-              },
-              "result": {
-                "id": "Indonesia kaya panas bumi dari gunung api.",
-                "en": "Indonesia is rich in geothermal heat from volcanoes."
-              }
-            },
-            {
-              "icon": "🪨",
-              "label": {
-                "id": "Batu bara",
-                "en": "Coal"
-              },
-              "result": {
-                "id": "Batu bara menghasilkan banyak emisi karbon.",
-                "en": "Coal releases a lot of carbon emissions."
-              }
-            },
-            {
-              "icon": "🐄",
-              "label": {
-                "id": "Biogas",
-                "en": "Biogas"
-              },
-              "result": {
-                "id": "Biogas dibuat dari kotoran ternak dan sisa organik.",
-                "en": "Biogas is made from animal manure and organic waste."
-              }
-            }
-          ]
+          "b": {
+            "id": "Banyak emisi karbon",
+            "en": "Lots of carbon emissions"
+          },
+          "coal": {
+            "id": "Batu bara",
+            "en": "Coal"
+          },
+          "coalWhy": {
+            "id": "Batu bara menghasilkan banyak emisi karbon.",
+            "en": "Coal releases a lot of carbon emissions."
+          },
+          "diesel": {
+            "id": "Pembangkit diesel",
+            "en": "Diesel generator"
+          },
+          "dieselWhy": {
+            "id": "Pembangkit diesel membakar bahan bakar fosil dan menghasilkan banyak emisi karbon.",
+            "en": "Diesel generators burn fossil fuel and release a lot of carbon emissions."
+          },
+          "hydro": {
+            "id": "Tenaga air",
+            "en": "Hydropower"
+          },
+          "hydroWhy": {
+            "id": "Pembangkit listrik tenaga air memakai aliran air, jadi itu energi bersih.",
+            "en": "Hydropower uses flowing water, so it is clean energy."
+          },
+          "oil": {
+            "id": "Minyak bumi",
+            "en": "Oil"
+          },
+          "oilWhy": {
+            "id": "Membakar minyak bumi menghasilkan banyak emisi karbon.",
+            "en": "Burning oil releases a lot of carbon emissions."
+          },
+          "solar": {
+            "id": "Panel surya",
+            "en": "Solar panel"
+          },
+          "solarWhy": {
+            "id": "Panel surya mengubah sinar matahari menjadi listrik, jadi itu energi bersih.",
+            "en": "Solar panels turn sunlight into electricity, so it is clean energy."
+          },
+          "wind": {
+            "id": "Turbin angin",
+            "en": "Wind turbine"
+          },
+          "windWhy": {
+            "id": "Turbin angin mengubah gerak angin menjadi listrik, jadi itu energi bersih.",
+            "en": "Wind turbines turn moving wind into electricity, so it is clean energy."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Climate change affects food, water and homes. We can adapt and help others."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🏘️",
-            "label": {
-              "id": "Manusia",
-              "en": "People"
-            }
+        "toy": "climate-people",
+        "text": {
+          "a": {
+            "id": "Dampak pada manusia",
+            "en": "Effect on people"
           },
-          "things": [
-            {
-              "icon": "🌊",
-              "label": {
-                "id": "Banjir rob",
-                "en": "Tidal flood"
-              },
-              "result": {
-                "id": "Air laut naik bisa membuat rumah di pantai kebanjiran.",
-                "en": "Rising seas can flood homes near the coast."
-              }
-            },
-            {
-              "icon": "🌾",
-              "label": {
-                "id": "Gagal panen",
-                "en": "Failed harvest"
-              },
-              "result": {
-                "id": "Cuaca ekstrem bisa membuat petani gagal panen.",
-                "en": "Extreme weather can make farmers lose their harvest."
-              }
-            },
-            {
-              "icon": "🔥",
-              "label": {
-                "id": "Gelombang panas",
-                "en": "Heatwave"
-              },
-              "result": {
-                "id": "Gelombang panas berbahaya bagi kesehatan.",
-                "en": "Heatwaves are dangerous for health."
-              }
-            },
-            {
-              "icon": "🦟",
-              "label": {
-                "id": "Penyakit",
-                "en": "Disease"
-              },
-              "result": {
-                "id": "Cuaca yang berubah bisa menambah penyakit seperti demam berdarah.",
-                "en": "Changing weather can increase diseases such as dengue."
-              }
-            },
-            {
-              "icon": "🏝️",
-              "label": {
-                "id": "Pulau kecil",
-                "en": "Small island"
-              },
-              "result": {
-                "id": "Kenaikan air laut mengancam pulau-pulau kecil.",
-                "en": "Rising seas threaten small islands."
-              }
-            },
-            {
-              "icon": "🤝",
-              "label": {
-                "id": "Gotong royong",
-                "en": "Teamwork"
-              },
-              "result": {
-                "id": "Bersama-sama kita bisa menyesuaikan diri dan mengurangi dampaknya.",
-                "en": "Together we can adapt and reduce the effects."
-              }
-            }
-          ]
+          "b": {
+            "id": "Cara menyesuaikan diri",
+            "en": "Way to adapt"
+          },
+          "drought": {
+            "id": "Tanaman tahan kering",
+            "en": "Drought-tough crops"
+          },
+          "droughtWhy": {
+            "id": "Tanaman tahan kering membantu petani saat cuaca ekstrem, jadi itu cara menyesuaikan diri.",
+            "en": "Drought-tough crops help farmers in extreme weather, so it is a way to adapt."
+          },
+          "flood": {
+            "id": "Banjir rob",
+            "en": "Tidal flood"
+          },
+          "floodWhy": {
+            "id": "Air laut naik bisa membuat rumah di pantai kebanjiran, jadi itu dampak.",
+            "en": "Rising seas can flood homes near the coast, so it is an effect."
+          },
+          "harvest": {
+            "id": "Gagal panen",
+            "en": "Failed harvest"
+          },
+          "harvestWhy": {
+            "id": "Cuaca ekstrem bisa membuat petani gagal panen, jadi itu dampak.",
+            "en": "Extreme weather can make farmers lose their harvest, so it is an effect."
+          },
+          "heat": {
+            "id": "Gelombang panas",
+            "en": "Heatwave"
+          },
+          "heatWhy": {
+            "id": "Gelombang panas berbahaya bagi kesehatan, jadi itu dampak.",
+            "en": "Heatwaves are dangerous for health, so it is an effect."
+          },
+          "mangrove": {
+            "id": "Menanam bakau",
+            "en": "Planting mangroves"
+          },
+          "mangroveWhy": {
+            "id": "Bakau menahan air laut di pantai, jadi itu cara menyesuaikan diri.",
+            "en": "Mangroves hold back seawater on the coast, so it is a way to adapt."
+          },
+          "team": {
+            "id": "Gotong royong",
+            "en": "Teamwork"
+          },
+          "teamWhy": {
+            "id": "Bersama-sama kita bisa menyesuaikan diri dan mengurangi dampaknya, jadi itu cara menyesuaikan diri.",
+            "en": "Together we can adapt and reduce the effects, so it is a way to adapt."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }

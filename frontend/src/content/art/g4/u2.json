@@ -592,83 +592,60 @@
         "en": "A poster gets a message across with pictures and short text. A logo is a mark that stands for a name. Good design is simple, clear and easy to read."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "poster-design",
+        "text": {
           "target": {
-            "icon": "📢",
-            "label": {
-              "id": "Poster",
-              "en": "Poster"
-            }
+            "id": "Poster",
+            "en": "Poster"
           },
-          "things": [
-            {
-              "icon": "🔠",
-              "label": {
-                "id": "Huruf besar",
-                "en": "Big letters"
-              },
-              "result": {
-                "id": "Judul yang besar mudah dibaca dari jauh.",
-                "en": "A big title is easy to read from far away."
-              }
-            },
-            {
-              "icon": "🎨",
-              "label": {
-                "id": "Warna kontras",
-                "en": "Contrasting colours"
-              },
-              "result": {
-                "id": "Warna kontras membuat tulisan jelas.",
-                "en": "Contrasting colours make writing clear."
-              }
-            },
-            {
-              "icon": "🖼️",
-              "label": {
-                "id": "Gambar menarik",
-                "en": "Eye-catching picture"
-              },
-              "result": {
-                "id": "Gambar yang menarik mengajak orang membaca.",
-                "en": "A good picture invites people to read."
-              }
-            },
-            {
-              "icon": "📝",
-              "label": {
-                "id": "Teks singkat",
-                "en": "Short text"
-              },
-              "result": {
-                "id": "Teks poster sebaiknya singkat dan jelas.",
-                "en": "Poster text should be short and clear."
-              }
-            },
-            {
-              "icon": "🏷️",
-              "label": {
-                "id": "Logo",
-                "en": "Logo"
-              },
-              "result": {
-                "id": "Logo yang sederhana mudah diingat.",
-                "en": "A simple logo is easy to remember."
-              }
-            },
-            {
-              "icon": "🧹",
-              "label": {
-                "id": "Terlalu ramai",
-                "en": "Too busy"
-              },
-              "result": {
-                "id": "Terlalu banyak hal membuat poster membingungkan.",
-                "en": "Too many things make a poster confusing."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Huruf besar",
+            "en": "Big letters"
+          },
+          "t1Say": {
+            "id": "Judul yang besar mudah dibaca dari jauh.",
+            "en": "A big title is easy to read from far away."
+          },
+          "t2": {
+            "id": "Warna kontras",
+            "en": "Contrasting colours"
+          },
+          "t2Say": {
+            "id": "Warna kontras membuat tulisan jelas.",
+            "en": "Contrasting colours make writing clear."
+          },
+          "t3": {
+            "id": "Gambar menarik",
+            "en": "Eye-catching picture"
+          },
+          "t3Say": {
+            "id": "Gambar yang menarik mengajak orang membaca.",
+            "en": "A good picture invites people to read."
+          },
+          "t4": {
+            "id": "Teks singkat",
+            "en": "Short text"
+          },
+          "t4Say": {
+            "id": "Teks poster sebaiknya singkat dan jelas.",
+            "en": "Poster text should be short and clear."
+          },
+          "t5": {
+            "id": "Logo",
+            "en": "Logo"
+          },
+          "t5Say": {
+            "id": "Logo yang sederhana mudah diingat.",
+            "en": "A simple logo is easy to remember."
+          },
+          "t6": {
+            "id": "Terlalu ramai",
+            "en": "Too busy"
+          },
+          "t6Say": {
+            "id": "Terlalu banyak hal membuat poster membingungkan.",
+            "en": "Too many things make a poster confusing."
+          }
         },
         "steps": [
           {
@@ -1269,83 +1246,60 @@
         "en": "Packaging protects what is inside and attracts buyers. Product design thinks about function, shape and comfort. Eco-friendly packaging is easy to recycle."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "package-design",
+        "text": {
           "target": {
-            "icon": "📦",
-            "label": {
-              "id": "Kemasan",
-              "en": "Package"
-            }
+            "id": "Kemasan",
+            "en": "Package"
           },
-          "things": [
-            {
-              "icon": "🎨",
-              "label": {
-                "id": "Warna",
-                "en": "Colour"
-              },
-              "result": {
-                "id": "Warna kemasan menarik perhatian pembeli.",
-                "en": "Packaging colours catch a buyer’s eye."
-              }
-            },
-            {
-              "icon": "🔤",
-              "label": {
-                "id": "Nama produk",
-                "en": "Product name"
-              },
-              "result": {
-                "id": "Nama produk harus mudah dibaca.",
-                "en": "The product name must be easy to read."
-              }
-            },
-            {
-              "icon": "🧃",
-              "label": {
-                "id": "Bentuk",
-                "en": "Shape"
-              },
-              "result": {
-                "id": "Bentuk kemasan harus nyaman dipegang dan dipakai.",
-                "en": "A package should be comfortable to hold and use."
-              }
-            },
-            {
-              "icon": "♻️",
-              "label": {
-                "id": "Bahan ramah lingkungan",
-                "en": "Eco-friendly material"
-              },
-              "result": {
-                "id": "Kemasan ramah lingkungan mengurangi sampah.",
-                "en": "Eco-friendly packaging makes less waste."
-              }
-            },
-            {
-              "icon": "ℹ️",
-              "label": {
-                "id": "Informasi",
-                "en": "Information"
-              },
-              "result": {
-                "id": "Kemasan memuat informasi seperti bahan dan cara pakai.",
-                "en": "Packaging shows information such as ingredients and how to use."
-              }
-            },
-            {
-              "icon": "🛡️",
-              "label": {
-                "id": "Aman",
-                "en": "Safe"
-              },
-              "result": {
-                "id": "Kemasan harus aman dan melindungi isinya.",
-                "en": "Packaging must be safe and protect what is inside."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Warna",
+            "en": "Colour"
+          },
+          "t1Say": {
+            "id": "Warna kemasan menarik perhatian pembeli.",
+            "en": "Packaging colours catch a buyer’s eye."
+          },
+          "t2": {
+            "id": "Nama produk",
+            "en": "Product name"
+          },
+          "t2Say": {
+            "id": "Nama produk harus mudah dibaca.",
+            "en": "The product name must be easy to read."
+          },
+          "t3": {
+            "id": "Bentuk",
+            "en": "Shape"
+          },
+          "t3Say": {
+            "id": "Bentuk kemasan harus nyaman dipegang dan dipakai.",
+            "en": "A package should be comfortable to hold and use."
+          },
+          "t4": {
+            "id": "Bahan ramah lingkungan",
+            "en": "Eco-friendly material"
+          },
+          "t4Say": {
+            "id": "Kemasan ramah lingkungan mengurangi sampah.",
+            "en": "Eco-friendly packaging makes less waste."
+          },
+          "t5": {
+            "id": "Informasi",
+            "en": "Information"
+          },
+          "t5Say": {
+            "id": "Kemasan memuat informasi seperti bahan dan cara pakai.",
+            "en": "Packaging shows information such as ingredients and how to use."
+          },
+          "t6": {
+            "id": "Aman",
+            "en": "Safe"
+          },
+          "t6Say": {
+            "id": "Kemasan harus aman dan melindungi isinya.",
+            "en": "Packaging must be safe and protect what is inside."
+          }
         },
         "steps": [
           {
@@ -1946,83 +1900,60 @@
         "en": "Icons and signs use simple pictures so everyone can understand them, even those who cannot read yet. The colour and shape of a sign have meaning."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "sign-icons",
+        "text": {
           "target": {
-            "icon": "🚸",
-            "label": {
-              "id": "Rambu",
-              "en": "Sign"
-            }
+            "id": "Rambu",
+            "en": "Sign"
           },
-          "things": [
-            {
-              "icon": "🚻",
-              "label": {
-                "id": "Ikon toilet",
-                "en": "Toilet icon"
-              },
-              "result": {
-                "id": "Ikon toilet bisa dimengerti tanpa tulisan.",
-                "en": "A toilet icon is understood without words."
-              }
-            },
-            {
-              "icon": "🚫",
-              "label": {
-                "id": "Dilarang",
-                "en": "Forbidden"
-              },
-              "result": {
-                "id": "Coretan merah menyilang berarti dilarang.",
-                "en": "A red cross-out means forbidden."
-              }
-            },
-            {
-              "icon": "⚠️",
-              "label": {
-                "id": "Hati-hati",
-                "en": "Careful"
-              },
-              "result": {
-                "id": "Segitiga kuning mengingatkan kita untuk hati-hati.",
-                "en": "A yellow triangle reminds us to be careful."
-              }
-            },
-            {
-              "icon": "➡️",
-              "label": {
-                "id": "Panah arah",
-                "en": "Arrow"
-              },
-              "result": {
-                "id": "Panah menunjukkan arah yang harus diikuti.",
-                "en": "An arrow shows which way to go."
-              }
-            },
-            {
-              "icon": "🚸",
-              "label": {
-                "id": "Penyeberang",
-                "en": "Crossing"
-              },
-              "result": {
-                "id": "Rambu penyeberang meminta pengemudi berhenti.",
-                "en": "A crossing sign tells drivers to stop."
-              }
-            },
-            {
-              "icon": "👁️",
-              "label": {
-                "id": "Sederhana",
-                "en": "Simple"
-              },
-              "result": {
-                "id": "Ikon yang sederhana dan jelas mudah dikenali.",
-                "en": "A simple, clear icon is easy to recognise."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Ikon toilet",
+            "en": "Toilet icon"
+          },
+          "t1Say": {
+            "id": "Ikon toilet bisa dimengerti tanpa tulisan.",
+            "en": "A toilet icon is understood without words."
+          },
+          "t2": {
+            "id": "Dilarang",
+            "en": "Forbidden"
+          },
+          "t2Say": {
+            "id": "Coretan merah menyilang berarti dilarang.",
+            "en": "A red cross-out means forbidden."
+          },
+          "t3": {
+            "id": "Hati-hati",
+            "en": "Careful"
+          },
+          "t3Say": {
+            "id": "Segitiga kuning mengingatkan kita untuk hati-hati.",
+            "en": "A yellow triangle reminds us to be careful."
+          },
+          "t4": {
+            "id": "Panah arah",
+            "en": "Arrow"
+          },
+          "t4Say": {
+            "id": "Panah menunjukkan arah yang harus diikuti.",
+            "en": "An arrow shows which way to go."
+          },
+          "t5": {
+            "id": "Penyeberang",
+            "en": "Crossing"
+          },
+          "t5Say": {
+            "id": "Rambu penyeberang meminta pengemudi berhenti.",
+            "en": "A crossing sign tells drivers to stop."
+          },
+          "t6": {
+            "id": "Sederhana",
+            "en": "Simple"
+          },
+          "t6Say": {
+            "id": "Ikon yang sederhana dan jelas mudah dikenali.",
+            "en": "A simple, clear icon is easy to recognise."
+          }
         },
         "steps": [
           {

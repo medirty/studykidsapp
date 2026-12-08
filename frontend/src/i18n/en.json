@@ -207,8 +207,6 @@
   "explore.pattern.row": "The pattern to continue",
   "explore.pattern.unit": "Look, these {n} pictures repeat again and again.",
   "explore.pattern.tryAgain": "Look at the pattern again.",
-  "explore.items.label": "Try things",
-  "explore.items.tried": "Tried",
   "explore.allTried": "You tried everything!",
   "explore.loadFailed": "This toy can't open yet. Let's play the Challenge instead!",
   "explore.toChallenge": "Play the Challenge",

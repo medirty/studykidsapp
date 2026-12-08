@@ -5,5 +5,4 @@ export const tools = {
   counters: () => import('./counters/Tool.svelte'),
   array: () => import('./array/Tool.svelte'),
   pattern: () => import('./pattern/Tool.svelte'),
-  items: () => import('./items/Tool.svelte'),
 } satisfies ExploreTools;

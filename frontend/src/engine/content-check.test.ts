@@ -8,7 +8,7 @@ const skill = (id: string, extra: Partial<Skill> = {}): Skill => ({
   title: t('skill'),
   explain: t('explain'),
   generators: [{ type: 'arith.add', params: { digits: 1 }, formats: ['mcq'] }],
-  explore: { tool: 'counters', params: { op: 'add', max: 10 }, steps: [t('step')] },
+  explore: { toy: 'demo-toy', steps: [t('step')] },
   ...extra,
 });
 const unit = (id = 'math.g1.u1', skills = [1, 2, 3].map((n) => skill(`${id}.s${n}`))): Unit => ({
@@ -110,38 +110,16 @@ describe('explore block (D-015)', () => {
       P,
     );
 
-  const thing = (n: number) => ({ icon: '🧴', label: t(`thing ${n}`), result: t(`result ${n}`) });
-  const things = [1, 2, 3, 4, 5, 6].map(thing);
-  const items = (p: Record<string, unknown>) => ({
-    tool: 'items',
-    params: { target: { icon: '♻️', label: t('bin') }, things, ...p },
-    steps: [t('a')],
-  });
-
   it('accepts every tool block, and skills without one', () => {
     expect(check({ tool: 'counters', params: { op: 'sub', max: 10 }, steps })).toEqual([]);
     expect(check({ tool: 'array', params: { op: 'div', max: 6 }, steps })).toEqual([]);
     expect(check({ tool: 'pattern', params: { maxPeriod: 4 }, steps })).toEqual([]);
-    expect(check(items({}))).toEqual([]);
-    expect(check(items({ things: [{ ...thing(0), resultIcon: '🟠' }, ...things] }))).toEqual([]);
     expect(check(undefined)).toEqual([]);
   });
 
-  it('items: target, 6–24 things with icon + bilingual label/result, unique labels (D-018 b)', () => {
-    expect(check(items({ target: { icon: '', label: t('bin') } })).join()).toMatch(/target/);
-    expect(check(items({ target: undefined })).join()).toMatch(/target/);
-    expect(check(items({ things: things.slice(0, 5) })).join()).toMatch(/6–24 things/);
-    expect(check(items({ things: undefined })).join()).toMatch(/6–24 things/);
-    const many = Array.from({ length: 25 }, (_, n) => thing(n));
-    expect(check(items({ things: many })).join()).toMatch(/6–24 things/);
-    const noResult = [{ icon: '🍌', label: t('x'), result: { id: 'y', en: '' } }, ...things];
-    expect(check(items({ things: noResult })).join()).toMatch(/thing 1: result/);
-    const noIcon = [{ ...thing(0), icon: ' ' }, ...things];
-    expect(check(items({ things: noIcon })).join()).toMatch(/thing 1: icon/);
-    const badResultIcon = [{ ...thing(0), resultIcon: '' }, ...things];
-    expect(check(items({ things: badResultIcon })).join()).toMatch(/thing 1: resultIcon/);
-    expect(check(items({ things: [thing(1), ...things] })).join()).toMatch(
-      /duplicate thing "thing 1"/,
+  it('items is retired (D-021 f): unknown tool', () => {
+    expect(check({ tool: 'items', params: {}, steps }).join()).toMatch(
+      /unknown explore tool "items"/,
     );
   });
 
@@ -210,6 +188,21 @@ describe('checkContentSet', () => {
     expect(errors.join('\n')).toMatch(/u3.*unitLimit/);
     expect(errors.join('\n')).toMatch(/art.*demo/);
     expect(errors.join('\n')).toMatch(/index/);
+  });
+
+  it('shipped skills need explore.toy; only tool "pattern" is allowed besides (D-021 h)', () => {
+    const withExplore = (explore: unknown) =>
+      checkContentSet(
+        { [P]: unit('math.g1.u1', [skill('math.g1.u1.s1', { explore } as Partial<Skill>)]) },
+        { [IP]: index },
+        demo,
+      ).join();
+    const steps = [t('a')];
+    expect(withExplore({ tool: 'counters', params: { op: 'add', max: 10 }, steps })).toMatch(
+      /explore\.toy/,
+    );
+    expect(withExplore({ tool: 'pattern', params: { maxPeriod: 2 }, steps })).not.toMatch(/toy/);
+    expect(withExplore({ toy: 'a-toy', steps })).not.toMatch(/toy/);
   });
 
   it('every skill of a shipped unit has an explore block (CR-013)', () => {

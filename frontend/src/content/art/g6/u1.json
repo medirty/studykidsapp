@@ -592,83 +592,60 @@
         "en": "Good design thinks about who will use it and why. Function, safety, comfort and looks must be balanced."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "design-for-all",
+        "text": {
           "target": {
-            "icon": "🪑",
-            "label": {
-              "id": "Desain",
-              "en": "Design"
-            }
+            "id": "Desain",
+            "en": "Design"
           },
-          "things": [
-            {
-              "icon": "🪑",
-              "label": {
-                "id": "Kursi",
-                "en": "Chair"
-              },
-              "result": {
-                "id": "Kursi nyaman punya tinggi dan sandaran yang pas.",
-                "en": "A comfy chair has the right height and back."
-              }
-            },
-            {
-              "icon": "🥄",
-              "label": {
-                "id": "Sendok",
-                "en": "Spoon"
-              },
-              "result": {
-                "id": "Gagang sendok harus enak dipegang.",
-                "en": "A spoon handle must be comfortable to hold."
-              }
-            },
-            {
-              "icon": "🚪",
-              "label": {
-                "id": "Gagang pintu",
-                "en": "Door handle"
-              },
-              "result": {
-                "id": "Gagang pintu harus terjangkau semua orang.",
-                "en": "A door handle must be reachable by everyone."
-              }
-            },
-            {
-              "icon": "♿",
-              "label": {
-                "id": "Jalan landai",
-                "en": "Ramp"
-              },
-              "result": {
-                "id": "Jalan landai membantu pengguna kursi roda.",
-                "en": "A ramp helps wheelchair users."
-              }
-            },
-            {
-              "icon": "🎒",
-              "label": {
-                "id": "Tas",
-                "en": "Bag"
-              },
-              "result": {
-                "id": "Tali tas yang lebar tidak membuat bahu sakit.",
-                "en": "Wide bag straps do not hurt the shoulders."
-              }
-            },
-            {
-              "icon": "🔘",
-              "label": {
-                "id": "Tombol besar",
-                "en": "Big button"
-              },
-              "result": {
-                "id": "Tombol besar lebih mudah ditekan.",
-                "en": "Big buttons are easier to press."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Kursi",
+            "en": "Chair"
+          },
+          "t1Say": {
+            "id": "Kursi nyaman punya tinggi dan sandaran yang pas.",
+            "en": "A comfy chair has the right height and back."
+          },
+          "t2": {
+            "id": "Sendok",
+            "en": "Spoon"
+          },
+          "t2Say": {
+            "id": "Gagang sendok harus enak dipegang.",
+            "en": "A spoon handle must be comfortable to hold."
+          },
+          "t3": {
+            "id": "Gagang pintu",
+            "en": "Door handle"
+          },
+          "t3Say": {
+            "id": "Gagang pintu harus terjangkau semua orang.",
+            "en": "A door handle must be reachable by everyone."
+          },
+          "t4": {
+            "id": "Jalan landai",
+            "en": "Ramp"
+          },
+          "t4Say": {
+            "id": "Jalan landai membantu pengguna kursi roda.",
+            "en": "A ramp helps wheelchair users."
+          },
+          "t5": {
+            "id": "Tas",
+            "en": "Bag"
+          },
+          "t5Say": {
+            "id": "Tali tas yang lebar tidak membuat bahu sakit.",
+            "en": "Wide bag straps do not hurt the shoulders."
+          },
+          "t6": {
+            "id": "Tombol besar",
+            "en": "Big button"
+          },
+          "t6Say": {
+            "id": "Tombol besar lebih mudah ditekan.",
+            "en": "Big buttons are easier to press."
+          }
         },
         "steps": [
           {
@@ -1269,83 +1246,60 @@
         "en": "An infographic shows data with pictures, icons and numbers so it is easy to understand. Visual hierarchy decides what is read first."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "info-graphics",
+        "text": {
           "target": {
-            "icon": "📊",
-            "label": {
-              "id": "Infografis",
-              "en": "Infographic"
-            }
+            "id": "Infografis",
+            "en": "Infographic"
           },
-          "things": [
-            {
-              "icon": "📈",
-              "label": {
-                "id": "Grafik",
-                "en": "Chart"
-              },
-              "result": {
-                "id": "Grafik membuat angka mudah dibandingkan.",
-                "en": "A chart makes numbers easy to compare."
-              }
-            },
-            {
-              "icon": "🔢",
-              "label": {
-                "id": "Angka besar",
-                "en": "Big number"
-              },
-              "result": {
-                "id": "Angka yang besar menarik perhatian pada hal terpenting.",
-                "en": "A big number draws attention to the key fact."
-              }
-            },
-            {
-              "icon": "🎨",
-              "label": {
-                "id": "Warna konsisten",
-                "en": "Consistent colours"
-              },
-              "result": {
-                "id": "Warna yang konsisten membuat infografis rapi.",
-                "en": "Consistent colours keep an infographic tidy."
-              }
-            },
-            {
-              "icon": "🧭",
-              "label": {
-                "id": "Alur baca",
-                "en": "Reading order"
-              },
-              "result": {
-                "id": "Susun informasi dari atas ke bawah supaya mudah diikuti.",
-                "en": "Arrange information top to bottom so it is easy to follow."
-              }
-            },
-            {
-              "icon": "🖼️",
-              "label": {
-                "id": "Ikon",
-                "en": "Icons"
-              },
-              "result": {
-                "id": "Ikon sederhana membantu menjelaskan isi.",
-                "en": "Simple icons help explain the content."
-              }
-            },
-            {
-              "icon": "📝",
-              "label": {
-                "id": "Sumber data",
-                "en": "Data source"
-              },
-              "result": {
-                "id": "Cantumkan sumber data agar bisa dipercaya.",
-                "en": "Show the data source so people can trust it."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Grafik",
+            "en": "Chart"
+          },
+          "t1Say": {
+            "id": "Grafik membuat angka mudah dibandingkan.",
+            "en": "A chart makes numbers easy to compare."
+          },
+          "t2": {
+            "id": "Angka besar",
+            "en": "Big number"
+          },
+          "t2Say": {
+            "id": "Angka yang besar menarik perhatian pada hal terpenting.",
+            "en": "A big number draws attention to the key fact."
+          },
+          "t3": {
+            "id": "Warna konsisten",
+            "en": "Consistent colours"
+          },
+          "t3Say": {
+            "id": "Warna yang konsisten membuat infografis rapi.",
+            "en": "Consistent colours keep an infographic tidy."
+          },
+          "t4": {
+            "id": "Alur baca",
+            "en": "Reading order"
+          },
+          "t4Say": {
+            "id": "Susun informasi dari atas ke bawah supaya mudah diikuti.",
+            "en": "Arrange information top to bottom so it is easy to follow."
+          },
+          "t5": {
+            "id": "Ikon",
+            "en": "Icons"
+          },
+          "t5Say": {
+            "id": "Ikon sederhana membantu menjelaskan isi.",
+            "en": "Simple icons help explain the content."
+          },
+          "t6": {
+            "id": "Sumber data",
+            "en": "Data source"
+          },
+          "t6Say": {
+            "id": "Cantumkan sumber data agar bisa dipercaya.",
+            "en": "Show the data source so people can trust it."
+          }
         },
         "steps": [
           {
@@ -1946,83 +1900,60 @@
         "en": "Sustainable design uses durable, recyclable materials. Upcycling turns used things into something of higher value."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "recycle-art",
+        "text": {
           "target": {
-            "icon": "♻️",
-            "label": {
-              "id": "Daur ulang",
-              "en": "Recycling"
-            }
+            "id": "Daur ulang",
+            "en": "Recycling"
           },
-          "things": [
-            {
-              "icon": "🧴",
-              "label": {
-                "id": "Botol plastik",
-                "en": "Plastic bottle"
-              },
-              "result": {
-                "id": "Botol plastik bisa menjadi vas atau tempat pensil.",
-                "en": "A plastic bottle can become a vase or pencil holder."
-              }
-            },
-            {
-              "icon": "👖",
-              "label": {
-                "id": "Jins bekas",
-                "en": "Old jeans"
-              },
-              "result": {
-                "id": "Jins bekas bisa dijahit menjadi tas.",
-                "en": "Old jeans can be sewn into a bag."
-              }
-            },
-            {
-              "icon": "🛞",
-              "label": {
-                "id": "Ban bekas",
-                "en": "Old tyre"
-              },
-              "result": {
-                "id": "Ban bekas bisa menjadi bangku atau pot.",
-                "en": "An old tyre can become a stool or a planter."
-              }
-            },
-            {
-              "icon": "🪵",
-              "label": {
-                "id": "Palet kayu",
-                "en": "Wooden pallet"
-              },
-              "result": {
-                "id": "Palet kayu bisa menjadi meja atau rak.",
-                "en": "A wooden pallet can become a table or shelf."
-              }
-            },
-            {
-              "icon": "🥫",
-              "label": {
-                "id": "Kaleng",
-                "en": "Can"
-              },
-              "result": {
-                "id": "Kaleng bisa menjadi lampu hias.",
-                "en": "A can can become a decorative lamp."
-              }
-            },
-            {
-              "icon": "📰",
-              "label": {
-                "id": "Koran",
-                "en": "Newspaper"
-              },
-              "result": {
-                "id": "Koran bisa digulung menjadi hiasan.",
-                "en": "Newspaper can be rolled into decorations."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Botol plastik",
+            "en": "Plastic bottle"
+          },
+          "t1Say": {
+            "id": "Botol plastik bisa menjadi vas atau tempat pensil.",
+            "en": "A plastic bottle can become a vase or pencil holder."
+          },
+          "t2": {
+            "id": "Jins bekas",
+            "en": "Old jeans"
+          },
+          "t2Say": {
+            "id": "Jins bekas bisa dijahit menjadi tas.",
+            "en": "Old jeans can be sewn into a bag."
+          },
+          "t3": {
+            "id": "Ban bekas",
+            "en": "Old tyre"
+          },
+          "t3Say": {
+            "id": "Ban bekas bisa menjadi bangku atau pot.",
+            "en": "An old tyre can become a stool or a planter."
+          },
+          "t4": {
+            "id": "Palet kayu",
+            "en": "Wooden pallet"
+          },
+          "t4Say": {
+            "id": "Palet kayu bisa menjadi meja atau rak.",
+            "en": "A wooden pallet can become a table or shelf."
+          },
+          "t5": {
+            "id": "Kaleng",
+            "en": "Can"
+          },
+          "t5Say": {
+            "id": "Kaleng bisa menjadi lampu hias.",
+            "en": "A can can become a decorative lamp."
+          },
+          "t6": {
+            "id": "Koran",
+            "en": "Newspaper"
+          },
+          "t6Say": {
+            "id": "Koran bisa digulung menjadi hiasan.",
+            "en": "Newspaper can be rolled into decorations."
+          }
         },
         "steps": [
           {

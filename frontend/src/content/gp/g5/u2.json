@@ -591,92 +591,73 @@
         "en": "Every child has the right to learn, be healthy and be safe. Health is protected together."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🧒",
-            "label": {
-              "id": "Anak",
-              "en": "Child"
-            }
+        "toy": "child-rights",
+        "text": {
+          "a": {
+            "id": "Hak anak",
+            "en": "Child right"
           },
-          "things": [
-            {
-              "icon": "📚",
-              "label": {
-                "id": "Pendidikan",
-                "en": "Education"
-              },
-              "result": {
-                "id": "Setiap anak berhak bersekolah.",
-                "en": "Every child has the right to go to school."
-              }
-            },
-            {
-              "icon": "🏥",
-              "label": {
-                "id": "Kesehatan",
-                "en": "Health"
-              },
-              "result": {
-                "id": "Setiap anak berhak mendapat perawatan kesehatan.",
-                "en": "Every child has the right to health care."
-              }
-            },
-            {
-              "icon": "🛡️",
-              "label": {
-                "id": "Perlindungan",
-                "en": "Protection"
-              },
-              "result": {
-                "id": "Setiap anak berhak aman dari kekerasan.",
-                "en": "Every child has the right to be safe from violence."
-              }
-            },
-            {
-              "icon": "🗣️",
-              "label": {
-                "id": "Pendapat",
-                "en": "Opinion"
-              },
-              "result": {
-                "id": "Anak berhak menyampaikan pendapatnya.",
-                "en": "Children have the right to share their opinion."
-              }
-            },
-            {
-              "icon": "🎮",
-              "label": {
-                "id": "Bermain",
-                "en": "Play"
-              },
-              "result": {
-                "id": "Anak berhak bermain dan beristirahat.",
-                "en": "Children have the right to play and rest."
-              }
-            },
-            {
-              "icon": "🍲",
-              "label": {
-                "id": "Makanan bergizi",
-                "en": "Nutritious food"
-              },
-              "result": {
-                "id": "Anak berhak mendapat makanan bergizi.",
-                "en": "Children have the right to nutritious food."
-              }
-            }
-          ]
+          "b": {
+            "id": "Melanggar hak anak",
+            "en": "Breaks a child’s rights"
+          },
+          "health": {
+            "id": "Mendapat perawatan kesehatan",
+            "en": "Getting health care"
+          },
+          "healthWhy": {
+            "id": "Setiap anak berhak mendapat perawatan kesehatan, jadi itu hak anak.",
+            "en": "Every child has the right to health care, so it is a child right."
+          },
+          "hit": {
+            "id": "Anak dipukul",
+            "en": "A child being hit"
+          },
+          "hitWhy": {
+            "id": "Setiap anak berhak aman dari kekerasan, jadi memukul anak melanggar haknya.",
+            "en": "Every child has the right to be safe from violence, so hitting a child breaks that right."
+          },
+          "play": {
+            "id": "Bermain dan beristirahat",
+            "en": "Playing and resting"
+          },
+          "playWhy": {
+            "id": "Anak berhak bermain dan beristirahat, jadi itu hak anak.",
+            "en": "Children have the right to play and rest, so it is a child right."
+          },
+          "school": {
+            "id": "Bersekolah",
+            "en": "Going to school"
+          },
+          "schoolWhy": {
+            "id": "Setiap anak berhak bersekolah, jadi itu hak anak.",
+            "en": "Every child has the right to go to school, so it is a child right."
+          },
+          "silence": {
+            "id": "Anak dilarang berpendapat",
+            "en": "A child not allowed to speak"
+          },
+          "silenceWhy": {
+            "id": "Anak berhak menyampaikan pendapatnya, jadi melarangnya melanggar haknya.",
+            "en": "Children have the right to share their opinion, so forbidding it breaks that right."
+          },
+          "work": {
+            "id": "Anak dipaksa bekerja berat",
+            "en": "A child forced to do heavy work"
+          },
+          "workWhy": {
+            "id": "Anak berhak bersekolah dan bermain, jadi memaksanya bekerja berat melanggar haknya.",
+            "en": "Children have the right to school and play, so forcing heavy work on them breaks their rights."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Eating well, moving, sleeping enough and staying clean keep us healthy."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🧑‍⚕️",
-            "label": {
-              "id": "Tubuh sehat",
-              "en": "Healthy body"
-            }
+        "toy": "healthy-habits",
+        "text": {
+          "a": {
+            "id": "Menjaga sehat",
+            "en": "Staying healthy"
           },
-          "things": [
-            {
-              "icon": "💉",
-              "label": {
-                "id": "Imunisasi",
-                "en": "Vaccination"
-              },
-              "result": {
-                "id": "Imunisasi melindungi tubuh dari penyakit.",
-                "en": "Vaccination protects the body from disease."
-              }
-            },
-            {
-              "icon": "🧼",
-              "label": {
-                "id": "Cuci tangan",
-                "en": "Handwashing"
-              },
-              "result": {
-                "id": "Cuci tangan dengan sabun mengurangi penyebaran kuman.",
-                "en": "Washing hands with soap reduces the spread of germs."
-              }
-            },
-            {
-              "icon": "🦟",
-              "label": {
-                "id": "Genangan air",
-                "en": "Standing water"
-              },
-              "result": {
-                "id": "Genangan air menjadi sarang nyamuk. Kuras dan tutup tempat air.",
-                "en": "Standing water is a mosquito nest. Empty and cover water containers."
-              }
-            },
-            {
-              "icon": "🥗",
-              "label": {
-                "id": "Gizi seimbang",
-                "en": "Balanced meal"
-              },
-              "result": {
-                "id": "Gizi seimbang menjaga tubuh tetap kuat.",
-                "en": "A balanced meal keeps the body strong."
-              }
-            },
-            {
-              "icon": "😷",
-              "label": {
-                "id": "Masker saat sakit",
-                "en": "Mask when ill"
-              },
-              "result": {
-                "id": "Pakai masker saat batuk dan pilek agar tidak menular.",
-                "en": "Wear a mask when you cough or have a cold so it does not spread."
-              }
-            },
-            {
-              "icon": "🛌",
-              "label": {
-                "id": "Istirahat cukup",
-                "en": "Enough rest"
-              },
-              "result": {
-                "id": "Istirahat cukup membantu tubuh pulih.",
-                "en": "Enough rest helps the body recover."
-              }
-            }
-          ]
+          "b": {
+            "id": "Berisiko sakit",
+            "en": "Risk of getting sick"
+          },
+          "cough": {
+            "id": "Batuk tanpa menutup mulut",
+            "en": "Coughing without covering your mouth"
+          },
+          "coughWhy": {
+            "id": "Batuk tanpa menutup mulut menyebarkan kuman, jadi itu berisiko sakit.",
+            "en": "Coughing without covering your mouth spreads germs, so it is a risk of getting sick."
+          },
+          "late": {
+            "id": "Begadang tiap malam",
+            "en": "Staying up late every night"
+          },
+          "lateWhy": {
+            "id": "Kurang istirahat membuat tubuh sulit pulih, jadi itu berisiko sakit.",
+            "en": "Too little rest makes it hard for the body to recover, so it is a risk of getting sick."
+          },
+          "meal": {
+            "id": "Makan gizi seimbang",
+            "en": "Eating a balanced meal"
+          },
+          "mealWhy": {
+            "id": "Gizi seimbang menjaga tubuh tetap kuat, jadi itu menjaga sehat.",
+            "en": "A balanced meal keeps the body strong, so it keeps you healthy."
+          },
+          "vaccine": {
+            "id": "Imunisasi",
+            "en": "Vaccination"
+          },
+          "vaccineWhy": {
+            "id": "Imunisasi melindungi tubuh dari penyakit, jadi itu menjaga sehat.",
+            "en": "Vaccination protects the body from disease, so it keeps you healthy."
+          },
+          "wash": {
+            "id": "Cuci tangan dengan sabun",
+            "en": "Washing hands with soap"
+          },
+          "washWhy": {
+            "id": "Cuci tangan dengan sabun mengurangi penyebaran kuman, jadi itu menjaga sehat.",
+            "en": "Washing hands with soap reduces the spread of germs, so it keeps you healthy."
+          },
+          "water": {
+            "id": "Genangan air dibiarkan",
+            "en": "Leaving standing water"
+          },
+          "waterWhy": {
+            "id": "Genangan air menjadi sarang nyamuk, jadi itu berisiko sakit.",
+            "en": "Standing water is a mosquito nest, so it is a risk of getting sick."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "Children everywhere have the same rights, but their living conditions differ."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🌐",
-            "label": {
-              "id": "Dunia",
-              "en": "World"
-            }
+        "toy": "kids-world",
+        "text": {
+          "a": {
+            "id": "Berbeda-beda",
+            "en": "Different"
           },
-          "things": [
-            {
-              "icon": "🗣️",
-              "label": {
-                "id": "Bahasa berbeda",
-                "en": "Different languages"
-              },
-              "result": {
-                "id": "Anak di dunia berbicara dalam bahasa yang berbeda-beda.",
-                "en": "Children around the world speak different languages."
-              }
-            },
-            {
-              "icon": "🍜",
-              "label": {
-                "id": "Makanan berbeda",
-                "en": "Different foods"
-              },
-              "result": {
-                "id": "Makanan favorit berbeda-beda di tiap negara.",
-                "en": "Favourite foods differ from country to country."
-              }
-            },
-            {
-              "icon": "🎲",
-              "label": {
-                "id": "Bermain",
-                "en": "Playing"
-              },
-              "result": {
-                "id": "Anak di mana pun suka bermain.",
-                "en": "Children everywhere love to play."
-              }
-            },
-            {
-              "icon": "🏘️",
-              "label": {
-                "id": "Rumah berbeda",
-                "en": "Different homes"
-              },
-              "result": {
-                "id": "Rumah berbeda-beda, tetapi semua anak butuh tempat yang aman.",
-                "en": "Homes look different, but every child needs a safe place."
-              }
-            },
-            {
-              "icon": "🤝",
-              "label": {
-                "id": "Berteman",
-                "en": "Friendship"
-              },
-              "result": {
-                "id": "Anak bisa berteman walau tinggal di negara berbeda.",
-                "en": "Children can be friends even in different countries."
-              }
-            },
-            {
-              "icon": "🧥",
-              "label": {
-                "id": "Cuaca berbeda",
-                "en": "Different weather"
-              },
-              "result": {
-                "id": "Anak di negara bersalju memakai baju tebal, di negara tropis lebih tipis.",
-                "en": "Children in snowy countries wear thick clothes, in tropical ones thinner."
-              }
-            }
-          ]
+          "b": {
+            "id": "Sama di mana pun",
+            "en": "The same everywhere"
+          },
+          "clothes": {
+            "id": "Pakaian",
+            "en": "Clothes"
+          },
+          "clothesWhy": {
+            "id": "Anak di negara bersalju memakai baju tebal, di negara tropis lebih tipis.",
+            "en": "Children in snowy countries wear thick clothes, in tropical ones thinner."
+          },
+          "food": {
+            "id": "Makanan favorit",
+            "en": "Favourite food"
+          },
+          "foodWhy": {
+            "id": "Makanan favorit berbeda-beda di tiap negara.",
+            "en": "Favourite foods differ from country to country."
+          },
+          "friend": {
+            "id": "Bisa berteman",
+            "en": "Making friends"
+          },
+          "friendWhy": {
+            "id": "Anak bisa berteman walau tinggal di negara berbeda.",
+            "en": "Children can be friends even in different countries."
+          },
+          "language": {
+            "id": "Bahasa",
+            "en": "Language"
+          },
+          "languageWhy": {
+            "id": "Anak di dunia berbicara dalam bahasa yang berbeda-beda.",
+            "en": "Children around the world speak different languages."
+          },
+          "play": {
+            "id": "Suka bermain",
+            "en": "Loving to play"
+          },
+          "playWhy": {
+            "id": "Anak di mana pun suka bermain.",
+            "en": "Children everywhere love to play."
+          },
+          "safe": {
+            "id": "Butuh tempat yang aman",
+            "en": "Needing a safe place"
+          },
+          "safeWhy": {
+            "id": "Rumah berbeda-beda, tetapi semua anak butuh tempat yang aman.",
+            "en": "Homes look different, but every child needs a safe place."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }

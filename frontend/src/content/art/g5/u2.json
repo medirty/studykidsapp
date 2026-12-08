@@ -592,83 +592,60 @@
         "en": "Indonesia is rich in regional arts such as Jepara and Asmat carving, Nusa Tenggara ikat weaving and Toraja houses. Each work uses materials and motifs from its surroundings."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "nusantara-art",
+        "text": {
           "target": {
-            "icon": "🇮🇩",
-            "label": {
-              "id": "Nusantara",
-              "en": "The archipelago"
-            }
+            "id": "Nusantara",
+            "en": "The archipelago"
           },
-          "things": [
-            {
-              "icon": "🛕",
-              "label": {
-                "id": "Candi",
-                "en": "Temple"
-              },
-              "result": {
-                "id": "Candi memiliki relief yang dipahat di batu.",
-                "en": "Temples have reliefs carved in stone."
-              }
-            },
-            {
-              "icon": "🎭",
-              "label": {
-                "id": "Topeng",
-                "en": "Mask"
-              },
-              "result": {
-                "id": "Topeng adalah seni dari Jawa dan Bali.",
-                "en": "Masks are an art form from Java and Bali."
-              }
-            },
-            {
-              "icon": "🪵",
-              "label": {
-                "id": "Ukiran Toraja",
-                "en": "Toraja carving"
-              },
-              "result": {
-                "id": "Rumah Toraja dihias ukiran kayu yang indah.",
-                "en": "Toraja houses are decorated with fine wood carving."
-              }
-            },
-            {
-              "icon": "🧵",
-              "label": {
-                "id": "Songket",
-                "en": "Songket"
-              },
-              "result": {
-                "id": "Songket adalah kain tenun berbenang emas dari Sumatra.",
-                "en": "Songket is cloth woven with golden thread from Sumatra."
-              }
-            },
-            {
-              "icon": "🪆",
-              "label": {
-                "id": "Ondel-ondel",
-                "en": "Ondel-ondel"
-              },
-              "result": {
-                "id": "Ondel-ondel adalah boneka besar dari Betawi.",
-                "en": "Ondel-ondel are giant puppets from Betawi."
-              }
-            },
-            {
-              "icon": "🦁",
-              "label": {
-                "id": "Barong",
-                "en": "Barong"
-              },
-              "result": {
-                "id": "Barong adalah tokoh pelindung dari Bali.",
-                "en": "The Barong is a guardian figure from Bali."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Candi",
+            "en": "Temple"
+          },
+          "t1Say": {
+            "id": "Candi memiliki relief yang dipahat di batu.",
+            "en": "Temples have reliefs carved in stone."
+          },
+          "t2": {
+            "id": "Topeng",
+            "en": "Mask"
+          },
+          "t2Say": {
+            "id": "Topeng adalah seni dari Jawa dan Bali.",
+            "en": "Masks are an art form from Java and Bali."
+          },
+          "t3": {
+            "id": "Ukiran Toraja",
+            "en": "Toraja carving"
+          },
+          "t3Say": {
+            "id": "Rumah Toraja dihias ukiran kayu yang indah.",
+            "en": "Toraja houses are decorated with fine wood carving."
+          },
+          "t4": {
+            "id": "Songket",
+            "en": "Songket"
+          },
+          "t4Say": {
+            "id": "Songket adalah kain tenun berbenang emas dari Sumatra.",
+            "en": "Songket is cloth woven with golden thread from Sumatra."
+          },
+          "t5": {
+            "id": "Ondel-ondel",
+            "en": "Ondel-ondel"
+          },
+          "t5Say": {
+            "id": "Ondel-ondel adalah boneka besar dari Betawi.",
+            "en": "Ondel-ondel are giant puppets from Betawi."
+          },
+          "t6": {
+            "id": "Barong",
+            "en": "Barong"
+          },
+          "t6Say": {
+            "id": "Barong adalah tokoh pelindung dari Bali.",
+            "en": "The Barong is a guardian figure from Bali."
+          }
         },
         "steps": [
           {
@@ -1269,83 +1246,60 @@
         "en": "People have made art since prehistoric times, such as cave paintings. Every culture has its own ways: calligraphy, origami, mosaic and many more."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "world-art",
+        "text": {
           "target": {
-            "icon": "🌍",
-            "label": {
-              "id": "Dunia",
-              "en": "World"
-            }
+            "id": "Dunia",
+            "en": "World"
           },
-          "things": [
-            {
-              "icon": "🖼️",
-              "label": {
-                "id": "Mona Lisa",
-                "en": "Mona Lisa"
-              },
-              "result": {
-                "id": "Mona Lisa dilukis oleh Leonardo da Vinci.",
-                "en": "The Mona Lisa was painted by Leonardo da Vinci."
-              }
-            },
-            {
-              "icon": "🏺",
-              "label": {
-                "id": "Lukisan gua",
-                "en": "Cave painting"
-              },
-              "result": {
-                "id": "Manusia purba melukis di dinding gua.",
-                "en": "Early humans painted on cave walls."
-              }
-            },
-            {
-              "icon": "🏛️",
-              "label": {
-                "id": "Patung Yunani",
-                "en": "Greek statue"
-              },
-              "result": {
-                "id": "Yunani kuno terkenal dengan patung marmer.",
-                "en": "Ancient Greece was famous for marble statues."
-              }
-            },
-            {
-              "icon": "🔺",
-              "label": {
-                "id": "Piramida",
-                "en": "Pyramid"
-              },
-              "result": {
-                "id": "Mesir kuno membangun piramida dan melukis di dindingnya.",
-                "en": "Ancient Egypt built pyramids and painted their walls."
-              }
-            },
-            {
-              "icon": "🌻",
-              "label": {
-                "id": "Bunga matahari",
-                "en": "Sunflowers"
-              },
-              "result": {
-                "id": "Vincent van Gogh melukis bunga matahari.",
-                "en": "Vincent van Gogh painted sunflowers."
-              }
-            },
-            {
-              "icon": "🗿",
-              "label": {
-                "id": "Patung batu",
-                "en": "Stone statue"
-              },
-              "result": {
-                "id": "Banyak budaya memahat patung dari batu.",
-                "en": "Many cultures carve statues from stone."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Mona Lisa",
+            "en": "Mona Lisa"
+          },
+          "t1Say": {
+            "id": "Mona Lisa dilukis oleh Leonardo da Vinci.",
+            "en": "The Mona Lisa was painted by Leonardo da Vinci."
+          },
+          "t2": {
+            "id": "Lukisan gua",
+            "en": "Cave painting"
+          },
+          "t2Say": {
+            "id": "Manusia purba melukis di dinding gua.",
+            "en": "Early humans painted on cave walls."
+          },
+          "t3": {
+            "id": "Patung Yunani",
+            "en": "Greek statue"
+          },
+          "t3Say": {
+            "id": "Yunani kuno terkenal dengan patung marmer.",
+            "en": "Ancient Greece was famous for marble statues."
+          },
+          "t4": {
+            "id": "Piramida",
+            "en": "Pyramid"
+          },
+          "t4Say": {
+            "id": "Mesir kuno membangun piramida dan melukis di dindingnya.",
+            "en": "Ancient Egypt built pyramids and painted their walls."
+          },
+          "t5": {
+            "id": "Bunga matahari",
+            "en": "Sunflowers"
+          },
+          "t5Say": {
+            "id": "Vincent van Gogh melukis bunga matahari.",
+            "en": "Vincent van Gogh painted sunflowers."
+          },
+          "t6": {
+            "id": "Patung batu",
+            "en": "Stone statue"
+          },
+          "t6Say": {
+            "id": "Banyak budaya memahat patung dari batu.",
+            "en": "Many cultures carve statues from stone."
+          }
         },
         "steps": [
           {
@@ -1946,83 +1900,60 @@
         "en": "Artists have different styles. Realism draws things as seen, abstract uses shape and colour without copying objects, and impressionism captures the effect of light."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "art-styles",
+        "text": {
           "target": {
-            "icon": "🖼️",
-            "label": {
-              "id": "Galeri",
-              "en": "Gallery"
-            }
+            "id": "Galeri",
+            "en": "Gallery"
           },
-          "things": [
-            {
-              "icon": "📷",
-              "label": {
-                "id": "Realisme",
-                "en": "Realism"
-              },
-              "result": {
-                "id": "Realisme: gambar tampak seperti aslinya.",
-                "en": "Realism: the picture looks like the real thing."
-              }
-            },
-            {
-              "icon": "🌫️",
-              "label": {
-                "id": "Impresionisme",
-                "en": "Impressionism"
-              },
-              "result": {
-                "id": "Impresionisme: sapuan kuas dan kesan cahaya.",
-                "en": "Impressionism: brush strokes and the feel of light."
-              }
-            },
-            {
-              "icon": "🔷",
-              "label": {
-                "id": "Kubisme",
-                "en": "Cubism"
-              },
-              "result": {
-                "id": "Kubisme: benda dipecah menjadi bentuk geometris.",
-                "en": "Cubism: objects are broken into geometric shapes."
-              }
-            },
-            {
-              "icon": "🌀",
-              "label": {
-                "id": "Abstrak",
-                "en": "Abstract"
-              },
-              "result": {
-                "id": "Abstrak: memakai warna dan bentuk, bukan benda nyata.",
-                "en": "Abstract: uses colour and shape instead of real things."
-              }
-            },
-            {
-              "icon": "✨",
-              "label": {
-                "id": "Surealisme",
-                "en": "Surrealism"
-              },
-              "result": {
-                "id": "Surealisme: gambar aneh seperti mimpi.",
-                "en": "Surrealism: strange pictures like dreams."
-              }
-            },
-            {
-              "icon": "🥫",
-              "label": {
-                "id": "Pop art",
-                "en": "Pop art"
-              },
-              "result": {
-                "id": "Pop art: benda sehari-hari dengan warna cerah.",
-                "en": "Pop art: everyday things in bright colours."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Realisme",
+            "en": "Realism"
+          },
+          "t1Say": {
+            "id": "Realisme: gambar tampak seperti aslinya.",
+            "en": "Realism: the picture looks like the real thing."
+          },
+          "t2": {
+            "id": "Impresionisme",
+            "en": "Impressionism"
+          },
+          "t2Say": {
+            "id": "Impresionisme: sapuan kuas dan kesan cahaya.",
+            "en": "Impressionism: brush strokes and the feel of light."
+          },
+          "t3": {
+            "id": "Kubisme",
+            "en": "Cubism"
+          },
+          "t3Say": {
+            "id": "Kubisme: benda dipecah menjadi bentuk geometris.",
+            "en": "Cubism: objects are broken into geometric shapes."
+          },
+          "t4": {
+            "id": "Abstrak",
+            "en": "Abstract"
+          },
+          "t4Say": {
+            "id": "Abstrak: memakai warna dan bentuk, bukan benda nyata.",
+            "en": "Abstract: uses colour and shape instead of real things."
+          },
+          "t5": {
+            "id": "Surealisme",
+            "en": "Surrealism"
+          },
+          "t5Say": {
+            "id": "Surealisme: gambar aneh seperti mimpi.",
+            "en": "Surrealism: strange pictures like dreams."
+          },
+          "t6": {
+            "id": "Pop art",
+            "en": "Pop art"
+          },
+          "t6Say": {
+            "id": "Pop art: benda sehari-hari dengan warna cerah.",
+            "en": "Pop art: everyday things in bright colours."
+          }
         },
         "steps": [
           {

@@ -40,26 +40,14 @@ export interface ExploreToolParams {
   counters: { op: 'add' | 'sub'; max: 10 | 20 }; // objects + ten frames
   array: { op: 'mul' | 'div'; max: number }; // rows × columns grid, 2–10 per side
   pattern: { maxPeriod: number }; // motifs per repeating unit, 2–4 like `art.pattern` (D-017 b)
-  items: { target: ExploreThing; things: ExploreItem[] }; // data-driven "try things", 6–24 things (D-018 b)
 }
 export type ExploreToolId = keyof ExploreToolParams;
-
-/** `items` tool (CR-013, D-018 b). `icon` = emoji, like `GameInfo.icon`. */
-export interface ExploreThing {
-  icon: string;
-  label: LocalizedText; // unique within the skill (by `id`)
-}
-export interface ExploreItem extends ExploreThing {
-  result: LocalizedText; // what happens at the target; shown (aria-live) and read like `onchange`
-  resultIcon?: string; // target shows this instead of its own icon, e.g. 🟠 after mixing paint
-}
 
 /** `demonstrate` (D-017 a): the `Question.core` of one Challenge question, picked by `explore/demo.ts`. */
 export interface ExploreDemoCore {
   counters: { a: number; b: number }; // a + b or a − b
   array: { a: number; b: number }; // a × b (a rows of b), or a ÷ b (a shared into b rows)
   pattern: { period: string; shown: number }; // as `art.pattern` core
-  items: never; // no generator maps to `items`: no "Tunjukkan"
 }
 
 /** 1–4 short instruction sentences; the line shows one at a time (D-018 e). */

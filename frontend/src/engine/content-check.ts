@@ -70,28 +70,6 @@ const TOOL_PARAMS: Record<string, (p: Record<string, unknown>) => boolean> = {
   pattern: (p) => int(p.maxPeriod, 2, 4),
 };
 
-const icon = (s: unknown) => typeof s === 'string' && s.trim() !== '';
-
-/** `items` tool (D-018 b): a target and 6–24 things, each with icon, label and result. */
-function checkItems(p: Record<string, unknown>, id: string): Errors {
-  const target = (p.target ?? {}) as { icon?: unknown; label?: unknown };
-  const errors =
-    icon(target.icon) && isText(target.label) ? [] : [`${id}: items target needs icon + label`];
-  const things = (Array.isArray(p.things) ? p.things : []) as Record<string, unknown>[];
-  if (things.length < 6 || things.length > 24) errors.push(`${id}: items needs 6–24 things`);
-  const seen = new Set<unknown>();
-  things.forEach((th, i) => {
-    const owner = `${id} thing ${i + 1}`;
-    if (!icon(th.icon)) errors.push(`${owner}: icon needs an emoji`);
-    if ('resultIcon' in th && !icon(th.resultIcon)) errors.push(`${owner}: resultIcon is empty`);
-    errors.push(...text(owner, 'label', th.label), ...text(owner, 'result', th.result));
-    const key = (th.label as { id?: unknown } | undefined)?.id;
-    if (seen.has(key)) errors.push(`${id}: duplicate thing "${String(key)}"`);
-    seen.add(key);
-  });
-  return errors;
-}
-
 /** Toy block (D-021 e, h): shape only; the registry tie is tested in explore/toys/toys.test.ts. */
 function checkToy(e: Record<string, unknown>, id: string): Errors {
   const errors: Errors = [];
@@ -116,12 +94,14 @@ function checkExplore(skill: Skill): Errors {
   const errors = steps.length >= 1 && steps.length <= 4 ? [] : [`${id}: explore needs 1–4 steps`];
   steps.forEach((s, i) => errors.push(...text(id, `explore step ${i + 1}`, s)));
   if ('toy' in e) return [...errors, ...checkToy(e, id)];
-  if (e.tool === 'items') return [...errors, ...checkItems(e.params ?? {}, id)];
   const valid = TOOL_PARAMS[e.tool];
   if (!valid) return [...errors, `${id}: unknown explore tool "${e.tool}"`];
   if (!valid(e.params ?? {})) errors.push(`${id}: bad ${e.tool} params (D-015 b, D-017 b)`);
   return errors;
 }
+
+/** D-021 h: every shipped skill has its own toy; art.*.s4 keeps the `pattern` tool (no toy yet). */
+const isToyOrPattern = (e: object) => 'toy' in e || (e as { tool?: string }).tool === 'pattern';
 
 function checkSkill(skill: Skill, unitId: string): Errors {
   const errors = childId(skill.id, unitId, '.s')
@@ -178,6 +158,10 @@ export function checkContentSet(
       errors.push(`${unit.id}: not listed in index.json`);
     for (const s of unit.skills) {
       if (!s.explore) errors.push(`${s.id}: shipped skills need an explore block (CR-013)`);
+      else if (!isToyOrPattern(s.explore))
+        errors.push(
+          `${s.id}: shipped skills need explore.toy (D-021 h; only tool "pattern" stays)`,
+        );
       if (skills.has(s.id)) errors.push(`duplicate skill id "${s.id}"`);
       skills.add(s.id);
     }
