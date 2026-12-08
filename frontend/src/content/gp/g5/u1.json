@@ -591,92 +591,73 @@
         "en": "Living things depend on each other. Protecting habitats protects everyone."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🌴",
-            "label": {
-              "id": "Hutan hujan",
-              "en": "Rainforest"
-            }
+        "toy": "forest-guard",
+        "text": {
+          "a": {
+            "id": "Ancaman",
+            "en": "Threat"
           },
-          "things": [
-            {
-              "icon": "🦧",
-              "label": {
-                "id": "Orangutan",
-                "en": "Orangutan"
-              },
-              "result": {
-                "id": "Orangutan kehilangan rumah saat hutan ditebang.",
-                "en": "Orangutans lose their home when forests are cut down."
-              }
-            },
-            {
-              "icon": "🪓",
-              "label": {
-                "id": "Penebangan liar",
-                "en": "Illegal logging"
-              },
-              "result": {
-                "id": "Penebangan liar mengancam hewan dan tumbuhan.",
-                "en": "Illegal logging threatens animals and plants."
-              }
-            },
-            {
-              "icon": "🔥",
-              "label": {
-                "id": "Kebakaran hutan",
-                "en": "Forest fire"
-              },
-              "result": {
-                "id": "Kebakaran hutan menghancurkan rumah banyak makhluk hidup.",
-                "en": "Forest fires destroy the homes of many living things."
-              }
-            },
-            {
-              "icon": "🐅",
-              "label": {
-                "id": "Harimau Sumatra",
-                "en": "Sumatran tiger"
-              },
-              "result": {
-                "id": "Harimau Sumatra terancam punah.",
-                "en": "The Sumatran tiger is endangered."
-              }
-            },
-            {
-              "icon": "🌺",
-              "label": {
-                "id": "Rafflesia",
-                "en": "Rafflesia"
-              },
-              "result": {
-                "id": "Rafflesia adalah bunga langka yang tumbuh di hutan Indonesia.",
-                "en": "Rafflesia is a rare flower growing in Indonesian forests."
-              }
-            },
-            {
-              "icon": "🛡️",
-              "label": {
-                "id": "Taman nasional",
-                "en": "National park"
-              },
-              "result": {
-                "id": "Taman nasional melindungi hewan dan tumbuhan.",
-                "en": "National parks protect animals and plants."
-              }
-            }
-          ]
+          "b": {
+            "id": "Perlindungan",
+            "en": "Protection"
+          },
+          "fire": {
+            "id": "Kebakaran hutan",
+            "en": "Forest fire"
+          },
+          "fireWhy": {
+            "id": "Kebakaran hutan menghancurkan rumah banyak makhluk hidup, jadi itu ancaman.",
+            "en": "Forest fires destroy the homes of many living things, so it is a threat."
+          },
+          "logging": {
+            "id": "Penebangan liar",
+            "en": "Illegal logging"
+          },
+          "loggingWhy": {
+            "id": "Penebangan liar merusak rumah hewan dan tumbuhan, jadi itu ancaman.",
+            "en": "Illegal logging destroys homes of animals and plants, so it is a threat."
+          },
+          "park": {
+            "id": "Taman nasional",
+            "en": "National park"
+          },
+          "parkWhy": {
+            "id": "Taman nasional melindungi hewan dan tumbuhan, jadi itu perlindungan.",
+            "en": "National parks protect animals and plants, so it is protection."
+          },
+          "patrol": {
+            "id": "Penjaga hutan berpatroli",
+            "en": "Rangers on patrol"
+          },
+          "patrolWhy": {
+            "id": "Penjaga hutan berpatroli agar hutan tetap aman, jadi itu perlindungan.",
+            "en": "Rangers on patrol keep the forest safe, so it is protection."
+          },
+          "poach": {
+            "id": "Berburu satwa langka",
+            "en": "Hunting rare animals"
+          },
+          "poachWhy": {
+            "id": "Berburu satwa langka bisa membuatnya punah, jadi itu ancaman.",
+            "en": "Hunting rare animals can make them extinct, so it is a threat."
+          },
+          "replant": {
+            "id": "Menanam pohon kembali",
+            "en": "Replanting trees"
+          },
+          "replantWhy": {
+            "id": "Menanam pohon kembali memulihkan hutan, jadi itu perlindungan.",
+            "en": "Replanting trees helps restore the forest, so it is protection."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1267,92 +1248,73 @@
         "en": "Living things depend on each other in food chains. If one part disappears, the rest suffer."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🔗",
-            "label": {
-              "id": "Rantai makanan",
-              "en": "Food chain"
-            }
+        "toy": "food-roles",
+        "text": {
+          "a": {
+            "id": "Produsen",
+            "en": "Producer"
           },
-          "things": [
-            {
-              "icon": "🌿",
-              "label": {
-                "id": "Rumput",
-                "en": "Grass"
-              },
-              "result": {
-                "id": "Rumput adalah produsen: membuat makanan sendiri dari cahaya matahari.",
-                "en": "Grass is a producer: it makes its own food from sunlight."
-              }
-            },
-            {
-              "icon": "🦗",
-              "label": {
-                "id": "Belalang",
-                "en": "Grasshopper"
-              },
-              "result": {
-                "id": "Belalang memakan rumput.",
-                "en": "A grasshopper eats grass."
-              }
-            },
-            {
-              "icon": "🐸",
-              "label": {
-                "id": "Katak",
-                "en": "Frog"
-              },
-              "result": {
-                "id": "Katak memakan belalang.",
-                "en": "A frog eats grasshoppers."
-              }
-            },
-            {
-              "icon": "🐍",
-              "label": {
-                "id": "Ular",
-                "en": "Snake"
-              },
-              "result": {
-                "id": "Ular memakan katak.",
-                "en": "A snake eats frogs."
-              }
-            },
-            {
-              "icon": "🦅",
-              "label": {
-                "id": "Elang",
-                "en": "Eagle"
-              },
-              "result": {
-                "id": "Elang memakan ular dan berada di puncak rantai makanan ini.",
-                "en": "An eagle eats snakes and sits at the top of this food chain."
-              }
-            },
-            {
-              "icon": "🍄",
-              "label": {
-                "id": "Jamur",
-                "en": "Mushroom"
-              },
-              "result": {
-                "id": "Jamur adalah pengurai: mengubah sisa makhluk hidup menjadi tanah subur.",
-                "en": "Mushrooms are decomposers: they turn dead things into rich soil."
-              }
-            }
-          ]
+          "b": {
+            "id": "Konsumen",
+            "en": "Consumer"
+          },
+          "eagle": {
+            "id": "Elang",
+            "en": "Eagle"
+          },
+          "eagleWhy": {
+            "id": "Elang memakan ular, jadi ia konsumen.",
+            "en": "An eagle eats snakes, so it is a consumer."
+          },
+          "frog": {
+            "id": "Katak",
+            "en": "Frog"
+          },
+          "frogWhy": {
+            "id": "Katak memakan belalang, jadi ia konsumen.",
+            "en": "A frog eats grasshoppers, so it is a consumer."
+          },
+          "grass": {
+            "id": "Rumput",
+            "en": "Grass"
+          },
+          "grassWhy": {
+            "id": "Rumput membuat makanan sendiri dari cahaya matahari, jadi ia produsen.",
+            "en": "Grass makes its own food from sunlight, so it is a producer."
+          },
+          "grasshopper": {
+            "id": "Belalang",
+            "en": "Grasshopper"
+          },
+          "grasshopperWhy": {
+            "id": "Belalang memakan rumput, jadi ia konsumen.",
+            "en": "A grasshopper eats grass, so it is a consumer."
+          },
+          "rice": {
+            "id": "Padi",
+            "en": "Rice plant"
+          },
+          "riceWhy": {
+            "id": "Padi membuat makanan sendiri dari cahaya matahari, jadi ia produsen.",
+            "en": "A rice plant makes its own food from sunlight, so it is a producer."
+          },
+          "tree": {
+            "id": "Pohon",
+            "en": "Tree"
+          },
+          "treeWhy": {
+            "id": "Pohon membuat makanan sendiri dari cahaya matahari, jadi ia produsen.",
+            "en": "A tree makes its own food from sunlight, so it is a producer."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
@@ -1943,92 +1905,73 @@
         "en": "People can damage or protect nature. Our small choices help look after Earth."
       },
       "explore": {
-        "tool": "items",
-        "params": {
-          "target": {
-            "icon": "🌏",
-            "label": {
-              "id": "Alam",
-              "en": "Nature"
-            }
+        "toy": "nature-care",
+        "text": {
+          "a": {
+            "id": "Merawat alam",
+            "en": "Caring for nature"
           },
-          "things": [
-            {
-              "icon": "🪸",
-              "label": {
-                "id": "Terumbu karang",
-                "en": "Coral reef"
-              },
-              "result": {
-                "id": "Jangan menginjak terumbu karang, itu rumah ikan.",
-                "en": "Do not step on coral reefs, they are homes for fish."
-              }
-            },
-            {
-              "icon": "🌳",
-              "label": {
-                "id": "Menanam kembali",
-                "en": "Replanting"
-              },
-              "result": {
-                "id": "Menanam pohon kembali memulihkan hutan.",
-                "en": "Replanting trees helps restore the forest."
-              }
-            },
-            {
-              "icon": "🐢",
-              "label": {
-                "id": "Penyu",
-                "en": "Turtle"
-              },
-              "result": {
-                "id": "Melindungi telur penyu membantu penyu tidak punah.",
-                "en": "Protecting turtle eggs helps turtles survive."
-              }
-            },
-            {
-              "icon": "🚯",
-              "label": {
-                "id": "Sampah wisata",
-                "en": "Rubbish on trips"
-              },
-              "result": {
-                "id": "Bawa pulang sampahmu saat berwisata.",
-                "en": "Take your rubbish home when you visit nature."
-              }
-            },
-            {
-              "icon": "📢",
-              "label": {
-                "id": "Mengajak teman",
-                "en": "Inviting friends"
-              },
-              "result": {
-                "id": "Mengajak teman peduli alam juga merupakan aksi nyata.",
-                "en": "Inviting friends to care for nature is real action too."
-              }
-            },
-            {
-              "icon": "🚫",
-              "label": {
-                "id": "Satwa langka",
-                "en": "Rare animals"
-              },
-              "result": {
-                "id": "Jangan membeli atau memelihara satwa langka.",
-                "en": "Never buy or keep rare wild animals."
-              }
-            }
-          ]
+          "b": {
+            "id": "Merusak alam",
+            "en": "Harming nature"
+          },
+          "coral": {
+            "id": "Menginjak terumbu karang",
+            "en": "Stepping on coral reefs"
+          },
+          "coralWhy": {
+            "id": "Terumbu karang adalah rumah ikan; menginjaknya merusak alam.",
+            "en": "Coral reefs are homes for fish; stepping on them harms nature."
+          },
+          "litter": {
+            "id": "Membuang sampah ke sungai",
+            "en": "Throwing rubbish in the river"
+          },
+          "litterWhy": {
+            "id": "Sampah di sungai mencemari air dan membahayakan makhluk hidup, jadi itu merusak alam.",
+            "en": "Rubbish in the river pollutes the water and harms living things, so it harms nature."
+          },
+          "rare": {
+            "id": "Membeli satwa langka",
+            "en": "Buying rare animals"
+          },
+          "rareWhy": {
+            "id": "Membeli satwa langka membuat perburuan terus terjadi, jadi itu merusak alam.",
+            "en": "Buying rare animals keeps hunting going, so it harms nature."
+          },
+          "replant": {
+            "id": "Menanam pohon kembali",
+            "en": "Replanting trees"
+          },
+          "replantWhy": {
+            "id": "Menanam pohon kembali memulihkan hutan, jadi itu merawat alam.",
+            "en": "Replanting trees helps restore the forest, so it cares for nature."
+          },
+          "trash": {
+            "id": "Membawa pulang sampah",
+            "en": "Taking rubbish home"
+          },
+          "trashWhy": {
+            "id": "Membawa pulang sampah menjaga alam tetap bersih, jadi itu merawat alam.",
+            "en": "Taking rubbish home keeps nature clean, so it cares for nature."
+          },
+          "turtle": {
+            "id": "Melindungi telur penyu",
+            "en": "Protecting turtle eggs"
+          },
+          "turtleWhy": {
+            "id": "Melindungi telur penyu membantu penyu tidak punah, jadi itu merawat alam.",
+            "en": "Protecting turtle eggs helps turtles survive, so it cares for nature."
+          }
         },
         "steps": [
           {
-            "id": "Ketuk satu benda di bawah.",
-            "en": "Tap one thing below."
+            "id": "Pilih satu kartu, lalu ketuk keranjangnya. Boleh juga diseret.",
+            "en": "Pick a card, then tap its basket. You can drag it too."
           },
           {
-            "id": "Lihat apa yang terjadi, lalu coba benda lain.",
-            "en": "See what happens, then try another one."
+            "id": "Kalau salah tempat, kartunya kembali. Coba lagi!",
+            "en": "If it is in the wrong place it comes back. Try again!"
           }
         ]
       }
