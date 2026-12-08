@@ -592,83 +592,60 @@
         "en": "Composition is how parts are arranged in a work. The focal point is the part that stands out most. Balance makes a work feel steady."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "composition-lab",
+        "text": {
           "target": {
-            "icon": "🖼️",
-            "label": {
-              "id": "Bingkai",
-              "en": "Frame"
-            }
+            "id": "Bingkai",
+            "en": "Frame"
           },
-          "things": [
-            {
-              "icon": "🎯",
-              "label": {
-                "id": "Titik fokus",
-                "en": "Focal point"
-              },
-              "result": {
-                "id": "Titik fokus adalah bagian yang pertama dilihat.",
-                "en": "The focal point is the part you see first."
-              }
-            },
-            {
-              "icon": "⚖️",
-              "label": {
-                "id": "Seimbang",
-                "en": "Balance"
-              },
-              "result": {
-                "id": "Seimbang: sisi kiri dan kanan terasa sama berat.",
-                "en": "Balance: the left and right sides feel equally heavy."
-              }
-            },
-            {
-              "icon": "🔁",
-              "label": {
-                "id": "Pengulangan",
-                "en": "Repetition"
-              },
-              "result": {
-                "id": "Pengulangan membuat gambar terasa teratur.",
-                "en": "Repetition makes a picture feel orderly."
-              }
-            },
-            {
-              "icon": "🔆",
-              "label": {
-                "id": "Kontras",
-                "en": "Contrast"
-              },
-              "result": {
-                "id": "Kontras terang dan gelap menarik perhatian.",
-                "en": "Contrast of light and dark grabs attention."
-              }
-            },
-            {
-              "icon": "🧩",
-              "label": {
-                "id": "Kesatuan",
-                "en": "Unity"
-              },
-              "result": {
-                "id": "Kesatuan membuat semua bagian terasa menyatu.",
-                "en": "Unity makes all the parts feel connected."
-              }
-            },
-            {
-              "icon": "⬜",
-              "label": {
-                "id": "Ruang kosong",
-                "en": "Empty space"
-              },
-              "result": {
-                "id": "Ruang kosong memberi mata tempat beristirahat.",
-                "en": "Empty space gives the eyes a place to rest."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Titik fokus",
+            "en": "Focal point"
+          },
+          "t1Say": {
+            "id": "Titik fokus adalah bagian yang pertama dilihat.",
+            "en": "The focal point is the part you see first."
+          },
+          "t2": {
+            "id": "Seimbang",
+            "en": "Balance"
+          },
+          "t2Say": {
+            "id": "Seimbang: sisi kiri dan kanan terasa sama berat.",
+            "en": "Balance: the left and right sides feel equally heavy."
+          },
+          "t3": {
+            "id": "Pengulangan",
+            "en": "Repetition"
+          },
+          "t3Say": {
+            "id": "Pengulangan membuat gambar terasa teratur.",
+            "en": "Repetition makes a picture feel orderly."
+          },
+          "t4": {
+            "id": "Kontras",
+            "en": "Contrast"
+          },
+          "t4Say": {
+            "id": "Kontras terang dan gelap menarik perhatian.",
+            "en": "Contrast of light and dark grabs attention."
+          },
+          "t5": {
+            "id": "Kesatuan",
+            "en": "Unity"
+          },
+          "t5Say": {
+            "id": "Kesatuan membuat semua bagian terasa menyatu.",
+            "en": "Unity makes all the parts feel connected."
+          },
+          "t6": {
+            "id": "Ruang kosong",
+            "en": "Empty space"
+          },
+          "t6Say": {
+            "id": "Ruang kosong memberi mata tempat beristirahat.",
+            "en": "Empty space gives the eyes a place to rest."
+          }
         },
         "steps": [
           {
@@ -1269,83 +1246,60 @@
         "en": "Red, orange and yellow are warm colours. Blue, green and purple are cool colours. Colours next to each other on the colour wheel look harmonious."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "colour-temperature",
+        "text": {
           "target": {
-            "icon": "🌈",
-            "label": {
-              "id": "Roda warna",
-              "en": "Colour wheel"
-            }
+            "id": "Roda warna",
+            "en": "Colour wheel"
           },
-          "things": [
-            {
-              "icon": "🔥",
-              "label": {
-                "id": "Warna hangat",
-                "en": "Warm colour"
-              },
-              "result": {
-                "id": "Warna hangat membuat benda tampak lebih dekat.",
-                "en": "Warm colours make things look closer."
-              }
-            },
-            {
-              "icon": "🧊",
-              "label": {
-                "id": "Warna dingin",
-                "en": "Cool colour"
-              },
-              "result": {
-                "id": "Warna dingin membuat benda tampak lebih jauh.",
-                "en": "Cool colours make things look farther away."
-              }
-            },
-            {
-              "icon": "🌅",
-              "label": {
-                "id": "Senja",
-                "en": "Dusk"
-              },
-              "result": {
-                "id": "Langit senja memakai warna hangat yang menenangkan.",
-                "en": "A dusk sky uses calming warm colours."
-              }
-            },
-            {
-              "icon": "🌊",
-              "label": {
-                "id": "Laut",
-                "en": "Sea"
-              },
-              "result": {
-                "id": "Laut biru terasa sejuk dan luas.",
-                "en": "A blue sea feels cool and wide."
-              }
-            },
-            {
-              "icon": "🌿",
-              "label": {
-                "id": "Hutan",
-                "en": "Forest"
-              },
-              "result": {
-                "id": "Hijau dan biru membuat suasana hutan sejuk.",
-                "en": "Green and blue make a forest feel cool."
-              }
-            },
-            {
-              "icon": "🌶️",
-              "label": {
-                "id": "Cabai",
-                "en": "Chilli"
-              },
-              "result": {
-                "id": "Merah menarik perhatian karena hangat dan kuat.",
-                "en": "Red grabs attention because it is warm and strong."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Warna hangat",
+            "en": "Warm colour"
+          },
+          "t1Say": {
+            "id": "Warna hangat membuat benda tampak lebih dekat.",
+            "en": "Warm colours make things look closer."
+          },
+          "t2": {
+            "id": "Warna dingin",
+            "en": "Cool colour"
+          },
+          "t2Say": {
+            "id": "Warna dingin membuat benda tampak lebih jauh.",
+            "en": "Cool colours make things look farther away."
+          },
+          "t3": {
+            "id": "Senja",
+            "en": "Dusk"
+          },
+          "t3Say": {
+            "id": "Langit senja memakai warna hangat yang menenangkan.",
+            "en": "A dusk sky uses calming warm colours."
+          },
+          "t4": {
+            "id": "Laut",
+            "en": "Sea"
+          },
+          "t4Say": {
+            "id": "Laut biru terasa sejuk dan luas.",
+            "en": "A blue sea feels cool and wide."
+          },
+          "t5": {
+            "id": "Hutan",
+            "en": "Forest"
+          },
+          "t5Say": {
+            "id": "Hijau dan biru membuat suasana hutan sejuk.",
+            "en": "Green and blue make a forest feel cool."
+          },
+          "t6": {
+            "id": "Cabai",
+            "en": "Chilli"
+          },
+          "t6Say": {
+            "id": "Merah menarik perhatian karena hangat dan kuat.",
+            "en": "Red grabs attention because it is warm and strong."
+          }
         },
         "steps": [
           {
@@ -1946,83 +1900,60 @@
         "en": "Lines can be straight, curved or zig-zag and give different feelings. Texture is how a surface feels. A pattern is a repeating design."
       },
       "explore": {
-        "tool": "items",
-        "params": {
+        "toy": "shade-texture",
+        "text": {
           "target": {
-            "icon": "✏️",
-            "label": {
-              "id": "Pensil",
-              "en": "Pencil"
-            }
+            "id": "Pensil",
+            "en": "Pencil"
           },
-          "things": [
-            {
-              "icon": "〰️",
-              "label": {
-                "id": "Arsir",
-                "en": "Hatching"
-              },
-              "result": {
-                "id": "Garis arsir yang rapat memberi kesan lebih gelap.",
-                "en": "Close hatching lines look darker."
-              }
-            },
-            {
-              "icon": "⚡",
-              "label": {
-                "id": "Garis tajam",
-                "en": "Sharp lines"
-              },
-              "result": {
-                "id": "Garis tajam memberi kesan tegang.",
-                "en": "Sharp lines give a tense feeling."
-              }
-            },
-            {
-              "icon": "🧱",
-              "label": {
-                "id": "Tekstur semu",
-                "en": "Visual texture"
-              },
-              "result": {
-                "id": "Tekstur semu digambar agar tampak kasar, padahal halus.",
-                "en": "Visual texture is drawn to look rough while the paper is smooth."
-              }
-            },
-            {
-              "icon": "🪨",
-              "label": {
-                "id": "Tekstur nyata",
-                "en": "Real texture"
-              },
-              "result": {
-                "id": "Tekstur nyata benar-benar terasa saat diraba.",
-                "en": "Real texture can truly be felt by touch."
-              }
-            },
-            {
-              "icon": "🔁",
-              "label": {
-                "id": "Pola",
-                "en": "Pattern"
-              },
-              "result": {
-                "id": "Pola adalah bentuk yang berulang.",
-                "en": "A pattern is a repeating shape."
-              }
-            },
-            {
-              "icon": "🌀",
-              "label": {
-                "id": "Garis lengkung",
-                "en": "Curved lines"
-              },
-              "result": {
-                "id": "Garis lengkung memberi kesan lembut.",
-                "en": "Curved lines give a soft feeling."
-              }
-            }
-          ]
+          "t1": {
+            "id": "Arsir",
+            "en": "Hatching"
+          },
+          "t1Say": {
+            "id": "Garis arsir yang rapat memberi kesan lebih gelap.",
+            "en": "Close hatching lines look darker."
+          },
+          "t2": {
+            "id": "Garis tajam",
+            "en": "Sharp lines"
+          },
+          "t2Say": {
+            "id": "Garis tajam memberi kesan tegang.",
+            "en": "Sharp lines give a tense feeling."
+          },
+          "t3": {
+            "id": "Tekstur semu",
+            "en": "Visual texture"
+          },
+          "t3Say": {
+            "id": "Tekstur semu digambar agar tampak kasar, padahal halus.",
+            "en": "Visual texture is drawn to look rough while the paper is smooth."
+          },
+          "t4": {
+            "id": "Tekstur nyata",
+            "en": "Real texture"
+          },
+          "t4Say": {
+            "id": "Tekstur nyata benar-benar terasa saat diraba.",
+            "en": "Real texture can truly be felt by touch."
+          },
+          "t5": {
+            "id": "Pola",
+            "en": "Pattern"
+          },
+          "t5Say": {
+            "id": "Pola adalah bentuk yang berulang.",
+            "en": "A pattern is a repeating shape."
+          },
+          "t6": {
+            "id": "Garis lengkung",
+            "en": "Curved lines"
+          },
+          "t6Say": {
+            "id": "Garis lengkung memberi kesan lembut.",
+            "en": "Curved lines give a soft feeling."
+          }
         },
         "steps": [
           {
