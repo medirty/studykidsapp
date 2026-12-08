@@ -29,21 +29,25 @@
         "en": "Multiply the tens first, then the ones, then add."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 10 },
+        "toy": "book-cartons",
+        "text": {
+          "place": {
+            "id": "Truk",
+            "en": "Truck"
+          },
+          "group": {
+            "id": "Kardus buku",
+            "en": "Box of books"
+          }
+        },
         "steps": [
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
@@ -72,21 +76,25 @@
         "en": "Multiply the tens first, then the ones, then add."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 10 },
+        "toy": "seed-trays",
+        "text": {
+          "place": {
+            "id": "Kebun",
+            "en": "Garden"
+          },
+          "group": {
+            "id": "Nampan bibit",
+            "en": "Tray of seedlings"
+          }
+        },
         "steps": [
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
           {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
-          },
-          {
-            "id": "Untuk angka besar caranya sama: pecah jadi bagian kecil.",
-            "en": "For big numbers the way is the same: break them into small parts."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
@@ -725,21 +733,25 @@
         "en": "Number of boxes × items per box."
       },
       "explore": {
-        "tool": "array",
-        "params": { "op": "mul", "max": 10 },
+        "toy": "market-stalls",
+        "text": {
+          "place": {
+            "id": "Pasar",
+            "en": "Market"
+          },
+          "group": {
+            "id": "Keranjang apel",
+            "en": "Basket of apples"
+          }
+        },
         "steps": [
           {
-            "id": "Bayangkan ceritanya, lalu peragakan dengan benda.",
-            "en": "Picture the story, then act it out with things."
-          },
-          { "id": "Tambah baris dengan ＋ baris.", "en": "Add rows with ＋ row." },
-          {
-            "id": "Tambah kolom dengan ＋ kolom sampai kisi cocok.",
-            "en": "Add columns with ＋ column until the grid fits."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Hitung semua kotak: baris × kolom.",
-            "en": "Count all the squares: rows × columns."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }

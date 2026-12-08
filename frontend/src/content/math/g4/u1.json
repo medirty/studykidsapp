@@ -42,12 +42,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
@@ -89,12 +89,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
@@ -758,12 +758,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu wadah atau seret ke tempatnya. Tiap wadah isinya sama.",
+            "en": "Tap a container or drag it to its place. Every container holds the same."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: banyak wadah × isi tiap wadah.",
+            "en": "Read the number sentence: number of containers × things in each."
           }
         ]
       }
