@@ -140,6 +140,12 @@ const toys = [
   { skill: 'art.g5.u2.s1', tap: /Songket/, result: /benang emas/ },
   { skill: 'art.g5.u2.s2', tap: /Mona Lisa/, result: /Leonardo da Vinci/ },
   { skill: 'art.g5.u2.s3', tap: /Kubisme/, result: /bentuk geometris/ },
+  { skill: 'art.g6.u1.s1', tap: /Kursi/, result: /nyaman punya tinggi/ },
+  { skill: 'art.g6.u1.s2', tap: /Grafik/, result: /mudah dibandingkan/ },
+  { skill: 'art.g6.u1.s3', tap: /Botol plastik/, result: /vas atau tempat pensil/ },
+  { skill: 'art.g6.u2.s1', tap: /Merah/, result: /berani, atau bahaya/ },
+  { skill: 'art.g6.u2.s2', tap: /Cap tangan/, result: /gua Sulawesi/ },
+  { skill: 'art.g6.u2.s3', tap: /Mengamati/, result: /Lihat dulu warna/ },
   {
     skill: 'gp.g3.u1.s1',
     tap: /Minyak bumi/,
