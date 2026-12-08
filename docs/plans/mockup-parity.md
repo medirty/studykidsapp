@@ -7,9 +7,9 @@ Tidak ada kode diubah. "Disengaja?" = ada CR/ADR; selain itu perlu perbaikan (at
 |---|---|---|---|---|
 | Header semua layar | `studykids` (kids oranye), tombol "ID / EN" | (sudah) logo horizontal + "ID / EN" | — | ✅ T3.27 |
 | Landing | `landing-v2` | Urutan hero, Kiko, ubin mapel, seksi "Coba satu soal!" (lihat T3.27) | (sudah) seksi dihapus atas keputusan Bimo | — | ✅ T3.27 |
-| Beranda kelas 1–2 | `beranda-v2` | Tanpa kartu kuning "Hai, {nama}!" + Kiko + gelembung; tanpa kartu toska "Perjalananmu"; "Laporanku" tautan/tombol di dalam kartu, bukan bar "Ganti profil / Laporan"; ubin mapel sudah penuh warna + lencana (sesuai) | Tidak | T3.28 |
+| Beranda kelas 1–2 | `beranda-v2` | Tanpa kartu kuning "Hai, {nama}!" + Kiko + gelembung; tanpa kartu toska "Perjalananmu"; "Laporanku" tautan/tombol di dalam kartu, bukan bar "Ganti profil / Laporan"; ubin mapel sudah penuh warna + lencana (sesuai). **Disengaja (CR-015):** lencana teks "Gratis"/"Terkunci" di mockup diganti grayout + ikon gembok tanpa tulisan (teks hanya untuk pembaca layar); ikon emoji → Font Awesome | Sebagian: label & ikon disengaja (CR-015); sisanya tidak | T3.28 |
 | Beranda besar / tablet | `beranda-besar-v2` | Sama dengan di atas; layout tablet belum dibandingkan | Tidak | T3.28 |
-| Peta belajar | `peta-belajar-v2` | Pada 2,5 dtk live masih "Memuat peta…" (dev server, chunk lazy); isi peta belum terpotret. Mockup punya legenda bintang/siap/terkunci, kartu pulau, bar bawah "Beranda / Laporan" | Belum diketahui | T3.29 (ulang potret, tunggu elemen) |
+| Peta belajar | `peta-belajar-v2` | Pada 2,5 dtk live masih "Memuat peta…" (dev server, chunk lazy); isi peta belum terpotret. Mockup punya legenda bintang/siap/terkunci, kartu pulau, bar bawah "Beranda / Laporan". **Disengaja (CR-015):** label "Terkunci" → grayout + gembok tanpa tulisan; ubin 3 skill di grid Peta ditata ulang (tanpa ubin yatim); ikon FA | Sebagian: label, ikon, grid disengaja (CR-015) | T3.29 (ulang potret, tunggu elemen) |
 | Sesi: soal MCQ | `soal-mcq` | Pertanyaan kecil & tidak tebal (mockup: judul besar + ilustrasi/emoji); bar progres toska (mockup biru); tombol "Periksa" kecil, putus-putus, kiri (mockup: oranye penuh lebar di bar bawah); header live tanpa "ID / EN" | Toggle Explore/Challenge disengaja (CR-013); sisanya tidak | T3.30 |
 | Sesi: 7 format lain, feedback benar/salah, coba lagi, ringkasan v3, Pilih kelas | `soal-*`, `feedback-*`, `sesi-coba-lagi`, `ringkasan-v3`, `pilih-kelas` | **Belum dipotret** (butuh menjawab soal; perlu skrip E2E) | — | T3.30 |
 | Explore counters | `explore-counters` | Mockup: header ada tombol "Kelas", baris judul ← + emoji; toggle berbingkai kuning; tombol "＋ 1 benda / − 1 benda / Angka baru" tepat di bawah alat. Live: judul besar tanpa panah ←, toggle bingkai Ink, tombol di bawah lipatan layar. Alat (kotak sepuluh, benda) sudah mirip | Toggle disengaja; selisih lain tidak | T3.31 ✅ (judul + emoji, tombol "Benda baru" naik; 6 Des) |
@@ -17,6 +17,13 @@ Tidak ada kode diubah. "Disengaja?" = ada CR/ADR; selain itu perlu perbaikan (at
 | Laporan (belum cukup) | `laporan-belum` | Mockup: kartu bergaris putus, bar progres biru (live: garis penuh, bar abu tanpa isi), bar bawah "Beranda / Mulai latihan" (live: tautan ← Beranda + 1 tombol di dalam kartu). Catatan desain di mockup memang tidak dipasang (benar) | Tidak | T3.31 |
 | Game Balon / Batik | `game-balon-v2`, `game-batik` | Live masih "Menyiapkan game…" saat dipotret (rute `#/game/balloon` mungkin butuh id lain atau chunk lazy lambat). Belum dinilai | Belum diketahui | T3.31 (ulang potret) |
 | Laporan (cukup data), game hasil/pause, ringkasan lengkap | `laporan`, `game-*-hasil/pause` | Belum dipotret | — | T3.31 |
+
+## Disengaja (CR-015, diputuskan Bimo 6 Des 2026)
+Mockup HTML **tidak diubah** (keputusan Bimo no. 4); selisih berikut bukan cacat:
+- Teks "Gratis"/"Terkunci" dihapus → grayout + ikon gembok kecil tanpa tulisan (sr-only untuk pembaca layar).
+- Ikon emoji UI & topik skill → Font Awesome (tiap skill ikon berbeda).
+- Kotak berisi teks sama tinggi dalam satu baris grid; grid Peta untuk 3–4 skill ditata ulang.
+- Landing: 8 mapel statis tanpa grayout/gembok (CR-016 poin 1).
 
 ## Catatan untuk task berikutnya
 - Skrip potret: `shots.mjs` (di scratchpad sesi, bukan di repo); T3.32 sebaiknya menjadikannya skrip repo (`frontend/scripts/`) memakai `waitForSelector` bukan `waitForTimeout`.
