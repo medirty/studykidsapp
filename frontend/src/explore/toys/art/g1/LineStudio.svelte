@@ -1,5 +1,5 @@
 <script lang="ts">
-  // art.g1.u2.s1: choose a pen, draw its line on the paper. Trying all four kinds = confetti.
+  // art.g1.u2.s1: choose a pen, draw its line on the paper. Trying all five kinds = confetti.
   import type { ToyHost } from '../../../../engine/types';
   import Basket from '../../../kit/Basket.svelte';
   import Scene from '../../../kit/Scene.svelte';
@@ -10,7 +10,8 @@
 
   const MAX = 6;
   const pens = [
-    { key: 'straight', icon: '➖', d: 'M6 14H194' },
+    { key: 'horizontal', icon: '➖', d: 'M6 14H194' },
+    { key: 'vertical', icon: '❙', d: 'M100 2V26' },
     { key: 'wavy', icon: '〰️', d: 'M6 14q12-14 24 0t24 0 24 0 24 0 24 0 24 0 24 0 16 0' },
     {
       key: 'zigzag',

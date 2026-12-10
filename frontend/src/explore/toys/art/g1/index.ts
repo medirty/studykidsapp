@@ -1,6 +1,6 @@
 import type { ToyRegistry } from '../../../../engine/types';
 
-const pens = ['straight', 'wavy', 'zigzag', 'curly'];
+const pens = ['horizontal', 'vertical', 'wavy', 'zigzag', 'curly'];
 // "Show me" toys: one box label + six things, each with one sentence.
 const show = [
   'target',
