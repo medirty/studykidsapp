@@ -212,7 +212,12 @@
 - [x] T3.32 `[sonnet]` Verifikasi akhir kesetiaan: `impeccable shot` live vs mockup semua layar di 3 viewport + axe + `npm run check` + `test:e2e`; update `mockup-parity.md` (semua baris ✅/disengaja) → Bimo menilai visual (B15).
   - Bukti (8 Des 2026): check hijau; playwright 399 lulus/0 gagal; 42 potret live vs mockup; rincian + celah (beranda belum punya kartu sapaan/perjalanan; 820/1180 & layar lain belum dibanding satu per satu) di `docs/plans/mockup-parity.md` § Verifikasi akhir T3.32.
 - [x] B15 Bimo menilai ulang tampilan Pages vs mockup ("sudah sesuai") — Bimo: "B15 sudah sesuai", 8 Des 2026
-- [ ] B13 Bimo + 3–5 anak mencoba demo (tanpa data anak) → masukan jadi task perbaikan (**setelah B15**)
+- [~] B13 Bimo + 3–5 anak mencoba demo (tanpa data anak) → masukan jadi task perbaikan (**setelah B15**). Masukan mentah: `docs/b13-masukan.md` (10 Des 2026; Bimo bilang bisa menyusul). Jadi task di bawah; B13 dicentang setelah Bimo menyatakan masukan lengkap.
+  - [ ] T3.38a `[sonnet]` Explore g1 "Jenis garis": tambahkan penjelasan tegak (vertical) & mendatar (horizontal) agar sejalan dengan soal Challenge (masukan 1).
+  - [ ] T3.38b `[sonnet]` Layar feedback soal Benar/Salah: bedakan benar vs salah dengan jelas (ikon + teks + warna token, bukan warna saja) (masukan 2). Cek juga format lain.
+  - [ ] T3.38c `[opus]` Explore harus mengajarkan konsep/trik (mis. cara hitung cepat), bukan sekadar main; termasuk Explore Math yang membingungkan anak (masukan 3, 9). Mulai dari audit Explore Math per kelas.
+  - [ ] CR-022 `[opus]` Variasi Explore & Challenge berbeda per kelas, mengacu ke https://medirty.github.io/StudyKids/#/ (anak-anak suka), + tipe "problem solving challenge" (masukan 5–8). Perlu `/cr` dan keputusan Bimo (fitur baru di luar PRD) sebelum jadi task.
+  - Catatan masukan 4 (data sama di tablet & HP): itu akun + sinkronisasi = **Fase 4**, bukan perbaikan Fase 3. Pastikan tercakup di rencana Fase 4 (`/plan-phase`); sementara data demo tersimpan per perangkat.
 - [ ] Gate `[opus]` `/gate` → Bimo menulis "Fase 3 disetujui" → tag `phase-3-approved`
 
 ### Default yang dipakai (bisa diubah Bimo)
