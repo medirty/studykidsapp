@@ -326,6 +326,16 @@ Desain: `docs/superpowers/specs/2026-11-27-auto-posting-design.md` (bagian 11 = 
 - [ ] B-A Bimo: akun Meta Business, app Meta, app TikTok, verifikasi domain (dipandu langkah demi langkah, CLAUDE.md butir 5)
 - [ ] `[sonnet]` Sebelum T-A1: verifikasi daftar "perlu verifikasi" (desain bagian 11) ke dokumentasi resmi Meta/TikTok
 
+### Penulis AI pemanis marketing (CR-021, PRD v1.27, 10 Des 2026) — backlog Fase 5, setelah T-A8/T-A9 (auto-posting dengan templat jalan)
+Keputusan: templat dasar + fallback, AI hanya menulis draf, semua teks AI wajib disetujui, gambar tetap templat. Saat `/plan-phase` Fase 5 masukkan:
+- [x] `[sonnet]` Dokumen: CR-021, PRD v1.27
+- [ ] T-AI1 `[opus]` Spike OmniRoute (boleh lebih awal): tempat menjalankan (VPS / paket Node Hostinger / laptop), uji mutu caption Indonesia + Inggris model gratis, syarat layanan penyedia gratis (larangan gabung akun, pelatihan model); ADR di `DECISIONS.md` + rinci PRD §8.3/§17.2 (`AI_BASE_URL`, `AI_API_KEY`, `AI_MODEL`). AC: lapor lolos/gagal, tanpa kode app
+- [ ] T-AI2 `[opus]` `AiCaptionClient` (`ext-curl`) + validator keluaran + fallback templat + kolom `social_posts.source` + `settings.marketing.ai_enabled` (migrasi Phinx baru). AC (PHPUnit, AI tiruan): AI mati → templat; keluaran berangka harga/kuota/klaim Cambridge ditolak; payload ke AI tidak memuat data anak/ortu/feedback/testimoni; item AI selalu `pending_approval`
+- [ ] T-AI3 `[sonnet]` Prompt per tema/platform ID/EN + tes variasi. Bimo/guru membaca kewajaran bahasa
+- [ ] T-AI4 `[sonnet]` UI admin: tombol "Buat variasi AI" di kalender + tampil asal teks (templat/AI) di antrean persetujuan (chunk lazy). AC: bundle anak tidak bertambah, e2e 360/820/1180
+- [ ] T-AI5 `[opus]` `security-review` (endpoint AI, key, payload keluar). Wajib
+- [ ] B-AI Bimo: memasang OmniRoute di tempat hasil T-AI1 + menghubungkan akun penyedia AI gratis (dipandu langkah demi langkah, CLAUDE.md butir 5)
+
 ### Tindakan manual Bimo
 - [x] B10 Logo final + 4 ekspresi Kiko disetujui Bimo ("Logo disetujui", 25 Nov 2026)
 - [x] B11 Setujui semua mockup (setelah T1.15) — Bimo: "sudah saya review, mockup oke" (25 Nov 2026)

@@ -33,6 +33,7 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 | CR-014 | Suara on-device: Kokoro (EN) + kandidat arboTTS (ID), Web Speech fallback | Diterima, dijadwalkan Fase 5; spike arboTTS lebih awal (2 Des 2026) | v1.21 |
 | CR-016 | Landing mapel statis, kotak rata di Landing/Explore/Challenge, mainan khusus per skill (semua mapel) | Diterima, Fase 3 sebelum T3.32 (6 Des 2026) | v1.23 |
 | CR-019 | Petunjuk Explore tanpa audio | Diterima, Fase 3 sebelum T3.35b (7 Des 2026) | v1.26 |
+| CR-021 | Penulis AI pemanis untuk marketing (OmniRoute); templat tetap dasar | Diterima, dijadwalkan Fase 5 (10 Des 2026) | v1.27 |
 
 ## CR-001 — Aturan subagent & auto-merge PR
 - **Tanggal / Pengaju:** 21 Nov 2026 / Bimo
@@ -461,3 +462,33 @@ Alur: catat → analisis dampak (Opus) → keputusan Bimo → naikkan versi PRD 
 - **Rekomendasi:** **terima sekarang di Fase 3** (1 task `[sonnet]`, sebelum T3.35b). Saran saya: hapus auto-baca untuk semua kelas, tombol 🔊 tetap untuk kelas 1–2 (memenuhi aksesibilitas pembaca awal tanpa suara tabrakan); bila Bimo ingin tanpa audio sama sekali, juga bisa — risikonya di atas.
 - **Keputusan Bimo (7 Des 2026):** "terima CR-019, hapus semua audio petunjuk untuk semua kelas, cukup text": tanpa auto-baca, tanpa tombol 🔊, semua kelas 1–6 (rekomendasi lunak untuk kelas 1–2 tidak dipakai).
 - **Status:** diterima; PRD v1.26; task T3.34l `[sonnet]` sebelum T3.35b.
+
+## CR-021 — AI untuk marketing (menulis draf posting) lewat gateway OmniRoute
+- **Tanggal / Pengaju:** 10 Des 2026 / Bimo
+- **Deskripsi:** "AI agent" marketing yang membuat jadwal posting, membuat posting, dan memposting ke media sosial. API AI memakai [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (gateway AI open source, MIT, satu endpoint kompatibel OpenAI yang menggabungkan kuota gratis banyak penyedia AI, dengan fallback otomatis).
+- **Alasan:** Isi posting lebih bervariasi dan terasa ditulis manusia dibanding templat, tanpa biaya API (kuota gratis).
+- **Prioritas:** bagus-jika-ada
+- **Yang sudah ada di PRD (tidak perlu CR):** jadwal posting (kalender konten 30 hari, FR-14 poin 1), membuat posting (caption per platform + gambar Canvas, poin 1), dan memposting otomatis ke IG/FB/TikTok lewat cron + adapter (poin 6, CR-009). Semuanya sudah terjadwal di Fase 5.
+- **Yang baru:** teks posting ditulis oleh **AI (LLM)**, bukan hanya templat. Ini bertentangan dengan dua aturan yang ada: FR-14 poin 1 "template-based, tanpa API berbayar" dan poin 6 "item otomatis hanya dari template dan generator".
+- **Analisis dampak:**
+  - **PRD:** FR-14 poin 1 dan 6 (sumber teks AI + aturan persetujuan + AC baru), §8.3 (data yang boleh dikirim ke AI), §17.2 (env `AI_BASE_URL`, `AI_API_KEY`, `AI_MODEL`), §14 Fase 5 (task + Exit Criteria), riwayat versi.
+  - **Skema DB:** tidak ada tabel baru. Cukup kolom asal teks (`source = template|ai`) di `social_posts` (tabel ini memang baru dibuat di Fase 5, jadi masuk migrasi yang sama) + key `settings` `marketing.ai_enabled`.
+  - **Kode (Fase 5):** `AiCaptionClient` PHP (`ext-curl` ke endpoint kompatibel OpenAI, tanpa dependency baru), prompt per tema/platform, **validator keluaran** (panjang per platform, kata terlarang seperti klaim afiliasi Cambridge, tanpa angka harga/kuota karena angka tetap diisi server lewat placeholder), **fallback ke templat** bila AI mati/kuota habis, tombol "Buat variasi AI" di kalender admin (chunk lazy), tes PHPUnit dengan AI tiruan.
+  - **Jumlah task:** ± 5 + 1 B*: spike/ADR OmniRoute `[opus]` · klien AI + validator + fallback `[opus]` (menyentuh alur yang terhubung ke pembayaran/harga) · prompt + kualitas bahasa ID/EN `[sonnet]` · UI admin `[sonnet]` · `security-review` (endpoint & key) `[opus]` · **B\***: Bimo memasang OmniRoute + menghubungkan akun penyedia AI gratis.
+  - **Fase aktif (3):** tidak mengganggu. Tidak menyentuh area anak.
+- **Risiko:**
+  1. **Tempat menjalankan OmniRoute.** OmniRoute adalah server Node.js yang harus menyala terus. Hostinger shared (PHP) tidak bisa menjalankannya. Pilihan: VPS kecil (berbayar), paket Hostinger yang mendukung Node (perlu dicek), atau laptop Bimo (AI hanya jalan saat laptop menyala, dan server produksi tidak bisa menghubunginya tanpa tunnel). Diputuskan di spike.
+  2. **Kuota gratis tidak stabil.** Penyedia bisa menghentikan kuota gratis kapan saja, dan sebagian melarang penggabungan akun gratis di syarat layanannya (risiko akun diblokir). Mitigasi: templat tetap jadi dasar & fallback, jadi posting tidak pernah berhenti.
+  3. **Data dikirim ke pihak ketiga.** Kuota gratis biasanya boleh dipakai untuk melatih model. Mitigasi: yang dikirim ke AI hanya tema, gaya brand, dan contoh soal generator. **Tidak pernah** data anak, data orang tua, atau teks feedback/testimoni.
+  4. **AI bisa mengarang.** Contohnya klaim palsu ("disetujui Cambridge"), fakta sains salah, atau harga yang keliru. Mitigasi: validator + **semua teks AI wajib disetujui Bimo** (`pending_approval`), minimal di awal. Ini berarti posting AI tidak berjalan 100% otomatis.
+  5. **Endpoint terbuka.** Jika OmniRoute di VPS, endpoint wajib memakai API key + HTTPS, dan key hanya disimpan di `.env`/GitHub Secrets (repo PUBLIC).
+- **Usulan bentuk (sederhana):** bukan "agent" otonom yang bebas memilih dan memposting sendiri. Polanya **asisten penulis**: kalender & cron tetap berbasis aturan (sudah ada), AI hanya menulis variasi caption/ide untuk item kalender. Hasilnya masuk antrean persetujuan yang sama, lalu dikirim oleh adapter CR-009. Gambar tetap templat Canvas dengan Kiko (konsisten brand, lisensi jelas). AI pembuat gambar tidak dipakai.
+- **Pertanyaan untuk Bimo:**
+  1. Setuju AI hanya **menulis draf** (rekomendasi), bukan agent yang memutuskan & memposting sendiri?
+  2. Setuju **semua teks AI wajib disetujui** dulu (rekomendasi), atau tema aman (tips/fakta) boleh langsung terbit setelah beberapa minggu?
+  3. OmniRoute dijalankan di mana: **VPS kecil** (paling andal), paket Hostinger dengan Node (jika ada), atau laptop?
+  4. Gambar tetap templat Canvas (rekomendasi)?
+- **Rekomendasi:** **jadwalkan di Fase 5**, dikerjakan **setelah** auto-posting CR-009 jalan dengan templat. Alasan: fase aktif adalah Fase 3. AI hanya tambahan di atas pipa posting yang belum dibangun. Templat tetap wajib ada sebagai fallback. Spike OmniRoute (tempat jalan + mutu bahasa Indonesia model gratis) dikerjakan di awal Fase 5, sebelum task kode AI.
+- **Keputusan sebagian Bimo (10 Des 2026):** setuju **templat sebagai dasar, AI sebagai pemanis** (AI hanya menulis ulang kalimat di dalam kerangka templat; bila AI gagal atau keluarannya tidak lolos validator, pakai templat). Setuju AI **hanya menulis draf**, sedangkan cron + adapter CR-009 yang mengirim. Belum dijawab: pertanyaan 3 (tempat menjalankan OmniRoute), 4 (gambar tetap templat), dan masa percobaan persetujuan teks AI (pertanyaan 2).
+- **Keputusan Bimo (10 Des 2026):** diterima, dijadwalkan di Fase 5. Setuju semua rekomendasi: templat dasar + AI pemanis, AI hanya menulis draf, semua teks AI wajib disetujui dulu (pelonggaran tema aman nanti lewat keputusan Bimo), gambar tetap templat Canvas. Tempat menjalankan OmniRoute diputuskan di spike awal Fase 5.
+- **Status:** diterapkan di dokumen: PRD v1.27 (FR-14 poin 1 + poin 7 + AC, §14 Fase 5, riwayat) dan backlog Fase 5 di `PROGRESS.md`. Kode menyusul di Fase 5.
