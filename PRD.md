@@ -1,6 +1,6 @@
 # PRD — StudyKids Web App
 
-> **Versi:** 1.26 · **Tanggal:** 7 Des 2026 · **Owner:** Bimo (Stairway Games)
+> **Versi:** 1.27 · **Tanggal:** 10 Des 2026 · **Owner:** Bimo (Stairway Games)
 > **Status:** Disetujui untuk Fase 0 · Perubahan dari v1.0 ada di "Riwayat Versi" (paling bawah)
 > **Pembaca utama:** Claude Code (implementer) dan Bimo (product owner)
 
@@ -367,7 +367,7 @@ AC: semua angka finance dihitung dari tabel `orders` berstatus `paid` (bukan dis
 
 Target audiens: **orang tua 28–45 th** di Instagram, TikTok, Facebook, WhatsApp.
 
-1. **Generator konten otomatis (template-based, tanpa API berbayar):**
+1. **Generator konten otomatis (templat sebagai dasar, AI sebagai pemanis opsional — CR-021; tanpa API berbayar):**
    - Kalender konten 30 hari otomatis dengan tema bergilir: tips belajar, contoh soal seru ("Anak kelas 3 bisa jawab ini?"), fakta sains, testimoni (hanya dari feedback asli yang disetujui), promo. Maskot **Kiko** jadi "wajah" setiap post.
    - **Template urgensi early bird** otomatis memakai angka asli ("Tinggal 23 slot harga early bird Rp50.000/bulan!"); otomatis berhenti dipakai saat kuota habis.
    - Caption otomatis per platform (panjang & hashtag berbeda untuk IG/TikTok/FB/WA) dalam ID/EN.
@@ -382,8 +382,14 @@ Target audiens: **orang tua 28–45 th** di Instagram, TikTok, Facebook, WhatsAp
    - **Persetujuan:** brand awareness, tips, fakta, soal seru terbit otomatis (tag template `auto`). Voucher, promo, angka kuota, harga, dan testimoni wajib disetujui admin dulu (tag `required`, status `pending_approval`).
    - **Angka kuota/harga hanya di caption** (placeholder diisi server saat kirim), tidak dicetak di gambar. Jika slot early bird sudah 0 saat jadwal tiba, item promo/kuota dibatalkan otomatis; jika harga berubah sejak disetujui, item kembali ke `pending_approval`. Item promo/kuota baru aktif setelah penghitung kuota ada (Fase 6).
    - Item otomatis hanya dari template dan generator (tanpa teks pengguna); share card anak (poin 4) tidak pernah masuk antrean. Token akun disimpan terenkripsi, kunci di `.env` luar folder publik.
+7. **Penulis AI sebagai pemanis (CR-021):**
+   - Templat tetap kerangka dan fallback. AI (endpoint kompatibel OpenAI, direncanakan gateway OmniRoute; `ext-curl`, tanpa dependency baru) hanya menulis ulang kalimat di dalam kerangka templat untuk tema tips, fakta, dan soal seru. AI **hanya menulis draf**; keputusan jadwal/tema dari kalender berbasis aturan, pengiriman oleh cron + adapter (poin 6). Bukan agent otonom.
+   - Yang dikirim ke AI hanya tema, gaya brand, dan contoh soal generator. **Tidak pernah** data anak/orang tua, feedback, testimoni, harga, atau angka kuota (angka tetap placeholder yang diisi server). Gambar tetap templat Canvas + Kiko; AI pembuat gambar tidak dipakai.
+   - Keluaran AI divalidasi (panjang per platform, kata terlarang termasuk klaim afiliasi Cambridge, tanpa angka harga/kuota). Gagal/AI mati/kuota habis → pakai teks templat. Kolom `social_posts.source` = `template|ai`; saklar `settings` `marketing.ai_enabled`.
+   - **Semua teks AI wajib disetujui admin** (`pending_approval`) selama masa percobaan. Pelonggaran tema aman (tips/fakta) boleh terbit otomatis hanya lewat keputusan Bimo setelah beberapa minggu hasil konsisten; voucher, promo, harga, kuota, dan testimoni tetap selalu `required`.
+   - Alamat/key AI hanya di `.env`/GitHub Secrets. Tempat menjalankan OmniRoute (VPS, paket Node, atau laptop) diputuskan di spike awal Fase 5 beserta uji mutu bahasa Indonesia.
 
-AC: konten yang dihasilkan tidak memuat data pribadi anak; setiap link UTM tercatat dan bisa diatribusikan ke order; item `required` tidak pernah terkirim tanpa persetujuan; dua proses cron tidak pernah memposting baris yang sama; token tidak pernah muncul di respons API atau log.
+AC: konten yang dihasilkan tidak memuat data pribadi anak; teks AI tidak lolos ke antrean tanpa validator dan persetujuan, dan kegagalan AI selalu jatuh ke templat; setiap link UTM tercatat dan bisa diatribusikan ke order; item `required` tidak pernah terkirim tanpa persetujuan; dua proses cron tidak pernah memposting baris yang sama; token tidak pernah muncul di respons API atau log.
 
 ---
 
@@ -708,7 +714,7 @@ Detail request/response tiap endpoint HARUS ditulis di `backend/API.md` sebelum 
 | **2** | Fondasi Frontend | Komponen UI, i18n, routing, Dexie, PWA, speech wrapper, mode lokal | Unit test komponen; Lighthouse ≥ 90; i18n test lolos; install PWA berfungsi |
 | **3** | Engine Soal + Demo | **Awal fase: penyegaran visual CR-008** (mockup baru disetujui Bimo, token teks/tint per mapel, `data-grade-band`, ubin mapel + ilustrasi, Kiko di Beranda). Seeded RNG, session engine, adaptif, anti-repeat, mastery, semua format soal, konten **3 mapel demo** kelas 1–6, 2 mini game (dengan "dunia"), peta belajar berupa jalur, **mode Explore (CR-011: alat Math + coba-coba generik untuk skill demo)**, **"mainan dulu, soal kemudian" (CR-012: mockup v3 disetujui Bimo dulu, alat pola Art, umpan balik lembut + coba sekali lagi, penjelasan di ringkasan + "Tunjukkan", baca otomatis kelas 1–2)**, laporan ringkas | Generator test (≥ 50 unik, 100% jawaban valid); E2E: anak menyelesaikan sesi offline (juga alur peta → Explore → Challenge; coba lagi tidak menambah event); **demo dirilis ke GitHub Pages** untuk diuji Bimo & 3–5 anak |
 | **4** | Backend & Akun | **Beli hosting (keputusan K8 final)**; DB + migrasi, auth ortu, profil anak, Parent Gate, sinkron, laporan ortu, kode aktivasi (+ durasi), **skema `subscriptions`/`entitlements.expires_at` & `EntitlementService` yang mengecek masa aktif**, kritik & saran | PHPUnit & E2E lolos; uji keamanan dasar (§15.3) lolos; deploy staging di hosting berhasil |
-| **5** | Konten Full + Admin + Marketing | 5 mapel sisanya, semua mini game, gamifikasi lengkap, admin panel, marketing tools, auto-posting IG/FB (+ TikTok; CR-009) | Konten minimum §6.5 terpenuhi (laporan otomatis); admin dashboard angka cocok dengan data uji; auto-posting: item `required` tidak terkirim tanpa persetujuan, tanpa dobel posting, token tidak bocor, `security-review` bersih |
+| **5** | Konten Full + Admin + Marketing | 5 mapel sisanya, semua mini game, gamifikasi lengkap, admin panel, marketing tools, auto-posting IG/FB (+ TikTok; CR-009), penulis AI pemanis (CR-021) | Konten minimum §6.5 terpenuhi (laporan otomatis); admin dashboard angka cocok dengan data uji; auto-posting: item `required` tidak terkirim tanpa persetujuan, tanpa dobel posting, token tidak bocor, `security-review` bersih |
 | **6** | Pembayaran | `PAYMENT_SETUP.md`, integrasi gateway (sandbox → production), **logika early bird 100 slot**, **langganan bulanan/tahunan (perpanjangan manual, harga terkunci, masa tenggang, batal)**, cron pengingat email, voucher, referral, email kuitansi | Semua skenario FR-11 lolos di sandbox; **test konkurensi: 20 order bersamaan saat sisa 3 slot → tepat 3 dapat harga early bird**; perpanjangan memakai harga terkunci & tidak memakai slot; langganan terputus > masa tenggang → harga normal; 1 transaksi nyata nominal kecil berhasil end-to-end |
 | **7** | Hardening & Launch | Audit performa/aksesibilitas/keamanan, kebijakan privasi & S&K, backup, monitoring, deploy produksi | Checklist launch (§17.4) 100%; 0 bug kritis/tinggi terbuka |
 | **8** | Pasca-launch | Update konten berkala, perbaikan dari feedback | Siklus rilis berjalan (§17.3) |
@@ -1169,3 +1175,4 @@ Masih terbuka:
 | 1.24 | 6 Des 2026 | CR-017: selaraskan PRD dengan ADR D-021 (disetujui Bimo). §6.4 (`explore.toy`, `items` dipensiunkan), FR-5 (mainan khusus per skill, seret + alternatif ketuk), §9.3 butir 5. Tidak ada FR/DB/API/harga/auth baru. |
 | 1.25 | 7 Des 2026 | CR-018 (umpan balik B17, disetujui Bimo): mainan "less text". FR-5 alat manipulatif (label tersembunyi kelas 1–2 + suara nama benda, instruksi di atas, kalimat hasil tanpa sisa), FR-8 (antrian & prioritas suara). Tidak ada tabel DB/API/harga/auth/engine yang berubah. |
 | 1.26 | 7 Des 2026 | CR-019: petunjuk Explore teks saja untuk semua kelas (tanpa baca otomatis, tanpa tombol 🔊, tanpa sorot kata). FR-5 tata letak, FR-8. Suara nama benda & kalimat hasil tetap; Challenge tidak berubah. Keputusan Bimo: hapus semua audio petunjuk, semua kelas. |
+| 1.27 | 10 Des 2026 | CR-021 (disetujui Bimo): penulis AI pemanis untuk caption marketing lewat gateway OmniRoute. FR-14 poin 1 diubah + poin 7 baru + AC; Fase 5. Templat tetap dasar & fallback, AI hanya menulis draf, semua teks AI wajib disetujui, gambar tetap templat. Skema/§8.3/§17.2 dirinci di task spike Fase 5. |
