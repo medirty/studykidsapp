@@ -132,7 +132,7 @@
   "session.check": "Check",
   "session.next": "Next",
   "session.right": "Great, that's right!",
-  "session.almost": "Almost! Let's look together.",
+  "session.almost": "Not quite. Let's look together.",
   "session.correctAnswer": "The right answer: {a}",
   "session.tryAgain": "Try once more!",
   "session.review": "Let's look again",

@@ -416,10 +416,20 @@
     text-align: center;
   }
   .panel {
-    box-shadow: 0 4px 0 var(--color-sunny); /* petunjuk lembut, bukan merah (CR-013) */
+    /* salah = kuning lembut, bukan merah (CR-013); benar = hijau. Beda warna + ikon + teks. */
+    background: color-mix(in srgb, var(--color-sunny) 28%, var(--color-surface));
+    box-shadow: 0 4px 0 var(--color-sunny);
   }
   .panel.ok {
+    background: color-mix(in srgb, var(--color-success) 18%, var(--color-surface));
+    border-color: var(--color-success);
     box-shadow: 0 4px 0 var(--color-success);
+  }
+  .panel h1 {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 1.5rem;
   }
   .panel.band {
     border: 0;
