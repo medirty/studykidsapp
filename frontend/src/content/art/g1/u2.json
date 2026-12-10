@@ -597,13 +597,21 @@
             "id": "Kertas gambar",
             "en": "Drawing paper"
           },
-          "straight": {
-            "id": "Lurus",
-            "en": "Straight"
+          "horizontal": {
+            "id": "Mendatar",
+            "en": "Horizontal"
           },
-          "straightSay": {
-            "id": "Ini garis lurus!",
-            "en": "This is a straight line!"
+          "horizontalSay": {
+            "id": "Garis mendatar: lurus tidur, dari kiri ke kanan.",
+            "en": "A horizontal line is straight and lies down, left to right."
+          },
+          "vertical": {
+            "id": "Tegak",
+            "en": "Vertical"
+          },
+          "verticalSay": {
+            "id": "Garis tegak: lurus berdiri, dari atas ke bawah.",
+            "en": "A vertical line is straight and stands up, top to bottom."
           },
           "wavy": {
             "id": "Bergelombang",

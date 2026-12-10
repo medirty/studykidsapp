@@ -19,10 +19,10 @@ test('ketuk pena = garis tergambar di kertas + kalimat nama garis', async () => 
   expect(h.celebrate).not.toHaveBeenCalled();
 });
 
-test('confetti sekali setelah keempat jenis garis dicoba; pengulangan tidak menambah', async () => {
+test('confetti sekali setelah kelima jenis garis dicoba; pengulangan tidak menambah', async () => {
   const h = host();
   render(Toy, h);
-  for (const k of ['straight', 'wavy', 'zigzag', 'straight', 'curly'])
+  for (const k of ['horizontal', 'vertical', 'wavy', 'zigzag', 'horizontal', 'curly'])
     await fireEvent.click(pen(k));
   expect(h.celebrate).toHaveBeenCalledTimes(1);
   await fireEvent.click(pen('wavy'));
