@@ -42,12 +42,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
-            "en": "Tap a round to share. Every share (split by |) gets the same amount."
+            "id": "Lihat tumpukan di atas: itu semua yang akan dibagi. Ketuk satu putaran: tiap kotak bagian mendapat jumlah yang sama, tumpukan berkurang.",
+            "en": "Look at the pile on top: that is everything to share. Tap a round: every share box gets the same amount and the pile gets smaller."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
-            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
+            "id": "Kalimat angka menunjukkan sisa tumpukan. Saat tumpukan habis: semua ÷ banyak bagian = isi tiap bagian.",
+            "en": "The number sentence shows what is left in the pile. When the pile is empty: all ÷ number of shares = amount in each share."
           }
         ]
       }
@@ -89,12 +89,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
-            "en": "Tap a round to share. Every share (split by |) gets the same amount."
+            "id": "Lihat tumpukan di atas: itu semua yang akan dibagi. Ketuk satu putaran: tiap kotak bagian mendapat jumlah yang sama, tumpukan berkurang.",
+            "en": "Look at the pile on top: that is everything to share. Tap a round: every share box gets the same amount and the pile gets smaller."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
-            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
+            "id": "Kalimat angka menunjukkan sisa tumpukan. Saat tumpukan habis: semua ÷ banyak bagian = isi tiap bagian.",
+            "en": "The number sentence shows what is left in the pile. When the pile is empty: all ÷ number of shares = amount in each share."
           }
         ]
       }
@@ -746,12 +746,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
-            "en": "Tap a round to share. Every share (split by |) gets the same amount."
+            "id": "Lihat tumpukan di atas: itu semua yang akan dibagi. Ketuk satu putaran: tiap kotak bagian mendapat jumlah yang sama, tumpukan berkurang.",
+            "en": "Look at the pile on top: that is everything to share. Tap a round: every share box gets the same amount and the pile gets smaller."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
-            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
+            "id": "Kalimat angka menunjukkan sisa tumpukan. Saat tumpukan habis: semua ÷ banyak bagian = isi tiap bagian.",
+            "en": "The number sentence shows what is left in the pile. When the pile is empty: all ÷ number of shares = amount in each share."
           }
         ]
       }

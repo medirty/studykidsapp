@@ -37,17 +37,20 @@ test.each<[keyof typeof info, Component<ToyHost>]>([
   ['pencil-share', PencilShare],
   ['savings-share', SavingsShare],
   ['harvest-share', HarvestShare],
-])('%s: ketuk putaran → bagian tiap keranjang benar; confetti sekali', async (id, Toy) => {
+])('%s: tumpukan berkurang, akhir: puluhan dulu lalu satuan; confetti sekali', async (id, Toy) => {
   const h = fakeHost(words(info[id].text));
   render(Toy, h);
   const count = things().length;
-  let last = 0;
-  for (let i = 0; i < count; i++) {
+  for (let i = 0; i < count - 1; i++) {
     await fireEvent.click(things()[0]!);
-    const [, total, d, each] = h.onchange.mock.lastCall![0].id.match(/^(\d+) ÷ (\d+) = (\d+)$/)!;
-    expect(Number(total)).toBe(Number(d) * Number(each));
-    expect(Number(each)).toBeGreaterThan(last);
-    last = Number(each);
+    expect(h.onchange.mock.lastCall![0].id).toMatch(/^\d+ − \d+ = \d+$/);
   }
+  await fireEvent.click(things()[0]!);
+  // puluhan dulu, lalu satuan
+  const [, total, d, tens, ones, each] = h.onchange.mock.lastCall![0].id.match(
+    /^(\d+) ÷ (\d+) = (\d+) \+ (\d+) = (\d+)$/,
+  )!;
+  expect(Number(total)).toBe(Number(d) * Number(each));
+  expect(Number(tens) + Number(ones)).toBe(Number(each));
   expect(h.celebrate).toHaveBeenCalledTimes(1);
 });

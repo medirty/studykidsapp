@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { createRng } from '../../../../engine/rng';
-import { pick2, pick3, pickShare } from './g4.logic';
+import { divSentence, pick2, pick3, pickShare } from './g4.logic';
 
 const seeds = Array.from({ length: 300 }, (_, i) => createRng(i + 1));
 
@@ -32,4 +32,10 @@ test('pickShare: ≥ 2 putaran, bagian tiap keranjang ≥ 2; puluhan hanya bila 
     expect(b.rounds.includes(10)).toBe(true);
     expect(b.d).toBeGreaterThanOrEqual(2);
   }
+});
+
+test('divSentence: satuan saja langsung; puluhan dibagi dulu lalu satuan', () => {
+  expect(divSentence(12, 3)).toBe('12 ÷ 3 = 4');
+  expect(divSentence(42, 3)).toBe('42 ÷ 3 = 10 + 4 = 14');
+  expect(divSentence(60, 3)).toBe('60 ÷ 3 = 20');
 });
