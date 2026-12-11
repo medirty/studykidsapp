@@ -20,3 +20,11 @@ export function pickShare(rng: Rng, tens: boolean) {
     : Array.from({ length: rng.int(2, 5) }, () => 1);
   return { d, rounds };
 }
+
+/** "total ÷ d" with its trick: share the tens first, then the ones ("42 ÷ 3 = 10 + 4 = 14"). */
+export function divSentence(total: number, d: number) {
+  const each = total / d;
+  const parts = [each - (each % 10), each % 10].filter(Boolean);
+  const middle = parts.length > 1 ? ` = ${parts.join(' + ')}` : '';
+  return `${total} ÷ ${d}${middle} = ${each}`;
+}
