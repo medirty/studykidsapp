@@ -21,12 +21,12 @@
             "en": "Coop"
           },
           "a": {
-            "id": "Anak ayam kuning",
-            "en": "Yellow chick"
+            "id": "Anak ayam",
+            "en": "Chick"
           },
           "b": {
-            "id": "Anak ayam kecil",
-            "en": "Little chick"
+            "id": "Induk ayam",
+            "en": "Hen"
           }
         },
         "steps": [

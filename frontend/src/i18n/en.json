@@ -181,6 +181,7 @@
   "explore.leave": "Leave Explore",
   "explore.stepLabel": "Hint",
   "explore.resultLabel": "Result",
+  "explore.tip": "Key idea:",
   "explore.counters.label": "Things and ten frame",
   "explore.counters.place": "Put a thing in the frame",
   "explore.counters.undo": "Take the thing back",

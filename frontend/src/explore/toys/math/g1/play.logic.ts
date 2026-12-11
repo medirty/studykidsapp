@@ -12,3 +12,11 @@ export function pickSub(rng: Rng, startMin: number, startMax: number, crossTen =
   const y = rng.int(crossTen ? start - 9 : 1, crossTen ? 9 : start - 1);
   return { x: start - y, y };
 }
+
+/** "start − k = left". `bridge`: once past 10, show the trick "take down to 10 first" (13 − 3 − 2 = 8). */
+export function subSentence(start: number, k: number, bridge: boolean) {
+  const toTen = start - 10;
+  return bridge && toTen > 0 && k > toTen
+    ? `${start} − ${toTen} − ${k - toTen} = ${start - k}`
+    : `${start} − ${k} = ${start - k}`;
+}

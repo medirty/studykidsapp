@@ -42,12 +42,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
+            "en": "Tap a round to share. Every share (split by |) gets the same amount."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
+            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
           }
         ]
       }
@@ -89,12 +89,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
+            "en": "Tap a round to share. Every share (split by |) gets the same amount."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
+            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
           }
         ]
       }
@@ -746,12 +746,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk satu putaran atau seret ke keranjang. Tiap keranjang mendapat bagian yang sama.",
-            "en": "Tap a round or drag it to the baskets. Every basket gets the same share."
+            "id": "Ketuk satu putaran untuk membagi. Tiap bagian (dipisah garis |) mendapat jumlah yang sama.",
+            "en": "Tap a round to share. Every share (split by |) gets the same amount."
           },
           {
-            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak keranjang = bagian tiap keranjang.",
-            "en": "Read the number sentence: all shared ÷ number of baskets = each basket's share."
+            "id": "Baca di kalimat angka: semua yang dibagi ÷ banyak bagian = isi tiap bagian.",
+            "en": "Read the number sentence: all shared ÷ number of shares = amount in each share."
           }
         ]
       }

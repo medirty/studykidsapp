@@ -25,7 +25,7 @@ test.each<[keyof typeof info, Component<ToyHost>]>([
   const count = things().length;
   for (let i = 0; i < count; i++) {
     await fireEvent.click(things()[0]!);
-    const [, k, a, p] = h.onchange.mock.lastCall![0].id.match(/^(\d+) × (\d+) = (\d+)$/)!;
+    const [, k, a, p] = h.onchange.mock.lastCall![0].id.match(/^(\d+) × (\d+) = (?:.+ = )?(\d+)$/)!;
     expect(Number(k)).toBe(i + 1);
     expect(Number(k) * Number(a)).toBe(Number(p));
     expect(Number(a)).toBeGreaterThan(10);

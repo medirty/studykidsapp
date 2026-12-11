@@ -155,6 +155,10 @@
   </header>
   <div class="hint">
     <p>{stepText}</p>
+    {#if skill.explain}
+      <!-- konsep/trik skill (T3.38c): Explore mengajar, bukan sekadar main -->
+      <p class="tip"><strong>{t('explore.tip')}</strong> {loc(skill.explain)}</p>
+    {/if}
   </div>
   <div class="stage">
     {#key round}
@@ -185,11 +189,15 @@
   </div>
   <div class="result" role="status" aria-label={t('explore.resultLabel')}>
     <Kiko mood={sentence ? 'semangat' : 'senang'} size={64} />
-    {#if allDone}
-      <p>{t('explore.allTried')}</p>
-    {:else if sentence}
-      <p>{loc(sentence)}</p>
+    {#if sentence}
+      <!-- kalimat penuh (dengan triknya) tetap terlihat setelah semua dicoba (PRD FR-5, T3.38c) -->
+      <div class="said">
+        <p>{loc(sentence)}</p>
+        {#if allDone}<p class="done">{t('explore.allTried')}</p>{/if}
+      </div>
       <SpeakButton text={loc(sentence)} />
+    {:else if allDone}
+      <p>{t('explore.allTried')}</p>
     {/if}
   </div>
 {/if}
@@ -237,8 +245,25 @@
     border-radius: var(--radius-md);
   }
   .hint {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-2);
     background: var(--color-sunny);
     color: var(--color-ink);
+  }
+  .said {
+    display: grid;
+    flex: 1;
+    gap: var(--space-1);
+  }
+  .result .done {
+    font-size: var(--text-sm);
+    font-weight: 700;
+  }
+  .hint .tip {
+    padding-top: var(--space-2);
+    border-top: 2px dashed var(--color-ink);
+    font-size: var(--text-sm);
   }
   .result {
     min-height: calc(var(--tap-min) + var(--space-3));

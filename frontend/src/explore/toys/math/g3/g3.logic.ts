@@ -26,3 +26,13 @@ export const pickMul = (rng: Rng, aMin: number, aMax: number, bMin: number, bMax
   a: rng.int(aMin, aMax),
   b: rng.int(bMin, bMax),
 });
+
+/** "k × a" shown with its trick: repeated addition, or (`byPlace`) hundreds/tens/ones multiplied apart. */
+export function mulSentence(k: number, a: number, byPlace: boolean) {
+  const { hundreds, tens, ones } = placesOf(a);
+  const parts = byPlace
+    ? [hundreds * 100 * k, tens * 10 * k, ones * k].filter(Boolean)
+    : Array<number>(k).fill(a);
+  const middle = parts.length > 1 ? ` = ${parts.join(' + ')}` : '';
+  return `${k} × ${a}${middle} = ${k * a}`;
+}
