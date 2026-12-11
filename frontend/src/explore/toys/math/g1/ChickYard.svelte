@@ -9,6 +9,6 @@
 <Play
   {...host}
   mode="add"
-  icons={{ a: '🐥', b: '🐤', place: '🏡' }}
+  icons={{ a: '🐥', b: '🐔', place: '🏡' }}
   pick={(rng) => pickAdd(rng, 9, 9, 18)}
 />

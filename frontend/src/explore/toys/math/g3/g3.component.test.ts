@@ -52,9 +52,11 @@ test.each<[keyof typeof info, Component<ToyHost>]>([
   const count = plates().length;
   for (let i = 0; i < count; i++) {
     await fireEvent.click(plates()[0]!);
-    const [, k, a, p] = h.onchange.mock.lastCall![0].id.match(/^(\d+) × (\d+) = (\d+)$/)!;
+    const [, k, a, p] = h.onchange.mock.lastCall![0].id.match(/^(\d+) × (\d+) = (?:.+ = )?(\d+)$/)!;
     expect(Number(k)).toBe(i + 1);
     expect(Number(k) * Number(a)).toBe(Number(p));
+    // kali = tambah berulang (T3.38c)
+    if (i > 0) expect(h.onchange.mock.lastCall![0].id).toContain(` = ${a} + ${a}`);
   }
   expect(h.celebrate).toHaveBeenCalledTimes(1);
 });

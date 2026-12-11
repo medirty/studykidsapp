@@ -1,12 +1,13 @@
 <script lang="ts">
   // Shared body of the Math g3 multiplication toys (D-021): `b` plates of `a` things each. Tap/drag a
-  // plate into the place; the sentence only counts the plates already there ("3 × 4 = 12").
+  // plate into the place; the sentence only counts the plates already there and shows the trick
+  // ("3 × 4 = 4 + 4 + 4 = 12"; with place-value blocks "3 × 23 = 60 + 9 = 69").
   import { untrack } from 'svelte';
   import type { Rng, ToyHost } from '../../../../engine/types';
   import Basket from '../../../kit/Basket.svelte';
   import Scene from '../../../kit/Scene.svelte';
   import Thing from '../../../kit/Thing.svelte';
-  import { placesOf } from './g3.logic';
+  import { mulSentence, placesOf } from './g3.logic';
   import { createTried } from '../../../kit/tried';
 
   type Cfg = {
@@ -35,7 +36,7 @@
     if (to !== 'place' || !tray.includes(id)) return;
     placed += 1;
     sfx.tick();
-    const sentence = `${placed} × ${a} = ${placed * a}`;
+    const sentence = mulSentence(placed, a, !!icons.ten);
     onchange({ id: sentence, en: sentence });
     if (tried.mark(id)) celebrate();
   }

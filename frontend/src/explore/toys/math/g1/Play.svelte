@@ -7,13 +7,26 @@
   import Scene from '../../../kit/Scene.svelte';
   import Thing from '../../../kit/Thing.svelte';
   import { createTried } from '../../../kit/tried';
+  import { subSentence } from './play.logic';
 
   type Cfg = {
     mode: 'add' | 'sub';
     icons: { a: string; b: string; place: string; away?: string };
     pick: (rng: Rng) => { x: number; y: number };
+    bridge?: boolean; // sub past 10: show "take down to 10 first"
   };
-  let { text, locale, rng, onchange, sfx, celebrate, mode, icons, pick }: ToyHost & Cfg = $props();
+  let {
+    text,
+    locale,
+    rng,
+    onchange,
+    sfx,
+    celebrate,
+    mode,
+    icons,
+    pick,
+    bridge = false,
+  }: ToyHost & Cfg = $props();
 
   // add: x of a + y of b come from the tray. sub: x things stay, y leave.
   const { x, y } = untrack(() => pick(rng));
@@ -43,7 +56,7 @@
         ? `${moved.filter((m) => iconOf(m) === icons.a).length} ${icons.a} + ${
             moved.filter((m) => iconOf(m) === icons.b).length
           } ${icons.b} = ${k}`
-        : `${x + y} − ${k} = ${x + y - k}`;
+        : subSentence(x + y, k, bridge);
     onchange({ id: sentence, en: sentence });
     if (tried.mark(id)) celebrate();
   }

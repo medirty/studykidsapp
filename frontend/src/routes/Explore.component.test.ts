@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/sv
 import 'fake-indexeddb/auto';
 import { afterEach, beforeAll, expect, test, vi } from 'vitest';
 import FakeTool from '../explore/FakeTool.fixture.svelte';
+import FakeToy from '../explore/FakeToy.fixture.svelte';
 import { openDb } from '../services/db';
 import { profile } from '../stores/profile.svelte';
 import { settings } from '../stores/settings.svelte';
@@ -12,6 +13,9 @@ import Session from './Session.svelte';
 vi.mock('../lib/confetti', () => ({ celebrate: vi.fn() }));
 vi.mock('../explore/registry', () => ({
   tools: { counters: async () => ({ default: FakeTool }) },
+}));
+vi.mock('../explore/toys', () => ({
+  toys: { 'fake-toy': { text: [], load: async () => ({ default: FakeToy }) } },
 }));
 // Konten Math asli sudah punya blok explore (T3.23u): tes memakai langkah sendiri di u1.s1
 // dan menghapus blok u1.s2 (jalur "skill tanpa blok").
@@ -31,6 +35,7 @@ vi.mock('../engine/content', async (original) => {
           ],
         };
         delete unit.skills[1]!.explore;
+        unit.skills[2]!.explore = { toy: 'fake-toy', steps: [{ id: 'Main.', en: 'Play.' }] };
       }
       return unit;
     },
@@ -88,6 +93,29 @@ test('Explore: petunjuk teks saja, tanpa baca otomatis dan tanpa tombol suara; h
     cleanup();
     vi.unstubAllGlobals();
     Reflect.deleteProperty(window, 'speechSynthesis');
+  }
+});
+
+test('Explore: kunci konsep/trik skill (explain) tampil di petunjuk sejak awal (T3.38c)', async () => {
+  render(Explore, { params: { skillId: S1 } });
+  await screen.findByText('Ketuk alatnya.');
+  const tip = screen.getByText(/hitung maju sebanyak bilangan kedua/);
+  expect(tip.textContent).toContain('Kuncinya');
+  await fireEvent.click(screen.getByRole('button', { name: 'Ketuk alat' }));
+  expect(screen.getByText(/hitung maju sebanyak bilangan kedua/)).toBeTruthy();
+});
+
+test('Explore: setelah semua dicoba, kalimat hasil (dengan triknya) tetap terlihat (T3.38c)', async () => {
+  vi.stubGlobal('matchMedia', () => ({ matches: true })); // perayaan membaca reduced-motion
+  try {
+    render(Explore, { params: { skillId: 'math.g1.u1.s3' } });
+    await fireEvent.click(await screen.findByRole('button', { name: 'Ketuk mainan' }));
+    const result = screen.getByRole('status', { name: 'Hasil' });
+    expect(result.textContent).toContain('Kamu sudah mencoba semua!');
+    expect(result.textContent).toContain('2 × 3 = 3 + 3 = 6');
+  } finally {
+    cleanup();
+    vi.unstubAllGlobals();
   }
 });
 

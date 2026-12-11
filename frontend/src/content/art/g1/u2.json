@@ -587,8 +587,8 @@
         }
       ],
       "explain": {
-        "id": "Garis bisa lurus, melengkung, zig-zag, atau putus-putus. Garis dipakai untuk menggambar.",
-        "en": "Lines can be straight, curved, zig-zag or dotted. We use lines to draw."
+        "id": "Garis bisa mendatar, tegak, melengkung, zig-zag, atau putus-putus. Garis dipakai untuk menggambar.",
+        "en": "Lines can be horizontal, vertical, curved, zig-zag or dotted. We use lines to draw."
       },
       "explore": {
         "toy": "line-studio",

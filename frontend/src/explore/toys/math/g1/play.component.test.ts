@@ -42,8 +42,11 @@ test.each<[keyof typeof info, Component<ToyHost>]>([
   expect(h.onchange.mock.lastCall![0].id).toMatch(/^(\d+) − 1 = (\d+)$/);
   expect(h.celebrate).toHaveBeenCalledTimes(leaving === 1 ? 1 : 0);
   for (let i = 1; i < leaving; i++) await fireEvent.click(things()[0]!);
-  const [, start, left] = h.onchange.mock.lastCall![0].id.match(/^(\d+) − \d+ = (\d+)$/)!;
+  const last = h.onchange.mock.lastCall![0].id;
+  const [, start, left] = last.match(/^(\d+)(?: − \d+)+ = (\d+)$/)!;
   expect(Number(start) - leaving).toBe(Number(left));
+  // melewati 10: trik "kurangi sampai 10 dulu" terlihat di kalimat (T3.38c)
+  if (id === 'bird-branch') expect(last).toContain(`${start} − ${Number(start) - 10} − `);
   expect(Number(left)).toBeGreaterThanOrEqual(1);
   expect(h.celebrate).toHaveBeenCalledTimes(1);
 });

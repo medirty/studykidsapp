@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { createRng } from '../../../../engine/rng';
-import { pickAdd, pickSub } from './play.logic';
+import { pickAdd, pickSub, subSentence } from './play.logic';
 
 test('pickAdd: kedua kelompok ≥ 1, batas masing-masing dan jumlah dipatuhi', () => {
   for (let s = 0; s < 300; s++) {
@@ -37,4 +37,12 @@ test('pickSub melewati 10: mulai 11–18, sisa 1–9', () => {
 
 test('seed sama = hasil sama', () => {
   expect(pickSub(createRng(5), 3, 10)).toEqual(pickSub(createRng(5), 3, 10));
+});
+
+test('subSentence: tanpa jembatan = kalimat biasa; dengan jembatan, lewat 10 dulu (T3.38c)', () => {
+  expect(subSentence(13, 2, false)).toBe('13 − 2 = 11');
+  expect(subSentence(13, 2, true)).toBe('13 − 2 = 11');
+  expect(subSentence(13, 3, true)).toBe('13 − 3 = 10');
+  expect(subSentence(13, 5, true)).toBe('13 − 3 − 2 = 8');
+  expect(subSentence(11, 9, true)).toBe('11 − 1 − 8 = 2');
 });

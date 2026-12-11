@@ -11,4 +11,5 @@
   mode="sub"
   icons={{ a: '🐦', b: '🦋', place: '🌳', away: '🌸' }}
   pick={(rng) => pickSub(rng, 11, 18, true)}
+  bridge
 />
