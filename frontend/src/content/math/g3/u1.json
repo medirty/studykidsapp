@@ -766,6 +766,10 @@
             "id": "Loket",
             "en": "Booth"
           },
+          "away": {
+            "id": "Diambil",
+            "en": "Taken"
+          },
           "hundred": {
             "id": "Lembar 100 tiket",
             "en": "Sheet of 100 tickets"
@@ -781,12 +785,12 @@
         },
         "steps": [
           {
-            "id": "Ketuk tiket atau seret ke loket. Ratusan dulu, lalu puluhan, lalu satuan.",
-            "en": "Tap a ticket or drag it to the booth. Hundreds first, then tens, then ones."
+            "id": "Ketuk tiket atau seret. Tiket yang datang masuk ke loket; tiket yang diambil pindah ke \"Diambil\". Ratusan dulu, lalu puluhan, lalu satuan.",
+            "en": "Tap a ticket or drag it. Tickets that come go into the booth; tickets taken move to \"Taken\". Hundreds first, then tens, then ones."
           },
           {
-            "id": "Baca jumlah semua tiket di kalimat angka.",
-            "en": "Read the total of all the tickets in the number sentence."
+            "id": "Gabung atau diambil? Baca kalimat angka: jumlah semua, atau sisa tiket.",
+            "en": "Joined or taken? Read the number sentence: the total, or what is left."
           }
         ]
       }
