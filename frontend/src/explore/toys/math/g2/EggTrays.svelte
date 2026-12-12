@@ -9,7 +9,7 @@
 <Blocks
   {...host}
   mode="add"
-  icons={{ ten: '🥚', one: '🐣', place: '🧺' }}
+  icons={{ ten: '📦', one: '🥚', place: '🧺' }}
   pick={(rng) => {
     const p = pickAdd2(rng, true);
     return [p.a, p.b];

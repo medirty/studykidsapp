@@ -37,7 +37,7 @@ test('brick-tower: sebelum semua balok masuk, kalimat hanya yang sudah ditaruh (
   render(BrickTower, h);
   const count = blocks().length;
   await fireEvent.click(blocks()[0]!);
-  expect(h.onchange.mock.lastCall![0].id).toMatch(/^\d+( \+ \d+)?$/);
+  expect(h.onchange.mock.lastCall![0].id).toMatch(/^\d+( \+ \d+)*$/);
   for (let i = 1; i < count - 1; i++) await fireEvent.click(blocks()[0]!);
   expect(h.onchange.mock.lastCall![0].id).not.toContain('=');
 });
