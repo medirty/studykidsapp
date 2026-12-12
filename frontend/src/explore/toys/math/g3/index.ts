@@ -7,7 +7,7 @@ const mul = ['place', 'group'];
 export default {
   'brick-castle': { text: add, load: () => import('./BrickCastle.svelte') },
   'fruit-truck': { text: sub, load: () => import('./FruitTruck.svelte') },
-  'ticket-booth': { text: add, load: () => import('./TicketBooth.svelte') },
+  'ticket-booth': { text: sub, load: () => import('./TicketBooth.svelte') },
   'cookie-plates': { text: mul, load: () => import('./CookiePlates.svelte') },
   'egg-crates': { text: mul, load: () => import('./EggCrates.svelte') },
   'sticker-sheets': { text: mul, load: () => import('./StickerSheets.svelte') },
