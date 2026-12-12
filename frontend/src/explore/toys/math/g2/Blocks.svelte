@@ -8,7 +8,7 @@
   import Scene from '../../../kit/Scene.svelte';
   import Thing from '../../../kit/Thing.svelte';
   import { createTried } from '../../../kit/tried';
-  import { blocksOf } from './blocks.logic';
+  import { blocksOf, expanded } from './blocks.logic';
   import { placesOf } from '../g3/g3.logic';
 
   type Cfg = {
@@ -55,11 +55,11 @@
     if (to !== target || moved.includes(id)) return;
     moved.push(id);
     sfx.tick();
-    // add: only what is placed so far, the full sum once everything is in (never the remainder)
+    // add: only what is placed so far (by place value, "30 + 4"), the full sum once everything is in (never the remainder)
     const sentence = !adding
       ? `${n1} − ${amount} = ${n1 - amount}`
       : moved.length < movers.length
-        ? `${amount}`
+        ? expanded(amount)
         : `${n1} + ${n2} = ${total}`;
     onchange({ id: sentence, en: sentence });
     if (tried.mark(id)) celebrate();

@@ -39,7 +39,7 @@ const toys = [
   { skill: 'math.g1.u2.s2', tap: /Kupu-kupu/, result: /− 1 = |mencoba semua/ },
   { skill: 'math.g1.u2.s3', tap: /Kue potong/, result: /− 1 = |mencoba semua/ },
   { skill: 'math.g2.u1.s1', tap: /Balok puluhan/, result: /^\s*10\s*$/ },
-  { skill: 'math.g2.u1.s2', tap: /Nampan 10 telur|Anak ayam/, result: /^\s*\d+\s*$/ },
+  { skill: 'math.g2.u1.s2', tap: /Kotak 10 telur|Telur/, result: /^\s*\d+\s*$/ },
   { skill: 'math.g2.u1.s3', tap: /Kardus 10 permen|Permen/, result: /^\s*\d+\s*$/ },
   { skill: 'math.g2.u2.s1', tap: /Koin puluhan/, result: /− 10 = / },
   { skill: 'math.g2.u2.s2', tap: /Bintang puluhan|Stiker satuan/, result: /− \d+ = / },

@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest';
 import { createRng } from '../../../../engine/rng';
-import { blocksOf, pickAdd2, pickSub2 } from './blocks.logic';
+import { blocksOf, expanded, pickAdd2, pickSub2 } from './blocks.logic';
 
 const seeds = Array.from({ length: 300 }, (_, i) => createRng(i + 1));
 
@@ -26,3 +26,11 @@ test('pickSub2: sisa ≥ 1; meminjam hanya bila diminta', () => {
 });
 
 test('blocksOf', () => expect(blocksOf(83)).toEqual({ tens: 8, ones: 3 }));
+
+test('expanded: angka dipecah per nilai tempat, nol dilewati', () => {
+  expect(expanded(34)).toBe('30 + 4');
+  expect(expanded(345)).toBe('300 + 40 + 5');
+  expect(expanded(305)).toBe('300 + 5');
+  expect(expanded(40)).toBe('40');
+  expect(expanded(7)).toBe('7');
+});

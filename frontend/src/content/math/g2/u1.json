@@ -85,12 +85,12 @@
             "en": "Basket"
           },
           "ten": {
-            "id": "Nampan 10 telur",
-            "en": "Tray of 10 eggs"
+            "id": "Kotak 10 telur",
+            "en": "Box of 10 eggs"
           },
           "one": {
-            "id": "Anak ayam",
-            "en": "Chick"
+            "id": "Telur",
+            "en": "Egg"
           }
         },
         "steps": [

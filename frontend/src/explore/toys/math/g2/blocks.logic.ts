@@ -19,3 +19,9 @@ export function pickSub2(rng: Rng, borrow: boolean) {
 
 /** Number → tens and ones; 13 ones show as 1 ten + 3 ones, so carrying/borrowing is visible. */
 export const blocksOf = (n: number) => ({ tens: Math.floor(n / 10), ones: n % 10 });
+
+/** 34 → "30 + 4": a partial sum shown by place value (zeros skipped). */
+export const expanded = (n: number) =>
+  [Math.floor(n / 100) * 100, Math.floor((n % 100) / 10) * 10, n % 10]
+    .filter(Boolean)
+    .join(' + ') || '0';
